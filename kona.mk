@@ -158,8 +158,15 @@ include hardware/xiaomi/dolby/dolby.mk
 
 PRODUCT_PACKAGES += \
 
+# Dolby Props
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.dolby.dax.version=DAX3_3.6.1.6_r1 \
+    ro.vendor.audio.dolby.dax.version=DAX3_3.6 \
+    ro.vendor.audio.dolby.dax.support=true \
+
 PRODUCT_PACKAGES += \
-    XiaomiParts
+    libstagefright_softomx.vendor \
+    libstagefright_softomx_plugin.vendor
 
 # Display
 PRODUCT_PACKAGES += \
@@ -168,6 +175,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.display.composer-service \
     vendor.qti.hardware.memtrack-service
+
+# Dolby VNDK libs
+PRODUCT_PACKAGES += \
+    libstagefright_foundation-v33
 
 # DRM
 PRODUCT_PACKAGES += \
