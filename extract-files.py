@@ -4,10 +4,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-from extract_utils.main import (
-    ExtractUtils,
-    ExtractUtilsModule,
-)
+from pathlib import Path
+from runpy import run_path
+
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -16,6 +15,15 @@ from extract_utils.fixups_lib import (
     lib_fixups,
     lib_fixups_user_type,
 )
+from extract_utils.main import (
+    ExtractUtils,
+    ExtractUtilsModule,
+)
+
+# Alioth loads this common tree by filename without adding its directory to sys.path.
+fixup_misound_worker = run_path(Path(__file__).with_name('misound_worker_fixup.py'))[
+    'fixup_misound_worker'
+]
 
 blob_fixups: blob_fixups_user_type = {
     'system/framework/WfdCommon.jar': blob_fixup()
@@ -26,6 +34,8 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('.*seclabel u:r:mi_thermald:s0\n', ''),
     'vendor/etc/seccomp_policy/atfwd@2.0.policy': blob_fixup()
         .add_line_if_missing('gettid: 1'),
+    'vendor/lib/soundfx/libmisoundfx.so': blob_fixup()
+        .call(fixup_misound_worker, need_tmp_dir=False),
     'vendor/lib64/libril-qc-hal-qmi.so': blob_fixup()
         .binary_regex_replace(b'ro.product.vendor.device', b'ro.vendor.radio.midevice'),
     'vendor/lib64/libwvhidl.so': blob_fixup()
