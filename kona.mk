@@ -157,6 +157,7 @@ endif
 include hardware/xiaomi/dolby/dolby.mk
 
 PRODUCT_PACKAGES += \
+    XiaomiDolby \
 
 # Dolby Props
 PRODUCT_VENDOR_PROPERTIES += \
