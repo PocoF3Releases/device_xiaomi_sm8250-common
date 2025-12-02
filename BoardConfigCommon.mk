@@ -69,6 +69,7 @@ MALLOC_SVELTE_FOR_LIBC32 := true
 $(call soong_config_set,camera,package_name,com.android.camera)
 
 # Camera - HIDL overrideFormat
+$(call soong_config_set_bool,camera,override_format_from_reserved,true)
 
 # Display
 TARGET_ADDITIONAL_GRALLOC_10_USAGE_BITS := 0x546C00000000
