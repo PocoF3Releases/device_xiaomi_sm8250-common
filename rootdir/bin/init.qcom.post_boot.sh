@@ -814,16 +814,12 @@ KernelVersionB=${KernelVersionS%.*}
 function configure_zram_parameters() {
     MemTotalStr=`cat /proc/meminfo | grep MemTotal`
     MemTotal=${MemTotalStr:16:8}
-
-    low_ram=`getprop ro.config.low_ram`
-
     # Zram disk - 75% for Go devices.
     # For 512MB Go device, size = 384MB, set same for Non-Go.
     # For 1GB Go device, size = 768MB, set same for Non-Go.
     # For 2GB Go device, size = 1536MB, set same for Non-Go.
     # For >2GB Non-Go devices, size = 50% of RAM size. Limit the size to 4GB.
     # And enable lz4 zram compression for Go targets.
-
     let RamSizeGB="( $MemTotal / 1048576 ) + 1"
     diskSizeUnit=M
     if [ $RamSizeGB -le 2 ]; then
@@ -840,7 +836,6 @@ function configure_zram_parameters() {
     if [ "$low_ram" == "true" ]; then
         echo lz4 > /sys/block/zram0/comp_algorithm
     fi
-
     if [ -f /sys/block/zram0/disksize ]; then
         disksize=`cat /sys/block/zram0/disksize`
         if [ $disksize -eq 0 ]; then
@@ -855,7 +850,6 @@ function configure_zram_parameters() {
                 zramDiskSize=$zRamSizeMB$diskSizeUnit
                 echo $zramDiskSize > /sys/block/zram0/disksize
             fi
-
             # ZRAM may use more memory than it saves if SLAB_STORE_USER
             # debug option is enabled.
             if [ -e /sys/kernel/slab/zs_handle ]; then
@@ -864,7 +858,6 @@ function configure_zram_parameters() {
             if [ -e /sys/kernel/slab/zspage ]; then
                 echo 0 > /sys/kernel/slab/zspage/store_user
             fi
-
             mkswap /dev/block/zram0
             swapon /dev/block/zram0 -p 32758
         fi
@@ -955,8 +948,6 @@ function configure_memory_parameters() {
     low_ram=`getprop ro.config.low_ram`
 
     if true; then
-        echo 0 > /proc/sys/vm/page-cluster
-
         #add memory limit to camera cgroup
         MemTotalStr=`cat /proc/meminfo | grep MemTotal`
         MemTotal=${MemTotalStr:16:8}
