@@ -172,6 +172,8 @@ PRODUCT_VENDOR_PROPERTIES += \
 
 # Dolby MediaCodecs dependencies
 PRODUCT_PACKAGES += \
+    dolby_ac4_omx_legacy_path \
+    libstagefright_omx.vendor \
     libstagefright_softomx.vendor \
     libstagefright_softomx_plugin.vendor
 
