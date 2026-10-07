@@ -1,3 +1,5 @@
+# System-owned thermal preference exposed read-only to vendor consumers.
+system_restricted_prop(xiaomi_thermal_profile_prop)
 
 app_domain(devicesettings_app)
 
@@ -20,3 +22,6 @@ binder_call(devicesettings_app, gpuservice)
 # Allow XiaomiParts to write to sysfs_thermal
 allow devicesettings_app sysfs_thermal:file w_file_perms;
 
+
+# Core-domain XiaomiParts owns this system property; init applies the map.
+set_prop(devicesettings_app, xiaomi_thermal_profile_prop)
