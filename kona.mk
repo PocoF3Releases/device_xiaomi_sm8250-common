@@ -10,6 +10,7 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 # ART
 PRODUCT_DEX_PREOPT_DEFAULT_COMPILER_FILTER := speed
 
+
 # Add common definitions for Qualcomm
 $(call inherit-product, hardware/qcom-caf/common/common.mk)
 
