@@ -58,6 +58,15 @@
 
     <!-- Refresh Rate Settings -->
     <!-- Touch Control Settings -->
+    <string name="touch_control_title">Game touch controls</string>
+    <string name="touch_game_mode_title">Use game touch controls</string>
+    <string name="touch_response_title">Touch response</string>
+    <string name="touch_response_summary">Adjust tap response for the selected app</string>
+    <string name="touch_sensitivity_title">Touch sensitivity</string>
+    <string name="touch_sensitivity_summary">Adjust sensitivity for repeated taps</string>
+    <string name="touch_resistant_title">Edge resistance</string>
+    <string name="touch_resistant_summary">Reduce edge sensitivity to prevent accidental touches</string>
+
     <!-- Per-app refresh rate -->
 
     <!-- Clear Speaker -->
