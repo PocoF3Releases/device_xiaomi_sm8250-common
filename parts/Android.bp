@@ -7,19 +7,53 @@
 android_app {
     name: "XiaomiParts",
 
-    srcs: ["src/**/*.java"],
-    resource_dirs: ["res"],
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res", "Translations"],
     certificate: "platform",
     platform_apis: true,
     system_ext_specific: true,
     privileged: true,
 
     static_libs: [
-        "org.lineageos.settings.resources",
-        "vendor.xiaomi.hardware.motor-V1.0-java",
+        "androidx.core_core-ktx",
+        "SettingsLibTile",
+        "androidx.activity_activity-compose",
+        "androidx.compose.material3_material3",
+        "androidx.compose.runtime_runtime",
+        "androidx.lifecycle_lifecycle-runtime-compose",
+        "//hardware/xiaomi:vendor.xiaomi.hardware.touchfeature-V1.0-java",
     ],
 
-    optimize: {
-        proguard_flags_files: ["proguard.flags"],
-    },
+    required: [
+        "privapp_whitelist_org.lineageos.settings.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp_whitelist_org.lineageos.settings.xml",
+    src: "permissions/privapp_whitelist_org.lineageos.settings.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+// JVM behavior tests compile the same source, with fakes for Android and hardware I/O.
+java_test_host {
+    name: "XiaomiPartsUnitTests",
+    srcs: [
+        "src/org/lineageos/settings/display/DisplayNodes.kt",
+        "src/org/lineageos/settings/display/DisplayUtils.kt",
+        "src/org/lineageos/settings/display/PanelOption.kt",
+        "src/org/lineageos/settings/misound/MiSoundEffect.kt",
+        "src/org/lineageos/settings/refreshrate/RefreshUtils.kt",
+        "src/org/lineageos/settings/speaker/CleaningTone.kt",
+        "src/org/lineageos/settings/thermal/AliothTouchProfile.kt",
+        "src/org/lineageos/settings/thermal/AutomaticSelection.kt",
+        "src/org/lineageos/settings/thermal/GameEngines.kt",
+        "src/org/lineageos/settings/thermal/ProfileMigration.kt",
+        "src/org/lineageos/settings/thermal/RecentProfiles.kt",
+        "src/org/lineageos/settings/thermal/ThermalSteps.kt",
+        "src/org/lineageos/settings/utils/PartsPreferences.kt",
+        "tests/**/*.kt",
+    ],
+    static_libs: ["junit"],
 }
