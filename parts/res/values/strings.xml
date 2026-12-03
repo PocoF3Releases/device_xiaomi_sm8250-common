@@ -57,6 +57,8 @@
     <string name="thermal_info_title">Profile reference</string>
 
     <!-- Refresh Rate Settings -->
+    <string name="refresh_rate_tile_title">Refresh rate</string>
+
     <!-- Touch Control Settings -->
     <string name="touch_control_title">Game touch controls</string>
     <string name="touch_game_mode_title">Use game touch controls</string>
@@ -68,6 +70,11 @@
     <string name="touch_resistant_summary">Reduce edge sensitivity to prevent accidental touches</string>
 
     <!-- Per-app refresh rate -->
+    <string name="refresh_title">Per-app refresh rate</string>
+    <string name="refresh_summary">Set the maximum refresh rate for each app</string>
+    <string name="refresh_default">Default</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_extreme">120Hz</string>
 
     <!-- Clear Speaker -->
     <string name="clear_speaker_title">Clear speaker</string>
