@@ -164,9 +164,13 @@ class MiSoundActivity : PartsActivity() {
                         R.array.misound_headset_pref_entries,
                         R.array.misound_headset_pref_values,
                     )
-                val choices = remember(catalog, state.supportedHeadsets) {
+                val choices = remember(catalog, state.supportedHeadsets, state.headset) {
                     val supported = state.supportedHeadsets.toSet()
-                    catalog.filter { it.first.toIntOrNull() in supported }.ifEmpty { catalog }
+                    val supportedChoices = catalog.filter { it.first.toIntOrNull() in supported }
+                    if (supportedChoices.isEmpty()) catalog else {
+                        // Keep the label for a saved legacy profile until a new one is selected.
+                        catalog.filter { it in supportedChoices || it.first == state.headset.toString() }
+                    }
                 }
                 PreferenceRow(1, secondaryRowCount) {
                     ChoiceCard(

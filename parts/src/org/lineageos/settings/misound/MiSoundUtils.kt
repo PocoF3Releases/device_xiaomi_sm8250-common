@@ -27,6 +27,7 @@ import android.util.Log
 import java.util.concurrent.Executor
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import org.lineageos.settings.R
 import org.lineageos.settings.utils.PartsPreferences
 
 data class MiSoundState(
@@ -118,6 +119,8 @@ class MiSoundUtils private constructor(context: Context) {
     private val app = context.applicationContext.createDeviceProtectedStorageContext()
     private val preferences = PartsPreferences.getDefaultSharedPreferences(app)
     private val audio = app.getSystemService(AudioManager::class.java)
+    private val factoryHeadsetProfiles = app.resources
+        .getIntArray(R.array.config_misound_headset_profiles).toList()
     private val worker = HandlerThread("MiSound").apply { start() }
     private val handler = Handler(worker.looper)
     private val mainHandler = Handler(Looper.getMainLooper())
@@ -463,11 +466,13 @@ class MiSoundUtils private constructor(context: Context) {
                 applySettings()
                 applyEnabled(effectiveEnabled(true, isPauseDuringCallsEnabled()))
             }
-            supportedHeadsets = try {
-                effect.getHeadsetList().toList()
-            } catch (error: RuntimeException) {
-                Log.w("MiSoundUtils", "Headset capabilities unavailable", error)
-                emptyList()
+            supportedHeadsets = factoryHeadsetProfiles.ifEmpty {
+                try {
+                    effect.getHeadsetList().toList()
+                } catch (error: RuntimeException) {
+                    Log.w("MiSoundUtils", "Headset capabilities unavailable", error)
+                    emptyList()
+                }
             }
             return effect
         } catch (error: RuntimeException) {

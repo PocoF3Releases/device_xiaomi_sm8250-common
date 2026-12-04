@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Optional product catalogue for the packaged MiSound DSP calibration. -->
+    <integer-array name="config_misound_headset_profiles" />
+
     <!-- Values for MiSound headset pref -->
     <string-array name="misound_headset_pref_entries" translatable="false">
         <item>@string/misound_headset_earbuds</item>
