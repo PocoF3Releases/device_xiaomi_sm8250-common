@@ -92,19 +92,18 @@ class MiSoundUtils private constructor(context: Context) {
                 .toFloatArray()
         }
 
-        /** A connection notification alone does not establish the media route. */
+        /** The legacy effect accepts native device IDs, not their public type aliases. */
         internal fun isHeadphoneRouteEligible(
-            types: List<Int>,
+            device: Int?,
             usb: Boolean,
             bluetooth: Boolean,
-        ): Boolean = types.size == 1 && types.all {
-            when (it) {
-                AudioDeviceInfo.TYPE_WIRED_HEADSET,
-                AudioDeviceInfo.TYPE_WIRED_HEADPHONES -> true
-                AudioDeviceInfo.TYPE_USB_HEADSET -> usb
-                AudioDeviceInfo.TYPE_BLUETOOTH_A2DP -> bluetooth
-                else -> false
-            }
+        ): Boolean = when (device) {
+            AudioSystem.DEVICE_OUT_WIRED_HEADSET,
+            AudioSystem.DEVICE_OUT_WIRED_HEADPHONE -> true
+            AudioSystem.DEVICE_OUT_USB_HEADSET -> usb
+            // The stock effect ignores the A2DP headphones and speaker IDs.
+            AudioSystem.DEVICE_OUT_BLUETOOTH_A2DP -> bluetooth
+            else -> false
         }
 
         private fun cleanup(failure: RuntimeException, action: () -> Unit) {
@@ -275,9 +274,9 @@ class MiSoundUtils private constructor(context: Context) {
             // including when that spatializer is currently disabled or unavailable.
             platformSpatializerSupported =
                 audio.spatializer.immersiveAudioLevel != Spatializer.SPATIALIZER_IMMERSIVE_LEVEL_NONE
-            val types = audio.getDevicesForAttributes(mediaAttributes).map { it.type }
+            val device = audio.getDevicesForAttributes(mediaAttributes).singleOrNull()
             eligibleHeadphones = isHeadphoneRouteEligible(
-                types,
+                device?.internalType,
                 SystemProperties.getBoolean("ro.vendor.audio.soundfx.usb", false),
                 SystemProperties.getBoolean("ro.vendor.audio.misound.bluetooth.enable", false),
             )
