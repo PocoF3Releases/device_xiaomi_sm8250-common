@@ -1,26 +1,22 @@
 # SPDX-License-Identifier: Apache-2.0
-"""Repair missed wakeups in the pinned 32-bit MiSound calibration worker."""
+"""Repair wakeups and restore ear compensation in the pinned MiSound worker."""
 
 from hashlib import sha256
 from pathlib import Path
 from struct import pack_into, unpack_from
 
 STOCK_SHA256 = "8a8cb2b953d296697db7ff3024661126e0c4932920b0e13778fbd016aa9c00d6"
-FIXED_SHA256 = "81e0f892f11dfdf73a46d92cf57bb23fb93d0e3488c512b0890951d2d21d0f48"
+FIXED_SHA256 = "75c82fd5be418659663bfe0b7a13ce25675e35322a5aacf5d2084d647053d163"
+HELPER_PATH = Path(__file__).parent / "blob-patches/misound-worker/helper.bin"
 
-# Generated from blob-patches/misound-worker. The helper is position-independent.
-WAIT_CALL = bytes.fromhex("05 f0 db fe")
-WAIT_HELPER = bytes.fromhex(
-    "da f8 24 00 af f2 08 0c 03 49 04 4a 04 4b 61 44 "
-    "62 44 63 44 00 f0 06 b8 20 f8 ff ff 40 f8 ff ff "
-    "20 f9 ff ff f0 b5 03 af 4d f8 04 8d 00 f1 0c 05 "
-    "04 46 1e 46 90 46 28 46 88 47 10 b1 5d f8 04 8b "
-    "f0 bd 20 88 43 46 c0 b9 40 f2 10 41 10 20 c0 f2 "
-    "01 01 22 58 7a b9 00 f5 82 70 88 42 f9 d1 28 46 "
-    "98 47 00 28 ea d1 d4 e9 01 01 32 46 5d f8 04 8b "
-    "bd e8 f0 40 10 47 01 20 20 80 28 46 5d f8 04 8b "
-    "bd e8 f0 40 18 47"
-)
+# File offsets in the pinned ELF for the Thumb branches built from bridge.S.
+HOOKS = {
+    0x4FEC: bytes.fromhex("06 f0 38 b8"),  # Scan ordinary work before deferred replay.
+    0x5286: bytes.fromhex("05 f0 e7 fe"),  # Check queue and shutdown before sleeping.
+    0x6BCE: bytes.fromhex("04 f0 6d fa"),  # Allocate the separate replay slots.
+    0x6EF0: bytes.fromhex("04 f0 45 b9"),  # Capture the latest native route and gates.
+    0x928A: bytes.fromhex("01 f0 fc be"),  # Enqueue stock and replay packets separately.
+}
 
 
 def _patch_stock(data: bytes) -> bytes:
@@ -30,9 +26,10 @@ def _patch_stock(data: bytes) -> bytes:
     # Shift later file offsets by a page to preserve their load alignment.
     rx_end = 0xB030
     page_size = 4096
-    payload = bytes(16) + WAIT_HELPER
+    payload = bytes(16) + HELPER_PATH.read_bytes()
     fixed = bytearray(data[:rx_end] + payload + bytes(page_size - len(payload)) + data[rx_end:])
-    fixed[0x5286:0x528A] = WAIT_CALL
+    for offset, branch in HOOKS.items():
+        fixed[offset:offset + len(branch)] = branch
 
     for entry in range(phnum):
         header = phoff + entry * phentsize
