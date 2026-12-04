@@ -38,7 +38,7 @@ vendor/lib/soundfx/libqcvirt.so
 vendor/lib/soundfx/libshoebox.so
 
 # Audio FX MiSound module
-vendor/lib/soundfx/libmisoundfx.so
+vendor/lib/soundfx/libmisoundfx.so|3653ff1cbfde0303b084c13c7703f4905385d21a|9d65174d452c3b9f1bfb40d1573ba04191ac04ec
 
 # Bluetooth
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti

@@ -17,6 +17,8 @@ from extract_utils.fixups_lib import (
     lib_fixups_user_type,
 )
 
+from misound_worker_fixup import fixup_misound_worker
+
 blob_fixups: blob_fixups_user_type = {
     'system/framework/WfdCommon.jar': blob_fixup()
         .apktool_patch('blob-patches/WfdCommon.patch'),
@@ -47,6 +49,8 @@ blob_fixups: blob_fixups_user_type = {
                        r'\1    disabled\n'),
     'vendor/etc/seccomp_policy/atfwd@2.0.policy': blob_fixup()
         .add_line_if_missing('gettid: 1'),
+    'vendor/lib/soundfx/libmisoundfx.so': blob_fixup()
+        .call(fixup_misound_worker, need_tmp_dir=False),
     'vendor/lib64/libril-qc-hal-qmi.so': blob_fixup()
         .binary_regex_replace(b'ro.product.vendor.device', b'ro.vendor.radio.midevice'),
     'vendor/lib64/libwvhidl.so': blob_fixup()
