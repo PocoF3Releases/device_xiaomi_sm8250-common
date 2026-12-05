@@ -10,6 +10,7 @@ import android.hardware.display.DisplayManager
 import android.os.*
 import android.util.Log
 import android.view.Display
+import org.lineageos.settings.PerAppProfiles
 import org.lineageos.settings.touchsampling.TouchSamplingUtils
 import org.lineageos.settings.utils.FileUtils
 import org.lineageos.settings.utils.PartsPreferences
@@ -132,6 +133,8 @@ class ThermalUtils(context: Context) {
     }
 
     fun writePackage(packageName: String, state: Int) {
+        // Before reading the current maps: binding may drop profiles of a previous signer.
+        if (state != STATE_DEFAULT) PerAppProfiles.bind(app, packageName)
         if (
             packageName.isEmpty() ||
                 (state != STATE_DEFAULT &&
@@ -170,7 +173,9 @@ class ThermalUtils(context: Context) {
 
     fun setDefaultThermalProfile(): Boolean = writeThermalState(getBaseSconfig())
 
-    fun setThermalProfile(packageName: String): Boolean {
+    fun setThermalProfile(foreground: String): Boolean {
+        // A profile saved for another signer of this package name is not applied.
+        val packageName = if (PerAppProfiles.trusted(app, foreground)) foreground else ""
         val state = getStateForPackage(packageName)
         val target =
             if (state == STATE_DEFAULT) getBaseSconfig()

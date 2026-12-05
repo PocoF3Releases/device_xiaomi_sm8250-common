@@ -3,6 +3,7 @@ package org.lineageos.settings.thermal
 
 import android.content.Context
 import android.util.Log
+import org.lineageos.settings.PerAppProfiles
 import org.lineageos.settings.R
 import org.lineageos.settings.touchsampling.TouchSamplingUtils
 import org.lineageos.settings.utils.PartsPreferences
@@ -87,6 +88,7 @@ class TouchControls(private val context: Context, val packageName: String) {
     }
 
     private fun persist() {
+        PerAppProfiles.bind(context, packageName)
         prefs.edit().putString(packageName, values.joinToString(",")).apply()
         ThermalUtils.startService(context)
     }
@@ -108,6 +110,7 @@ class TouchControls(private val context: Context, val packageName: String) {
                 else -> return false
             }
         if (!alioth || !available || packageName.isEmpty() || value !in 0..max) return false
+        PerAppProfiles.bind(context, packageName)
         prefs.edit().putInt(AliothTouchProfile.key(packageName, key), value).apply()
         when (key) {
             "touch_aim" -> aim = value

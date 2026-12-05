@@ -8,6 +8,7 @@ import android.content.Context
 import android.content.Intent
 import android.provider.Settings
 import android.util.Log
+import org.lineageos.settings.PerAppProfiles
 import org.lineageos.settings.utils.PartsPreferences
 
 class RefreshUtils(context: Context) {
@@ -59,6 +60,8 @@ class RefreshUtils(context: Context) {
             packageName in profile.substringAfter('=').split(',')
 
     fun writePackage(packageName: String, mode: Int) {
+        // Before reading the current modes: binding may drop profiles of a previous signer.
+        if (mode != STATE_DEFAULT) PerAppProfiles.bind(app, packageName)
         if (packageName.isEmpty()) return
         val modes =
             getValue()
@@ -153,6 +156,8 @@ class RefreshUtils(context: Context) {
     }
 
     fun setRefreshRate(packageName: String): Boolean {
+        // A profile saved for another signer of this package name is not applied.
+        if (!PerAppProfiles.trusted(app, packageName)) return restoreDefaultRates()
         val state = getStateForPackage(packageName)
         if (state == STATE_DEFAULT) return restoreDefaultRates()
         preserveExternalChanges()
