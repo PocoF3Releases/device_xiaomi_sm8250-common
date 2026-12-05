@@ -34,6 +34,10 @@ class ThermalActivity : PartsActivity() {
         var revision by remember { mutableIntStateOf(0) }
         var selectedPackage by rememberSaveable { mutableStateOf("") }
         var selectedLabel by rememberSaveable { mutableStateOf("") }
+        // Gaming boost has the highest thermal limits: confirm the exact app before saving it.
+        var pendingPackage by rememberSaveable { mutableStateOf("") }
+        var pendingLabel by rememberSaveable { mutableStateOf("") }
+        var pendingState by rememberSaveable { mutableIntStateOf(0) }
         val uiPrefs = remember { getSharedPreferences("thermal_ui", Context.MODE_PRIVATE) }
         var expanded by remember {
             mutableStateOf(uiPrefs.getBoolean("system_controls_expanded", false))
@@ -252,9 +256,52 @@ class ThermalActivity : PartsActivity() {
                     }
                 },
             ) {
-                utils.writePackage(app.packageName, it.toInt())
-                revision++
+                val chosen = it.toInt()
+                val profile = profiles.firstOrNull { p -> p.storageState == chosen }
+                if (profile?.titleRes == R.string.thermal_gaming) {
+                    pendingPackage = app.packageName
+                    pendingLabel = app.label
+                    pendingState = chosen
+                } else {
+                    utils.writePackage(app.packageName, chosen)
+                    revision++
+                }
             }
         }
+        if (pendingPackage.isNotEmpty())
+            AlertDialog(
+                onDismissRequest = { pendingPackage = "" },
+                title = {
+                    Text(
+                        stringResource(R.string.thermal_gaming_confirm_title),
+                        style = MaterialTheme.typography.titleLarge,
+                    )
+                },
+                text = {
+                    Text(
+                        stringResource(
+                            R.string.thermal_gaming_confirm_summary,
+                            pendingLabel,
+                            pendingPackage,
+                        )
+                    )
+                },
+                confirmButton = {
+                    TextButton(
+                        onClick = {
+                            utils.writePackage(pendingPackage, pendingState)
+                            pendingPackage = ""
+                            revision++
+                        }
+                    ) {
+                        Text(stringResource(android.R.string.ok))
+                    }
+                },
+                dismissButton = {
+                    TextButton(onClick = { pendingPackage = "" }) {
+                        Text(stringResource(android.R.string.cancel))
+                    }
+                },
+            )
     }
 }

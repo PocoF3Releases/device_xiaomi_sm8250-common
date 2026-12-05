@@ -67,6 +67,8 @@
     <string name="thermal_camera_summary">Thermal limits tuned for camera use</string>
     <string name="thermal_gaming">Gaming boost</string>
     <string name="thermal_gaming_summary">Highest gaming headroom before thermal caps</string>
+    <string name="thermal_gaming_confirm_title">Use Gaming boost?</string>
+    <string name="thermal_gaming_confirm_summary">Gaming boost allows the highest temperatures before thermal limits apply. It will be used while this app is in the foreground:\n\n%1$s\n%2$s</string>
     <string name="thermal_sustained_gaming">Sustained gaming</string>
     <string name="thermal_sustained_gaming_summary">Moderate limits for longer gaming sessions</string>
     <string name="thermal_video">Video playback</string>
