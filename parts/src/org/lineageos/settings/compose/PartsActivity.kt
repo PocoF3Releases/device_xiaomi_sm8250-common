@@ -443,9 +443,10 @@ fun ChoiceCard(
     trailing: (@Composable () -> Unit)? = null,
     showDescription: Boolean = true,
     choiceIcon: (@Composable (String, Boolean) -> Unit)? = null,
+    subtitle: String? = null,
     change: (String) -> Unit,
 ) {
-    var opened by rememberSaveable(title) { mutableStateOf(false) }
+    var opened by rememberSaveable(title, subtitle) { mutableStateOf(false) }
     LaunchedEffect(enabled) { if (!enabled) opened = false }
     val haptics = rememberPartsHaptics()
     val selected = choices.firstOrNull { it.first == value }?.second ?: value
@@ -478,6 +479,15 @@ fun ChoiceCard(
                     color =
                         MaterialTheme.colorScheme.onSurface.copy(alpha = if (enabled) 1f else 0.5f),
                 )
+                if (subtitle != null)
+                    Text(
+                        subtitle,
+                        style = MaterialTheme.typography.bodySmall,
+                        color =
+                            MaterialTheme.colorScheme.onSurfaceVariant.copy(
+                                alpha = if (enabled) 1f else 0.5f
+                            ),
+                    )
                 Text(
                     selected,
                     style = MaterialTheme.typography.bodyMedium,
@@ -515,7 +525,17 @@ fun ChoiceCard(
             onDismissRequest = { opened = false },
             modifier = Modifier.widthIn(max = 560.dp).fillMaxWidth().padding(horizontal = 24.dp),
             properties = DialogProperties(usePlatformDefaultWidth = false),
-            title = { Text(title, style = MaterialTheme.typography.titleLarge) },
+            title = {
+                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text(title, style = MaterialTheme.typography.titleLarge)
+                    if (subtitle != null)
+                        Text(
+                            subtitle,
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                }
+            },
             text = {
                 Column(Modifier.selectableGroup().verticalScroll(rememberScrollState())) {
                     choices.forEach { (id, name) ->

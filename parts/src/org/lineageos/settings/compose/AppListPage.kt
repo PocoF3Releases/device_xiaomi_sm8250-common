@@ -171,6 +171,8 @@ fun AppChoiceCard(
         trailing = trailing,
         showDescription = false,
         choiceIcon = choiceIcon,
+        // Labels and icons are app-controlled; the package name identifies the target.
+        subtitle = app.packageName,
         change = change,
     )
 }

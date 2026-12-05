@@ -242,7 +242,7 @@ class ThermalActivity : PartsActivity() {
                     IconButton(
                         onClick = {
                             selectedPackage = app.packageName
-                            selectedLabel = app.label
+                            selectedLabel = app.label + " · " + app.packageName
                         }
                     ) {
                         Icon(
