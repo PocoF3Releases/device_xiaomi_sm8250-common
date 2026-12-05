@@ -11,14 +11,11 @@ allow hal_fingerprint_default vendor_persist_fingerprint_file:file create_file_p
 # Allow the fingerprint HAL to use fingerprint devices
 allow hal_fingerprint_default fingerprint_device:chr_file rw_file_perms;
 
-# Allow the fingerprint HAL to use the input devices
-allow hal_fingerprint_default input_device:dir r_dir_perms;
-allow hal_fingerprint_default input_device:chr_file rw_file_perms;
-
 # Allow the fingerprint HAL to use the TEE devices
 allow hal_fingerprint_default tee_device:chr_file rw_file_perms;
 
-# Allow the fingerprint HAL to use the UHID devices
+# The FPC library creates its navigation input device through /dev/uinput,
+# which platform policy labels uhid_device. It opens no other input node.
 allow hal_fingerprint_default uhid_device:chr_file rw_file_perms;
 
 # Allow the fingerprint HAL to access the fingerprint sysfs files
