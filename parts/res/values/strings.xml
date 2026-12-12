@@ -44,10 +44,19 @@
     <!-- Scene Selection -->
 
     <!-- DC dimming settings -->
+    <string name="dc_dimming_enable_title">Anti-flicker mode</string>
+    <string name="dc_dimming_enable_summary">Reduce low-brightness flicker. Color accuracy may be affected.</string>
+    <string name="dc_dimming_enable_summary_not_supported">Anti-flicker mode is not supported by the current kernel</string>
 
     <!--Display settings fragment -->
+    <string name="display_settings_title">Display enhancements</string>
+    <string name="display_settings_summary">Anti-flicker and high brightness mode</string>
 
     <!-- HBM settings -->
+    <string name="hbm_mode_title">High brightness mode</string>
+    <string name="hbm_mode_summary">Allow higher display brightness for better visibility in direct sunlight. Uses more power.</string>
+    <string name="hbm_enable_summary_not_supported">High brightness mode is not supported by the current kernel</string>
+
     <!-- What the display does on its own -->
     <!-- Power-off alarm -->
     <string name="parts_apply_failed">Could not apply this setting. Please try again.</string>
