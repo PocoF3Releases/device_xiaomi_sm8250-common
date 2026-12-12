@@ -68,7 +68,7 @@ else
     log -t DRM_BOOT -p w "file: '$vbfile' or perms doesn't exist"
 fi
 
-function set_density_by_fb() {
+set_density_by_fb() {
     #put default density based on width
     if [ -z $fb_width ]; then
         setprop vendor.display.lcd_density 320
@@ -118,10 +118,11 @@ set_density_by_fb
 # Loop through the sysfs nodes and determine
 # the HDMI(dtv panel)
 
-function set_perms() {
+set_perms() {
     #Usage set_perms <filename> <ownership> <permission>
-    chown -h $2 $1
-    chmod $3 $1
+    [ -e "$1" ] || return 0
+    chown -h "$2" "$1"
+    chmod "$3" "$1"
 }
 
 # check for the type of driver FB or DRM
