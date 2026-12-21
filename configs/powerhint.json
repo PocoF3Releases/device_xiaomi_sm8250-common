@@ -905,6 +905,24 @@
       "Node": "DoubleTapToWake",
       "Duration": 0,
       "Value": "1"
+    },
+    {
+      "PowerHint": "INTERACTIVE",
+      "Node": "CPULittleClusterMinFreq",
+      "Duration": 400,
+      "Value": "9999999"
+    },
+    {
+      "PowerHint": "INTERACTIVE",
+      "Node": "CPUBigClusterMinFreq",
+      "Duration": 400,
+      "Value": "9999999"
+    },
+    {
+      "PowerHint": "INTERACTIVE",
+      "Node": "CPUBigPlusClusterMinFreq",
+      "Duration": 400,
+      "Value": "9999999"
     }
   ]
 }
