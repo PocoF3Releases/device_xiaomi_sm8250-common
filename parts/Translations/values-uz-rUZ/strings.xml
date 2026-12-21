@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="misound_preset_blues">Blyuz</string>
+    <string name="misound_preset_classical">Klassik</string>
+    <string name="misound_preset_country">Mamlakat</string>
+    <string name="misound_preset_dance">Raqs</string>
+    <string name="misound_preset_electronic">Elektronik</string>
+    <string name="misound_preset_jazz">Jazz</string>
+    <string name="misound_preset_metal">Metall</string>
+    <string name="misound_preset_pop">Pop</string>
+    <string name="misound_preset_rock">Rok</string>
+    <string name="misound_headset_title">Eshitish vositasi turi</string>
+    <string name="misound_preset_title">Tayyorlash</string>
+    <string name="display_heat_dimming_summary">Telefon qizigani sari eng yuqori yorqinlikni bosqichma-bosqich pasaytiradi. O‘chiq bo‘lsa, telefon ko‘proq qizishi mumkin.</string>
+    <string name="display_heat_dimming_title">Qiziganda ekranni xiralashtirish</string>
+    <string name="display_heat_hbm_summary">Taxminan 40°C dan boshlab yuqori yorqinlik rejimini o‘chiradi. O‘chiq bo‘lsa, ekran juda qizib, tezroq eskirishi mumkin.</string>
+    <string name="display_heat_hbm_title">Qiziganda yuqori yorqinlikni cheklash</string>
+    <string name="display_sunlight_summary">Avtomatik yorqinlik va HDR video odatiy maksimumdan oshishi mumkin. Ko‘proq quvvat sarflaydi.</string>
+    <string name="display_sunlight_title">Quyosh nurida qo‘shimcha yorqinlik</string>
+    <string name="power_off_alarm_summary">Telefon o‘chiq bo‘lsa, keyingi signaldan 2 daqiqa oldin yonadi</string>
+    <string name="power_off_alarm_title">Signallar uchun yonish</string>
+    <string name="thermal_cool">Salqin</string>
+    <string name="thermal_performance">Unumdorlik</string>
+</resources>

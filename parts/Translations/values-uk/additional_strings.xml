@@ -1,0 +1,8 @@
+<resources>
+    <string name="alioth_touch_aim">Чутливість прицілювання</string>
+    <string name="alioth_touch_stability">Стабільність дотиків</string>
+    <string name="misound_preset_custom">Власний</string>
+    <string name="misound_custom_title">Власний еквалайзер</string>
+    <string name="misound_custom_summary">Створіть власну семисмугову криву. Вона зберігається під час вибору іншого пресета.</string>
+    <string name="misound_custom_band">Смуга %1$d</string>
+</resources>

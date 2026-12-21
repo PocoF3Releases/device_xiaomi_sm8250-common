@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_hbm_summary">Ivala imodi yokukhanya okuphezulu kusukela cishe ku-40°C. Uma ivaliwe, isikrini singashisa kakhulu futhi siguge ngokushesha.</string>
+    <string name="display_sunlight_summary">Ukukhanya okuzenzakalelayo nevidiyo ye-HDR kungeqa umkhawulo ovamile. Kusebenzisa amandla amaningi.</string>
+    <string name="display_heat_dimming_summary">Yehlisa kancane kancane ukukhanya okuphezulu njengoba ifoni ifudumala. Uma ivaliwe, ifoni ingashisa kakhulu.</string>
+    <string name="power_off_alarm_summary">Uma ifoni ivaliwe, izovuleka imizuzu engu-2 ngaphambi kwe-alamu yakho elandelayo</string>
+    <string name="display_heat_hbm_title">Nciphisa ukukhanya okuphezulu uma kushisa</string>
+    <string name="thermal_cool">Ipholile</string>
+    <string name="thermal_performance">Ukusebenza okuphezulu</string>
+    <string name="power_off_alarm_title">Ivulelwe ama-alamu</string>
+    <string name="display_heat_dimming_title">Fiphaza isikrini uma kushisa</string>
+    <string name="display_sunlight_title">Ukukhanya okwengeziwe elangeni</string>
+</resources>

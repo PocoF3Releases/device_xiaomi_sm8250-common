@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">Cihaz parametrləri</string>
+    <string name="misound_preset_blues">Blyuz</string>
+    <string name="misound_preset_classical">Klassik</string>
+    <string name="misound_preset_country">Kantri</string>
+    <string name="misound_preset_dance">Rəqs</string>
+    <string name="misound_preset_electronic">Elektronik</string>
+    <string name="misound_preset_jazz">Caz</string>
+    <string name="misound_preset_metal">Metal</string>
+    <string name="misound_preset_pop">Pop</string>
+    <string name="misound_preset_rock">Rok</string>
+    <string name="misound_headset_title">Qulaqlıq növü</string>
+    <string name="misound_preset_title">Ön tənzimləmə</string>
+    <string name="display_heat_hbm_summary">Təxminən 40°C-dən başlayaraq yüksək parlaqlıq rejimini söndürür. Söndürülü olsa, ekran çox qıza və daha tez köhnələ bilər.</string>
+    <string name="display_sunlight_summary">Avtomatik parlaqlıq və HDR video adi maksimumdan yuxarı qalxa bilər. Daha çox enerji sərf edir.</string>
+    <string name="display_heat_dimming_summary">Telefon qızdıqca ən yüksək parlaqlığı addım-addım azaldır. Söndürülü olsa, telefon daha çox qıza bilər.</string>
+    <string name="power_off_alarm_summary">Telefon sönülüdürsə, növbəti zəngli saatdan 2 dəqiqə əvvəl işə düşür</string>
+    <string name="display_heat_hbm_title">İsti olanda yüksək parlaqlığı məhdudlaşdır</string>
+    <string name="thermal_cool">Sərin</string>
+    <string name="thermal_performance">Performans</string>
+    <string name="power_off_alarm_title">Zəngli saat üçün işə sal</string>
+    <string name="display_heat_dimming_title">İsti olanda ekranı qaralt</string>
+    <string name="display_sunlight_title">Günəş işığında əlavə parlaqlıq</string>
+</resources>

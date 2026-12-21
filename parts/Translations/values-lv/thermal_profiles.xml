@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Ikdienas profils. Maksimālais ātrums ir nedaudz samazināts pat tad, ja tālrunis ir vēss.</string>
+    <string name="thermal_about_calls">Vienmēr mazs ātrums un lēna uzlāde, lai tālrunis pie auss nesakarstu.</string>
+    <string name="thermal_about_camera">Pilns ātrums, kamēr tālrunis ir vēss, pēc tam agrīna palēnināšanās. Paredzēts kamerai.</string>
+    <string name="thermal_about_sustained_gaming">Pilns ātrums, līdz tālrunis kļūst silts, pēc tam pakāpeniski lēnāk. Spēles to izmanto automātiski.</string>
+    <string name="thermal_about_no_limits">Visilgāk saglabā pilnu ātrumu, arī lietojot dzesētāju. Karstums nekad neaptumšo ekrānu un nepalēnina mobilos datus. Tālrunis ļoti sakarst.</string>
+    <string name="thermal_about_per_normal">Kā “Līdzsvarots”, bet ar pilnu ātrumu, kamēr tālrunis ir vēss.</string>
+    <string name="thermal_headline">Līdz %1$s, palēninās no %2$s</string>
+    <string name="thermal_automatic_title">Automātiskie profili</string>
+    <string name="thermal_automatic_summary">Spēles, kamera un zvani saņem piemērotu profilu. Jūsu izvēlēm ir priekšroka.</string>
+    <string name="thermal_temperature_title">Tālruņa temperatūra</string>
+    <string name="thermal_info_intro">Ko katrs profils ierobežo, tālrunim sakarstot.</string>
+    <string name="thermal_limits_title">Maksimālais ātrums</string>
+    <string name="thermal_limits_note">Šīs ir augšējās robežas. Tālrunis darbojas lēnāk, ja tam ir mazāk darāmā. Sakarstot ātrums samazinās pakāpeniski, bet ne zem šīm vērtībām.</string>
+    <string name="thermal_fastest_core">Ātrākais kodols</string>
+    <string name="thermal_performance_cores">Veiktspējas kodoli</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">Zem %1$s</string>
+    <string name="thermal_from">No %1$s</string>
+    <string name="thermal_never">Nekad</string>
+    <string name="thermal_effects_title">Cita karstuma ietekme</string>
+    <string name="thermal_effect_charging">Uzlāde palēninās</string>
+    <string name="thermal_effect_brightness">Ekrāns kļūst tumšāks</string>
+    <string name="thermal_effect_hbm">Augsta spilgtuma režīms izslēdzas</string>
+    <string name="thermal_effect_data">Mobilie dati palēninās</string>
+    <string name="thermal_effect_cores">Ātrie kodoli īslaicīgi apstājas</string>
+    <string name="thermal_hot_confirm_title">Vai izmantot profilu “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Ar šo profilu tālrunis sakarst daudz vairāk, pirms tas palēninās. Tas tiek lietots, kamēr šī lietotne ir atvērta:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Jūsu izvēle</string>
+    <string name="thermal_apps_calls">Šīs lietotnes saņem zvanu profilu savu zvanu laikā. Izmantojiet slēdžus, lai pievienotu vai noņemtu lietotnes.</string>
+    <string name="thermal_app_recognized">Atpazīta automātiski</string>
+    <string name="thermal_situation_home">Sākuma ekrāns</string>
+    <string name="thermal_situation_camera">Kamera un videozvani</string>
+    <string name="thermal_about_cool">Agri palēninās un silts uzlādējas lēnāk, lai saglabātos vēss.</string>
+    <string name="thermal_apps_games">Šīs lietotnes saņem spēļu profilu, kamēr tās ir redzamas. Jaunas spēles tiek pievienotas automātiski.</string>
+    <string name="thermal_recent_title">Nesen lietotās</string>
+    <string name="thermal_app_own_profile">Izmanto savu profilu: %1$s</string>
+    <string name="thermal_apps_title">Lietotnes</string>
+    <string name="thermal_temperature_note">Visas temperatūras ir iepriekš redzamā tālruņa temperatūra: aplēse par to, cik silta ir virsma, pēc septiņiem sensoriem uz plates un akumulatora. Iekšējā mikroshēma ir daudz karstāka.</string>
+    <string name="thermal_automatic_paused">Apturēts, jo tālāk norādītais sistēmas profils attiecas uz visām lietotnēm. Lai izmantotu automātiskos profilus, izvēlieties “Līdzsvarots”.</string>
+    <string name="thermal_apps_camera">Šīs lietotnes saņem kameras profilu, kamēr tās izmanto kameru. Izmantojiet slēdžus, lai pievienotu vai noņemtu lietotnes.</string>
+    <string name="thermal_situation_calls">Zvani</string>
+    <string name="thermal_situation_games">Spēles</string>
+    <string name="thermal_apps_home">Šie palaidēji saņem sākuma ekrāna profilu.</string>
+</resources>

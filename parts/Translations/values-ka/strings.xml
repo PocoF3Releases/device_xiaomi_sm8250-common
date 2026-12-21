@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">მოწყობილობის პარამეტრები</string>
+    <string name="misound_preset_blues">ბლუზი</string>
+    <string name="misound_preset_classical">კლასიკური</string>
+    <string name="misound_preset_country">ქვეყანა</string>
+    <string name="misound_preset_dance">ცეკვა</string>
+    <string name="misound_preset_electronic">ელექტრონული</string>
+    <string name="misound_preset_jazz">ჯაზი</string>
+    <string name="misound_preset_metal">მეტალი</string>
+    <string name="misound_preset_pop">პოპი</string>
+    <string name="misound_preset_rock">როკი</string>
+    <string name="misound_headset_title">ყურსასმენის ტიპი</string>
+    <string name="misound_preset_title">მიმდინარე</string>
+    <string name="display_heat_dimming_summary">ტელეფონის გათბობისას ეტაპობრივად ამცირებს მაქსიმალურ სიკაშკაშეს. თუ გამორთულია, ტელეფონი შეიძლება მეტად გაცხელდეს.</string>
+    <string name="display_heat_dimming_title">ეკრანის დაბნელება გაცხელებისას</string>
+    <string name="display_heat_hbm_summary">დაახლოებით 40°C-დან თიშავს მაღალი სიკაშკაშის რეჟიმს. თუ გამორთულია, ეკრანი შეიძლება ძალიან გაცხელდეს და უფრო სწრაფად დაძველდეს.</string>
+    <string name="display_heat_hbm_title">მაღალი სიკაშკაშის შეზღუდვა გაცხელებისას</string>
+    <string name="display_sunlight_summary">ავტომატურ სიკაშკაშესა და HDR ვიდეოს შეუძლია ჩვეულებრივ მაქსიმუმს გადააჭარბოს. მეტ ენერგიას ხარჯავს.</string>
+    <string name="display_sunlight_title">დამატებითი სიკაშკაშე მზის შუქზე</string>
+    <string name="power_off_alarm_summary">თუ ტელეფონი გამორთულია, ჩაირთვება შემდეგ მაღვიძარამდე 2 წუთით ადრე</string>
+    <string name="power_off_alarm_title">ჩართვა მაღვიძარისთვის</string>
+    <string name="thermal_cool">გრილი</string>
+    <string name="thermal_performance">წარმადობა</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">روزمرہ کا پروفائل۔ فون ٹھنڈا ہو تب بھی زیادہ سے زیادہ رفتار تھوڑی کم رہتی ہے۔</string>
+    <string name="thermal_about_calls">ہر وقت کم رفتار اور سست چارجنگ، تاکہ فون کان کے پاس ٹھنڈا رہے۔</string>
+    <string name="thermal_about_camera">فون ٹھنڈا ہو تو پوری رفتار، پھر رفتار جلد کم ہو جاتی ہے۔ کیمرے کے لیے بنایا گیا۔</string>
+    <string name="thermal_about_sustained_gaming">فون گرم ہونے تک پوری رفتار، پھر مرحلہ وار سست۔ گیمز اسے خودکار طور پر استعمال کرتی ہیں۔</string>
+    <string name="thermal_about_no_limits">کولر کے ساتھ بھی سب سے زیادہ دیر تک پوری رفتار۔ گرمی کی وجہ سے نہ کبھی اسکرین مدھم ہوتی ہے اور نہ موبائل ڈیٹا سست ہوتا ہے۔ فون بہت گرم ہو جاتا ہے۔</string>
+    <string name="thermal_about_per_normal">“متوازن” جیسا، لیکن جب تک فون ٹھنڈا ہو پوری رفتار پر۔</string>
+    <string name="thermal_headline">%1$s تک، %2$s سے رفتار کم ہونا شروع</string>
+    <string name="thermal_automatic_title">خودکار پروفائلز</string>
+    <string name="thermal_automatic_summary">گیمز، کیمرا اور کالز کو مناسب پروفائل ملتا ہے۔ آپ کے اپنے انتخاب کو ترجیح حاصل ہے۔</string>
+    <string name="thermal_temperature_title">فون کا درجہ حرارت</string>
+    <string name="thermal_info_intro">فون گرم ہونے پر ہر پروفائل کن چیزوں کو محدود کرتا ہے۔</string>
+    <string name="thermal_limits_title">زیادہ سے زیادہ رفتار</string>
+    <string name="thermal_limits_note">یہ بالائی حدیں ہیں۔ جب کام کم ہو تو فون اس سے کم رفتار پر چلتا ہے۔ گرم ہونے پر رفتار مرحلہ وار کم ہوتی ہے، لیکن ان قدروں سے نیچے نہیں جاتی۔</string>
+    <string name="thermal_fastest_core">تیز ترین کور</string>
+    <string name="thermal_performance_cores">پرفارمنس کورز</string>
+    <string name="thermal_graphics">گرافکس</string>
+    <string name="thermal_below">%1$s سے کم</string>
+    <string name="thermal_from">%1$s سے</string>
+    <string name="thermal_never">کبھی نہیں</string>
+    <string name="thermal_effects_title">گرمی کے دیگر اثرات</string>
+    <string name="thermal_effect_charging">چارجنگ سست ہو جاتی ہے</string>
+    <string name="thermal_effect_brightness">اسکرین مدھم ہو جاتی ہے</string>
+    <string name="thermal_effect_hbm">زیادہ چمک موڈ بند ہو جاتا ہے</string>
+    <string name="thermal_effect_data">موبائل ڈیٹا سست ہو جاتا ہے</string>
+    <string name="thermal_effect_cores">تیز کورز عارضی طور پر رک جاتے ہیں</string>
+    <string name="thermal_hot_confirm_title">“%1$s” استعمال کریں؟</string>
+    <string name="thermal_hot_confirm_summary">یہ پروفائل رفتار کم کرنے سے پہلے فون کو کہیں زیادہ گرم ہونے دیتا ہے۔ یہ اس وقت استعمال ہوتا ہے جب یہ ایپ کھلی ہو:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">آپ کا انتخاب</string>
+    <string name="thermal_apps_calls">ان ایپس کو ان کی اپنی کالز کے دوران کالز پروفائل ملتا ہے۔ ایپس شامل کرنے یا ہٹانے کے لیے سوئچز استعمال کریں۔</string>
+    <string name="thermal_app_recognized">خودکار طور پر پہچانا گیا</string>
+    <string name="thermal_situation_home">ہوم اسکرین</string>
+    <string name="thermal_situation_camera">کیمرہ اور ویڈیو کالز</string>
+    <string name="thermal_about_cool">ٹھنڈا رہنے کے لیے جلد رفتار کم کرتا ہے اور گرم ہونے پر آہستہ چارج کرتا ہے۔</string>
+    <string name="thermal_apps_games">ان ایپس کے نظر آنے کے دوران انہیں گیمز کا پروفائل ملتا ہے۔ نئی گیمز خودکار طور پر شامل ہو جاتی ہیں۔</string>
+    <string name="thermal_recent_title">حال ہی میں لاگو کردہ</string>
+    <string name="thermal_app_own_profile">اپنا پروفائل استعمال کرتی ہے: %1$s</string>
+    <string name="thermal_apps_title">ایپس</string>
+    <string name="thermal_temperature_note">تمام درجہ حرارت اوپر دکھایا گیا فون کا درجہ حرارت ہیں: بورڈ اور بیٹری کے سات سینسرز سے اندازہ کہ سطح کتنی گرم ہے۔ اندر کی چپ کہیں زیادہ گرم ہوتی ہے۔</string>
+    <string name="thermal_automatic_paused">موقوف ہے، کیونکہ نیچے دیا گیا سسٹم پروفائل تمام ایپس پر لاگو ہوتا ہے۔ خودکار پروفائلز استعمال کرنے کے لیے “متوازن” منتخب کریں۔</string>
+    <string name="thermal_apps_camera">ان ایپس کو کیمرہ استعمال کرنے کے دوران کیمرہ پروفائل ملتا ہے۔ ایپس شامل کرنے یا ہٹانے کے لیے سوئچز استعمال کریں۔</string>
+    <string name="thermal_situation_calls">کالز</string>
+    <string name="thermal_situation_games">گیمز</string>
+    <string name="thermal_apps_home">ان لانچرز کو ہوم اسکرین کا پروفائل ملتا ہے۔</string>
+</resources>

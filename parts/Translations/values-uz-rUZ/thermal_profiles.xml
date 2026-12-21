@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Kundalik profil. Telefon salqin bo‘lsa ham, eng yuqori tezlik biroz pasaytiriladi.</string>
+    <string name="thermal_about_calls">Telefon qulog‘ingizda salqin turishi uchun doim past tezlik va sekin quvvatlash.</string>
+    <string name="thermal_about_camera">Telefon salqin paytda to‘liq tezlik, keyin erta sekinlashadi. Kamera uchun mo‘ljallangan.</string>
+    <string name="thermal_about_sustained_gaming">Telefon iliguncha to‘liq tezlik, keyin bosqichma-bosqich sekinlashadi. O‘yinlar undan avtomatik foydalanadi.</string>
+    <string name="thermal_about_no_limits">Eng uzoq vaqt to‘liq tezlik, sovutgich bilan ham. Issiqlik hech qachon ekranni xiralashtirmaydi va mobil internetni sekinlashtirmaydi. Telefon juda qizib ketadi.</string>
+    <string name="thermal_about_per_normal">“Muvozanatli” kabi, lekin telefon salqin paytda to‘liq tezlikda ishlaydi.</string>
+    <string name="thermal_headline">%1$s gacha, %2$s dan boshlab sekinlashadi</string>
+    <string name="thermal_automatic_title">Avtomatik profillar</string>
+    <string name="thermal_automatic_summary">O‘yinlar, kamera va qo‘ng‘iroqlar mos profil oladi. O‘zingiz tanlagani ustun turadi.</string>
+    <string name="thermal_temperature_title">Telefon harorati</string>
+    <string name="thermal_info_intro">Telefon qizigan sari har bir profil nimalarni cheklashi.</string>
+    <string name="thermal_limits_title">Eng yuqori tezlik</string>
+    <string name="thermal_limits_note">Bular yuqori chegaralar. Ish kamroq bo‘lganda telefon sekinroq ishlaydi. Qiziganda tezlik bosqichma-bosqich pasayadi, lekin bu qiymatlardan pastga tushmaydi.</string>
+    <string name="thermal_fastest_core">Eng tez yadro</string>
+    <string name="thermal_performance_cores">Unumdor yadrolar</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">%1$s dan past</string>
+    <string name="thermal_from">%1$s dan boshlab</string>
+    <string name="thermal_never">Hech qachon</string>
+    <string name="thermal_effects_title">Issiqlikning boshqa ta’sirlari</string>
+    <string name="thermal_effect_charging">Quvvatlash sekinlashadi</string>
+    <string name="thermal_effect_brightness">Ekran xiralashadi</string>
+    <string name="thermal_effect_hbm">Yuqori yorqinlik rejimi o‘chadi</string>
+    <string name="thermal_effect_data">Mobil internet sekinlashadi</string>
+    <string name="thermal_effect_cores">Tez yadrolar vaqtincha to‘xtaydi</string>
+    <string name="thermal_hot_confirm_title">“%1$s” ishlatilsinmi?</string>
+    <string name="thermal_hot_confirm_summary">Bu profil telefon sekinlashishidan oldin ancha ko‘proq qizishiga yo‘l qo‘yadi. U shu ilova ochiq paytda ishlatiladi:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Salqin qolish uchun erta sekinlashadi va iliq paytda sekinroq quvvatlanadi.</string>
+    <string name="thermal_temperature_note">Barcha haroratlar yuqorida ko‘rsatilgan telefon haroratidir: plata va batareyadagi yettita datchik asosida yuza qanchalik iliqligining taxmini. Ichkaridagi chip ancha issiqroq.</string>
+    <string name="thermal_app_own_profile">O‘z profilidan foydalanadi: %1$s</string>
+    <string name="thermal_app_recognized">Avtomatik aniqlangan</string>
+    <string name="thermal_app_your_choice">Siz tanlagan</string>
+    <string name="thermal_apps_calls">Bu ilovalar o‘z qo‘ng‘iroqlari vaqtida qo‘ng‘iroqlar profilini oladi. Ilova qo‘shish yoki olib tashlash uchun tugmalardan foydalaning.</string>
+    <string name="thermal_apps_camera">Bu ilovalar kameradan foydalanayotganda kamera profilini oladi. Ilova qo‘shish yoki olib tashlash uchun tugmalardan foydalaning.</string>
+    <string name="thermal_apps_games">Bu ilovalar ekranda ko‘rinib turganda o‘yinlar profilini oladi. Yangi o‘yinlar avtomatik qo‘shiladi.</string>
+    <string name="thermal_apps_home">Bu launcherlar bosh ekran profilini oladi.</string>
+    <string name="thermal_apps_title">Ilovalar</string>
+    <string name="thermal_automatic_paused">To‘xtatib turilgan, chunki pastdagi tizim profili barcha ilovalarga qo‘llanadi. Avtomatik profillardan foydalanish uchun “Muvozanatli” profilini tanlang.</string>
+    <string name="thermal_recent_title">Yaqinda qo‘llangan</string>
+    <string name="thermal_situation_calls">Qo‘ng‘iroqlar</string>
+    <string name="thermal_situation_camera">Kamera va video qo‘ng‘iroqlar</string>
+    <string name="thermal_situation_games">O‘yinlar</string>
+    <string name="thermal_situation_home">Bosh ekran</string>
+</resources>

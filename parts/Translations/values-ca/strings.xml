@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">Configuració del dispositiu</string>
+    <string name="misound_preset_blues">Blues</string>
+    <string name="misound_preset_classical">Clàssica</string>
+    <string name="misound_preset_country">Country</string>
+    <string name="misound_preset_dance">Dance</string>
+    <string name="misound_preset_electronic">Electrònica</string>
+    <string name="misound_preset_jazz">Jazz</string>
+    <string name="misound_preset_metal">Metall</string>
+    <string name="misound_preset_pop">Pop</string>
+    <string name="misound_preset_rock">Rock</string>
+    <string name="misound_headset_title">Tipus d\'auriculars</string>
+    <string name="misound_preset_title">Preestablert</string>
+    <string name="display_heat_hbm_summary">Desactiva el mode d’alta brillantor a partir d’uns 40°C. Si està desactivat, la pantalla es pot escalfar molt i envellir més de pressa.</string>
+    <string name="display_sunlight_summary">La brillantor automàtica i el vídeo HDR poden superar el màxim normal. Consumeix més energia.</string>
+    <string name="display_heat_dimming_summary">Redueix a poc a poc la brillantor màxima a mesura que el telèfon s’escalfa. Si està desactivat, el telèfon es pot escalfar més.</string>
+    <string name="power_off_alarm_summary">Si el telèfon està apagat, s’engega 2 minuts abans de la propera alarma</string>
+    <string name="display_heat_hbm_title">Limita l’alta brillantor en calent</string>
+    <string name="thermal_cool">Fresc</string>
+    <string name="thermal_performance">Rendiment</string>
+    <string name="power_off_alarm_title">Engega per a les alarmes</string>
+    <string name="display_heat_dimming_title">Atenua la pantalla en calent</string>
+    <string name="display_sunlight_title">Brillantor extra al sol</string>
+</resources>

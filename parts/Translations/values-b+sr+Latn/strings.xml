@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_dimming_summary">Postepeno smanjuje najveću osvetljenost kako se telefon zagreva. Ako je isključeno, telefon može više da se zagreje.</string>
+    <string name="display_heat_dimming_title">Zatamni ekran kad se zagreje</string>
+    <string name="display_heat_hbm_summary">Isključuje režim visoke osvetljenosti od oko 40°C. Ako je isključeno, ekran može jako da se zagreje i brže stari.</string>
+    <string name="display_heat_hbm_title">Ograniči visoku osvetljenost pri zagrevanju</string>
+    <string name="display_sunlight_summary">Automatska osvetljenost i HDR video mogu da pređu uobičajeni maksimum. Troši više energije.</string>
+    <string name="display_sunlight_title">Dodatna osvetljenost na suncu</string>
+    <string name="power_off_alarm_summary">Ako je telefon isključen, pokreće se 2 minuta pre sledećeg alarma</string>
+    <string name="power_off_alarm_title">Uključi za alarme</string>
+    <string name="thermal_cool">Hladno</string>
+    <string name="thermal_performance">Performanse</string>
+</resources>

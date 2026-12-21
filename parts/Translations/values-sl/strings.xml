@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">Nastavitve naprave</string>
+    <string name="misound_preset_blues">Blues</string>
+    <string name="misound_preset_classical">Klasika</string>
+    <string name="misound_preset_country">Country</string>
+    <string name="misound_preset_dance">Dance</string>
+    <string name="misound_preset_electronic">Elektronska</string>
+    <string name="misound_preset_jazz">Jazz</string>
+    <string name="misound_preset_metal">Metal</string>
+    <string name="misound_preset_pop">Pop</string>
+    <string name="misound_preset_rock">Rock</string>
+    <string name="misound_headset_title">Vrsta slušalk</string>
+    <string name="misound_preset_title">Prednastavitve</string>
+    <string name="display_heat_hbm_summary">Približno od 40°C izklopi način visoke svetlosti. Če je možnost izklopljena, se lahko zaslon močno segreje in hitreje stara.</string>
+    <string name="display_sunlight_summary">Samodejna svetlost in videoposnetki HDR lahko presežejo običajno največjo vrednost. Porabi več energije.</string>
+    <string name="display_heat_dimming_summary">Ko se telefon segreva, postopoma znižuje največjo svetlost. Če je možnost izklopljena, se lahko telefon bolj segreje.</string>
+    <string name="power_off_alarm_summary">Če je telefon izklopljen, se vklopi 2 minuti pred naslednjim alarmom</string>
+    <string name="display_heat_hbm_title">Omeji visoko svetlost pri vročini</string>
+    <string name="thermal_cool">Hladno</string>
+    <string name="thermal_performance">Zmogljivost</string>
+    <string name="power_off_alarm_title">Vklop za alarme</string>
+    <string name="display_heat_dimming_title">Zatemni zaslon pri vročini</string>
+    <string name="display_sunlight_title">Dodatna svetlost na soncu</string>
+</resources>

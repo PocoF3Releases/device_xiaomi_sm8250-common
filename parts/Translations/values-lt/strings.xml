@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">Įrenginio nustatymai</string>
+    <string name="misound_preset_blues">Bliuzas</string>
+    <string name="misound_preset_classical">Klasika</string>
+    <string name="misound_preset_country">Kantri</string>
+    <string name="misound_preset_dance">Šokių</string>
+    <string name="misound_preset_electronic">Elektronika</string>
+    <string name="misound_preset_jazz">Džiazas</string>
+    <string name="misound_preset_metal">Metalas</string>
+    <string name="misound_preset_pop">Pop</string>
+    <string name="misound_preset_rock">Rokas</string>
+    <string name="misound_headset_title">Ausinių tipas</string>
+    <string name="misound_preset_title">Ruošinys</string>
+    <string name="display_heat_dimming_summary">Telefonui šylant palaipsniui mažina didžiausią ryškumą. Jei išjungta, telefonas gali įkaisti labiau.</string>
+    <string name="display_heat_dimming_title">Pritemdyti ekraną įkaitus</string>
+    <string name="display_heat_hbm_summary">Nuo maždaug 40°C išjungia didelio ryškumo režimą. Jei ši parinktis išjungta, ekranas gali labai įkaisti ir greičiau senti.</string>
+    <string name="display_heat_hbm_title">Riboti didelį ryškumą įkaitus</string>
+    <string name="display_sunlight_summary">Automatinis ryškumas ir HDR vaizdo įrašai gali viršyti įprastą maksimumą. Naudojama daugiau energijos.</string>
+    <string name="display_sunlight_title">Papildomas ryškumas saulės šviesoje</string>
+    <string name="power_off_alarm_summary">Jei telefonas išjungtas, jis įsijungia likus 2 minutėms iki kito žadintuvo</string>
+    <string name="power_off_alarm_title">Įsijungti suskambus žadintuvui</string>
+    <string name="thermal_cool">Vėsus</string>
+    <string name="thermal_performance">Našumas</string>
+</resources>

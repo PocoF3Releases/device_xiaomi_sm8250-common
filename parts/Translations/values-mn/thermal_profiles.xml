@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Өдөр тутмын профайл. Утас сэрүүн үед ч хамгийн өндөр хурдыг бага зэрэг бууруулна.</string>
+    <string name="thermal_about_calls">Утсыг чихэнд тань сэрүүн байлгахын тулд үргэлж бага хурдтай ажиллаж, удаан цэнэглэнэ.</string>
+    <string name="thermal_about_camera">Утас сэрүүн үед бүрэн хурдтай, дараа нь эрт удааширна. Камерт зориулсан.</string>
+    <string name="thermal_about_sustained_gaming">Утас бүлээн болтол бүрэн хурдтай, дараа нь алхам алхмаар удааширна. Тоглоомууд үүнийг автоматаар ашиглана.</string>
+    <string name="thermal_about_no_limits">Гадаад сэнс ашиглах үед ч бүрэн хурдыг хамгийн удаан хадгална. Халалтаас болж дэлгэц хэзээ ч бүдгэрэхгүй, мобайл дата хэзээ ч удаашрахгүй. Утас маш их халдаг.</string>
+    <string name="thermal_about_per_normal">«Тэнцвэртэй» профайлтай адил боловч утас сэрүүн үед бүрэн хурдтай ажиллана.</string>
+    <string name="thermal_headline">Дээд тал нь %1$s, удааширч эхлэх температур: %2$s</string>
+    <string name="thermal_automatic_title">Автомат профайл</string>
+    <string name="thermal_automatic_summary">Тоглоом, камер болон дуудлага тохирох профайл авна. Таны өөрийн сонголт түрүүнд тооцогдоно.</string>
+    <string name="thermal_temperature_title">Утасны температур</string>
+    <string name="thermal_info_intro">Утас халах үед профайл бүр юуг хязгаарладаг вэ.</string>
+    <string name="thermal_limits_title">Хамгийн өндөр хурд</string>
+    <string name="thermal_limits_note">Эдгээр нь дээд хязгаар юм. Хийх ажил бага үед утас үүнээс удаан ажиллана. Халах үед хурд алхам алхмаар буурах боловч эдгээр утгаас доош орохгүй.</string>
+    <string name="thermal_fastest_core">Хамгийн хурдан цөм</string>
+    <string name="thermal_performance_cores">Гүйцэтгэлийн цөмүүд</string>
+    <string name="thermal_graphics">График</string>
+    <string name="thermal_below">%1$s-аас доош</string>
+    <string name="thermal_from">%1$s ба түүнээс дээш</string>
+    <string name="thermal_never">Хэзээ ч үгүй</string>
+    <string name="thermal_effects_title">Халалтын бусад нөлөө</string>
+    <string name="thermal_effect_charging">Цэнэглэлт удааширна</string>
+    <string name="thermal_effect_brightness">Дэлгэц бүдгэрнэ</string>
+    <string name="thermal_effect_hbm">Өндөр гэрэлтүүлгийн горим унтарна</string>
+    <string name="thermal_effect_data">Мобайл дата удааширна</string>
+    <string name="thermal_effect_cores">Хурдан цөмүүд түр зогсоно</string>
+    <string name="thermal_hot_confirm_title">«%1$s» профайлыг ашиглах уу?</string>
+    <string name="thermal_hot_confirm_summary">Энэ профайл нь удаашрахаасаа өмнө утсыг хамаагүй их халахыг зөвшөөрнө. Үүнийг энэ апп нээлттэй үед ашиглана:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Сэрүүн байхын тулд эрт удааширч, дулаан үедээ удаан цэнэглэнэ.</string>
+    <string name="thermal_temperature_note">Бүх температур нь дээр харуулсан утасны температур юм: хавтан болон батарей дээрх долоон мэдрэгчээр гадаргуу хэр дулаан байгааг тооцоолсон утга. Дотор талын чип нь хамаагүй илүү халуун байдаг.</string>
+    <string name="thermal_app_own_profile">Өөрийн профайлыг ашигладаг: %1$s</string>
+    <string name="thermal_app_recognized">Автоматаар таньсан</string>
+    <string name="thermal_app_your_choice">Таны сонголт</string>
+    <string name="thermal_apps_calls">Эдгээр апп өөрсдийн дуудлагын үеэр дуудлагын профайлыг авна. Апп нэмэх, хасахдаа сэлгүүрийг ашиглана уу.</string>
+    <string name="thermal_apps_camera">Эдгээр апп камер ашиглаж байх үедээ камерын профайлыг авна. Апп нэмэх, хасахдаа сэлгүүрийг ашиглана уу.</string>
+    <string name="thermal_apps_games">Эдгээр апп танд харагдаж байх үедээ тоглоомын профайлыг авна. Шинэ тоглоом автоматаар нэмэгдэнэ.</string>
+    <string name="thermal_apps_home">Эдгээр лаунчер үндсэн дэлгэцийн профайлыг авна.</string>
+    <string name="thermal_apps_title">Апп</string>
+    <string name="thermal_automatic_paused">Доорх системийн профайл бүх апп-д үйлчилж байгаа тул түр зогссон. Автомат профайл ашиглахын тулд “Тэнцвэртэй”-г сонгоно уу.</string>
+    <string name="thermal_recent_title">Саяхан хэрэглэсэн</string>
+    <string name="thermal_situation_calls">Дуудлага</string>
+    <string name="thermal_situation_camera">Камер ба видео дуудлага</string>
+    <string name="thermal_situation_games">Тоглоом</string>
+    <string name="thermal_situation_home">Үндсэн дэлгэц</string>
+</resources>

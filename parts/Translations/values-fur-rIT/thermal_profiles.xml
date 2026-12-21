@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profîl par ogni dì. La velocitât massime e je un pôc ridusude, ancje cuant che il telefon al è frêt.</string>
+    <string name="thermal_about_calls">Velocitât basse e cjarie lente in ogni moment, par restâ fresc dongje de orele.</string>
+    <string name="thermal_about_camera">Velocitât plene cul telefon frêt, po al ralente adore. Pensât pe fotocjamare.</string>
+    <string name="thermal_about_sustained_gaming">Velocitât plene fin che il telefon si scjalde, po al ralente un pas ae volte. I zûcs lu doprin in automatic.</string>
+    <string name="thermal_about_no_limits">Al manten la velocitât plene plui a lunc, ancje cuntun rinfrescjadôr. Il cjalt nol scurìs mai il visôr e nol ralente mai i dâts mobii. Il telefon si scjalde une vore.</string>
+    <string name="thermal_about_per_normal">Come “Bilançât”, ma a velocitât plene fintremai che il telefon al è frêt.</string>
+    <string name="thermal_headline">Fin a %1$s, al ralente di %2$s in sù</string>
+    <string name="thermal_automatic_title">Profîi automatics</string>
+    <string name="thermal_automatic_summary">I zûcs, la fotocjamare e lis clamadis a ricevin un profîl adat. Lis tôs sieltis a àn la precedence.</string>
+    <string name="thermal_temperature_title">Temperadure dal telefon</string>
+    <string name="thermal_info_intro">Ce che ogni profîl al limite intant che il telefon si scjalde.</string>
+    <string name="thermal_limits_title">Velocitât massime</string>
+    <string name="thermal_limits_note">Chescj a son limits massims. Il telefon al va plui planc cuant che al à mancul di fâ. Cuant che si scjalde, al ralente un pas ae volte, ma mai sot di chescj valôrs.</string>
+    <string name="thermal_fastest_core">Core plui svelt</string>
+    <string name="thermal_performance_cores">Core a altis prestazions</string>
+    <string name="thermal_graphics">Grafiche</string>
+    <string name="thermal_below">Sot di %1$s</string>
+    <string name="thermal_from">Di %1$s in sù</string>
+    <string name="thermal_never">Mai</string>
+    <string name="thermal_effects_title">Altris efiets dal cjalt</string>
+    <string name="thermal_effect_charging">La cjarie e ralente</string>
+    <string name="thermal_effect_brightness">Il visôr al devente plui scûr</string>
+    <string name="thermal_effect_hbm">La modalitât di alte luminositât si disative</string>
+    <string name="thermal_effect_data">I dâts mobii a ralentin</string>
+    <string name="thermal_effect_cores">I core svelts a van in pause</string>
+    <string name="thermal_hot_confirm_title">Doprâ “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Chest profîl al lasse che il telefon si scjaldi une vore di plui prin di ralentâ. Al ven doprât intant che cheste aplicazion e je vierte:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">La tô sielte</string>
+    <string name="thermal_apps_calls">Chestis aplicazions a ricevin il profîl des clamadis intant des lôr clamadis. Dopre i interutôrs par zontâ o gjavâ aplicazions.</string>
+    <string name="thermal_app_recognized">Ricognossude in automatic</string>
+    <string name="thermal_situation_home">Schermade iniziâl</string>
+    <string name="thermal_situation_camera">Fotocjamare e videoclamadis</string>
+    <string name="thermal_about_cool">Al ralente adore e al cjarie plui planc cuant che al è cjalt, par restâ frêt.</string>
+    <string name="thermal_apps_games">Chestis aplicazions a ricevin il profîl pai zûcs intant che tu lis viodis. I gnûfs zûcs a vegnin zontâts in automatic.</string>
+    <string name="thermal_recent_title">Aplicâts di resint</string>
+    <string name="thermal_app_own_profile">Al dopre il so profîl: %1$s</string>
+    <string name="thermal_apps_title">Aplicazions</string>
+    <string name="thermal_temperature_note">Dutis lis temperaduris a son la temperadure dal telefon mostrade parsore: une stime di trop cjalde che e je la superficie, di siet sensôrs su la schede e su la batarie. Il chip dentri al è une vore plui cjalt.</string>
+    <string name="thermal_automatic_paused">In pause, parcè che il profîl di sisteme chi sot al vâl par dutis lis aplicazions. Sielç “Bilançât” par doprâ i profîi automatics.</string>
+    <string name="thermal_apps_camera">Chestis aplicazions a ricevin il profîl de fotocjamare intant che a doprin la fotocjamare. Dopre i interutôrs par zontâ o gjavâ aplicazions.</string>
+    <string name="thermal_situation_calls">Clamadis</string>
+    <string name="thermal_situation_games">Zûcs</string>
+    <string name="thermal_apps_home">Chescj inviadôrs a ricevin il profîl pe schermade iniziâl.</string>
+</resources>

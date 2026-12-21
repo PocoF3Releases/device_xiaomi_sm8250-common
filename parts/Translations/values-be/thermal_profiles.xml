@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Профіль на кожны дзень. Максімальная хуткасць крыху зніжана, нават калі тэлефон не нагрэты.</string>
+    <string name="thermal_about_calls">Пастаянна нізкая хуткасць і павольная зарадка, каб тэлефон не грэўся каля вуха.</string>
+    <string name="thermal_about_camera">Поўная хуткасць, пакуль тэлефон не нагрэўся, потым ранняе запаволенне. Створаны для камеры.</string>
+    <string name="thermal_about_sustained_gaming">Поўная хуткасць, пакуль тэлефон не нагрэецца, затым паступовае запаволенне. Гульні выкарыстоўваюць яго аўтаматычна.</string>
+    <string name="thermal_about_no_limits">Даўжэй за ўсё захоўвае поўную хуткасць, таксама з кулерам. Праз нагрэў экран ніколі не цямнее, а мабільны інтэрнэт не запавольваецца. Тэлефон моцна награваецца.</string>
+    <string name="thermal_about_per_normal">Як «Збалансаваны», але з поўнай хуткасцю, пакуль тэлефон не нагрэўся.</string>
+    <string name="thermal_headline">Да %1$s, запаволенне ад %2$s</string>
+    <string name="thermal_automatic_title">Аўтаматычныя профілі</string>
+    <string name="thermal_automatic_summary">Гульні, камера і выклікі атрымліваюць прыдатны профіль. Ваш выбар мае перавагу.</string>
+    <string name="thermal_temperature_title">Тэмпература тэлефона</string>
+    <string name="thermal_info_intro">Што абмяжоўвае кожны профіль, калі тэлефон награваецца.</string>
+    <string name="thermal_limits_title">Максімальная хуткасць</string>
+    <string name="thermal_limits_note">Гэта верхнія межы. Пры невялікай нагрузцы тэлефон працуе павольней. Пры нагрэве хуткасць зніжаецца паступова, але не ніжэй за гэтыя значэнні.</string>
+    <string name="thermal_fastest_core">Самае хуткае ядро</string>
+    <string name="thermal_performance_cores">Прадукцыйныя ядры</string>
+    <string name="thermal_graphics">Графіка</string>
+    <string name="thermal_below">Ніжэй за %1$s</string>
+    <string name="thermal_from">Ад %1$s</string>
+    <string name="thermal_never">Ніколі</string>
+    <string name="thermal_effects_title">Іншыя наступствы нагрэву</string>
+    <string name="thermal_effect_charging">Зарадка запавольваецца</string>
+    <string name="thermal_effect_brightness">Экран цямнее</string>
+    <string name="thermal_effect_hbm">Рэжым высокай яркасці выключаецца</string>
+    <string name="thermal_effect_data">Мабільны інтэрнэт запавольваецца</string>
+    <string name="thermal_effect_cores">Хуткія ядры прыпыняюцца</string>
+    <string name="thermal_hot_confirm_title">Выкарыстоўваць профіль «%1$s»?</string>
+    <string name="thermal_hot_confirm_summary">З гэтым профілем тэлефон награваецца значна мацней, перш чым знізіць хуткасць. Ён дзейнічае, пакуль адкрыта гэта праграма:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Ваш выбар</string>
+    <string name="thermal_apps_calls">Гэтыя праграмы атрымліваюць профіль выклікаў падчас уласных выклікаў. Дадавайце або выдаляйце праграмы пераключальнікамі.</string>
+    <string name="thermal_app_recognized">Распазнана аўтаматычна</string>
+    <string name="thermal_situation_home">Галоўны экран</string>
+    <string name="thermal_situation_camera">Камера і відэавыклікі</string>
+    <string name="thermal_about_cool">Рана запавольваецца і павольней зараджаецца, калі цёплы, каб не грэцца.</string>
+    <string name="thermal_apps_games">Гэтыя праграмы атрымліваюць профіль для гульняў, пакуль вы іх бачыце. Новыя гульні дадаюцца аўтаматычна.</string>
+    <string name="thermal_recent_title">Нядаўна ўжытыя</string>
+    <string name="thermal_app_own_profile">Выкарыстоўвае ўласны профіль: %1$s</string>
+    <string name="thermal_apps_title">Праграмы</string>
+    <string name="thermal_temperature_note">Усе тэмпературы — гэта тэмпература тэлефона, паказаная вышэй: ацэнка таго, наколькі цёплая паверхня, паводле сямі датчыкаў на плаце і акумулятары. Чып унутры значна гарачэйшы.</string>
+    <string name="thermal_automatic_paused">Прыпынена, бо сістэмны профіль ніжэй дзейнічае для ўсіх праграм. Выберыце «Збалансаваны», каб выкарыстоўваць аўтаматычныя профілі.</string>
+    <string name="thermal_apps_camera">Гэтыя праграмы атрымліваюць профіль камеры, пакуль выкарыстоўваюць камеру. Дадавайце або выдаляйце праграмы пераключальнікамі.</string>
+    <string name="thermal_situation_calls">Выклікі</string>
+    <string name="thermal_situation_games">Гульні</string>
+    <string name="thermal_apps_home">Гэтыя лаўнчары атрымліваюць профіль для галоўнага экрана.</string>
+</resources>

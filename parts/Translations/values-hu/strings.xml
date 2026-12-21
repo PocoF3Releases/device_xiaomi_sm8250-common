@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">Eszközbeállítások</string>
+    <string name="misound_preset_blues">Blues</string>
+    <string name="misound_preset_classical">Klasszikus</string>
+    <string name="misound_preset_country">Country</string>
+    <string name="misound_preset_dance">Dance</string>
+    <string name="misound_preset_electronic">Elektronikus</string>
+    <string name="misound_preset_jazz">Jazz</string>
+    <string name="misound_preset_metal">Metál</string>
+    <string name="misound_preset_pop">Pop</string>
+    <string name="misound_preset_rock">Rock</string>
+    <string name="misound_headset_title">Fejhallgató típusa</string>
+    <string name="misound_preset_title">Csatorna</string>
+    <string name="display_heat_hbm_summary">Körülbelül 40°C-tól kikapcsolja a nagy fényerejű módot. Ha ki van kapcsolva, a képernyő nagyon felforrósodhat, és gyorsabban öregedhet.</string>
+    <string name="display_sunlight_summary">Az automatikus fényerő és a HDR-videó túllépheti a normál maximumot. Több energiát fogyaszt.</string>
+    <string name="display_heat_dimming_summary">A telefon melegedésével fokozatosan csökkenti a legnagyobb fényerőt. Ha ki van kapcsolva, a telefon jobban felforrósodhat.</string>
+    <string name="power_off_alarm_summary">Ha a telefon ki van kapcsolva, a következő ébresztés előtt 2 perccel bekapcsol</string>
+    <string name="display_heat_hbm_title">Nagy fényerő korlátozása melegben</string>
+    <string name="thermal_cool">Hűvös</string>
+    <string name="thermal_performance">Teljesítmény</string>
+    <string name="power_off_alarm_title">Bekapcsolás ébresztéshez</string>
+    <string name="display_heat_dimming_title">Képernyő halványítása melegben</string>
+    <string name="display_sunlight_title">Extra fényerő napfényben</string>
+</resources>

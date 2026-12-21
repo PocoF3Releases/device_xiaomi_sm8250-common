@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil za svaki dan. Najveća brzina malo je smanjena, čak i kad je telefon hladan.</string>
+    <string name="thermal_about_calls">Stalno niska brzina i sporo punjenje kako se telefon ne bi grijao uz uho.</string>
+    <string name="thermal_about_camera">Puna brzina dok je telefon hladan, a zatim rano usporavanje. Namijenjeno fotoaparatu.</string>
+    <string name="thermal_about_sustained_gaming">Puna brzina dok se telefon ne zagrije, zatim postupno sporije. Igre ga koriste automatski.</string>
+    <string name="thermal_about_no_limits">Najdulje održava punu brzinu, i uz hladnjak. Toplina nikad ne zatamnjuje zaslon niti usporava mobilne podatke. Telefon se jako zagrijava.</string>
+    <string name="thermal_about_per_normal">Kao „Uravnoteženo”, ali s punom brzinom dok je telefon hladan.</string>
+    <string name="thermal_headline">Do %1$s, usporava od %2$s</string>
+    <string name="thermal_automatic_title">Automatski profili</string>
+    <string name="thermal_automatic_summary">Igre, kamera i pozivi dobivaju odgovarajući profil. Vaši odabiri imaju prednost.</string>
+    <string name="thermal_temperature_title">Temperatura telefona</string>
+    <string name="thermal_info_intro">Što svaki profil ograničava dok se telefon zagrijava.</string>
+    <string name="thermal_limits_title">Najveća brzina</string>
+    <string name="thermal_limits_note">Ovo su gornje granice. Telefon radi sporije kad ima manje posla. Kad se zagrije, usporava postupno, ali ne ispod ovih vrijednosti.</string>
+    <string name="thermal_fastest_core">Najbrža jezgra</string>
+    <string name="thermal_performance_cores">Jezgre visokih performansi</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">Ispod %1$s</string>
+    <string name="thermal_from">Od %1$s</string>
+    <string name="thermal_never">Nikad</string>
+    <string name="thermal_effects_title">Drugi učinci topline</string>
+    <string name="thermal_effect_charging">Punjenje se usporava</string>
+    <string name="thermal_effect_brightness">Zaslon se zatamnjuje</string>
+    <string name="thermal_effect_hbm">Način visoke svjetline se isključuje</string>
+    <string name="thermal_effect_data">Mobilni podaci se usporavaju</string>
+    <string name="thermal_effect_cores">Brze jezgre se pauziraju</string>
+    <string name="thermal_hot_confirm_title">Želite li upotrijebiti profil „%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">S ovim se profilom telefon mnogo više zagrije prije nego što uspori. Koristi se dok je ova aplikacija otvorena:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Rano usporava i sporije puni dok je topao kako bi ostao hladan.</string>
+    <string name="thermal_temperature_note">Sve temperature odnose se na gore prikazanu temperaturu telefona: procjenu topline površine na temelju sedam senzora na matičnoj ploči i bateriji. Čip u unutrašnjosti mnogo je topliji.</string>
+    <string name="thermal_app_own_profile">Koristi vlastiti profil: %1$s</string>
+    <string name="thermal_app_recognized">Automatski prepoznato</string>
+    <string name="thermal_app_your_choice">Vaš odabir</string>
+    <string name="thermal_apps_calls">Ove aplikacije dobivaju profil za pozive tijekom vlastitih poziva. Prekidačima dodajte ili uklonite aplikacije.</string>
+    <string name="thermal_apps_camera">Ove aplikacije dobivaju profil za kameru dok koriste kameru. Prekidačima dodajte ili uklonite aplikacije.</string>
+    <string name="thermal_apps_games">Ove aplikacije dobivaju profil za igre dok su vam vidljive. Nove igre dodaju se automatski.</string>
+    <string name="thermal_apps_home">Ovi pokretači dobivaju profil za početni zaslon.</string>
+    <string name="thermal_apps_title">Aplikacije</string>
+    <string name="thermal_automatic_paused">Pauzirano jer se profil sustava u nastavku primjenjuje na sve aplikacije. Odaberite „Uravnoteženo“ za korištenje automatskih profila.</string>
+    <string name="thermal_recent_title">Nedavno primijenjeno</string>
+    <string name="thermal_situation_calls">Pozivi</string>
+    <string name="thermal_situation_camera">Kamera i videopozivi</string>
+    <string name="thermal_situation_games">Igre</string>
+    <string name="thermal_situation_home">Početni zaslon</string>
+</resources>

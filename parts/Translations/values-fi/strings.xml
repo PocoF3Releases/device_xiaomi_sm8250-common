@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">Laitteen asetukset</string>
+    <string name="misound_preset_blues">Blues</string>
+    <string name="misound_preset_classical">Klassinen</string>
+    <string name="misound_preset_country">Kantri</string>
+    <string name="misound_preset_dance">Dance</string>
+    <string name="misound_preset_electronic">Elektroninen</string>
+    <string name="misound_preset_jazz">Jazz</string>
+    <string name="misound_preset_metal">Metalli</string>
+    <string name="misound_preset_pop">Pop</string>
+    <string name="misound_preset_rock">Rock</string>
+    <string name="misound_headset_title">Kuulokkeen tyyppi</string>
+    <string name="misound_preset_title">Esiaseta</string>
+    <string name="display_heat_hbm_summary">Poistaa korkean kirkkauden tilan käytöstä noin 40°C:n lämpötilasta alkaen. Jos asetus on pois päältä, näyttö voi kuumentua erittäin paljon ja vanhentua nopeammin.</string>
+    <string name="display_sunlight_summary">Automaattinen kirkkaus ja HDR-video voivat ylittää normaalin enimmäiskirkkauden. Kuluttaa enemmän virtaa.</string>
+    <string name="display_heat_dimming_summary">Laskee suurinta kirkkautta vaiheittain puhelimen lämmetessä. Jos asetus on pois päältä, puhelin voi kuumentua enemmän.</string>
+    <string name="power_off_alarm_summary">Jos puhelin on sammutettu, se käynnistyy 2 minuuttia ennen seuraavaa herätystä</string>
+    <string name="display_heat_hbm_title">Rajoita korkeaa kirkkautta kuumana</string>
+    <string name="thermal_cool">Viileä</string>
+    <string name="thermal_performance">Suorituskyky</string>
+    <string name="power_off_alarm_title">Käynnisty herätyksiä varten</string>
+    <string name="display_heat_dimming_title">Himmennä näyttöä kuumana</string>
+    <string name="display_sunlight_title">Lisäkirkkaus auringossa</string>
+</resources>

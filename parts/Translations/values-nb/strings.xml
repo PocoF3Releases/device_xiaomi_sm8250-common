@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">Enhetsinnstillinger</string>
+    <string name="misound_preset_blues">Blues</string>
+    <string name="misound_preset_classical">Klassisk</string>
+    <string name="misound_preset_country">Country</string>
+    <string name="misound_preset_dance">Dance</string>
+    <string name="misound_preset_electronic">Elektronika</string>
+    <string name="misound_preset_jazz">Jazz</string>
+    <string name="misound_preset_metal">Metal</string>
+    <string name="misound_preset_pop">Pop</string>
+    <string name="misound_preset_rock">Rock</string>
+    <string name="misound_headset_title">Hodesetttype</string>
+    <string name="misound_preset_title">Forhåndsinnstilling</string>
+    <string name="display_heat_dimming_summary">Senker den høyeste lysstyrken trinn for trinn når telefonen blir varm. Hvis dette er av, kan telefonen bli varmere.</string>
+    <string name="display_heat_dimming_title">Demp skjermen når den er varm</string>
+    <string name="display_heat_hbm_summary">Slår av modus for høy lysstyrke fra omtrent 40°C. Hvis dette er av, kan skjermen bli svært varm og eldes raskere.</string>
+    <string name="display_heat_hbm_title">Begrens høy lysstyrke ved varme</string>
+    <string name="display_sunlight_summary">Automatisk lysstyrke og HDR-video kan gå over det vanlige maksimumet. Bruker mer strøm.</string>
+    <string name="display_sunlight_title">Ekstra lysstyrke i sollys</string>
+    <string name="power_off_alarm_summary">Hvis telefonen er av, starter den 2 minutter før neste alarm</string>
+    <string name="power_off_alarm_title">Slå på for alarmer</string>
+    <string name="thermal_cool">Kjølig</string>
+    <string name="thermal_performance">Ytelse</string>
+</resources>

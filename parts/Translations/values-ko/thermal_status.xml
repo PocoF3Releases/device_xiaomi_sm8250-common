@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="thermal_current_profile_unavailable">프로필을 선택할 수 없음</string>
+</resources>

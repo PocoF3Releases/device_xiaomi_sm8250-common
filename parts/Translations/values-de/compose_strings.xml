@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="parts_back">Zurück</string>
+    <string name="parts_search_apps">Apps suchen</string>
+    <string name="touch_controls_active_summary">Gilt, solange diese App im Vordergrund ist. Beim Verlassen der App oder Ausschalten des Displays gilt wieder das normale Touch-Verhalten.</string>
+    <string name="touch_controls_active_title">Anpassung pro App ist aktiviert</string>
+    <string name="touch_controls_advanced_group">Manuell · Feineinstellungen</string>
+    <string name="touch_controls_aim_summary">Zielgesten nur bei Bedarf feiner einstellen. 0 stellt den Firmware-Standard wieder her.</string>
+    <string name="touch_controls_edge_group">Unabhängig · Randschutz</string>
+    <string name="touch_controls_edge_summary">0 deaktiviert den Randfilter. Die Stufen 1–3 erhöhen den Schutz vor versehentlichen Berührungen am Rand. Ein stärkerer Filter kann gewollte Berührungen am Rand erschweren.</string>
+    <string name="touch_controls_help">Beginne mit den manuellen Standardwerten. Aktiviere die Anpassung nur für Apps, die sie brauchen.\n\nVoreinstellungen und manuelle Anpassungen sind Alternativen, sie addieren sich nicht. Die Voreinstellungen 1–3 sind Firmware-Profile, keine Qualitätsstufen.\n\nIm manuellen Modus stellt 0 den Firmware-Standard wieder her. Höhere Stufen ändern das Touch-Verhalten und können sich in manchen Spielen schlechter anfühlen. Passe zuerst Reaktion oder Empfindlichkeit an; Zielen und Stabilität sind nur für die Feinabstimmung.\n\nDer Randfilter ist unabhängig. Ein stärkerer Schutz kann auch gewollte Berührungen nahe am Displayrand verwerfen.\n\nDiese Einstellungen ändern die Bildwiederholrate nicht.</string>
+    <string name="touch_controls_help_title">So funktioniert Touch-Tuning</string>
+    <string name="touch_controls_manual">Manuell · Firmware-Standardwerte</string>
+    <string name="touch_controls_manual_group">Manuell · Haupteinstellungen</string>
+    <string name="touch_controls_mode_group">Haupteinstellung</string>
+    <string name="touch_controls_mode_help">Eine Voreinstellung ersetzt Reaktion, Empfindlichkeit, Zielen und Tippstabilität zusammen. Manuelle Einstellungen bleiben für später gespeichert. Der Randschutz funktioniert in beiden Modi separat.</string>
+    <string name="touch_controls_mode_title">Modus der Touch-Anpassung</string>
+    <string name="touch_controls_preset_one">Firmware-Voreinstellung 1</string>
+    <string name="touch_controls_preset_three">Firmware-Voreinstellung 3</string>
+    <string name="touch_controls_preset_two">Firmware-Voreinstellung 2</string>
+    <string name="touch_controls_reset_summary">Zurück zu den manuellen Firmware-Standardwerten und dem Standard-Randschutz. Der Schalter der App bleibt unverändert.</string>
+    <string name="touch_controls_reset_title">Anpassung dieser App zurücksetzen</string>
+    <string name="touch_controls_response_summary">Passt die Reaktion auf Tippen an. 0 stellt den Firmware-Standard wieder her. Ändere immer nur eine Einstellung und teste sie im Spiel.</string>
+    <string name="touch_controls_screen_title">Touch-Steuerung</string>
+    <string name="touch_controls_sensitivity_summary">Passt die Touch-Empfindlichkeit an. 0 stellt den Firmware-Standard wieder her. Eine höhere Stufe ist nicht automatisch für jedes Spiel besser.</string>
+    <string name="touch_controls_stability_summary">Stabilität bei wiederholtem Tippen nur bei Bedarf feiner einstellen. 0 stellt den Firmware-Standard wieder her.</string>
+    <string name="touch_controls_start_summary">Aktiviere die Steuerung für diese App und wähle dann eine Voreinstellung oder passe einzelne Einstellungen an. Du musst nicht jeden Regler erhöhen.</string>
+    <string name="touch_controls_start_title">Mit den Standardwerten beginnen</string>
+    <string name="touch_controls_unavailable_summary">Der Touch-Dienst hat keine gültigen Wertebereiche geliefert. Öffne diese Seite erneut, um es noch einmal zu versuchen.</string>
+    <string name="touch_controls_unavailable_title">Touch-Steuerung ist nicht verfügbar</string>
+</resources>

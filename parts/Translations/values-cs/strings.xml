@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">Nastavení zařízení</string>
+    <string name="misound_preset_blues">Blues</string>
+    <string name="misound_preset_classical">Klasická</string>
+    <string name="misound_preset_country">Country</string>
+    <string name="misound_preset_dance">Taneční</string>
+    <string name="misound_preset_electronic">Elektronická</string>
+    <string name="misound_preset_jazz">Jazz</string>
+    <string name="misound_preset_metal">Metal</string>
+    <string name="misound_preset_pop">Pop</string>
+    <string name="misound_preset_rock">Rock</string>
+    <string name="misound_headset_title">Typ náhlavní soupravy</string>
+    <string name="misound_preset_title">Přednastavení</string>
+    <string name="display_heat_hbm_summary">Od přibližně 40°C vypne režim vysokého jasu. Pokud je volba vypnutá, obrazovka se může silně zahřát a rychleji stárnout.</string>
+    <string name="display_sunlight_summary">Automatický jas a video HDR mohou překročit běžné maximum. Spotřebuje více energie.</string>
+    <string name="display_heat_dimming_summary">Jak se telefon zahřívá, postupně snižuje nejvyšší jas. Pokud je volba vypnutá, telefon se může zahřát více.</string>
+    <string name="power_off_alarm_summary">Pokud je telefon vypnutý, spustí se 2 minuty před dalším budíkem</string>
+    <string name="display_heat_hbm_title">Omezit vysoký jas při zahřátí</string>
+    <string name="thermal_cool">Chladný</string>
+    <string name="thermal_performance">Výkon</string>
+    <string name="power_off_alarm_title">Zapnout kvůli budíku</string>
+    <string name="display_heat_dimming_title">Ztlumit obrazovku při zahřátí</string>
+    <string name="display_sunlight_title">Zvýšený jas na slunci</string>
+</resources>

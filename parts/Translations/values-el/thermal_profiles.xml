@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Προφίλ για καθημερινή χρήση. Η μέγιστη ταχύτητα είναι ελαφρώς μειωμένη, ακόμα και όταν το τηλέφωνο είναι δροσερό.</string>
+    <string name="thermal_about_calls">Χαμηλή ταχύτητα και αργή φόρτιση συνεχώς, για να μένει το τηλέφωνο δροσερό στο αυτί σας.</string>
+    <string name="thermal_about_camera">Πλήρης ταχύτητα όταν το τηλέφωνο είναι δροσερό, αλλά επιβραδύνει νωρίς. Σχεδιασμένο για την κάμερα.</string>
+    <string name="thermal_about_sustained_gaming">Πλήρης ταχύτητα μέχρι να ζεσταθεί το τηλέφωνο και μετά σταδιακή μείωση. Τα παιχνίδια το χρησιμοποιούν αυτόματα.</string>
+    <string name="thermal_about_no_limits">Πλήρης ταχύτητα για τον περισσότερο χρόνο, και με ψύκτρα. Η θερμότητα δεν μειώνει ποτέ τη φωτεινότητα της οθόνης ούτε επιβραδύνει τα δεδομένα κινητής τηλεφωνίας. Το τηλέφωνο ζεσταίνεται πολύ.</string>
+    <string name="thermal_about_per_normal">Όπως το «Ισορροπημένο», αλλά με πλήρη ταχύτητα όσο το τηλέφωνο είναι δροσερό.</string>
+    <string name="thermal_headline">Έως %1$s, επιβραδύνει από τους %2$s</string>
+    <string name="thermal_automatic_title">Αυτόματα προφίλ</string>
+    <string name="thermal_automatic_summary">Τα παιχνίδια, η κάμερα και οι κλήσεις παίρνουν κατάλληλο προφίλ. Οι δικές σας επιλογές έχουν προτεραιότητα.</string>
+    <string name="thermal_temperature_title">Θερμοκρασία τηλεφώνου</string>
+    <string name="thermal_info_intro">Τι περιορίζει κάθε προφίλ καθώς ζεσταίνεται το τηλέφωνο.</string>
+    <string name="thermal_limits_title">Μέγιστη ταχύτητα</string>
+    <string name="thermal_limits_note">Αυτά είναι ανώτατα όρια. Το τηλέφωνο λειτουργεί πιο αργά όποτε έχει λιγότερη δουλειά. Όταν ζεσταίνεται, η ταχύτητα μειώνεται σταδιακά, αλλά όχι κάτω από αυτές τις τιμές.</string>
+    <string name="thermal_fastest_core">Ταχύτερος πυρήνας</string>
+    <string name="thermal_performance_cores">Πυρήνες απόδοσης</string>
+    <string name="thermal_graphics">Γραφικά</string>
+    <string name="thermal_below">Κάτω από %1$s</string>
+    <string name="thermal_from">Από %1$s</string>
+    <string name="thermal_never">Ποτέ</string>
+    <string name="thermal_effects_title">Άλλες επιδράσεις της θερμότητας</string>
+    <string name="thermal_effect_charging">Η φόρτιση επιβραδύνεται</string>
+    <string name="thermal_effect_brightness">Η οθόνη σκουραίνει</string>
+    <string name="thermal_effect_hbm">Η λειτουργία υψηλής φωτεινότητας απενεργοποιείται</string>
+    <string name="thermal_effect_data">Τα δεδομένα κινητής τηλεφωνίας επιβραδύνονται</string>
+    <string name="thermal_effect_cores">Οι γρήγοροι πυρήνες τίθενται σε παύση</string>
+    <string name="thermal_hot_confirm_title">Χρήση του προφίλ «%1$s»;</string>
+    <string name="thermal_hot_confirm_summary">Αυτό το προφίλ αφήνει το τηλέφωνο να ζεσταθεί πολύ περισσότερο πριν επιβραδύνει. Χρησιμοποιείται όσο αυτή η εφαρμογή είναι ανοικτή:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Δική σας επιλογή</string>
+    <string name="thermal_apps_calls">Αυτές οι εφαρμογές παίρνουν το προφίλ κλήσεων κατά τις δικές τους κλήσεις. Χρησιμοποιήστε τους διακόπτες για να προσθέσετε ή να αφαιρέσετε εφαρμογές.</string>
+    <string name="thermal_app_recognized">Αναγνωρίστηκε αυτόματα</string>
+    <string name="thermal_situation_home">Αρχική οθόνη</string>
+    <string name="thermal_situation_camera">Κάμερα και βιντεοκλήσεις</string>
+    <string name="thermal_about_cool">Επιβραδύνει νωρίς και φορτίζει πιο αργά όσο είναι ζεστό, για να παραμένει δροσερό.</string>
+    <string name="thermal_apps_games">Αυτές οι εφαρμογές παίρνουν το προφίλ για παιχνίδια όσο τις βλέπετε. Τα νέα παιχνίδια προστίθενται αυτόματα.</string>
+    <string name="thermal_recent_title">Εφαρμόστηκαν πρόσφατα</string>
+    <string name="thermal_app_own_profile">Χρησιμοποιεί δικό της προφίλ: %1$s</string>
+    <string name="thermal_apps_title">Εφαρμογές</string>
+    <string name="thermal_temperature_note">Όλες οι θερμοκρασίες είναι η θερμοκρασία τηλεφώνου που εμφανίζεται παραπάνω: μια εκτίμηση του πόσο ζεστή είναι η επιφάνεια, από επτά αισθητήρες στην πλακέτα και την μπαταρία. Το τσιπ στο εσωτερικό είναι πολύ πιο ζεστό.</string>
+    <string name="thermal_automatic_paused">Σε παύση, επειδή το παρακάτω προφίλ συστήματος ισχύει για όλες τις εφαρμογές. Επιλέξτε «Ισορροπημένο» για να χρησιμοποιήσετε τα αυτόματα προφίλ.</string>
+    <string name="thermal_apps_camera">Αυτές οι εφαρμογές παίρνουν το προφίλ κάμερας όσο χρησιμοποιούν την κάμερα. Χρησιμοποιήστε τους διακόπτες για να προσθέσετε ή να αφαιρέσετε εφαρμογές.</string>
+    <string name="thermal_situation_calls">Κλήσεις</string>
+    <string name="thermal_situation_games">Παιχνίδια</string>
+    <string name="thermal_apps_home">Αυτές οι εφαρμογές εκκίνησης παίρνουν το προφίλ της αρχικής οθόνης.</string>
+</resources>

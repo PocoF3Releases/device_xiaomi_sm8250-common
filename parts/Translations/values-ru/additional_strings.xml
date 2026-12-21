@@ -1,0 +1,4 @@
+<resources>
+    <string name="alioth_touch_aim">Чувствительность прицеливания</string>
+    <string name="alioth_touch_stability">Стабильность касаний</string>
+</resources>

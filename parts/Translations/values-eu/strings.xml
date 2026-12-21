@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_settings_app_name">Gailuaren ezarpenak</string>
+    <string name="misound_preset_blues">Bluesa</string>
+    <string name="misound_preset_classical">Klasikoa</string>
+    <string name="misound_preset_country">Herrikoa</string>
+    <string name="misound_preset_dance">Dantza</string>
+    <string name="misound_preset_electronic">Elektronikoa</string>
+    <string name="misound_preset_jazz">Jazza</string>
+    <string name="misound_preset_metal">Metala</string>
+    <string name="misound_preset_pop">Popa</string>
+    <string name="misound_preset_rock">Rock-a</string>
+    <string name="misound_headset_title">Entzungailu mota</string>
+    <string name="misound_preset_title">Aurrez ezarritakoa</string>
+    <string name="display_heat_hbm_summary">Distira handiko modua desaktibatzen du 40°C ingurutik aurrera. Desaktibatuta badago, pantaila asko berotu eta azkarrago zahar daiteke.</string>
+    <string name="display_sunlight_summary">Distira automatikoa eta HDR bideoa ohiko gehienekotik gora joan daitezke. Energia gehiago erabiltzen du.</string>
+    <string name="display_heat_dimming_summary">Telefonoa berotu ahala, distira handiena pixkanaka jaisten du. Desaktibatuta badago, telefonoa gehiago berotu daiteke.</string>
+    <string name="power_off_alarm_summary">Telefonoa itzalita badago, hurrengo alarma baino 2 minutu lehenago pizten da</string>
+    <string name="display_heat_hbm_title">Mugatu distira handia bero dagoenean</string>
+    <string name="thermal_cool">Freskoa</string>
+    <string name="thermal_performance">Errendimendua</string>
+    <string name="power_off_alarm_title">Piztu alarmetarako</string>
+    <string name="display_heat_dimming_title">Ilundu pantaila bero dagoenean</string>
+    <string name="display_sunlight_title">Distira gehigarria eguzkitan</string>
+</resources>

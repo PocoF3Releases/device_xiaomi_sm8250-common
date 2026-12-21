@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_dimming_summary">Утас халах тусам дээд гэрэлтүүлгийг шат дараатай бууруулна. Унтраасан бол утас илүү их халж болзошгүй.</string>
+    <string name="display_heat_dimming_title">Халах үед дэлгэцийг бүдгэрүүлэх</string>
+    <string name="display_heat_hbm_summary">Ойролцоогоор 40°C-аас эхлэн өндөр гэрэлтүүлгийн горимыг унтраана. Унтраасан бол дэлгэц маш их халж, хурдан хуучирч болзошгүй.</string>
+    <string name="display_heat_hbm_title">Халах үед өндөр гэрэлтүүлгийг хязгаарлах</string>
+    <string name="display_sunlight_summary">Автомат гэрэлтүүлэг болон HDR видео ердийн дээд хэмжээнээс давж болно. Илүү их эрчим хүч зарцуулна.</string>
+    <string name="display_sunlight_title">Нарны гэрэлд нэмэлт гэрэлтүүлэг</string>
+    <string name="power_off_alarm_summary">Утас унтарсан бол дараагийн сэрүүлгээс 2 минутын өмнө асна</string>
+    <string name="power_off_alarm_title">Сэрүүлэгт зориулж асах</string>
+    <string name="thermal_cool">Сэрүүн</string>
+    <string name="thermal_performance">Гүйцэтгэл</string>
+</resources>

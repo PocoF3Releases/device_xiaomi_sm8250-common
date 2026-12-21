@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ ਲਈ ਪ੍ਰੋਫਾਈਲ। ਫ਼ੋਨ ਠੰਢਾ ਹੋਣ \'ਤੇ ਵੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਤੀ ਥੋੜ੍ਹੀ ਘੱਟ ਰੱਖੀ ਜਾਂਦੀ ਹੈ।</string>
+    <string name="thermal_about_calls">ਹਰ ਵੇਲੇ ਘੱਟ ਗਤੀ ਅਤੇ ਹੌਲੀ ਚਾਰਜਿੰਗ, ਤਾਂ ਜੋ ਕੰਨ ਨਾਲ ਲਾਉਣ \'ਤੇ ਫ਼ੋਨ ਠੰਢਾ ਰਹੇ।</string>
+    <string name="thermal_about_camera">ਫ਼ੋਨ ਠੰਢਾ ਹੋਣ \'ਤੇ ਪੂਰੀ ਗਤੀ, ਫਿਰ ਛੇਤੀ ਹੀ ਗਤੀ ਘਟ ਜਾਂਦੀ ਹੈ। ਕੈਮਰੇ ਲਈ ਬਣਾਇਆ ਗਿਆ।</string>
+    <string name="thermal_about_sustained_gaming">ਫ਼ੋਨ ਗਰਮ ਹੋਣ ਤੱਕ ਪੂਰੀ ਗਤੀ, ਫਿਰ ਹੌਲੀ-ਹੌਲੀ ਘੱਟ। ਗੇਮਾਂ ਇਸਨੂੰ ਆਪਣੇ-ਆਪ ਵਰਤਦੀਆਂ ਹਨ।</string>
+    <string name="thermal_about_no_limits">ਕੂਲਰ ਨਾਲ ਵੀ ਸਭ ਤੋਂ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਪੂਰੀ ਗਤੀ। ਗਰਮੀ ਕਰਕੇ ਕਦੇ ਵੀ ਸਕ੍ਰੀਨ ਦੀ ਚਮਕ ਨਹੀਂ ਘਟਦੀ ਅਤੇ ਨਾ ਹੀ ਮੋਬਾਈਲ ਡਾਟਾ ਹੌਲੀ ਹੁੰਦਾ ਹੈ। ਫ਼ੋਨ ਬਹੁਤ ਗਰਮ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="thermal_about_per_normal">“ਸੰਤੁਲਿਤ” ਪ੍ਰੋਫਾਈਲ ਵਰਗਾ, ਪਰ ਫ਼ੋਨ ਠੰਢਾ ਰਹਿਣ ਤੱਕ ਪੂਰੀ ਗਤੀ।</string>
+    <string name="thermal_headline">%1$s ਤੱਕ, %2$s ਤੋਂ ਗਤੀ ਘਟਦੀ ਹੈ</string>
+    <string name="thermal_automatic_title">ਸਵੈਚਲਿਤ ਪ੍ਰੋਫਾਈਲ</string>
+    <string name="thermal_automatic_summary">ਗੇਮਾਂ, ਕੈਮਰੇ ਅਤੇ ਕਾਲਾਂ ਨੂੰ ਢੁਕਵੀਂ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ। ਤੁਹਾਡੀ ਆਪਣੀ ਚੋਣ ਨੂੰ ਤਰਜੀਹ ਮਿਲਦੀ ਹੈ।</string>
+    <string name="thermal_temperature_title">ਫ਼ੋਨ ਦਾ ਤਾਪਮਾਨ</string>
+    <string name="thermal_info_intro">ਫ਼ੋਨ ਗਰਮ ਹੋਣ \'ਤੇ ਹਰ ਪ੍ਰੋਫਾਈਲ ਕਿਹੜੀਆਂ ਚੀਜ਼ਾਂ ਨੂੰ ਸੀਮਤ ਕਰਦਾ ਹੈ।</string>
+    <string name="thermal_limits_title">ਵੱਧ ਤੋਂ ਵੱਧ ਗਤੀ</string>
+    <string name="thermal_limits_note">ਇਹ ਉੱਪਰਲੀਆਂ ਹੱਦਾਂ ਹਨ। ਕੰਮ ਘੱਟ ਹੋਣ \'ਤੇ ਫ਼ੋਨ ਇਸ ਤੋਂ ਘੱਟ ਗਤੀ \'ਤੇ ਚੱਲਦਾ ਹੈ। ਗਰਮ ਹੋਣ ’ਤੇ ਗਤੀ ਹੌਲੀ-ਹੌਲੀ ਘਟਦੀ ਹੈ, ਪਰ ਇਹਨਾਂ ਮੁੱਲਾਂ ਤੋਂ ਹੇਠਾਂ ਨਹੀਂ ਜਾਂਦੀ।</string>
+    <string name="thermal_fastest_core">ਸਭ ਤੋਂ ਤੇਜ਼ ਕੋਰ</string>
+    <string name="thermal_performance_cores">ਪਰਫਾਰਮੈਂਸ ਕੋਰ</string>
+    <string name="thermal_graphics">ਗ੍ਰਾਫਿਕਸ</string>
+    <string name="thermal_below">%1$s ਤੋਂ ਹੇਠਾਂ</string>
+    <string name="thermal_from">%1$s ਤੋਂ</string>
+    <string name="thermal_never">ਕਦੇ ਨਹੀਂ</string>
+    <string name="thermal_effects_title">ਗਰਮੀ ਦੇ ਹੋਰ ਅਸਰ</string>
+    <string name="thermal_effect_charging">ਚਾਰਜਿੰਗ ਹੌਲੀ ਹੁੰਦੀ ਹੈ</string>
+    <string name="thermal_effect_brightness">ਸਕ੍ਰੀਨ ਦੀ ਚਮਕ ਘਟਦੀ ਹੈ</string>
+    <string name="thermal_effect_hbm">ਉੱਚ ਚਮਕ ਮੋਡ ਬੰਦ ਹੁੰਦਾ ਹੈ</string>
+    <string name="thermal_effect_data">ਮੋਬਾਈਲ ਡਾਟਾ ਹੌਲੀ ਹੁੰਦਾ ਹੈ</string>
+    <string name="thermal_effect_cores">ਤੇਜ਼ ਕੋਰ ਕੁਝ ਸਮੇਂ ਲਈ ਰੁਕਦੇ ਹਨ</string>
+    <string name="thermal_hot_confirm_title">ਕੀ “%1$s” ਵਰਤਣਾ ਹੈ?</string>
+    <string name="thermal_hot_confirm_summary">ਇਸ ਪ੍ਰੋਫਾਈਲ ਵਿੱਚ ਗਤੀ ਘਟਣ ਤੋਂ ਪਹਿਲਾਂ ਫ਼ੋਨ ਕਾਫ਼ੀ ਜ਼ਿਆਦਾ ਗਰਮ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਐਪ ਖੁੱਲ੍ਹੀ ਹੋਣ ਦੌਰਾਨ ਇਸਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">ਤੁਹਾਡੀ ਚੋਣ</string>
+    <string name="thermal_apps_calls">ਇਨ੍ਹਾਂ ਐਪਾਂ ਨੂੰ ਆਪਣੀਆਂ ਕਾਲਾਂ ਦੌਰਾਨ ਕਾਲ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ। ਐਪਾਂ ਜੋੜਨ ਜਾਂ ਹਟਾਉਣ ਲਈ ਸਵਿੱਚ ਵਰਤੋ।</string>
+    <string name="thermal_app_recognized">ਆਪਣੇ-ਆਪ ਪਛਾਣੀ ਗਈ</string>
+    <string name="thermal_situation_home">ਹੋਮ ਸਕ੍ਰੀਨ</string>
+    <string name="thermal_situation_camera">ਕੈਮਰਾ ਅਤੇ ਵੀਡੀਓ ਕਾਲਾਂ</string>
+    <string name="thermal_about_cool">ਠੰਢਾ ਰਹਿਣ ਲਈ ਛੇਤੀ ਗਤੀ ਘਟਾਉਂਦੀ ਹੈ ਅਤੇ ਗਰਮ ਹੋਣ \'ਤੇ ਹੌਲੀ ਚਾਰਜ ਕਰਦੀ ਹੈ।</string>
+    <string name="thermal_apps_games">ਇਨ੍ਹਾਂ ਐਪਾਂ ਨੂੰ ਦਿਖਾਈ ਦੇਣ ਦੌਰਾਨ ਗੇਮਾਂ ਦੀ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ। ਨਵੀਆਂ ਗੇਮਾਂ ਆਪਣੇ-ਆਪ ਜੋੜੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।</string>
+    <string name="thermal_recent_title">ਹਾਲ ਹੀ ਵਿੱਚ ਲਾਗੂ ਕੀਤੇ</string>
+    <string name="thermal_app_own_profile">ਆਪਣੀ ਪ੍ਰੋਫਾਈਲ ਵਰਤਦੀ ਹੈ: %1$s</string>
+    <string name="thermal_apps_title">ਐਪਾਂ</string>
+    <string name="thermal_temperature_note">ਸਾਰੇ ਤਾਪਮਾਨ ਉੱਪਰ ਦਿਖਾਇਆ ਫ਼ੋਨ ਦਾ ਤਾਪਮਾਨ ਹਨ: ਬੋਰਡ ਅਤੇ ਬੈਟਰੀ ਦੇ ਸੱਤ ਸੈਂਸਰਾਂ ਤੋਂ, ਸਤ੍ਹਾ ਕਿੰਨੀ ਗਰਮ ਹੈ ਇਸ ਦਾ ਅੰਦਾਜ਼ਾ। ਅੰਦਰਲੀ ਚਿੱਪ ਬਹੁਤ ਜ਼ਿਆਦਾ ਗਰਮ ਹੁੰਦੀ ਹੈ।</string>
+    <string name="thermal_automatic_paused">ਰੋਕਿਆ ਗਿਆ ਹੈ, ਕਿਉਂਕਿ ਹੇਠਾਂ ਦਿੱਤੀ ਸਿਸਟਮ ਪ੍ਰੋਫਾਈਲ ਸਾਰੀਆਂ ਐਪਾਂ \'ਤੇ ਲਾਗੂ ਹੁੰਦੀ ਹੈ। ਸਵੈਚਲਿਤ ਪ੍ਰੋਫਾਈਲਾਂ ਵਰਤਣ ਲਈ “ਸੰਤੁਲਿਤ” ਚੁਣੋ।</string>
+    <string name="thermal_apps_camera">ਇਨ੍ਹਾਂ ਐਪਾਂ ਨੂੰ ਕੈਮਰਾ ਵਰਤਣ ਦੌਰਾਨ ਕੈਮਰਾ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ। ਐਪਾਂ ਜੋੜਨ ਜਾਂ ਹਟਾਉਣ ਲਈ ਸਵਿੱਚ ਵਰਤੋ।</string>
+    <string name="thermal_situation_calls">ਕਾਲਾਂ</string>
+    <string name="thermal_situation_games">ਗੇਮਾਂ</string>
+    <string name="thermal_apps_home">ਇਨ੍ਹਾਂ ਲਾਂਚਰਾਂ ਨੂੰ ਹੋਮ ਸਕ੍ਰੀਨ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ।</string>
+</resources>

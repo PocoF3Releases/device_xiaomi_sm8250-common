@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_hbm_summary">Болжол менен 40°C тартып жогорку жарыктык режимин өчүрөт. Өчүк болсо, экран катуу ысып, тезирээк эскириши мүмкүн.</string>
+    <string name="display_sunlight_summary">Автоматтык жарыктык жана HDR видео кадимки максимумдан ашып кетиши мүмкүн. Кубатты көбүрөөк сарптайт.</string>
+    <string name="display_heat_dimming_summary">Телефон ысыган сайын эң жогорку жарыктыкты акырындап төмөндөтөт. Өчүк болсо, телефон катуураак ысышы мүмкүн.</string>
+    <string name="power_off_alarm_summary">Телефон өчүк болсо, кийинки ойготкучтан 2 мүнөт мурун күйөт</string>
+    <string name="display_heat_hbm_title">Ысыганда жогорку жарыктыкты чектөө</string>
+    <string name="thermal_cool">Салкын</string>
+    <string name="thermal_performance">Өндүрүмдүүлүк</string>
+    <string name="power_off_alarm_title">Ойготкуч үчүн күйгүзүү</string>
+    <string name="display_heat_dimming_title">Ысыганда экранды күңүрттөтүү</string>
+    <string name="display_sunlight_title">Күн нурунда кошумча жарыктык</string>
+</resources>

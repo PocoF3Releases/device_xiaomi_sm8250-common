@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Профил за всеки ден. Максималната скорост е леко намалена дори когато телефонът е хладен.</string>
+    <string name="thermal_about_calls">Постоянно ниска скорост и бавно зареждане, за да не загрява телефонът до ухото ви.</string>
+    <string name="thermal_about_camera">Пълна скорост, докато телефонът е хладен, след това ранно забавяне. Създаден за камерата.</string>
+    <string name="thermal_about_sustained_gaming">Пълна скорост, докато телефонът не се затопли, после постепенно забавяне. Игрите го използват автоматично.</string>
+    <string name="thermal_about_no_limits">Най-дълго поддържа пълна скорост, също и с охладител. Топлината никога не затъмнява екрана и не забавя мобилните данни. Телефонът силно се нагрява.</string>
+    <string name="thermal_about_per_normal">Като „Балансиран“, но с пълна скорост, докато телефонът е хладен.</string>
+    <string name="thermal_headline">До %1$s, забавя се от %2$s</string>
+    <string name="thermal_automatic_title">Автоматични профили</string>
+    <string name="thermal_automatic_summary">Игрите, камерата и обажданията получават подходящ профил. Вашият избор е с предимство.</string>
+    <string name="thermal_temperature_title">Температура на телефона</string>
+    <string name="thermal_info_intro">Какво ограничава всеки профил, когато телефонът се нагрява.</string>
+    <string name="thermal_limits_title">Максимална скорост</string>
+    <string name="thermal_limits_note">Това са горни граници. Телефонът работи по-бавно, когато има по-малко задачи. При загряване скоростта намалява постепенно, но не под тези стойности.</string>
+    <string name="thermal_fastest_core">Най-бързо ядро</string>
+    <string name="thermal_performance_cores">Производителни ядра</string>
+    <string name="thermal_graphics">Графика</string>
+    <string name="thermal_below">Под %1$s</string>
+    <string name="thermal_from">От %1$s</string>
+    <string name="thermal_never">Никога</string>
+    <string name="thermal_effects_title">Други ефекти от топлината</string>
+    <string name="thermal_effect_charging">Зареждането се забавя</string>
+    <string name="thermal_effect_brightness">Екранът потъмнява</string>
+    <string name="thermal_effect_hbm">Режимът с висока яркост се изключва</string>
+    <string name="thermal_effect_data">Мобилните данни се забавят</string>
+    <string name="thermal_effect_cores">Бързите ядра спират временно</string>
+    <string name="thermal_hot_confirm_title">Да се използва ли профилът „%1$s“?</string>
+    <string name="thermal_hot_confirm_summary">С този профил телефонът се нагрява много повече, преди да се забави. Използва се, докато това приложение е отворено:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Забавя се рано и зарежда по-бавно, докато е топъл, за да остане хладен.</string>
+    <string name="thermal_temperature_note">Всички температури са температурата на телефона, показана по-горе: приблизителна оценка колко топла е повърхността въз основа на седем сензора на платката и батерията. Чипът вътре е много по-горещ.</string>
+    <string name="thermal_app_own_profile">Използва собствен профил: %1$s</string>
+    <string name="thermal_app_recognized">Разпознато автоматично</string>
+    <string name="thermal_app_your_choice">Ваш избор</string>
+    <string name="thermal_apps_calls">Тези приложения получават профила за разговори по време на своите разговори. Използвайте превключвателите, за да добавяте или премахвате приложения.</string>
+    <string name="thermal_apps_camera">Тези приложения получават профила за камерата, докато я използват. Използвайте превключвателите, за да добавяте или премахвате приложения.</string>
+    <string name="thermal_apps_games">Тези приложения получават профила за игри, докато ги виждате на екрана. Новите игри се добавят автоматично.</string>
+    <string name="thermal_apps_home">Тези стартови панели получават профила за началния екран.</string>
+    <string name="thermal_apps_title">Приложения</string>
+    <string name="thermal_automatic_paused">На пауза, защото системният профил по-долу се прилага за всички приложения. Изберете „Балансиран“, за да използвате автоматичните профили.</string>
+    <string name="thermal_recent_title">Наскоро приложени</string>
+    <string name="thermal_situation_calls">Разговори</string>
+    <string name="thermal_situation_camera">Камера и видеоразговори</string>
+    <string name="thermal_situation_games">Игри</string>
+    <string name="thermal_situation_home">Начален екран</string>
+</resources>

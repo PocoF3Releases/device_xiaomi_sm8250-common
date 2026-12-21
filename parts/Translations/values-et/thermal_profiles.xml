@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Igapäevane profiil. Tippkiirus on veidi piiratud isegi siis, kui telefon on jahe.</string>
+    <string name="thermal_about_calls">Alati väike kiirus ja aeglane laadimine, et telefon püsiks kõrva ääres jahe.</string>
+    <string name="thermal_about_camera">Jaheda telefoniga täiskiirus, kuid aeglustub varakult. Mõeldud kaamera jaoks.</string>
+    <string name="thermal_about_sustained_gaming">Täiskiirus, kuni telefon soojeneb, seejärel järk-järgult aeglasem. Mängud kasutavad seda automaatselt.</string>
+    <string name="thermal_about_no_limits">Täiskiirus kõige kauem, ka jahutiga. Kuumus ei tuhmista kunagi ekraani ega aeglusta mobiilset andmesidet. Telefon läheb väga kuumaks.</string>
+    <string name="thermal_about_per_normal">Nagu „Tasakaalustatud“, kuid täiskiirusel seni, kuni telefon on jahe.</string>
+    <string name="thermal_headline">Kuni %1$s, aeglustub alates %2$s</string>
+    <string name="thermal_automatic_title">Automaatsed profiilid</string>
+    <string name="thermal_automatic_summary">Mängud, kaamera ja kõned saavad sobiva profiili. Sinu enda valikud on eelistatud.</string>
+    <string name="thermal_temperature_title">Telefoni temperatuur</string>
+    <string name="thermal_info_intro">Mida iga profiil telefoni soojenedes piirab.</string>
+    <string name="thermal_limits_title">Suurim kiirus</string>
+    <string name="thermal_limits_note">Need on ülempiirid. Telefon töötab aeglasemalt alati, kui tal on vähem teha. Kuumenedes aeglustub see järk-järgult, kuid mitte alla nende väärtuste.</string>
+    <string name="thermal_fastest_core">Kiireim tuum</string>
+    <string name="thermal_performance_cores">Jõudlustuumad</string>
+    <string name="thermal_graphics">Graafika</string>
+    <string name="thermal_below">Alla %1$s</string>
+    <string name="thermal_from">Alates %1$s</string>
+    <string name="thermal_never">Mitte kunagi</string>
+    <string name="thermal_effects_title">Kuumuse muud mõjud</string>
+    <string name="thermal_effect_charging">Laadimine aeglustub</string>
+    <string name="thermal_effect_brightness">Ekraan muutub tuhmimaks</string>
+    <string name="thermal_effect_hbm">Suure heleduse režiim lülitub välja</string>
+    <string name="thermal_effect_data">Mobiilne andmeside aeglustub</string>
+    <string name="thermal_effect_cores">Kiired tuumad peatatakse ajutiselt</string>
+    <string name="thermal_hot_confirm_title">Kas kasutada profiili „%1$s“?</string>
+    <string name="thermal_hot_confirm_summary">Selle profiiliga võib telefon enne aeglustumist palju kuumemaks minna. Seda kasutatakse siis, kui see rakendus on avatud:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Aeglustub varakult ja laeb soojana aeglasemalt, et püsida jahe.</string>
+    <string name="thermal_temperature_note">Kõik temperatuurid on ülal näidatud telefoni temperatuur: hinnang pinna soojusele, mis põhineb seitsmel anduril plaadil ja akul. Sees olev kiip on palju kuumem.</string>
+    <string name="thermal_app_own_profile">Kasutab oma profiili: %1$s</string>
+    <string name="thermal_app_recognized">Tuvastatud automaatselt</string>
+    <string name="thermal_app_your_choice">Sinu valik</string>
+    <string name="thermal_apps_calls">Need rakendused saavad oma kõnede ajal kõnede profiili. Kasuta lüliteid rakenduste lisamiseks või eemaldamiseks.</string>
+    <string name="thermal_apps_camera">Need rakendused saavad kaamerat kasutades kaamera profiili. Kasuta lüliteid rakenduste lisamiseks või eemaldamiseks.</string>
+    <string name="thermal_apps_games">Need rakendused saavad mängude profiili, kuni need on sulle näha. Uued mängud lisatakse automaatselt.</string>
+    <string name="thermal_apps_home">Need käivitajad saavad avakuva profiili.</string>
+    <string name="thermal_apps_title">Rakendused</string>
+    <string name="thermal_automatic_paused">Peatatud, sest allolev süsteemiprofiil kehtib kõigile rakendustele. Automaatsete profiilide kasutamiseks vali „Tasakaalustatud“.</string>
+    <string name="thermal_recent_title">Hiljuti rakendatud</string>
+    <string name="thermal_situation_calls">Kõned</string>
+    <string name="thermal_situation_camera">Kaamera ja videokõned</string>
+    <string name="thermal_situation_games">Mängud</string>
+    <string name="thermal_situation_home">Avakuva</string>
+</resources>
