@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil untuk sehari-hari. Kecepatan puncak sedikit dikurangi, bahkan saat ponsel tidak panas.</string>
+    <string name="thermal_about_calls">Kecepatan rendah dan pengisian daya lambat setiap saat, agar ponsel tidak panas di telinga.</string>
+    <string name="thermal_about_camera">Kecepatan penuh saat ponsel tidak panas, lalu melambat lebih awal. Dibuat untuk kamera.</string>
+    <string name="thermal_about_sustained_gaming">Cepat selama ponsel dingin, lalu melambat bertahap. Untuk sesi panjang.</string>
+    <string name="thermal_about_no_limits">Kecepatan penuh paling lama. Panas tidak pernah meredupkan layar atau memperlambat data seluler. Profil yang paling panas.</string>
+    <string name="thermal_about_per_normal">Seperti “Seimbang”, tetapi dengan kecepatan penuh saat ponsel tidak panas.</string>
+    <string name="thermal_headline">Hingga %1$s, melambat mulai %2$s</string>
+    <string name="thermal_automatic_title">Profil otomatis</string>
+    <string name="thermal_automatic_summary">Game, kamera, panggilan, dan layar utama mendapat profil yang sesuai di aplikasi apa pun. Game mempertahankan profilnya selama panggilan. Profil yang Anda berikan ke aplikasi diutamakan.</string>
+    <string name="thermal_automatic_paused">Dijeda karena profil sistem di bawah berlaku untuk semua aplikasi. Pilih Seimbang untuk memakai profil otomatis.</string>
+    <string name="thermal_situation_games">Game</string>
+    <string name="thermal_situation_camera">Kamera dan panggilan video</string>
+    <string name="thermal_situation_calls">Panggilan</string>
+    <string name="thermal_situation_home">Layar utama</string>
+    <string name="thermal_apps_title">Aplikasi</string>
+    <string name="thermal_apps_games">Aplikasi ini mendapat profil game selama terlihat. Game baru ditambahkan secara otomatis.</string>
+    <string name="thermal_apps_camera">Aplikasi ini mendapat profil kamera saat memakai kamera. Gunakan tombol untuk menambahkan atau menghapus aplikasi.</string>
+    <string name="thermal_apps_calls">Aplikasi ini mendapat profil panggilan selama panggilannya sendiri. Gunakan tombol untuk menambahkan atau menghapus aplikasi.</string>
+    <string name="thermal_apps_home">Peluncur ini mendapat profil layar utama.</string>
+    <string name="thermal_app_recognized">Dikenali secara otomatis</string>
+    <string name="thermal_app_your_choice">Pilihan Anda</string>
+    <string name="thermal_app_own_profile">Memakai profilnya sendiri: %1$s</string>
+    <string name="thermal_recent_title">Baru diterapkan</string>
+    <string name="thermal_temperature_title">Suhu ponsel</string>
+    <string name="thermal_info_intro">Hal yang dibatasi setiap profil saat ponsel memanas.</string>
+    <string name="thermal_limits_title">Kecepatan tertinggi</string>
+    <string name="thermal_limits_note">Ini adalah batas atas. Ponsel berjalan lebih lambat saat beban kerjanya lebih ringan. Saat panas, kecepatan turun bertahap, tetapi tidak di bawah nilai ini.</string>
+    <string name="thermal_fastest_core">Core tercepat</string>
+    <string name="thermal_performance_cores">Core performa</string>
+    <string name="thermal_graphics">Grafis</string>
+    <string name="thermal_below">Di bawah %1$s</string>
+    <string name="thermal_from">Mulai %1$s</string>
+    <string name="thermal_never">Tidak pernah</string>
+    <string name="thermal_effects_title">Efek panas lainnya</string>
+    <string name="thermal_effect_charging">Pengisian daya melambat</string>
+    <string name="thermal_effect_brightness">Layar meredup</string>
+    <string name="thermal_effect_hbm">Mode kecerahan tinggi nonaktif</string>
+    <string name="thermal_effect_data">Data seluler melambat</string>
+    <string name="thermal_effect_cores">Core cepat dijeda</string>
+    <string name="thermal_hot_confirm_title">Gunakan “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Profil ini membiarkan ponsel menjadi jauh lebih panas sebelum melambat. Profil ini digunakan saat aplikasi ini terbuka:\n\n%1$s\n%2$s</string>
+</resources>

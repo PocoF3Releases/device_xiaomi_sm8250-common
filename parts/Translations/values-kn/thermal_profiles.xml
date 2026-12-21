@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">ದೈನಂದಿನ ಬಳಕೆಯ ಪ್ರೊಫೈಲ್. ಫೋನ್ ತಂಪಾಗಿದ್ದಾಗಲೂ ಗರಿಷ್ಠ ವೇಗವನ್ನು ಸ್ವಲ್ಪ ಕಡಿಮೆ ಇರಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="thermal_about_calls">ಕಿವಿಯ ಬಳಿ ಫೋನ್ ತಂಪಾಗಿರಲು ಯಾವಾಗಲೂ ಕಡಿಮೆ ವೇಗ ಮತ್ತು ನಿಧಾನ ಚಾರ್ಜಿಂಗ್.</string>
+    <string name="thermal_about_camera">ಫೋನ್ ತಂಪಾಗಿದ್ದಾಗ ಪೂರ್ಣ ವೇಗ, ನಂತರ ಬೇಗನೆ ವೇಗ ಕಡಿಮೆಯಾಗುತ್ತದೆ. ಕ್ಯಾಮೆರಾಗಾಗಿ ರೂಪಿಸಲಾಗಿದೆ.</string>
+    <string name="thermal_about_sustained_gaming">ಫೋನ್ ತಂಪಾಗಿರುವಾಗ ವೇಗ, ನಂತರ ಹಂತ ಹಂತವಾಗಿ ನಿಧಾನ. ದೀರ್ಘ ಆಟಗಳಿಗಾಗಿ.</string>
+    <string name="thermal_about_no_limits">ಅತಿ ಹೆಚ್ಚು ಸಮಯ ಪೂರ್ಣ ವೇಗ. ಬಿಸಿಯಿಂದಾಗಿ ಸ್ಕ್ರೀನ್ ಎಂದಿಗೂ ಮಂದವಾಗುವುದಿಲ್ಲ ಅಥವಾ ಮೊಬೈಲ್ ಡೇಟಾ ನಿಧಾನವಾಗುವುದಿಲ್ಲ. ಈ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಫೋನ್ ಅತಿ ಹೆಚ್ಚು ಬಿಸಿಯಾಗುತ್ತದೆ.</string>
+    <string name="thermal_about_per_normal">“ಸಮತೋಲನ” ಪ್ರೊಫೈಲ್‌ನಂತೆಯೇ, ಆದರೆ ಫೋನ್ ತಂಪಾಗಿರುವವರೆಗೆ ಪೂರ್ಣ ವೇಗ.</string>
+    <string name="thermal_headline">%1$s ವರೆಗೆ, %2$s ನಿಂದ ವೇಗ ಕಡಿಮೆಯಾಗುತ್ತದೆ</string>
+    <string name="thermal_automatic_title">ಸ್ವಯಂಚಾಲಿತ ಪ್ರೊಫೈಲ್‌ಗಳು</string>
+    <string name="thermal_automatic_summary">ಗೇಮ್‌ಗಳು, ಕ್ಯಾಮರಾ ಮತ್ತು ಕರೆಗಳಿಗೆ ಸೂಕ್ತ ಪ್ರೊಫೈಲ್ ಸಿಗುತ್ತದೆ. ನಿಮ್ಮ ಆಯ್ಕೆಗಳಿಗೆ ಆದ್ಯತೆ ಇದೆ.</string>
+    <string name="thermal_temperature_title">ಫೋನ್‌ನ ತಾಪಮಾನ</string>
+    <string name="thermal_info_intro">ಫೋನ್ ಬಿಸಿಯಾಗುತ್ತಿದ್ದಂತೆ ಪ್ರತಿ ಪ್ರೊಫೈಲ್ ಏನನ್ನು ಮಿತಿಗೊಳಿಸುತ್ತದೆ ಎಂಬ ಮಾಹಿತಿ.</string>
+    <string name="thermal_limits_title">ಗರಿಷ್ಠ ವೇಗ</string>
+    <string name="thermal_limits_note">ಇವು ಗರಿಷ್ಠ ಮಿತಿಗಳು. ಕೆಲಸ ಕಡಿಮೆ ಇದ್ದಾಗ ಫೋನ್ ಇದಕ್ಕಿಂತ ಕಡಿಮೆ ವೇಗದಲ್ಲಿ ಚಲಿಸುತ್ತದೆ. ಬಿಸಿಯಾದಾಗ ವೇಗ ಹಂತ ಹಂತವಾಗಿ ಕಡಿಮೆಯಾಗುತ್ತದೆ, ಆದರೆ ಈ ಮೌಲ್ಯಗಳಿಗಿಂತ ಕೆಳಗಿಳಿಯುವುದಿಲ್ಲ.</string>
+    <string name="thermal_fastest_core">ಅತ್ಯಂತ ವೇಗದ ಕೋರ್</string>
+    <string name="thermal_performance_cores">ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಕೋರ್‌ಗಳು</string>
+    <string name="thermal_graphics">ಗ್ರಾಫಿಕ್ಸ್</string>
+    <string name="thermal_below">%1$s ಗಿಂತ ಕಡಿಮೆ</string>
+    <string name="thermal_from">%1$s ನಿಂದ</string>
+    <string name="thermal_never">ಎಂದಿಗೂ ಇಲ್ಲ</string>
+    <string name="thermal_effects_title">ಬಿಸಿಯ ಇತರ ಪರಿಣಾಮಗಳು</string>
+    <string name="thermal_effect_charging">ಚಾರ್ಜಿಂಗ್ ನಿಧಾನವಾಗುತ್ತದೆ</string>
+    <string name="thermal_effect_brightness">ಸ್ಕ್ರೀನ್ ಮಂದವಾಗುತ್ತದೆ</string>
+    <string name="thermal_effect_hbm">ಹೆಚ್ಚಿನ ಪ್ರಕಾಶಮಾನತೆ ಮೋಡ್ ಆಫ್ ಆಗುತ್ತದೆ</string>
+    <string name="thermal_effect_data">ಮೊಬೈಲ್ ಡೇಟಾ ನಿಧಾನವಾಗುತ್ತದೆ</string>
+    <string name="thermal_effect_cores">ವೇಗದ ಕೋರ್‌ಗಳು ಸ್ವಲ್ಪ ಸಮಯ ನಿಲ್ಲುತ್ತವೆ</string>
+    <string name="thermal_hot_confirm_title">“%1$s” ಬಳಸಬೇಕೆ?</string>
+    <string name="thermal_hot_confirm_summary">ಈ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ವೇಗ ಕಡಿಮೆಯಾಗುವ ಮೊದಲು ಫೋನ್ ಬಹಳ ಹೆಚ್ಚು ಬಿಸಿಯಾಗಬಹುದು. ಈ ಆ್ಯಪ್ ತೆರೆದಿರುವಾಗ ಇದನ್ನು ಬಳಸಲಾಗುತ್ತದೆ:\n\n%1$s\n%2$s</string>
+</resources>

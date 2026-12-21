@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">پرۆفایلی ڕۆژانە. زۆرترین خێرایی کەمێک کەم کراوەتەوە، تەنانەت کاتێک مۆبایلەکە ساردە.</string>
+    <string name="thermal_about_calls">هەمیشە خێرایی کەم و بارگاویکردنی خاو، بۆ ئەوەی مۆبایلەکە لەسەر گوێت بە ساردی بمێنێتەوە.</string>
+    <string name="thermal_about_camera">خێرایی تەواو کاتێک مۆبایلەکە ساردە، پاشان زوو خاو دەبێتەوە. بۆ کامێرا دروست کراوە.</string>
+    <string name="thermal_about_sustained_gaming">خێرایە کاتێک مۆبایلەکە ساردە، پاشان هەنگاو بە هەنگاو خاو دەبێتەوە. بۆ یاری درێژ.</string>
+    <string name="thermal_about_no_limits">خێرایی تەواو بۆ درێژترین ماوە. گەرمی هەرگیز ڕووناکی شاشە کەم ناکاتەوە و داتای مۆبایل خاو ناکاتەوە. لەم پرۆفایلەدا مۆبایلەکە لە هەموویان زیاتر گەرم دەبێت.</string>
+    <string name="thermal_about_per_normal">وەک «هاوسەنگ»، بەڵام بە خێرایی تەواو تا مۆبایلەکە سارد بێت.</string>
+    <string name="thermal_headline">تا %1$s، لە %2$sـەوە خاو دەبێتەوە</string>
+    <string name="thermal_automatic_title">پرۆفایلی خۆکار</string>
+    <string name="thermal_automatic_summary">یاری، کامێرا و پەیوەندییەکان پرۆفایلی گونجاو وەردەگرن. هەڵبژاردنی خۆت لە پێشترە.</string>
+    <string name="thermal_temperature_title">پلەی گەرمی مۆبایل</string>
+    <string name="thermal_info_intro">ئەوەی هەر پرۆفایلێک سنوورداری دەکات کاتێک مۆبایلەکە گەرم دەبێت.</string>
+    <string name="thermal_limits_title">بەرزترین خێرایی</string>
+    <string name="thermal_limits_note">ئەمانە سنووری سەرەوەن. هەر کاتێک مۆبایلەکە کاری کەمتری هەبێت، خاوتر کار دەکات. کاتێک گەرم دەبێت، هەنگاو بە هەنگاو خاو دەبێتەوە، بەڵام لەم بەهایانە کەمتر نابێت.</string>
+    <string name="thermal_fastest_core">خێراترین ناوک</string>
+    <string name="thermal_performance_cores">ناوکەکانی کارایی</string>
+    <string name="thermal_graphics">گرافیک</string>
+    <string name="thermal_below">کەمتر لە %1$s</string>
+    <string name="thermal_from">لە %1$sـەوە</string>
+    <string name="thermal_never">هەرگیز</string>
+    <string name="thermal_effects_title">کاریگەرییەکانی تری گەرمی</string>
+    <string name="thermal_effect_charging">بارگاویکردن خاو دەبێتەوە</string>
+    <string name="thermal_effect_brightness">ڕووناکی شاشە کەم دەبێتەوە</string>
+    <string name="thermal_effect_hbm">دۆخی ڕووناکی بەرز دەکوژێتەوە</string>
+    <string name="thermal_effect_data">داتای مۆبایل خاو دەبێتەوە</string>
+    <string name="thermal_effect_cores">ناوکە خێراکان بۆ ماوەیەک دەوەستن</string>
+    <string name="thermal_hot_confirm_title">«%1$s» بەکاردەهێنیت؟</string>
+    <string name="thermal_hot_confirm_summary">ئەم پرۆفایلە ڕێگە دەدات مۆبایلەکە زۆر گەرمتر ببێت پێش ئەوەی خاو ببێتەوە. کاتێک ئەم بەرنامەیە کراوەیە بەکاردێت:\n\n%1$s\n%2$s</string>
+</resources>

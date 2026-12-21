@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">ദൈനംദിന ഉപയോഗത്തിനുള്ള പ്രൊഫൈൽ. ഫോൺ തണുത്തിരിക്കുമ്പോഴും പരമാവധി വേഗത അൽപ്പം കുറച്ചിരിക്കും.</string>
+    <string name="thermal_about_calls">ചെവിയോട് ചേർത്തുവയ്ക്കുമ്പോൾ ഫോൺ തണുത്തിരിക്കാൻ എല്ലായ്‌പ്പോഴും കുറഞ്ഞ വേഗതയും വേഗത കുറഞ്ഞ ചാർജിംഗും.</string>
+    <string name="thermal_about_camera">ഫോൺ തണുത്തിരിക്കുമ്പോൾ പൂർണ്ണ വേഗത, പിന്നീട് നേരത്തെ തന്നെ വേഗത കുറയും. ക്യാമറയ്ക്കായി തയ്യാറാക്കിയത്.</string>
+    <string name="thermal_about_sustained_gaming">ഫോൺ തണുത്തിരിക്കുമ്പോൾ വേഗത, പിന്നീട് പടിപടിയായി കുറയുന്നു. ദീർഘനേരം കളിക്കാൻ.</string>
+    <string name="thermal_about_no_limits">ഏറ്റവും കൂടുതൽ സമയം പൂർണ്ണ വേഗത. ചൂട് കാരണം സ്‌ക്രീൻ ഒരിക്കലും മങ്ങുകയോ മൊബൈൽ ഡാറ്റയുടെ വേഗത കുറയുകയോ ഇല്ല. ഈ പ്രൊഫൈലിലാണ് ഫോൺ ഏറ്റവും കൂടുതൽ ചൂടാകുന്നത്.</string>
+    <string name="thermal_about_per_normal">“സമതുലിതം” പ്രൊഫൈൽ പോലെ, എന്നാൽ ഫോൺ തണുത്തിരിക്കുമ്പോൾ പൂർണ്ണ വേഗതയിൽ പ്രവർത്തിക്കും.</string>
+    <string name="thermal_headline">%1$s വരെ, %2$s മുതൽ വേഗത കുറയും</string>
+    <string name="thermal_automatic_title">സ്വയമേവയുള്ള പ്രൊഫൈലുകൾ</string>
+    <string name="thermal_automatic_summary">ഗെയിമുകൾക്കും ക്യാമറയ്ക്കും കോളുകൾക്കും അനുയോജ്യമായ പ്രൊഫൈൽ ലഭിക്കും. നിങ്ങളുടെ തിരഞ്ഞെടുപ്പിന് മുൻഗണനയുണ്ട്.</string>
+    <string name="thermal_temperature_title">ഫോണിന്റെ താപനില</string>
+    <string name="thermal_info_intro">ഫോൺ ചൂടാകുന്നതിനനുസരിച്ച് ഓരോ പ്രൊഫൈലും എന്തെല്ലാം പരിമിതപ്പെടുത്തുന്നു എന്ന വിവരം.</string>
+    <string name="thermal_limits_title">പരമാവധി വേഗത</string>
+    <string name="thermal_limits_note">ഇവ ഉയർന്ന പരിധികളാണ്. ജോലി കുറവുള്ളപ്പോൾ ഫോൺ ഇതിലും കുറഞ്ഞ വേഗതയിൽ പ്രവർത്തിക്കും. ചൂടാകുമ്പോൾ വേഗത പടിപടിയായി കുറയും, എന്നാൽ ഈ മൂല്യങ്ങൾക്ക് താഴെ പോകില്ല.</string>
+    <string name="thermal_fastest_core">ഏറ്റവും വേഗതയുള്ള കോർ</string>
+    <string name="thermal_performance_cores">പെർഫോമൻസ് കോറുകൾ</string>
+    <string name="thermal_graphics">ഗ്രാഫിക്‌സ്</string>
+    <string name="thermal_below">%1$s-ൽ താഴെ</string>
+    <string name="thermal_from">%1$s മുതൽ</string>
+    <string name="thermal_never">ഒരിക്കലുമില്ല</string>
+    <string name="thermal_effects_title">ചൂടിന്റെ മറ്റ് ഫലങ്ങൾ</string>
+    <string name="thermal_effect_charging">ചാർജിംഗ് വേഗത കുറയും</string>
+    <string name="thermal_effect_brightness">സ്‌ക്രീൻ മങ്ങും</string>
+    <string name="thermal_effect_hbm">ഉയർന്ന തെളിച്ച മോഡ് ഓഫാകും</string>
+    <string name="thermal_effect_data">മൊബൈൽ ഡാറ്റയുടെ വേഗത കുറയും</string>
+    <string name="thermal_effect_cores">വേഗതയുള്ള കോറുകൾ അൽപ്പനേരം നിർത്തും</string>
+    <string name="thermal_hot_confirm_title">“%1$s” ഉപയോഗിക്കണോ?</string>
+    <string name="thermal_hot_confirm_summary">ഈ പ്രൊഫൈലിൽ വേഗത കുറയുന്നതിന് മുമ്പ് ഫോൺ വളരെ കൂടുതൽ ചൂടായേക്കാം. ഈ ആപ്പ് തുറന്നിരിക്കുമ്പോൾ ഇത് ഉപയോഗിക്കും:\n\n%1$s\n%2$s</string>
+</resources>

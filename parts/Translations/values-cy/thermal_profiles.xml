@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Proffil bob dydd. Mae’r cyflymder uchaf ychydig yn is, hyd yn oed pan fydd y ffôn yn oer.</string>
+    <string name="thermal_about_calls">Cyflymder isel a gwefru araf drwy’r amser, i gadw’r ffôn yn oer wrth eich clust.</string>
+    <string name="thermal_about_camera">Cyflymder llawn pan fydd y ffôn yn oer, ond mae’n arafu’n gynnar. Wedi’i wneud ar gyfer y camera.</string>
+    <string name="thermal_about_sustained_gaming">Cyflym tra bo’r ffôn yn oer, yna arafu gam wrth gam. Ar gyfer sesiynau hir.</string>
+    <string name="thermal_about_no_limits">Cyflymder llawn am yr amser hiraf. Nid yw gwres byth yn pylu’r sgrin nac yn arafu data symudol. Y proffil poethaf.</string>
+    <string name="thermal_about_per_normal">Fel “Cytbwys”, ond ar gyflymder llawn tra bydd y ffôn yn oer.</string>
+    <string name="thermal_headline">Hyd at %1$s, yn arafu o %2$s</string>
+    <string name="thermal_automatic_title">Proffiliau awtomatig</string>
+    <string name="thermal_automatic_summary">Mae gemau, y camera a galwadau yn cael proffil addas. Eich dewisiadau chi sy’n dod gyntaf.</string>
+    <string name="thermal_temperature_title">Tymheredd y ffôn</string>
+    <string name="thermal_info_intro">Yr hyn y mae pob proffil yn ei gyfyngu wrth i’r ffôn gynhesu.</string>
+    <string name="thermal_limits_title">Cyflymder uchaf</string>
+    <string name="thermal_limits_note">Terfynau uchaf yw’r rhain. Mae’r ffôn yn rhedeg yn arafach pryd bynnag y bydd ganddo lai i’w wneud. Wrth gynhesu, mae’n arafu gam wrth gam, ond nid yn is na’r gwerthoedd hyn.</string>
+    <string name="thermal_fastest_core">Craidd cyflymaf</string>
+    <string name="thermal_performance_cores">Creiddiau perfformiad</string>
+    <string name="thermal_graphics">Graffeg</string>
+    <string name="thermal_below">O dan %1$s</string>
+    <string name="thermal_from">O %1$s</string>
+    <string name="thermal_never">Byth</string>
+    <string name="thermal_effects_title">Effeithiau eraill gwres</string>
+    <string name="thermal_effect_charging">Gwefru’n arafu</string>
+    <string name="thermal_effect_brightness">Sgrin yn pylu</string>
+    <string name="thermal_effect_hbm">Modd disgleirdeb uchel yn diffodd</string>
+    <string name="thermal_effect_data">Data symudol yn arafu</string>
+    <string name="thermal_effect_cores">Creiddiau cyflym yn oedi</string>
+    <string name="thermal_hot_confirm_title">Defnyddio “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Mae’r proffil hwn yn gadael i’r ffôn fynd yn llawer poethach cyn iddo arafu. Caiff ei ddefnyddio tra bydd yr ap hwn ar agor:\n\n%1$s\n%2$s</string>
+</resources>

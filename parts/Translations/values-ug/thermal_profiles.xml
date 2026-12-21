@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">كۈندىلىك ئارخىپ. تېلېفون سالقىن ۋاقىتتىمۇ ئەڭ يۇقىرى سۈرئەت سەل تۆۋەنلىتىلىدۇ.</string>
+    <string name="thermal_about_calls">تېلېفون قۇلىقىڭىزدا سالقىن تۇرۇشى ئۈچۈن ھەمىشە تۆۋەن سۈرئەت ۋە ئاستا توك قاچىلاش.</string>
+    <string name="thermal_about_camera">تېلېفون سالقىن ۋاقىتتا تولۇق سۈرئەت، ئاندىن بالدۇر ئاستىلايدۇ. كامېرا ئۈچۈن تەييارلانغان.</string>
+    <string name="thermal_about_sustained_gaming">تېلېفون سوغۇق چاغدا تېز، ئاندىن باسقۇچلۇق ئاستىلايدۇ. ئۇزۇن ئويۇنلار ئۈچۈن.</string>
+    <string name="thermal_about_no_limits">ئەڭ ئۇزۇن ۋاقىت تولۇق سۈرئەت. ئىسسىقلىق ھەرگىز ئېكراننى غۇۋالاشتۇرمايدۇ ياكى كۆچمە سانلىق مەلۇماتنى ئاستىلاتمايدۇ. تېلېفون ئەڭ قىزىيدىغان ئارخىپ.</string>
+    <string name="thermal_about_per_normal">«تەڭپۇڭ» ئارخىپىغا ئوخشايدۇ، ئەمما تېلېفون سالقىن ۋاقىتتا تولۇق سۈرئەتتە ئىشلەيدۇ.</string>
+    <string name="thermal_headline">ئەڭ يۇقىرى %1$s، ئاستىلاش باشلىنىدىغان تېمپېراتۇرا %2$s</string>
+    <string name="thermal_automatic_title">ئاپتوماتىك سەپلىمىلەر</string>
+    <string name="thermal_automatic_summary">ئويۇن، كامېرا ۋە چاقىرىشلار ماس سەپلىمىگە ئېرىشىدۇ. ئۆزىڭىزنىڭ تاللىشى ئالدىدا تۇرىدۇ.</string>
+    <string name="thermal_temperature_title">تېلېفون تېمپېراتۇرىسى</string>
+    <string name="thermal_info_intro">تېلېفون ئىسسىغاندا ھەر بىر ئارخىپ نېمىلەرنى چەكلەيدۇ.</string>
+    <string name="thermal_limits_title">ئەڭ يۇقىرى سۈرئەت</string>
+    <string name="thermal_limits_note">بۇلار يۇقىرى چەكلەر. قىلىدىغان ئىشى ئاز بولغاندا تېلېفون بۇنىڭدىن ئاستا ئىشلەيدۇ. قىزىغاندا سۈرئەت باسقۇچلۇق تۆۋەنلەيدۇ، ئەمما بۇ قىممەتلەردىن تۆۋەنلىمەيدۇ.</string>
+    <string name="thermal_fastest_core">ئەڭ تېز يادرو</string>
+    <string name="thermal_performance_cores">يۇقىرى ئىقتىدارلىق يادرولار</string>
+    <string name="thermal_graphics">گرافىك</string>
+    <string name="thermal_below">%1$s دىن تۆۋەن</string>
+    <string name="thermal_from">%1$s دىن باشلاپ</string>
+    <string name="thermal_never">ھەرگىز</string>
+    <string name="thermal_effects_title">ئىسسىقلىقنىڭ باشقا تەسىرلىرى</string>
+    <string name="thermal_effect_charging">توك قاچىلاش ئاستىلايدۇ</string>
+    <string name="thermal_effect_brightness">ئېكران غۇۋالىشىدۇ</string>
+    <string name="thermal_effect_hbm">يۇقىرى يورۇقلۇق ھالىتى تاقىلىدۇ</string>
+    <string name="thermal_effect_data">كۆچمە سانلىق مەلۇمات ئاستىلايدۇ</string>
+    <string name="thermal_effect_cores">تېز يادرولار ۋاقىتلىق توختايدۇ</string>
+    <string name="thermal_hot_confirm_title">«%1$s» ئىشلىتىلسۇنمۇ؟</string>
+    <string name="thermal_hot_confirm_summary">بۇ ئارخىپ تېلېفوننىڭ ئاستىلاشتىن بۇرۇن خېلىلا بەك قىزىشىغا يول قويىدۇ. ئۇ بۇ ئەپ ئوچۇق ۋاقىتتا ئىشلىتىلىدۇ:\n\n%1$s\n%2$s</string>
+</resources>

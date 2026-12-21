@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Perfil pal día a día. La velocidá máxima amenórgase un poco, inclusive col teléfonu fríu.</string>
+    <string name="thermal_about_calls">Velocidá baxa y carga lenta en tou momentu, pa que\'l teléfonu nun caleza xunto a la oreya.</string>
+    <string name="thermal_about_camera">Velocidá máxima col teléfonu fríu; dempués, amenórgase ceo. Fechu pa la cámara.</string>
+    <string name="thermal_about_sustained_gaming">Rápidu mentanto\'l teléfonu ta fríu, llueu baxa pasu ente pasu. Pa sesiones llargues.</string>
+    <string name="thermal_about_no_limits">Ye\'l que más tiempu caltién la velocidá máxima. El calor enxamás nun atenúa la pantalla nin fai más lentos los datos móviles. El perfil que más calez el teléfonu.</string>
+    <string name="thermal_about_per_normal">Como «Equilibráu», pero a la velocidá máxima mentanto\'l teléfonu ta fríu.</string>
+    <string name="thermal_headline">Hasta %1$s, va más lento dende %2$s</string>
+    <string name="thermal_automatic_title">Perfiles automáticos</string>
+    <string name="thermal_automatic_summary">Los xuegos, la cámara y les llamaes tienen un perfil afayadizu. Les tos eleiciones van primero.</string>
+    <string name="thermal_temperature_title">Temperatura del teléfonu</string>
+    <string name="thermal_info_intro">Lo que llenda cada perfil a midida que\'l teléfonu calez.</string>
+    <string name="thermal_limits_title">Velocidá máxima</string>
+    <string name="thermal_limits_note">Estos son llendes máximes. El teléfonu funciona más despacio cuando tien menos que facer. Al calecer, baxa pasu ente pasu, pero nun pasa d\'estos valores.</string>
+    <string name="thermal_fastest_core">Nucleu más rápidu</string>
+    <string name="thermal_performance_cores">Nucleos de rendimientu</string>
+    <string name="thermal_graphics">Gráficos</string>
+    <string name="thermal_below">Per debaxo de %1$s</string>
+    <string name="thermal_from">Dende %1$s</string>
+    <string name="thermal_never">Enxamás</string>
+    <string name="thermal_effects_title">Otros efectos del calor</string>
+    <string name="thermal_effect_charging">La carga vuélvese más lenta</string>
+    <string name="thermal_effect_brightness">La pantalla atenúase</string>
+    <string name="thermal_effect_hbm">El mou de brillu altu desactívase</string>
+    <string name="thermal_effect_data">Los datos móviles vuélvense más lentos</string>
+    <string name="thermal_effect_cores">Los nucleos rápidos pónense en posa</string>
+    <string name="thermal_hot_confirm_title">¿Usar «%1$s»?</string>
+    <string name="thermal_hot_confirm_summary">Esti perfil dexa que\'l teléfonu caleza muncho más enantes d\'amenorgar la velocidá. Úsase mentanto esta aplicación ta abierta:\n\n%1$s\n%2$s</string>
+</resources>

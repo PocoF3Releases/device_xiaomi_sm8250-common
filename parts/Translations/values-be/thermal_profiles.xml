@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Профіль на кожны дзень. Максімальная хуткасць крыху зніжана, нават калі тэлефон не нагрэты.</string>
+    <string name="thermal_about_calls">Пастаянна нізкая хуткасць і павольная зарадка, каб тэлефон не грэўся каля вуха.</string>
+    <string name="thermal_about_camera">Поўная хуткасць, пакуль тэлефон не нагрэўся, потым ранняе запаволенне. Створаны для камеры.</string>
+    <string name="thermal_about_sustained_gaming">Хутка, пакуль тэлефон халодны, затым паступовае запаволенне. Для доўгіх гульняў.</string>
+    <string name="thermal_about_no_limits">Даўжэй за іншыя профілі захоўвае поўную хуткасць. Праз нагрэў экран не цямнее, а мабільны інтэрнэт не запавольваецца. Самы гарачы профіль.</string>
+    <string name="thermal_about_per_normal">Як «Збалансаваны», але з поўнай хуткасцю, пакуль тэлефон не нагрэўся.</string>
+    <string name="thermal_headline">Да %1$s, запаволенне ад %2$s</string>
+    <string name="thermal_automatic_title">Аўтаматычныя профілі</string>
+    <string name="thermal_automatic_summary">Гульні, камера і выклікі атрымліваюць прыдатны профіль. Ваш выбар мае перавагу.</string>
+    <string name="thermal_temperature_title">Тэмпература тэлефона</string>
+    <string name="thermal_info_intro">Што абмяжоўвае кожны профіль, калі тэлефон награваецца.</string>
+    <string name="thermal_limits_title">Максімальная хуткасць</string>
+    <string name="thermal_limits_note">Гэта верхнія межы. Пры невялікай нагрузцы тэлефон працуе павольней. Пры нагрэве хуткасць зніжаецца паступова, але не ніжэй за гэтыя значэнні.</string>
+    <string name="thermal_fastest_core">Самае хуткае ядро</string>
+    <string name="thermal_performance_cores">Прадукцыйныя ядры</string>
+    <string name="thermal_graphics">Графіка</string>
+    <string name="thermal_below">Ніжэй за %1$s</string>
+    <string name="thermal_from">Ад %1$s</string>
+    <string name="thermal_never">Ніколі</string>
+    <string name="thermal_effects_title">Іншыя наступствы нагрэву</string>
+    <string name="thermal_effect_charging">Зарадка запавольваецца</string>
+    <string name="thermal_effect_brightness">Экран цямнее</string>
+    <string name="thermal_effect_hbm">Рэжым высокай яркасці выключаецца</string>
+    <string name="thermal_effect_data">Мабільны інтэрнэт запавольваецца</string>
+    <string name="thermal_effect_cores">Хуткія ядры прыпыняюцца</string>
+    <string name="thermal_hot_confirm_title">Выкарыстоўваць профіль «%1$s»?</string>
+    <string name="thermal_hot_confirm_summary">З гэтым профілем тэлефон награваецца значна мацней, перш чым знізіць хуткасць. Ён дзейнічае, пакуль адкрыта гэта праграма:\n\n%1$s\n%2$s</string>
+</resources>

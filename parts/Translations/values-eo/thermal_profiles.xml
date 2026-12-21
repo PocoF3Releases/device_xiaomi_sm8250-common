@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Ĉiutaga profilo. La plej alta rapido estas iomete reduktita, eĉ kiam la telefono estas malvarmeta.</string>
+    <string name="thermal_about_calls">Ĉiam malalta rapido kaj malrapida ŝargado, por ke la telefono restu malvarmeta ĉe via orelo.</string>
+    <string name="thermal_about_camera">Plena rapido, kiam la telefono estas malvarmeta, sed frua malrapidiĝo. Farita por la fotilo.</string>
+    <string name="thermal_about_sustained_gaming">Rapida dum la telefono estas malvarma, poste paŝo post paŝo malpli rapida. Por longaj ludoj.</string>
+    <string name="thermal_about_no_limits">Plena rapido dum la plej longa tempo. Varmo neniam malheligas la ekranon nek malrapidigas poŝtelefonajn datumojn. La plej varma profilo.</string>
+    <string name="thermal_about_per_normal">Kiel “Ekvilibra”, sed kun plena rapido, dum la telefono estas malvarmeta.</string>
+    <string name="thermal_headline">Ĝis %1$s, malrapidiĝas ekde %2$s</string>
+    <string name="thermal_automatic_title">Aŭtomataj profiloj</string>
+    <string name="thermal_automatic_summary">Ludoj, la kamerao kaj vokoj ricevas taŭgan profilon. Viaj propraj elektoj havas prioritaton.</string>
+    <string name="thermal_temperature_title">Temperaturo de la telefono</string>
+    <string name="thermal_info_intro">Kion ĉiu profilo limigas, dum la telefono varmiĝas.</string>
+    <string name="thermal_limits_title">Plej alta rapido</string>
+    <string name="thermal_limits_note">Ĉi tio estas supraj limoj. La telefono funkcias pli malrapide, kiam ajn ĝi havas malpli por fari. Varmiĝante, ĝi malrapidiĝas paŝo post paŝo, sed ne sub ĉi tiujn valorojn.</string>
+    <string name="thermal_fastest_core">Plej rapida kerno</string>
+    <string name="thermal_performance_cores">Rendimentaj kernoj</string>
+    <string name="thermal_graphics">Grafiko</string>
+    <string name="thermal_below">Sub %1$s</string>
+    <string name="thermal_from">Ekde %1$s</string>
+    <string name="thermal_never">Neniam</string>
+    <string name="thermal_effects_title">Aliaj efikoj de varmo</string>
+    <string name="thermal_effect_charging">Ŝargado malrapidiĝas</string>
+    <string name="thermal_effect_brightness">Ekrano malheliĝas</string>
+    <string name="thermal_effect_hbm">Altbrila reĝimo malŝaltiĝas</string>
+    <string name="thermal_effect_data">Poŝtelefonaj datumoj malrapidiĝas</string>
+    <string name="thermal_effect_cores">Rapidaj kernoj paŭzas</string>
+    <string name="thermal_hot_confirm_title">Ĉu uzi “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Ĉi tiu profilo lasas la telefonon multe pli varmiĝi, antaŭ ol ĝi malrapidiĝas. Ĝi estas uzata, dum ĉi tiu aplikaĵo estas malfermita:\n\n%1$s\n%2$s</string>
+</resources>

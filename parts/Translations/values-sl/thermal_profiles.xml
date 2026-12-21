@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil za vsak dan. Najvišja hitrost je nekoliko znižana, tudi ko je telefon hladen.</string>
+    <string name="thermal_about_calls">Ves čas nizka hitrost in počasno polnjenje, da se telefon ob ušesu ne segreva.</string>
+    <string name="thermal_about_camera">Polna hitrost, dokler je telefon hladen, nato zgodnja upočasnitev. Namenjeno fotoaparatu.</string>
+    <string name="thermal_about_sustained_gaming">Hitro, dokler je telefon hladen, nato postopoma počasneje. Za dolgo igranje.</string>
+    <string name="thermal_about_no_limits">Najdlje ohranja polno hitrost. Vročina nikoli ne zatemni zaslona ali upočasni prenosa podatkov v mobilnem omrežju. Telefon se segreje bolj kot pri drugih profilih.</string>
+    <string name="thermal_about_per_normal">Kot »Uravnoteženo«, vendar s polno hitrostjo, dokler je telefon hladen.</string>
+    <string name="thermal_headline">Do %1$s, upočasnitev od %2$s</string>
+    <string name="thermal_automatic_title">Samodejni profili</string>
+    <string name="thermal_automatic_summary">Igre, fotoaparat in klici dobijo ustrezen profil. Vaše lastne izbire imajo prednost.</string>
+    <string name="thermal_temperature_title">Temperatura telefona</string>
+    <string name="thermal_info_intro">Kaj posamezni profil omeji, ko se telefon segreva.</string>
+    <string name="thermal_limits_title">Najvišja hitrost</string>
+    <string name="thermal_limits_note">To so zgornje omejitve. Ko ima telefon manj dela, deluje počasneje. Ko se segreje, se hitrost znižuje postopoma, vendar ne pod te vrednosti.</string>
+    <string name="thermal_fastest_core">Najhitrejše jedro</string>
+    <string name="thermal_performance_cores">Zmogljiva jedra</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">Pod %1$s</string>
+    <string name="thermal_from">Od %1$s</string>
+    <string name="thermal_never">Nikoli</string>
+    <string name="thermal_effects_title">Drugi učinki vročine</string>
+    <string name="thermal_effect_charging">Polnjenje se upočasni</string>
+    <string name="thermal_effect_brightness">Zaslon se zatemni</string>
+    <string name="thermal_effect_hbm">Način visoke svetlosti se izklopi</string>
+    <string name="thermal_effect_data">Prenos podatkov v mobilnem omrežju se upočasni</string>
+    <string name="thermal_effect_cores">Hitra jedra se začasno ustavijo</string>
+    <string name="thermal_hot_confirm_title">Želite uporabiti profil »%1$s«?</string>
+    <string name="thermal_hot_confirm_summary">S tem profilom se telefon precej bolj segreje, preden se upočasni. Uporablja se, ko je ta aplikacija odprta:\n\n%1$s\n%2$s</string>
+</resources>

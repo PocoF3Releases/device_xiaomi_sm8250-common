@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil für den Alltag. Die Höchstgeschwindigkeit ist etwas reduziert, auch wenn das Smartphone kühl ist.</string>
+    <string name="thermal_about_calls">Durchgehend niedrige Geschwindigkeit und langsames Laden, damit das Smartphone am Ohr kühl bleibt.</string>
+    <string name="thermal_about_camera">Volle Geschwindigkeit bei kühlem Smartphone, drosselt dann frühzeitig. Für die Kamera gedacht.</string>
+    <string name="thermal_about_sustained_gaming">Schnell, solange das Telefon kühl ist, danach schrittweise langsamer. Für lange Sitzungen.</string>
+    <string name="thermal_about_no_limits">Am längsten volle Geschwindigkeit. Hitze führt nie zu einem dunkleren Display oder langsameren mobilen Daten. Das Profil mit der stärksten Erwärmung.</string>
+    <string name="thermal_about_per_normal">Wie „Ausgewogen“, aber mit voller Geschwindigkeit, solange das Smartphone kühl ist.</string>
+    <string name="thermal_headline">Bis zu %1$s, drosselt ab %2$s</string>
+    <string name="thermal_automatic_title">Automatische Profile</string>
+    <string name="thermal_automatic_summary">Spiele, Kamera, Anrufe und der Startbildschirm erhalten ein passendes Profil, in jeder App. Ein Spiel behält sein Profil während eines Anrufs. Profile, die du einer App gibst, haben Vorrang.</string>
+    <string name="thermal_automatic_paused">Pausiert, weil das Systemprofil unten für alle Apps gilt. Wähle „Ausgewogen“, um automatische Profile zu nutzen.</string>
+    <string name="thermal_situation_games">Spiele</string>
+    <string name="thermal_situation_camera">Kamera und Videoanrufe</string>
+    <string name="thermal_situation_calls">Anrufe</string>
+    <string name="thermal_situation_home">Startbildschirm</string>
+    <string name="thermal_apps_title">Apps</string>
+    <string name="thermal_apps_games">Diese Apps erhalten das Profil für Spiele, solange sie zu sehen sind. Neue Spiele kommen automatisch dazu.</string>
+    <string name="thermal_apps_camera">Diese Apps erhalten das Kameraprofil, während sie die Kamera nutzen. Mit den Schaltern kannst du Apps hinzufügen oder entfernen.</string>
+    <string name="thermal_apps_calls">Diese Apps erhalten das Anrufprofil während ihrer eigenen Anrufe. Mit den Schaltern kannst du Apps hinzufügen oder entfernen.</string>
+    <string name="thermal_apps_home">Diese Launcher erhalten das Profil für den Startbildschirm.</string>
+    <string name="thermal_app_recognized">Automatisch erkannt</string>
+    <string name="thermal_app_your_choice">Deine Auswahl</string>
+    <string name="thermal_app_own_profile">Nutzt ein eigenes Profil: %1$s</string>
+    <string name="thermal_recent_title">Zuletzt angewendet</string>
+    <string name="thermal_temperature_title">Temperatur des Smartphones</string>
+    <string name="thermal_info_intro">Was die einzelnen Profile begrenzen, wenn sich das Smartphone erwärmt.</string>
+    <string name="thermal_limits_title">Höchstgeschwindigkeit</string>
+    <string name="thermal_limits_note">Dies sind Obergrenzen. Das Smartphone läuft langsamer, wenn es weniger zu tun hat. Bei Wärme wird es schrittweise langsamer, aber nicht langsamer als diese Werte.</string>
+    <string name="thermal_fastest_core">Schnellster Kern</string>
+    <string name="thermal_performance_cores">Leistungskerne</string>
+    <string name="thermal_graphics">Grafik</string>
+    <string name="thermal_below">Unter %1$s</string>
+    <string name="thermal_from">Ab %1$s</string>
+    <string name="thermal_never">Nie</string>
+    <string name="thermal_effects_title">Weitere Auswirkungen von Wärme</string>
+    <string name="thermal_effect_charging">Laden wird langsamer</string>
+    <string name="thermal_effect_brightness">Display wird dunkler</string>
+    <string name="thermal_effect_hbm">Modus für hohe Helligkeit wird deaktiviert</string>
+    <string name="thermal_effect_data">Mobile Daten werden langsamer</string>
+    <string name="thermal_effect_cores">Schnelle Kerne pausieren</string>
+    <string name="thermal_hot_confirm_title">„%1$s“ verwenden?</string>
+    <string name="thermal_hot_confirm_summary">Mit diesem Profil wird das Smartphone deutlich heißer, bevor es drosselt. Es wird verwendet, solange diese App geöffnet ist:\n\n%1$s\n%2$s</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Профіль на щодень. Максимальна швидкість трохи знижена, навіть якщо телефон не нагрітий.</string>
+    <string name="thermal_about_calls">Постійно низька швидкість і повільне заряджання, щоб телефон не грівся біля вуха.</string>
+    <string name="thermal_about_camera">Повна швидкість, доки телефон не нагрівся, потім раннє сповільнення. Створено для камери.</string>
+    <string name="thermal_about_sustained_gaming">Швидко, доки телефон прохолодний, потім поступове сповільнення. Для довгих ігор.</string>
+    <string name="thermal_about_no_limits">Найдовше зберігає повну швидкість. Через нагрівання екран не тьмяніє, а мобільний інтернет не сповільнюється. Найгарячіший профіль.</string>
+    <string name="thermal_about_per_normal">Як «Збалансований», але з повною швидкістю, доки телефон не нагрівся.</string>
+    <string name="thermal_headline">До %1$s, сповільнення від %2$s</string>
+    <string name="thermal_automatic_title">Автоматичні профілі</string>
+    <string name="thermal_automatic_summary">Ігри, камера, дзвінки та головний екран отримують відповідний профіль у будь-якому застосунку. Під час дзвінка гра зберігає свій профіль. Профілі, які ви задали застосункам, важливіші.</string>
+    <string name="thermal_automatic_paused">Призупинено: вибраний нижче системний профіль діє для всіх застосунків. Щоб користуватися автоматичними профілями, виберіть «Збалансований».</string>
+    <string name="thermal_situation_games">Ігри</string>
+    <string name="thermal_situation_camera">Камера та відеодзвінки</string>
+    <string name="thermal_situation_calls">Дзвінки</string>
+    <string name="thermal_situation_home">Головний екран</string>
+    <string name="thermal_apps_title">Застосунки</string>
+    <string name="thermal_apps_games">Ці застосунки отримують профіль для ігор, поки їх видно на екрані. Нові ігри додаються автоматично.</string>
+    <string name="thermal_apps_camera">Ці застосунки отримують профіль камери, поки використовують камеру. Додавайте або прибирайте застосунки перемикачами.</string>
+    <string name="thermal_apps_calls">Ці застосунки отримують профіль дзвінків під час власних дзвінків. Додавайте або прибирайте застосунки перемикачами.</string>
+    <string name="thermal_apps_home">Ці лаунчери отримують профіль головного екрана.</string>
+    <string name="thermal_app_recognized">Розпізнано автоматично</string>
+    <string name="thermal_app_your_choice">Ваш вибір</string>
+    <string name="thermal_app_own_profile">Використовує власний профіль: %1$s</string>
+    <string name="thermal_recent_title">Нещодавно застосовано</string>
+    <string name="thermal_temperature_title">Температура телефона</string>
+    <string name="thermal_info_intro">Що обмежує кожен профіль, коли телефон нагрівається.</string>
+    <string name="thermal_limits_title">Максимальна швидкість</string>
+    <string name="thermal_limits_note">Це верхні межі. За невеликого навантаження телефон працює повільніше. Під час нагрівання швидкість знижується поступово, але не нижче цих значень.</string>
+    <string name="thermal_fastest_core">Найшвидше ядро</string>
+    <string name="thermal_performance_cores">Продуктивні ядра</string>
+    <string name="thermal_graphics">Графіка</string>
+    <string name="thermal_below">Нижче %1$s</string>
+    <string name="thermal_from">Від %1$s</string>
+    <string name="thermal_never">Ніколи</string>
+    <string name="thermal_effects_title">Інші наслідки нагрівання</string>
+    <string name="thermal_effect_charging">Заряджання сповільнюється</string>
+    <string name="thermal_effect_brightness">Екран тьмяніє</string>
+    <string name="thermal_effect_hbm">Режим високої яскравості вимикається</string>
+    <string name="thermal_effect_data">Мобільний інтернет сповільнюється</string>
+    <string name="thermal_effect_cores">Швидкі ядра призупиняються</string>
+    <string name="thermal_hot_confirm_title">Використовувати профіль «%1$s»?</string>
+    <string name="thermal_hot_confirm_summary">Із цим профілем телефон нагрівається значно сильніше, перш ніж знизити швидкість. Він діє, поки відкрито цей додаток:\n\n%1$s\n%2$s</string>
+</resources>

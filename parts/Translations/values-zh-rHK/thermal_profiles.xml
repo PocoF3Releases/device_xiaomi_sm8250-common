@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">日常使用的設定檔。即使手機不熱，最高速度亦會略為降低。</string>
+    <string name="thermal_about_calls">一律以低速運作並慢速充電，避免貼耳通話時燙耳。</string>
+    <string name="thermal_about_camera">手機不熱時全速運作，之後會提早降速。專為相機而設。</string>
+    <string name="thermal_about_sustained_gaming">手機較涼時速度快，之後逐級減速。適合長時間遊戲。</string>
+    <string name="thermal_about_no_limits">全速運作的時間最長。發熱時不會調暗螢幕，亦不會減慢流動數據。手機溫度最高的設定檔。</string>
+    <string name="thermal_about_per_normal">與「平衡」類似，但手機不熱時會全速運作。</string>
+    <string name="thermal_headline">最高 %1$s，%2$s 起降速</string>
+    <string name="thermal_automatic_title">自動設定檔</string>
+    <string name="thermal_automatic_summary">遊戲、相機和通話會使用合適的設定檔。您自己的選擇優先。</string>
+    <string name="thermal_temperature_title">手機溫度</string>
+    <string name="thermal_info_intro">各設定檔在手機升溫時會限制哪些項目。</string>
+    <string name="thermal_limits_title">最高速度</string>
+    <string name="thermal_limits_note">這些是速度上限。工作量較少時，手機的運作速度會更低。變熱時會逐級減速，但不會低於這些數值。</string>
+    <string name="thermal_fastest_core">最快核心</string>
+    <string name="thermal_performance_cores">效能核心</string>
+    <string name="thermal_graphics">圖像處理器</string>
+    <string name="thermal_below">低於 %1$s</string>
+    <string name="thermal_from">%1$s 起</string>
+    <string name="thermal_never">永不</string>
+    <string name="thermal_effects_title">發熱的其他影響</string>
+    <string name="thermal_effect_charging">充電變慢</string>
+    <string name="thermal_effect_brightness">螢幕變暗</string>
+    <string name="thermal_effect_hbm">高亮度模式關閉</string>
+    <string name="thermal_effect_data">流動數據變慢</string>
+    <string name="thermal_effect_cores">高速核心暫停運作</string>
+    <string name="thermal_hot_confirm_title">要使用「%1$s」嗎？</string>
+    <string name="thermal_hot_confirm_summary">使用此設定檔時，手機會在溫度高出許多時才降速。開啟以下應用程式時會使用此設定檔：\n\n%1$s\n%2$s</string>
+</resources>

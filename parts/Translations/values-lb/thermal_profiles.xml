@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil fir all Dag. D’Héchstgeschwindegkeet ass liicht reduzéiert, och wann den Telefon kill ass.</string>
+    <string name="thermal_about_calls">Zu all Moment niddreg Geschwindegkeet a luest Lueden, fir datt den Telefon um Ouer kill bleift.</string>
+    <string name="thermal_about_camera">Voll Geschwindegkeet, wann den Telefon kill ass, duerno drosselt e fréi. Fir d’Kamera geduecht.</string>
+    <string name="thermal_about_sustained_gaming">Séier, soulaang den Telefon kill ass, duerno Schrëtt fir Schrëtt méi lues. Fir laang Sessiounen.</string>
+    <string name="thermal_about_no_limits">Am längste voll Geschwindegkeet. Hëtzt mécht den Ecran ni méi däischter an déi mobil Daten ni méi lues. De Profil, bei deem den Telefon am wäermste gëtt.</string>
+    <string name="thermal_about_per_normal">Wéi „Ausgeglach“, mee mat voller Geschwindegkeet, soulaang den Telefon kill ass.</string>
+    <string name="thermal_headline">Bis zu %1$s, drosselt ab %2$s</string>
+    <string name="thermal_automatic_title">Automatesch Profiler</string>
+    <string name="thermal_automatic_summary">Spiller, d’Kamera an Uriff kréien e passende Profil. Deng eege Wiel huet Virrang.</string>
+    <string name="thermal_temperature_title">Temperatur vum Telefon</string>
+    <string name="thermal_info_intro">Wat all Profil limitéiert, wann den Telefon méi waarm gëtt.</string>
+    <string name="thermal_limits_title">Héchstgeschwindegkeet</string>
+    <string name="thermal_limits_note">Dëst sinn Uewergrenzen. Den Telefon leeft méi lues, wann e manner ze dinn huet. Wann et waarm gëtt, gëtt et Schrëtt fir Schrëtt méi lues, awer net ënner dës Wäerter.</string>
+    <string name="thermal_fastest_core">Schnellste Kär</string>
+    <string name="thermal_performance_cores">Leeschtungskären</string>
+    <string name="thermal_graphics">Grafik</string>
+    <string name="thermal_below">Ënner %1$s</string>
+    <string name="thermal_from">Ab %1$s</string>
+    <string name="thermal_never">Ni</string>
+    <string name="thermal_effects_title">Aner Auswierkunge vun Hëtzt</string>
+    <string name="thermal_effect_charging">D’Luede gëtt méi lues</string>
+    <string name="thermal_effect_brightness">Den Ecran gëtt méi däischter</string>
+    <string name="thermal_effect_hbm">Den Héichhellegkeetsmodus geet aus</string>
+    <string name="thermal_effect_data">Déi mobil Date gi méi lues</string>
+    <string name="thermal_effect_cores">Déi séier Käre pauséieren</string>
+    <string name="thermal_hot_confirm_title">„%1$s“ benotzen?</string>
+    <string name="thermal_hot_confirm_summary">Mat dësem Profil gëtt den Telefon vill méi waarm, ier en drosselt. E gëtt benotzt, soulaang dës App op ass:\n\n%1$s\n%2$s</string>
+</resources>

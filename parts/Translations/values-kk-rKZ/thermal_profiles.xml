@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Күнделікті профиль. Телефон салқын кезде де ең жоғары жылдамдық сәл төмендетіледі.</string>
+    <string name="thermal_about_calls">Телефон құлағыңызда салқын болып тұруы үшін әрқашан төмен жылдамдық пен баяу зарядтау.</string>
+    <string name="thermal_about_camera">Телефон салқын кезде толық жылдамдық, содан кейін ерте баяулайды. Камераға арналған.</string>
+    <string name="thermal_about_sustained_gaming">Телефон салқын кезде жылдам, содан кейін біртіндеп баяулайды. Ұзақ ойындарға арналған.</string>
+    <string name="thermal_about_no_limits">Ең ұзақ уақыт толық жылдамдық. Қызу ешқашан экранды күңгірттемейді және мобильдік интернетті баяулатпайды. Телефон ең қатты қызатын профиль.</string>
+    <string name="thermal_about_per_normal">«Теңгерімді» сияқты, бірақ телефон салқын кезде толық жылдамдықпен жұмыс істейді.</string>
+    <string name="thermal_headline">Ең көбі %1$s, баяулау басталатын температура: %2$s</string>
+    <string name="thermal_automatic_title">Автоматты профильдер</string>
+    <string name="thermal_automatic_summary">Ойындар, камера және қоңыраулар қолайлы профиль алады. Өз таңдауыңыз бірінші орында.</string>
+    <string name="thermal_temperature_title">Телефон температурасы</string>
+    <string name="thermal_info_intro">Телефон қызған сайын әр профиль нені шектейтіні.</string>
+    <string name="thermal_limits_title">Ең жоғары жылдамдық</string>
+    <string name="thermal_limits_note">Бұл – жоғарғы шектер. Атқаратын жұмыс аз болғанда, телефон баяуырақ жұмыс істейді. Қызған кезде жылдамдық біртіндеп төмендейді, бірақ бұл мәндерден төмен түспейді.</string>
+    <string name="thermal_fastest_core">Ең жылдам ядро</string>
+    <string name="thermal_performance_cores">Өнімді ядролар</string>
+    <string name="thermal_graphics">Графика</string>
+    <string name="thermal_below">%1$s мәнінен төмен</string>
+    <string name="thermal_from">%1$s және одан жоғары</string>
+    <string name="thermal_never">Ешқашан</string>
+    <string name="thermal_effects_title">Қызудың басқа әсерлері</string>
+    <string name="thermal_effect_charging">Зарядтау баяулайды</string>
+    <string name="thermal_effect_brightness">Экран күңгірттенеді</string>
+    <string name="thermal_effect_hbm">Жоғары жарықтық режимі өшеді</string>
+    <string name="thermal_effect_data">Мобильдік интернет баяулайды</string>
+    <string name="thermal_effect_cores">Жылдам ядролар уақытша тоқтайды</string>
+    <string name="thermal_hot_confirm_title">«%1$s» пайдаланылсын ба?</string>
+    <string name="thermal_hot_confirm_summary">Бұл профиль телефонның баяуламас бұрын әлдеқайда қаттырақ қызуына жол береді. Ол осы қолданба ашық кезде пайдаланылады:\n\n%1$s\n%2$s</string>
+</resources>

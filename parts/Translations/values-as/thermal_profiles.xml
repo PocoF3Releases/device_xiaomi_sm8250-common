@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">দৈনন্দিন ব্যৱহাৰৰ প্ৰ’ফাইল। ফ’নটো ঠাণ্ডা হৈ থাকিলেও সৰ্বাধিক গতি অলপ কমাই ৰখা হয়।</string>
+    <string name="thermal_about_calls">কাণৰ কাষত ফ’নটো ঠাণ্ডা ৰাখিবলৈ সদায় কম গতি আৰু লেহেমীয়া চাৰ্জিং।</string>
+    <string name="thermal_about_camera">ফ’নটো ঠাণ্ডা হৈ থাকিলে সম্পূৰ্ণ গতি, তাৰ পাছত সোনকালে গতি কমে। কেমেৰাৰ বাবে তৈয়াৰ কৰা।</string>
+    <string name="thermal_about_sustained_gaming">ফ’ন ঠাণ্ডা থাকোঁতে দ্ৰুত, তাৰ পিছত পৰ্যায়ক্ৰমে লেহেমীয়া। দীঘলীয়া গেমৰ বাবে।</string>
+    <string name="thermal_about_no_limits">আটাইতকৈ বেছি সময়লৈ সম্পূৰ্ণ গতি। গৰমৰ বাবে কেতিয়াও স্ক্ৰীনৰ উজ্জ্বলতা নকমে বা ম’বাইল ডেটা লেহেমীয়া নহয়। এই প্ৰ’ফাইলত ফ’নটো আটাইতকৈ বেছি গৰম হয়।</string>
+    <string name="thermal_about_per_normal">“সামঞ্জস্যপূৰ্ণ” প্ৰ’ফাইলৰ দৰে, কিন্তু ফ’নটো ঠাণ্ডা হৈ থাকিলে সম্পূৰ্ণ গতিত চলে।</string>
+    <string name="thermal_headline">%1$s লৈকে, %2$sৰ পৰা গতি কমে</string>
+    <string name="thermal_automatic_title">স্বয়ংক্ৰিয় প্ৰ’ফাইল</string>
+    <string name="thermal_automatic_summary">গেম, কেমেৰা আৰু কলে উপযুক্ত প্ৰ’ফাইল পায়। আপোনাৰ নিজৰ বাছনিয়ে অগ্ৰাধিকাৰ পায়।</string>
+    <string name="thermal_temperature_title">ফ’নৰ উষ্ণতা</string>
+    <string name="thermal_info_intro">ফ’নটো গৰম হৈ গ’লে প্ৰতিটো প্ৰ’ফাইলে কি কি সীমিত কৰে।</string>
+    <string name="thermal_limits_title">সৰ্বাধিক গতি</string>
+    <string name="thermal_limits_note">এইবোৰ সৰ্বোচ্চ সীমা। কাম কম থাকিলে ফ’নটো ইয়াতকৈ কম গতিত চলে। গৰম হ’লে ই পৰ্যায়ক্ৰমে লেহেমীয়া হয়, কিন্তু এই মানতকৈ তললৈ নাযায়।</string>
+    <string name="thermal_fastest_core">আটাইতকৈ দ্ৰুত ক’ৰ</string>
+    <string name="thermal_performance_cores">পাৰফৰমেন্স ক’ৰ</string>
+    <string name="thermal_graphics">গ্ৰাফিক্স</string>
+    <string name="thermal_below">%1$sতকৈ কম</string>
+    <string name="thermal_from">%1$sৰ পৰা</string>
+    <string name="thermal_never">কেতিয়াও নহয়</string>
+    <string name="thermal_effects_title">গৰমৰ অন্যান্য প্ৰভাৱ</string>
+    <string name="thermal_effect_charging">চাৰ্জিং লেহেমীয়া হয়</string>
+    <string name="thermal_effect_brightness">স্ক্ৰীনৰ উজ্জ্বলতা কমে</string>
+    <string name="thermal_effect_hbm">উচ্চ উজ্জ্বলতা মোড অফ হয়</string>
+    <string name="thermal_effect_data">ম’বাইল ডেটা লেহেমীয়া হয়</string>
+    <string name="thermal_effect_cores">দ্ৰুত ক’ৰবোৰ কিছু সময় বন্ধ থাকে</string>
+    <string name="thermal_hot_confirm_title">“%1$s” ব্যৱহাৰ কৰিবনে?</string>
+    <string name="thermal_hot_confirm_summary">এই প্ৰ’ফাইলত গতি কমাৰ আগতে ফ’নটো বহুত বেছি গৰম হ’ব পাৰে। এই এপ্‌টো খোলা থকা সময়ত ইয়াক ব্যৱহাৰ কৰা হয়:\n\n%1$s\n%2$s</string>
+</resources>

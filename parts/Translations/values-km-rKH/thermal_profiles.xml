@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">ប្រវត្តិរូបសម្រាប់ប្រើប្រចាំថ្ងៃ។ ល្បឿនអតិបរមាត្រូវបានបន្ថយបន្តិច ទោះបីទូរសព្ទមិនក្ដៅក៏ដោយ។</string>
+    <string name="thermal_about_calls">ប្រើល្បឿនទាប និងសាកថ្មយឺតជានិច្ច ដើម្បីកុំឱ្យទូរសព្ទក្ដៅពេលដាក់ជាប់ត្រចៀក។</string>
+    <string name="thermal_about_camera">ដំណើរការពេញល្បឿននៅពេលទូរសព្ទមិនក្ដៅ រួចបន្ថយល្បឿនឆាប់។ បង្កើតឡើងសម្រាប់កាមេរ៉ា។</string>
+    <string name="thermal_about_sustained_gaming">លឿនពេលទូរសព្ទត្រជាក់ បន្ទាប់មកថយជាជំហានៗ។ សម្រាប់ការលេងយូរ។</string>
+    <string name="thermal_about_no_limits">ដំណើរការពេញល្បឿនបានយូរបំផុត។ កម្ដៅមិនធ្វើឱ្យអេក្រង់ងងឹត ឬទិន្នន័យទូរសព្ទចល័តយឺតឡើយ។ ជាប្រវត្តិរូបដែលធ្វើឱ្យទូរសព្ទក្ដៅជាងគេ។</string>
+    <string name="thermal_about_per_normal">ដូច “មានតុល្យភាព” ប៉ុន្តែដំណើរការពេញល្បឿននៅពេលទូរសព្ទមិនក្ដៅ។</string>
+    <string name="thermal_headline">រហូតដល់ %1$s, បន្ថយល្បឿនចាប់ពី %2$s</string>
+    <string name="thermal_automatic_title">កម្រងស្វ័យប្រវត្តិ</string>
+    <string name="thermal_automatic_summary">ហ្គេម កាមេរ៉ា និងការហៅទទួលបានកម្រងសមស្រប។ ជម្រើសរបស់អ្នកមានអាទិភាព។</string>
+    <string name="thermal_temperature_title">សីតុណ្ហភាពទូរសព្ទ</string>
+    <string name="thermal_info_intro">អ្វីដែលប្រវត្តិរូបនីមួយៗដាក់កម្រិតនៅពេលទូរសព្ទឡើងកម្ដៅ។</string>
+    <string name="thermal_limits_title">ល្បឿនខ្ពស់បំផុត</string>
+    <string name="thermal_limits_note">ទាំងនេះជាកម្រិតអតិបរមា។ ទូរសព្ទដំណើរការយឺតជាងនេះ នៅពេលមានការងារតិច។ ពេលក្តៅ ល្បឿនថយជាជំហានៗ ប៉ុន្តែមិនទាបជាងតម្លៃទាំងនេះទេ។</string>
+    <string name="thermal_fastest_core">ស្នូលលឿនបំផុត</string>
+    <string name="thermal_performance_cores">ស្នូលសមត្ថភាពខ្ពស់</string>
+    <string name="thermal_graphics">ក្រាហ្វិក</string>
+    <string name="thermal_below">ក្រោម %1$s</string>
+    <string name="thermal_from">ចាប់ពី %1$s</string>
+    <string name="thermal_never">មិនដែល</string>
+    <string name="thermal_effects_title">ឥទ្ធិពលផ្សេងទៀតនៃកម្ដៅ</string>
+    <string name="thermal_effect_charging">ការសាកថ្មយឺតជាងមុន</string>
+    <string name="thermal_effect_brightness">អេក្រង់ងងឹតជាងមុន</string>
+    <string name="thermal_effect_hbm">មុខងារពន្លឺខ្ពស់បិទ</string>
+    <string name="thermal_effect_data">ទិន្នន័យទូរសព្ទចល័តយឺតជាងមុន</string>
+    <string name="thermal_effect_cores">ស្នូលលឿនផ្អាកដំណើរការ</string>
+    <string name="thermal_hot_confirm_title">ប្រើ “%1$s” ឬ?</string>
+    <string name="thermal_hot_confirm_summary">ប្រវត្តិរូបនេះទុកឱ្យទូរសព្ទក្ដៅខ្លាំងជាងមុន ទើបបន្ថយល្បឿន។ វាត្រូវបានប្រើនៅពេលកម្មវិធីនេះបើក៖\n\n%1$s\n%2$s</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profile para sa pang-araw-araw. Bahagyang binabawasan ang pinakamataas na bilis, kahit hindi mainit ang telepono.</string>
+    <string name="thermal_about_calls">Palaging mababa ang bilis at mabagal ang pag-charge, para hindi uminit sa tainga mo.</string>
+    <string name="thermal_about_camera">Buong bilis kapag hindi mainit ang telepono, pagkatapos ay maagang bumabagal. Ginawa para sa camera.</string>
+    <string name="thermal_about_sustained_gaming">Mabilis habang malamig ang telepono, saka unti-unting bumabagal. Para sa matagal na laro.</string>
+    <string name="thermal_about_no_limits">Pinakamatagal sa buong bilis. Hindi kailanman pinapadilim ng init ang screen o pinapabagal ang mobile data. Ito ang pinakamainit na profile.</string>
+    <string name="thermal_about_per_normal">Katulad ng “Balanse”, pero nasa buong bilis habang hindi mainit ang telepono.</string>
+    <string name="thermal_headline">Hanggang %1$s, bumabagal simula %2$s</string>
+    <string name="thermal_automatic_title">Mga awtomatikong profile</string>
+    <string name="thermal_automatic_summary">May angkop na profile ang mga laro, camera, at tawag. Mas nauuna ang sarili mong mga pinili.</string>
+    <string name="thermal_temperature_title">Temperatura ng telepono</string>
+    <string name="thermal_info_intro">Ang nililimitahan ng bawat profile habang umiinit ang telepono.</string>
+    <string name="thermal_limits_title">Pinakamataas na bilis</string>
+    <string name="thermal_limits_note">Mga pinakamataas na limitasyon ito. Mas mabagal ang takbo ng telepono kapag mas kaunti ang ginagawa nito. Kapag uminit, unti-unting bumababa ang bilis, pero hindi mas mababa sa mga halagang ito.</string>
+    <string name="thermal_fastest_core">Pinakamabilis na core</string>
+    <string name="thermal_performance_cores">Mga performance core</string>
+    <string name="thermal_graphics">Graphics</string>
+    <string name="thermal_below">Mas mababa sa %1$s</string>
+    <string name="thermal_from">Simula %1$s</string>
+    <string name="thermal_never">Hindi kailanman</string>
+    <string name="thermal_effects_title">Iba pang epekto ng init</string>
+    <string name="thermal_effect_charging">Bumabagal ang pag-charge</string>
+    <string name="thermal_effect_brightness">Dumidilim ang screen</string>
+    <string name="thermal_effect_hbm">Nag-o-off ang high brightness mode</string>
+    <string name="thermal_effect_data">Bumabagal ang mobile data</string>
+    <string name="thermal_effect_cores">Humihinto muna ang mabibilis na core</string>
+    <string name="thermal_hot_confirm_title">Gamitin ang “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Hinahayaan ng profile na ito na uminit nang husto ang telepono bago ito bumagal. Ginagamit ito habang nakabukas ang app na ito:\n\n%1$s\n%2$s</string>
+</resources>

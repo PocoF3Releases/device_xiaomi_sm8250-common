@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ ਲਈ ਪ੍ਰੋਫਾਈਲ। ਫ਼ੋਨ ਠੰਢਾ ਹੋਣ \'ਤੇ ਵੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਤੀ ਥੋੜ੍ਹੀ ਘੱਟ ਰੱਖੀ ਜਾਂਦੀ ਹੈ।</string>
+    <string name="thermal_about_calls">ਹਰ ਵੇਲੇ ਘੱਟ ਗਤੀ ਅਤੇ ਹੌਲੀ ਚਾਰਜਿੰਗ, ਤਾਂ ਜੋ ਕੰਨ ਨਾਲ ਲਾਉਣ \'ਤੇ ਫ਼ੋਨ ਠੰਢਾ ਰਹੇ।</string>
+    <string name="thermal_about_camera">ਫ਼ੋਨ ਠੰਢਾ ਹੋਣ \'ਤੇ ਪੂਰੀ ਗਤੀ, ਫਿਰ ਛੇਤੀ ਹੀ ਗਤੀ ਘਟ ਜਾਂਦੀ ਹੈ। ਕੈਮਰੇ ਲਈ ਬਣਾਇਆ ਗਿਆ।</string>
+    <string name="thermal_about_sustained_gaming">ਫ਼ੋਨ ਠੰਢਾ ਹੋਣ ’ਤੇ ਤੇਜ਼, ਫਿਰ ਹੌਲੀ-ਹੌਲੀ ਘੱਟ। ਲੰਮੇ ਸੈਸ਼ਨਾਂ ਲਈ।</string>
+    <string name="thermal_about_no_limits">ਸਭ ਤੋਂ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਪੂਰੀ ਗਤੀ। ਗਰਮੀ ਕਰਕੇ ਕਦੇ ਵੀ ਸਕ੍ਰੀਨ ਦੀ ਚਮਕ ਨਹੀਂ ਘਟਦੀ ਅਤੇ ਨਾ ਹੀ ਮੋਬਾਈਲ ਡਾਟਾ ਹੌਲੀ ਹੁੰਦਾ ਹੈ। ਇਸ ਪ੍ਰੋਫਾਈਲ ਵਿੱਚ ਫ਼ੋਨ ਸਭ ਤੋਂ ਵੱਧ ਗਰਮ ਹੁੰਦਾ ਹੈ।</string>
+    <string name="thermal_about_per_normal">“ਸੰਤੁਲਿਤ” ਪ੍ਰੋਫਾਈਲ ਵਰਗਾ, ਪਰ ਫ਼ੋਨ ਠੰਢਾ ਰਹਿਣ ਤੱਕ ਪੂਰੀ ਗਤੀ।</string>
+    <string name="thermal_headline">%1$s ਤੱਕ, %2$s ਤੋਂ ਗਤੀ ਘਟਦੀ ਹੈ</string>
+    <string name="thermal_automatic_title">ਸਵੈਚਲਿਤ ਪ੍ਰੋਫਾਈਲ</string>
+    <string name="thermal_automatic_summary">ਗੇਮਾਂ, ਕੈਮਰੇ ਅਤੇ ਕਾਲਾਂ ਨੂੰ ਢੁਕਵੀਂ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ। ਤੁਹਾਡੀ ਆਪਣੀ ਚੋਣ ਨੂੰ ਤਰਜੀਹ ਮਿਲਦੀ ਹੈ।</string>
+    <string name="thermal_temperature_title">ਫ਼ੋਨ ਦਾ ਤਾਪਮਾਨ</string>
+    <string name="thermal_info_intro">ਫ਼ੋਨ ਗਰਮ ਹੋਣ \'ਤੇ ਹਰ ਪ੍ਰੋਫਾਈਲ ਕਿਹੜੀਆਂ ਚੀਜ਼ਾਂ ਨੂੰ ਸੀਮਤ ਕਰਦਾ ਹੈ।</string>
+    <string name="thermal_limits_title">ਵੱਧ ਤੋਂ ਵੱਧ ਗਤੀ</string>
+    <string name="thermal_limits_note">ਇਹ ਉੱਪਰਲੀਆਂ ਹੱਦਾਂ ਹਨ। ਕੰਮ ਘੱਟ ਹੋਣ \'ਤੇ ਫ਼ੋਨ ਇਸ ਤੋਂ ਘੱਟ ਗਤੀ \'ਤੇ ਚੱਲਦਾ ਹੈ। ਗਰਮ ਹੋਣ ’ਤੇ ਗਤੀ ਹੌਲੀ-ਹੌਲੀ ਘਟਦੀ ਹੈ, ਪਰ ਇਹਨਾਂ ਮੁੱਲਾਂ ਤੋਂ ਹੇਠਾਂ ਨਹੀਂ ਜਾਂਦੀ।</string>
+    <string name="thermal_fastest_core">ਸਭ ਤੋਂ ਤੇਜ਼ ਕੋਰ</string>
+    <string name="thermal_performance_cores">ਪਰਫਾਰਮੈਂਸ ਕੋਰ</string>
+    <string name="thermal_graphics">ਗ੍ਰਾਫਿਕਸ</string>
+    <string name="thermal_below">%1$s ਤੋਂ ਹੇਠਾਂ</string>
+    <string name="thermal_from">%1$s ਤੋਂ</string>
+    <string name="thermal_never">ਕਦੇ ਨਹੀਂ</string>
+    <string name="thermal_effects_title">ਗਰਮੀ ਦੇ ਹੋਰ ਅਸਰ</string>
+    <string name="thermal_effect_charging">ਚਾਰਜਿੰਗ ਹੌਲੀ ਹੁੰਦੀ ਹੈ</string>
+    <string name="thermal_effect_brightness">ਸਕ੍ਰੀਨ ਦੀ ਚਮਕ ਘਟਦੀ ਹੈ</string>
+    <string name="thermal_effect_hbm">ਉੱਚ ਚਮਕ ਮੋਡ ਬੰਦ ਹੁੰਦਾ ਹੈ</string>
+    <string name="thermal_effect_data">ਮੋਬਾਈਲ ਡਾਟਾ ਹੌਲੀ ਹੁੰਦਾ ਹੈ</string>
+    <string name="thermal_effect_cores">ਤੇਜ਼ ਕੋਰ ਕੁਝ ਸਮੇਂ ਲਈ ਰੁਕਦੇ ਹਨ</string>
+    <string name="thermal_hot_confirm_title">ਕੀ “%1$s” ਵਰਤਣਾ ਹੈ?</string>
+    <string name="thermal_hot_confirm_summary">ਇਸ ਪ੍ਰੋਫਾਈਲ ਵਿੱਚ ਗਤੀ ਘਟਣ ਤੋਂ ਪਹਿਲਾਂ ਫ਼ੋਨ ਕਾਫ਼ੀ ਜ਼ਿਆਦਾ ਗਰਮ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਐਪ ਖੁੱਲ੍ਹੀ ਹੋਣ ਦੌਰਾਨ ਇਸਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ:\n\n%1$s\n%2$s</string>
+</resources>

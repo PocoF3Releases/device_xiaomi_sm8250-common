@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Snið til daglegra nota. Hámarkshraðinn er aðeins lækkaður, jafnvel þegar síminn er kaldur.</string>
+    <string name="thermal_about_calls">Lítill hraði og hæg hleðsla öllum stundum, svo síminn haldist svalur við eyrað.</string>
+    <string name="thermal_about_camera">Fullur hraði þegar síminn er kaldur en hægir snemma á sér. Ætlað fyrir myndavélina.</string>
+    <string name="thermal_about_sustained_gaming">Hraður meðan síminn er kaldur, síðan hægir á skref fyrir skref. Fyrir langar lotur.</string>
+    <string name="thermal_about_no_limits">Fullur hraði sem lengst. Hiti dekkir aldrei skjáinn né hægir á farsímagögnum. Heitasta sniðið.</string>
+    <string name="thermal_about_per_normal">Eins og „Jafnvægi“ en með fullum hraða á meðan síminn er kaldur.</string>
+    <string name="thermal_headline">Allt að %1$s, hægir á sér frá %2$s</string>
+    <string name="thermal_automatic_title">Sjálfvirk snið</string>
+    <string name="thermal_automatic_summary">Leikir, myndavélin og símtöl fá viðeigandi snið. Þitt eigið val gengur fyrir.</string>
+    <string name="thermal_temperature_title">Hitastig símans</string>
+    <string name="thermal_info_intro">Hvað hvert snið takmarkar þegar síminn hitnar.</string>
+    <string name="thermal_limits_title">Mesti hraði</string>
+    <string name="thermal_limits_note">Þetta eru efri mörk. Síminn keyrir hægar þegar hann hefur minna að gera. Þegar hann hitnar hægir á skref fyrir skref, en ekki niður fyrir þessi gildi.</string>
+    <string name="thermal_fastest_core">Hraðasti kjarninn</string>
+    <string name="thermal_performance_cores">Afkastakjarnar</string>
+    <string name="thermal_graphics">Grafík</string>
+    <string name="thermal_below">Undir %1$s</string>
+    <string name="thermal_from">Frá %1$s</string>
+    <string name="thermal_never">Aldrei</string>
+    <string name="thermal_effects_title">Önnur áhrif hita</string>
+    <string name="thermal_effect_charging">Hægir á hleðslu</string>
+    <string name="thermal_effect_brightness">Skjárinn dofnar</string>
+    <string name="thermal_effect_hbm">Slökkt er á hábirtustillingu</string>
+    <string name="thermal_effect_data">Hægir á farsímagögnum</string>
+    <string name="thermal_effect_cores">Hlé gert á hröðum kjörnum</string>
+    <string name="thermal_hot_confirm_title">Nota „%1$s“?</string>
+    <string name="thermal_hot_confirm_summary">Með þessu sniði getur síminn hitnað mun meira áður en hann hægir á sér. Það er notað á meðan þetta forrit er opið:\n\n%1$s\n%2$s</string>
+</resources>

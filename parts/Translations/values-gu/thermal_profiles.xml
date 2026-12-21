@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">રોજિંદા ઉપયોગ માટેની પ્રોફાઇલ. ફોન ઠંડો હોય ત્યારે પણ મહત્તમ ઝડપ થોડી ઓછી રખાય છે.</string>
+    <string name="thermal_about_calls">કાન પાસે ફોન ઠંડો રહે તે માટે હંમેશાં ઓછી ઝડપ અને ધીમું ચાર્જિંગ.</string>
+    <string name="thermal_about_camera">ફોન ઠંડો હોય ત્યારે પૂરી ઝડપ, પછી વહેલી ઝડપ ઘટે છે. કૅમેરા માટે બનાવેલી.</string>
+    <string name="thermal_about_sustained_gaming">ફોન ઠંડો હોય ત્યારે ઝડપી, પછી તબક્કાવાર ધીમો. લાંબા સત્રો માટે.</string>
+    <string name="thermal_about_no_limits">સૌથી લાંબા સમય સુધી પૂરી ઝડપ. ગરમીને કારણે ક્યારેય સ્ક્રીન ઝાંખી થતી નથી કે મોબાઇલ ડેટા ધીમો પડતો નથી. આ પ્રોફાઇલમાં ફોન સૌથી વધુ ગરમ થાય છે.</string>
+    <string name="thermal_about_per_normal">“સંતુલિત” પ્રોફાઇલ જેવી, પણ ફોન ઠંડો હોય ત્યાં સુધી પૂરી ઝડપ.</string>
+    <string name="thermal_headline">%1$s સુધી, %2$sથી ઝડપ ઘટે છે</string>
+    <string name="thermal_automatic_title">ઑટોમૅટિક પ્રોફાઇલ</string>
+    <string name="thermal_automatic_summary">ગેમ, કૅમેરા અને કૉલને યોગ્ય પ્રોફાઇલ મળે છે. તમારી પોતાની પસંદગીને પ્રાથમિકતા મળે છે.</string>
+    <string name="thermal_temperature_title">ફોનનું તાપમાન</string>
+    <string name="thermal_info_intro">ફોન ગરમ થતો જાય તેમ દરેક પ્રોફાઇલ શું મર્યાદિત કરે છે તેની માહિતી.</string>
+    <string name="thermal_limits_title">મહત્તમ ઝડપ</string>
+    <string name="thermal_limits_note">આ ઉપલી મર્યાદાઓ છે. કામ ઓછું હોય ત્યારે ફોન આનાથી ઓછી ઝડપે ચાલે છે. ગરમ થાય ત્યારે ઝડપ તબક્કાવાર ઘટે છે, પણ આ મૂલ્યોથી નીચે જતી નથી.</string>
+    <string name="thermal_fastest_core">સૌથી ઝડપી કોર</string>
+    <string name="thermal_performance_cores">પર્ફોર્મન્સ કોર</string>
+    <string name="thermal_graphics">ગ્રાફિક્સ</string>
+    <string name="thermal_below">%1$sથી નીચે</string>
+    <string name="thermal_from">%1$sથી</string>
+    <string name="thermal_never">ક્યારેય નહીં</string>
+    <string name="thermal_effects_title">ગરમીની અન્ય અસરો</string>
+    <string name="thermal_effect_charging">ચાર્જિંગ ધીમું પડે છે</string>
+    <string name="thermal_effect_brightness">સ્ક્રીન ઝાંખી થાય છે</string>
+    <string name="thermal_effect_hbm">ઊંચી બ્રાઇટનેસ મોડ બંધ થાય છે</string>
+    <string name="thermal_effect_data">મોબાઇલ ડેટા ધીમો પડે છે</string>
+    <string name="thermal_effect_cores">ઝડપી કોર થોડા સમય માટે થોભે છે</string>
+    <string name="thermal_hot_confirm_title">“%1$s”નો ઉપયોગ કરીએ?</string>
+    <string name="thermal_hot_confirm_summary">આ પ્રોફાઇલમાં ઝડપ ઘટે તે પહેલાં ફોન ઘણો વધારે ગરમ થઈ શકે છે. આ ઍપ ખુલ્લી હોય ત્યારે તેનો ઉપયોગ થાય છે:\n\n%1$s\n%2$s</string>
+</resources>

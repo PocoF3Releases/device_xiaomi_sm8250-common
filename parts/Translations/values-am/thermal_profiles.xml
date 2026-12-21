@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">የዕለት ተዕለት መገለጫ። ስልኩ ቀዝቃዛ ቢሆንም እንኳ ከፍተኛው ፍጥነት በትንሹ ይቀነሳል።</string>
+    <string name="thermal_about_calls">ስልኩ ጆሮዎ ላይ ቀዝቃዛ ሆኖ እንዲቆይ ሁልጊዜ ዝቅተኛ ፍጥነት እና ቀስ ያለ ኃይል መሙላት።</string>
+    <string name="thermal_about_camera">ስልኩ ቀዝቃዛ ሲሆን ሙሉ ፍጥነት፣ ከዚያ ቀደም ብሎ ፍጥነት ይቀንሳል። ለካሜራ የተዘጋጀ።</string>
+    <string name="thermal_about_sustained_gaming">ስልኩ ቀዝቃዛ ሲሆን ፈጣን፣ ከዚያ ደረጃ በደረጃ ይቀንሳል። ለረጅም ጨዋታዎች።</string>
+    <string name="thermal_about_no_limits">ከሁሉም ለረዘመ ጊዜ ሙሉ ፍጥነት። ሙቀት ማያ ገጹን በፍጹም አያደበዝዝም፣ የተንቀሳቃሽ ስልክ ውሂብንም አያዘገይም። ስልኩ ከሁሉም በላይ የሚሞቅበት መገለጫ።</string>
+    <string name="thermal_about_per_normal">እንደ «ሚዛናዊ»፣ ነገር ግን ስልኩ ቀዝቃዛ እስከሆነ ድረስ በሙሉ ፍጥነት።</string>
+    <string name="thermal_headline">እስከ %1$s፣ ከ%2$s ጀምሮ ፍጥነት ይቀንሳል</string>
+    <string name="thermal_automatic_title">ራስ-ሰር መገለጫዎች</string>
+    <string name="thermal_automatic_summary">ጨዋታዎች፣ ካሜራ እና ጥሪዎች ተስማሚ መገለጫ ያገኛሉ። የእርስዎ ምርጫዎች ቅድሚያ አላቸው።</string>
+    <string name="thermal_temperature_title">የስልክ ሙቀት</string>
+    <string name="thermal_info_intro">ስልኩ እየሞቀ ሲሄድ እያንዳንዱ መገለጫ የሚገድባቸው ነገሮች።</string>
+    <string name="thermal_limits_title">ከፍተኛው ፍጥነት</string>
+    <string name="thermal_limits_note">እነዚህ ከፍተኛ ገደቦች ናቸው። ስልኩ የሚሠራው ሥራ ሲቀንስ በዝግታ ይሠራል። ሲሞቅ ደረጃ በደረጃ እስከ እነዚህ እሴቶች ድረስ ብቻ ይቀንሳል።</string>
+    <string name="thermal_fastest_core">በጣም ፈጣኑ ኮር</string>
+    <string name="thermal_performance_cores">የአፈጻጸም ኮሮች</string>
+    <string name="thermal_graphics">ግራፊክስ</string>
+    <string name="thermal_below">ከ%1$s በታች</string>
+    <string name="thermal_from">ከ%1$s ጀምሮ</string>
+    <string name="thermal_never">በፍጹም</string>
+    <string name="thermal_effects_title">ሌሎች የሙቀት ውጤቶች</string>
+    <string name="thermal_effect_charging">ኃይል መሙላት ይዘገያል</string>
+    <string name="thermal_effect_brightness">ማያ ገጹ ይደበዝዛል</string>
+    <string name="thermal_effect_hbm">የከፍተኛ ብሩህነት ሁነታ ይጠፋል</string>
+    <string name="thermal_effect_data">የተንቀሳቃሽ ስልክ ውሂብ ይዘገያል</string>
+    <string name="thermal_effect_cores">ፈጣን ኮሮች ለጊዜው ይቆማሉ</string>
+    <string name="thermal_hot_confirm_title">«%1$s» ጥቅም ላይ ይዋል?</string>
+    <string name="thermal_hot_confirm_summary">ይህ መገለጫ ስልኩ ፍጥነት ከመቀነሱ በፊት በጣም የበለጠ እንዲሞቅ ያስችላል። ይህ መተግበሪያ ክፍት ሲሆን ጥቅም ላይ ይውላል፦\n\n%1$s\n%2$s</string>
+</resources>

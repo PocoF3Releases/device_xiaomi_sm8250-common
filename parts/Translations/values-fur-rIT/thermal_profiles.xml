@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profîl par ogni dì. La velocitât massime e je un pôc ridusude, ancje cuant che il telefon al è frêt.</string>
+    <string name="thermal_about_calls">Velocitât basse e cjarie lente in ogni moment, par restâ fresc dongje de orele.</string>
+    <string name="thermal_about_camera">Velocitât plene cul telefon frêt, po al ralente adore. Pensât pe fotocjamare.</string>
+    <string name="thermal_about_sustained_gaming">Svelt fin che il telefon al è frêt, po al ralente un pas ae volte. Par sessions lungjis.</string>
+    <string name="thermal_about_no_limits">Al manten la velocitât plene plui a lunc di ducj. Il cjalt nol scurìs mai il visôr e nol ralente mai i dâts mobii. Al è il profîl che al scjalde di plui.</string>
+    <string name="thermal_about_per_normal">Come “Bilançât”, ma a velocitât plene fintremai che il telefon al è frêt.</string>
+    <string name="thermal_headline">Fin a %1$s, al ralente di %2$s in sù</string>
+    <string name="thermal_automatic_title">Profîi automatics</string>
+    <string name="thermal_automatic_summary">I zûcs, la fotocjamare e lis clamadis a ricevin un profîl adat. Lis tôs sieltis a àn la precedence.</string>
+    <string name="thermal_temperature_title">Temperadure dal telefon</string>
+    <string name="thermal_info_intro">Ce che ogni profîl al limite intant che il telefon si scjalde.</string>
+    <string name="thermal_limits_title">Velocitât massime</string>
+    <string name="thermal_limits_note">Chescj a son limits massims. Il telefon al va plui planc cuant che al à mancul di fâ. Cuant che si scjalde, al ralente un pas ae volte, ma mai sot di chescj valôrs.</string>
+    <string name="thermal_fastest_core">Core plui svelt</string>
+    <string name="thermal_performance_cores">Core a altis prestazions</string>
+    <string name="thermal_graphics">Grafiche</string>
+    <string name="thermal_below">Sot di %1$s</string>
+    <string name="thermal_from">Di %1$s in sù</string>
+    <string name="thermal_never">Mai</string>
+    <string name="thermal_effects_title">Altris efiets dal cjalt</string>
+    <string name="thermal_effect_charging">La cjarie e ralente</string>
+    <string name="thermal_effect_brightness">Il visôr al devente plui scûr</string>
+    <string name="thermal_effect_hbm">La modalitât di alte luminositât si disative</string>
+    <string name="thermal_effect_data">I dâts mobii a ralentin</string>
+    <string name="thermal_effect_cores">I core svelts a van in pause</string>
+    <string name="thermal_hot_confirm_title">Doprâ “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Chest profîl al lasse che il telefon si scjaldi une vore di plui prin di ralentâ. Al ven doprât intant che cheste aplicazion e je vierte:\n\n%1$s\n%2$s</string>
+</resources>

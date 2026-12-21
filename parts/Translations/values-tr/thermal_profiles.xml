@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Günlük kullanım profili. En yüksek hız, telefon serinken bile biraz düşürülür.</string>
+    <string name="thermal_about_calls">Telefonun kulağınızda serin kalması için her zaman düşük hız ve yavaş şarj.</string>
+    <string name="thermal_about_camera">Telefon serinken tam hız, ardından erken yavaşlama. Kamera için hazırlanmıştır.</string>
+    <string name="thermal_about_sustained_gaming">Telefon serinken hızlı, ardından kademeli olarak yavaşlar. Uzun oyunlar için.</string>
+    <string name="thermal_about_no_limits">En uzun süre tam hız. Isı hiçbir zaman ekran parlaklığını düşürmez veya mobil veriyi yavaşlatmaz. Telefonun en çok ısındığı profildir.</string>
+    <string name="thermal_about_per_normal">“Dengeli” gibidir ancak telefon serinken tam hızda çalışır.</string>
+    <string name="thermal_headline">En fazla %1$s, yavaşlama başlangıcı %2$s</string>
+    <string name="thermal_automatic_title">Otomatik profiller</string>
+    <string name="thermal_automatic_summary">Oyunlar, kamera, aramalar ve ana ekran her uygulamada uygun bir profil alır. Oyun, arama sırasında profilini korur. Uygulamalara sizin verdiğiniz profiller önceliklidir.</string>
+    <string name="thermal_automatic_paused">Aşağıdaki sistem profili tüm uygulamalara uygulandığı için duraklatıldı. Otomatik profilleri kullanmak için Dengeli seçeneğini belirleyin.</string>
+    <string name="thermal_situation_games">Oyunlar</string>
+    <string name="thermal_situation_camera">Kamera ve görüntülü aramalar</string>
+    <string name="thermal_situation_calls">Aramalar</string>
+    <string name="thermal_situation_home">Ana ekran</string>
+    <string name="thermal_apps_title">Uygulamalar</string>
+    <string name="thermal_apps_games">Bu uygulamalar göründükleri sürece oyun profilini alır. Yeni oyunlar otomatik olarak eklenir.</string>
+    <string name="thermal_apps_camera">Bu uygulamalar kamerayı kullanırken kamera profilini alır. Anahtarlarla uygulama ekleyebilir veya çıkarabilirsiniz.</string>
+    <string name="thermal_apps_calls">Bu uygulamalar kendi aramaları sırasında arama profilini alır. Anahtarlarla uygulama ekleyebilir veya çıkarabilirsiniz.</string>
+    <string name="thermal_apps_home">Bu başlatıcılar ana ekran profilini alır.</string>
+    <string name="thermal_app_recognized">Otomatik olarak tanındı</string>
+    <string name="thermal_app_your_choice">Sizin seçiminiz</string>
+    <string name="thermal_app_own_profile">Kendi profilini kullanıyor: %1$s</string>
+    <string name="thermal_recent_title">Son uygulananlar</string>
+    <string name="thermal_temperature_title">Telefon sıcaklığı</string>
+    <string name="thermal_info_intro">Telefon ısındıkça her profilin neleri sınırladığı.</string>
+    <string name="thermal_limits_title">En yüksek hız</string>
+    <string name="thermal_limits_note">Bunlar üst sınırlardır. Yapacak daha az iş olduğunda telefon daha yavaş çalışır. Isındığında hız kademeli olarak düşer ancak bu değerlerin altına inmez.</string>
+    <string name="thermal_fastest_core">En hızlı çekirdek</string>
+    <string name="thermal_performance_cores">Performans çekirdekleri</string>
+    <string name="thermal_graphics">Grafik</string>
+    <string name="thermal_below">%1$s altında</string>
+    <string name="thermal_from">%1$s ve üzeri</string>
+    <string name="thermal_never">Hiçbir zaman</string>
+    <string name="thermal_effects_title">Isının diğer etkileri</string>
+    <string name="thermal_effect_charging">Şarj yavaşlar</string>
+    <string name="thermal_effect_brightness">Ekran parlaklığı azalır</string>
+    <string name="thermal_effect_hbm">Yüksek parlaklık modu kapanır</string>
+    <string name="thermal_effect_data">Mobil veri yavaşlar</string>
+    <string name="thermal_effect_cores">Hızlı çekirdekler duraklatılır</string>
+    <string name="thermal_hot_confirm_title">“%1$s” kullanılsın mı?</string>
+    <string name="thermal_hot_confirm_summary">Bu profil, telefonun yavaşlamadan önce çok daha fazla ısınmasına izin verir. Bu uygulama açıkken kullanılır:\n\n%1$s\n%2$s</string>
+</resources>

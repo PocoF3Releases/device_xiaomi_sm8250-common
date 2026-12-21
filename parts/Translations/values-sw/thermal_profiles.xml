@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Wasifu wa matumizi ya kila siku. Kasi ya juu zaidi hupunguzwa kidogo, hata simu ikiwa haina joto.</string>
+    <string name="thermal_about_calls">Kasi ya chini na kuchaji polepole wakati wote, ili simu isipate joto ikiwa sikioni.</string>
+    <string name="thermal_about_camera">Kasi kamili simu ikiwa haina joto, kisha hupunguza kasi mapema. Umeundwa kwa ajili ya kamera.</string>
+    <string name="thermal_about_sustained_gaming">Haraka simu ikiwa baridi, kisha hupungua hatua kwa hatua. Kwa vipindi virefu.</string>
+    <string name="thermal_about_no_limits">Kasi kamili kwa muda mrefu zaidi. Joto halipunguzi kamwe mwangaza wa skrini wala kasi ya data ya mtandao wa simu. Huu ndio wasifu unaoruhusu joto zaidi.</string>
+    <string name="thermal_about_per_normal">Kama “Iliyosawazishwa”, lakini kwa kasi kamili simu ikiwa haina joto.</string>
+    <string name="thermal_headline">Hadi %1$s, hupunguza kasi kuanzia %2$s</string>
+    <string name="thermal_automatic_title">Wasifu za kiotomatiki</string>
+    <string name="thermal_automatic_summary">Michezo, kamera na simu hupata wasifu unaofaa. Chaguo zako mwenyewe hutangulia.</string>
+    <string name="thermal_temperature_title">Halijoto ya simu</string>
+    <string name="thermal_info_intro">Mambo ambayo kila wasifu hudhibiti simu inapoendelea kupata joto.</string>
+    <string name="thermal_limits_title">Kasi ya juu zaidi</string>
+    <string name="thermal_limits_note">Hivi ni vikomo vya juu. Simu hufanya kazi kwa kasi ndogo zaidi inapokuwa na kazi chache. Ikipata joto, kasi hupungua hatua kwa hatua, lakini si chini ya thamani hizi.</string>
+    <string name="thermal_fastest_core">Kiini chenye kasi zaidi</string>
+    <string name="thermal_performance_cores">Viini vya utendaji wa juu</string>
+    <string name="thermal_graphics">Michoro</string>
+    <string name="thermal_below">Chini ya %1$s</string>
+    <string name="thermal_from">Kuanzia %1$s</string>
+    <string name="thermal_never">Kamwe</string>
+    <string name="thermal_effects_title">Athari nyingine za joto</string>
+    <string name="thermal_effect_charging">Kuchaji hupungua kasi</string>
+    <string name="thermal_effect_brightness">Mwangaza wa skrini hupungua</string>
+    <string name="thermal_effect_hbm">Hali ya mwangaza wa juu huzimwa</string>
+    <string name="thermal_effect_data">Data ya mtandao wa simu hupungua kasi</string>
+    <string name="thermal_effect_cores">Viini vyenye kasi husitishwa kwa muda</string>
+    <string name="thermal_hot_confirm_title">Ungependa kutumia “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Wasifu huu huruhusu simu ipate joto jingi zaidi kabla ya kupunguza kasi. Hutumika programu hii ikiwa imefunguliwa:\n\n%1$s\n%2$s</string>
+</resources>

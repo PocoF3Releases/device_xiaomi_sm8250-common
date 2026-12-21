@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Gündəlik profil. Telefon sərin olanda belə maksimum sürət bir az azaldılır.</string>
+    <string name="thermal_about_calls">Telefonun qulağınızda sərin qalması üçün hər zaman aşağı sürət və yavaş enerjiyığma.</string>
+    <string name="thermal_about_camera">Telefon sərin olanda tam sürət, sonra erkən yavaşlama. Kamera üçün nəzərdə tutulub.</string>
+    <string name="thermal_about_sustained_gaming">Telefon sərin olanda sürətli, sonra addım-addım yavaşlayır. Uzun oyunlar üçün.</string>
+    <string name="thermal_about_no_limits">Ən uzun müddət tam sürət. İstilik heç vaxt ekranın parlaqlığını azaltmır və mobil datanı yavaşlatmır. Telefonun ən çox qızdığı profildir.</string>
+    <string name="thermal_about_per_normal">“Balanslı” kimidir, lakin telefon sərin olanda tam sürətlə işləyir.</string>
+    <string name="thermal_headline">Maksimum %1$s, yavaşlama başlanğıcı %2$s</string>
+    <string name="thermal_automatic_title">Avtomatik profillər</string>
+    <string name="thermal_automatic_summary">Oyunlar, kamera və zənglər uyğun profil alır. Öz seçimləriniz üstündür.</string>
+    <string name="thermal_temperature_title">Telefonun temperaturu</string>
+    <string name="thermal_info_intro">Telefon qızdıqca hər profilin nəyi məhdudlaşdırdığı.</string>
+    <string name="thermal_limits_title">Ən yüksək sürət</string>
+    <string name="thermal_limits_note">Bunlar yuxarı hədlərdir. Görüləsi iş az olanda telefon daha yavaş işləyir. Qızanda addım-addım yavaşlayır, lakin bu dəyərlərdən aşağı düşmür.</string>
+    <string name="thermal_fastest_core">Ən sürətli nüvə</string>
+    <string name="thermal_performance_cores">Performans nüvələri</string>
+    <string name="thermal_graphics">Qrafika</string>
+    <string name="thermal_below">%1$s altında</string>
+    <string name="thermal_from">%1$s və yuxarı</string>
+    <string name="thermal_never">Heç vaxt</string>
+    <string name="thermal_effects_title">İstiliyin digər təsirləri</string>
+    <string name="thermal_effect_charging">Enerjiyığma yavaşlayır</string>
+    <string name="thermal_effect_brightness">Ekranın parlaqlığı azalır</string>
+    <string name="thermal_effect_hbm">Yüksək parlaqlıq rejimi sönür</string>
+    <string name="thermal_effect_data">Mobil data yavaşlayır</string>
+    <string name="thermal_effect_cores">Sürətli nüvələr müvəqqəti dayanır</string>
+    <string name="thermal_hot_confirm_title">“%1$s” istifadə edilsin?</string>
+    <string name="thermal_hot_confirm_summary">Bu profil telefonun yavaşlamazdan əvvəl xeyli çox qızmasına imkan verir. Bu tətbiq açıq olanda istifadə edilir:\n\n%1$s\n%2$s</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Pròifil làitheil. Tha an luaths as àirde air a lùghdachadh beagan, fiù ’s nuair a tha am fòn fionnar.</string>
+    <string name="thermal_about_calls">Luaths ìosal agus teàirrdseadh slaodach fad na h-ùine, gus am fòn a chumail fionnar rid chluais.</string>
+    <string name="thermal_about_camera">Làn-luaths nuair a tha am fòn fionnar, ach nì e maille gu tràth. Air a dhèanamh airson a’ chamara.</string>
+    <string name="thermal_about_sustained_gaming">Luath fhad ’s a tha am fòn fionnar, an uair sin nas slaodaiche ceum air cheum. Airson seiseanan fada.</string>
+    <string name="thermal_about_no_limits">Làn-luaths airson na h-ùine as fhaide. Cha doilleirich teas an sgrìn agus cha chuir e maille air dàta mobile uair sam bith. A’ phròifil as teotha.</string>
+    <string name="thermal_about_per_normal">Coltach ri “Cothromach”, ach aig làn-luaths fhad ’s a tha am fòn fionnar.</string>
+    <string name="thermal_headline">Suas ri %1$s, nas slaodaiche o %2$s</string>
+    <string name="thermal_automatic_title">Pròifilean fèin-obrachail</string>
+    <string name="thermal_automatic_summary">Gheibh geamannan, an camara is gairmean pròifil iomchaidh. Thig na roghainnean agad fhèin an toiseach.</string>
+    <string name="thermal_temperature_title">Teòthachd an fhòn</string>
+    <string name="thermal_info_intro">Na tha gach pròifil a’ cuingeachadh mar a dh’fhàsas am fòn blàth.</string>
+    <string name="thermal_limits_title">An luaths as àirde</string>
+    <string name="thermal_limits_note">’S e crìochan as àirde a tha seo. Ruithidh am fòn nas slaodaiche uair sam bith a tha nas lugha aige ri dhèanamh. Nuair a dh’fhàsas e teth, thèid e nas slaodaiche ceum air cheum, ach chan ann fo na luachan seo.</string>
+    <string name="thermal_fastest_core">An cridhe as luaithe</string>
+    <string name="thermal_performance_cores">Cridheachan dèanadais</string>
+    <string name="thermal_graphics">Grafaigean</string>
+    <string name="thermal_below">Fo %1$s</string>
+    <string name="thermal_from">O %1$s</string>
+    <string name="thermal_never">Cha tachair seo</string>
+    <string name="thermal_effects_title">Buaidhean eile an teas</string>
+    <string name="thermal_effect_charging">Teàirrdseadh nas slaodaiche</string>
+    <string name="thermal_effect_brightness">Sgrìn nas doilleire</string>
+    <string name="thermal_effect_hbm">Modh soilleireachd àrd ga chur dheth</string>
+    <string name="thermal_effect_data">Dàta mobile nas slaodaiche</string>
+    <string name="thermal_effect_cores">Cridheachan luatha nan stad</string>
+    <string name="thermal_hot_confirm_title">A bheil thu airson “%1$s” a chleachdadh?</string>
+    <string name="thermal_hot_confirm_summary">Leigidh a’ phròifil seo leis an fhòn fàs fada nas teotha mus dèan e maille. Thèid a cleachdadh fhad ’s a tha an aplacaid seo fosgailte:\n\n%1$s\n%2$s</string>
+</resources>

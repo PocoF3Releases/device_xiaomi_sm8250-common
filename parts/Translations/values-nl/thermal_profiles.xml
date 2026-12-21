@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profiel voor dagelijks gebruik. De topsnelheid is iets lager, ook als de telefoon koel is.</string>
+    <string name="thermal_about_calls">Altijd een lage snelheid en langzaam opladen, zodat de telefoon koel blijft tegen je oor.</string>
+    <string name="thermal_about_camera">Volle snelheid als de telefoon koel is, maar vertraagt al vroeg. Gemaakt voor de camera.</string>
+    <string name="thermal_about_sustained_gaming">Snel zolang de telefoon koel is, daarna stap voor stap langzamer. Voor lange sessies.</string>
+    <string name="thermal_about_no_limits">Het langst op volle snelheid. Door warmte wordt het scherm nooit gedimd en worden mobiele data nooit vertraagd. Het profiel waarbij de telefoon het heetst wordt.</string>
+    <string name="thermal_about_per_normal">Zoals \'Gebalanceerd\', maar op volle snelheid zolang de telefoon koel is.</string>
+    <string name="thermal_headline">Tot %1$s, vertraagt vanaf %2$s</string>
+    <string name="thermal_automatic_title">Automatische profielen</string>
+    <string name="thermal_automatic_summary">Games, camera, gesprekken en het startscherm krijgen een passend profiel, in elke app. Een game houdt zijn profiel tijdens een gesprek. Profielen die je zelf aan een app geeft, gaan voor.</string>
+    <string name="thermal_automatic_paused">Onderbroken, omdat het systeemprofiel hieronder voor alle apps geldt. Kies Gebalanceerd om automatische profielen te gebruiken.</string>
+    <string name="thermal_situation_games">Games</string>
+    <string name="thermal_situation_camera">Camera en videogesprekken</string>
+    <string name="thermal_situation_calls">Gesprekken</string>
+    <string name="thermal_situation_home">Startscherm</string>
+    <string name="thermal_apps_title">Apps</string>
+    <string name="thermal_apps_games">Deze apps krijgen het profiel voor games zolang ze zichtbaar zijn. Nieuwe games worden automatisch toegevoegd.</string>
+    <string name="thermal_apps_camera">Deze apps krijgen het cameraprofiel terwijl ze de camera gebruiken. Gebruik de schakelaars om apps toe te voegen of te verwijderen.</string>
+    <string name="thermal_apps_calls">Deze apps krijgen het gespreksprofiel tijdens hun eigen gesprekken. Gebruik de schakelaars om apps toe te voegen of te verwijderen.</string>
+    <string name="thermal_apps_home">Deze launchers krijgen het profiel voor het startscherm.</string>
+    <string name="thermal_app_recognized">Automatisch herkend</string>
+    <string name="thermal_app_your_choice">Jouw keuze</string>
+    <string name="thermal_app_own_profile">Gebruikt een eigen profiel: %1$s</string>
+    <string name="thermal_recent_title">Laatst toegepast</string>
+    <string name="thermal_temperature_title">Telefoontemperatuur</string>
+    <string name="thermal_info_intro">Wat elk profiel beperkt als de telefoon warmer wordt.</string>
+    <string name="thermal_limits_title">Hoogste snelheid</string>
+    <string name="thermal_limits_note">Dit zijn bovengrenzen. De telefoon werkt langzamer als er minder te doen is. Bij warmte daalt de snelheid stap voor stap, maar niet onder deze waarden.</string>
+    <string name="thermal_fastest_core">Snelste kern</string>
+    <string name="thermal_performance_cores">Prestatiekernen</string>
+    <string name="thermal_graphics">Grafische processor</string>
+    <string name="thermal_below">Onder %1$s</string>
+    <string name="thermal_from">Vanaf %1$s</string>
+    <string name="thermal_never">Nooit</string>
+    <string name="thermal_effects_title">Andere effecten van warmte</string>
+    <string name="thermal_effect_charging">Opladen gaat langzamer</string>
+    <string name="thermal_effect_brightness">Scherm wordt donkerder</string>
+    <string name="thermal_effect_hbm">Hogehelderheidsmodus gaat uit</string>
+    <string name="thermal_effect_data">Mobiele data worden langzamer</string>
+    <string name="thermal_effect_cores">Snelle kernen pauzeren</string>
+    <string name="thermal_hot_confirm_title">\'%1$s\' gebruiken?</string>
+    <string name="thermal_hot_confirm_summary">Met dit profiel wordt de telefoon veel heter voordat deze vertraagt. Het wordt gebruikt zolang deze app open is:\n\n%1$s\n%2$s</string>
+</resources>

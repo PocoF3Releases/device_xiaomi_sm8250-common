@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">ໂປຣໄຟລ໌ສຳລັບໃຊ້ປະຈຳວັນ. ຄວາມໄວສູງສຸດຈະຫຼຸດລົງເລັກນ້ອຍ ເຖິງແມ່ນໂທລະສັບບໍ່ຮ້ອນ.</string>
+    <string name="thermal_about_calls">ໃຊ້ຄວາມໄວຕ່ຳ ແລະ ສາກຊ້າຕະຫຼອດເວລາ ເພື່ອບໍ່ໃຫ້ເຄື່ອງຮ້ອນເມື່ອແນບຫູ.</string>
+    <string name="thermal_about_camera">ເຮັດວຽກເຕັມຄວາມໄວເມື່ອເຄື່ອງບໍ່ຮ້ອນ, ຈາກນັ້ນຈະຫຼຸດຄວາມໄວແຕ່ຫົວທີ. ອອກແບບມາສຳລັບກ້ອງ.</string>
+    <string name="thermal_about_sustained_gaming">ໄວໃນຂະນະທີ່ໂທລະສັບເຢັນ, ຈາກນັ້ນຊ້າລົງເທື່ອລະຂັ້ນ. ສຳລັບການຫຼິ້ນດົນໆ.</string>
+    <string name="thermal_about_no_limits">ເຮັດວຽກເຕັມຄວາມໄວໄດ້ດົນທີ່ສຸດ. ຄວາມຮ້ອນຈະບໍ່ເຮັດໃຫ້ໜ້າຈໍມືດລົງ ຫຼື ອິນເຕີເນັດມືຖືຊ້າລົງ. ເປັນໂປຣໄຟລ໌ທີ່ເຄື່ອງຮ້ອນທີ່ສຸດ.</string>
+    <string name="thermal_about_per_normal">ຄືກັບ “ສົມດຸນ” ແຕ່ເຮັດວຽກເຕັມຄວາມໄວເມື່ອໂທລະສັບບໍ່ຮ້ອນ.</string>
+    <string name="thermal_headline">ສູງສຸດ %1$s, ຫຼຸດຄວາມໄວຕັ້ງແຕ່ %2$s</string>
+    <string name="thermal_automatic_title">ໂປຣໄຟລ໌ອັດຕະໂນມັດ</string>
+    <string name="thermal_automatic_summary">ເກມ, ກ້ອງຖ່າຍຮູບ ແລະ ການໂທ ຈະໄດ້ໂປຣໄຟລ໌ທີ່ເໝາະສົມ. ຕົວເລືອກຂອງທ່ານມາກ່ອນ.</string>
+    <string name="thermal_temperature_title">ອຸນຫະພູມໂທລະສັບ</string>
+    <string name="thermal_info_intro">ສິ່ງທີ່ແຕ່ລະໂປຣໄຟລ໌ຈຳກັດເມື່ອໂທລະສັບຮ້ອນຂຶ້ນ.</string>
+    <string name="thermal_limits_title">ຄວາມໄວສູງສຸດ</string>
+    <string name="thermal_limits_note">ຄ່າເຫຼົ່ານີ້ແມ່ນຂີດຈຳກັດສູງສຸດ. ໂທລະສັບຈະເຮັດວຽກຊ້າກວ່ານີ້ເມື່ອມີວຽກໜ້ອຍລົງ. ເມື່ອຮ້ອນ ຄວາມໄວຈະຫຼຸດລົງເທື່ອລະຂັ້ນ ແຕ່ບໍ່ຕ່ຳກວ່າຄ່າເຫຼົ່ານີ້.</string>
+    <string name="thermal_fastest_core">ຄໍທີ່ໄວທີ່ສຸດ</string>
+    <string name="thermal_performance_cores">ຄໍປະສິດທິພາບສູງ</string>
+    <string name="thermal_graphics">ກຣາຟິກ</string>
+    <string name="thermal_below">ຕ່ຳກວ່າ %1$s</string>
+    <string name="thermal_from">ຕັ້ງແຕ່ %1$s</string>
+    <string name="thermal_never">ບໍ່ເລີຍ</string>
+    <string name="thermal_effects_title">ຜົນກະທົບອື່ນໆຈາກຄວາມຮ້ອນ</string>
+    <string name="thermal_effect_charging">ສາກຊ້າລົງ</string>
+    <string name="thermal_effect_brightness">ໜ້າຈໍມືດລົງ</string>
+    <string name="thermal_effect_hbm">ໂໝດຄວາມສະຫວ່າງສູງປິດ</string>
+    <string name="thermal_effect_data">ອິນເຕີເນັດມືຖືຊ້າລົງ</string>
+    <string name="thermal_effect_cores">ຄໍຄວາມໄວສູງຢຸດຊົ່ວຄາວ</string>
+    <string name="thermal_hot_confirm_title">ໃຊ້ “%1$s” ບໍ?</string>
+    <string name="thermal_hot_confirm_summary">ໂປຣໄຟລ໌ນີ້ປ່ອຍໃຫ້ໂທລະສັບຮ້ອນຂຶ້ນຫຼາຍກ່ອນຈະຫຼຸດຄວາມໄວ. ມັນຈະຖືກໃຊ້ໃນຂະນະທີ່ເປີດແອັບນີ້ຢູ່:\n\n%1$s\n%2$s</string>
+</resources>

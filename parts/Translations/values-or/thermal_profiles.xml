@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">ଦୈନନ୍ଦିନ ବ୍ୟବହାର ପାଇଁ ପ୍ରୋଫାଇଲ୍। ଫୋନ୍ ଥଣ୍ଡା ଥିଲେ ମଧ୍ୟ ସର୍ବାଧିକ ବେଗ ସାମାନ୍ୟ କମ୍ ରଖାଯାଏ।</string>
+    <string name="thermal_about_calls">କାନ ପାଖରେ ଫୋନ୍‌କୁ ଥଣ୍ଡା ରଖିବା ପାଇଁ ସବୁବେଳେ କମ୍ ବେଗ ଏବଂ ଧୀର ଚାର୍ଜିଂ।</string>
+    <string name="thermal_about_camera">ଫୋନ୍ ଥଣ୍ଡା ଥିଲେ ପୂର୍ଣ୍ଣ ବେଗ, ତା’ପରେ ଶୀଘ୍ର ବେଗ କମିଯାଏ। କ୍ୟାମେରା ପାଇଁ ପ୍ରସ୍ତୁତ।</string>
+    <string name="thermal_about_sustained_gaming">ଫୋନ୍ ଥଣ୍ଡା ଥିବା ବେଳେ ଦ୍ରୁତ, ତା’ପରେ ଧାପ ଧାପ କରି କମେ। ଲମ୍ବା ଖେଳ ପାଇଁ।</string>
+    <string name="thermal_about_no_limits">ସବୁଠାରୁ ଅଧିକ ସମୟ ପର୍ଯ୍ୟନ୍ତ ପୂର୍ଣ୍ଣ ବେଗ। ଗରମ ଯୋଗୁଁ ସ୍କ୍ରିନର ଉଜ୍ଜ୍ୱଳତା କେବେ କମେ ନାହିଁ କିମ୍ବା ମୋବାଇଲ୍ ଡାଟା ଧୀର ହୁଏ ନାହିଁ। ଏହି ପ୍ରୋଫାଇଲ୍‌ରେ ଫୋନ୍ ସବୁଠାରୁ ଅଧିକ ଗରମ ହୁଏ।</string>
+    <string name="thermal_about_per_normal">“ସନ୍ତୁଳିତ” ପ୍ରୋଫାଇଲ୍ ପରି, କିନ୍ତୁ ଫୋନ୍ ଥଣ୍ଡା ଥିବା ପର୍ଯ୍ୟନ୍ତ ପୂର୍ଣ୍ଣ ବେଗ।</string>
+    <string name="thermal_headline">%1$s ପର୍ଯ୍ୟନ୍ତ, %2$s ଠାରୁ ବେଗ କମେ</string>
+    <string name="thermal_automatic_title">ସ୍ୱଚାଳିତ ପ୍ରୋଫାଇଲ</string>
+    <string name="thermal_automatic_summary">ଗେମ୍, କ୍ୟାମେରା ଏବଂ କଲ୍ ଉପଯୁକ୍ତ ପ୍ରୋଫାଇଲ ପାଆନ୍ତି। ଆପଣଙ୍କ ନିଜ ପସନ୍ଦକୁ ପ୍ରାଥମିକତା ଦିଆଯାଏ।</string>
+    <string name="thermal_temperature_title">ଫୋନ୍‌ର ତାପମାତ୍ରା</string>
+    <string name="thermal_info_intro">ଫୋନ୍ ଗରମ ହେବା ସହ ପ୍ରତ୍ୟେକ ପ୍ରୋଫାଇଲ୍ କ’ଣ ସୀମିତ କରେ।</string>
+    <string name="thermal_limits_title">ସର୍ବାଧିକ ବେଗ</string>
+    <string name="thermal_limits_note">ଏଗୁଡ଼ିକ ସର୍ବୋଚ୍ଚ ସୀମା। କାମ କମ୍ ଥିଲେ ଫୋନ୍ ଏହାଠାରୁ କମ୍ ବେଗରେ ଚାଲେ। ଗରମ ହେଲେ ବେଗ ଧାପ ଧାପ କରି କମେ, କିନ୍ତୁ ଏହି ମୂଲ୍ୟଠାରୁ ତଳକୁ ଯାଏ ନାହିଁ।</string>
+    <string name="thermal_fastest_core">ସବୁଠାରୁ ଦ୍ରୁତ କୋର୍</string>
+    <string name="thermal_performance_cores">ପରଫରମାନ୍ସ କୋର୍</string>
+    <string name="thermal_graphics">ଗ୍ରାଫିକ୍ସ</string>
+    <string name="thermal_below">%1$s ଠାରୁ କମ୍</string>
+    <string name="thermal_from">%1$s ଠାରୁ</string>
+    <string name="thermal_never">କେବେ ନୁହେଁ</string>
+    <string name="thermal_effects_title">ଗରମର ଅନ୍ୟ ପ୍ରଭାବ</string>
+    <string name="thermal_effect_charging">ଚାର୍ଜିଂ ଧୀର ହୁଏ</string>
+    <string name="thermal_effect_brightness">ସ୍କ୍ରିନର ଉଜ୍ଜ୍ୱଳତା କମେ</string>
+    <string name="thermal_effect_hbm">ଉଚ୍ଚ ଉଜ୍ଜ୍ୱଳତା ମୋଡ୍ ବନ୍ଦ ହୁଏ</string>
+    <string name="thermal_effect_data">ମୋବାଇଲ୍ ଡାଟା ଧୀର ହୁଏ</string>
+    <string name="thermal_effect_cores">ଦ୍ରୁତ କୋର୍‌ଗୁଡ଼ିକ କିଛି ସମୟ ବନ୍ଦ ରହେ</string>
+    <string name="thermal_hot_confirm_title">“%1$s” ବ୍ୟବହାର କରିବେ?</string>
+    <string name="thermal_hot_confirm_summary">ଏହି ପ୍ରୋଫାଇଲ୍‌ରେ ବେଗ କମିବା ପୂର୍ବରୁ ଫୋନ୍ ବହୁତ ଅଧିକ ଗରମ ହୋଇପାରେ। ଏହି ଆପ୍ ଖୋଲା ଥିବାବେଳେ ଏହା ବ୍ୟବହୃତ ହୁଏ:\n\n%1$s\n%2$s</string>
+</resources>

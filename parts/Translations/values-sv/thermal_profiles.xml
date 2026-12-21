@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil för vardagsbruk. Högsta hastigheten är något sänkt, även när telefonen är sval.</string>
+    <string name="thermal_about_calls">Låg hastighet och långsam laddning hela tiden, så att telefonen håller sig sval mot örat.</string>
+    <string name="thermal_about_camera">Full hastighet när telefonen är sval, men saktar ned tidigt. Avsedd för kameran.</string>
+    <string name="thermal_about_sustained_gaming">Snabb så länge telefonen är sval, sedan långsammare steg för steg. För långa pass.</string>
+    <string name="thermal_about_no_limits">Full hastighet längst av alla. Värme gör aldrig skärmen mörkare eller mobildatan långsammare. Den varmaste profilen.</string>
+    <string name="thermal_about_per_normal">Som ”Balanserad”, men med full hastighet så länge telefonen är sval.</string>
+    <string name="thermal_headline">Upp till %1$s, saktar ned från %2$s</string>
+    <string name="thermal_automatic_title">Automatiska profiler</string>
+    <string name="thermal_automatic_summary">Spel, kamera, samtal och startskärmen får en passande profil i alla appar. Ett spel behåller sin profil under ett samtal. Profiler som du själv ger en app går först.</string>
+    <string name="thermal_automatic_paused">Pausat eftersom systemprofilen nedan gäller för alla appar. Välj Balanserad för att använda automatiska profiler.</string>
+    <string name="thermal_situation_games">Spel</string>
+    <string name="thermal_situation_camera">Kamera och videosamtal</string>
+    <string name="thermal_situation_calls">Samtal</string>
+    <string name="thermal_situation_home">Startskärm</string>
+    <string name="thermal_apps_title">Appar</string>
+    <string name="thermal_apps_games">De här apparna får spelprofilen så länge de syns. Nya spel läggs till automatiskt.</string>
+    <string name="thermal_apps_camera">De här apparna får kameraprofilen medan de använder kameran. Lägg till eller ta bort appar med reglagen.</string>
+    <string name="thermal_apps_calls">De här apparna får samtalsprofilen under sina egna samtal. Lägg till eller ta bort appar med reglagen.</string>
+    <string name="thermal_apps_home">De här startprogrammen får profilen för startskärmen.</string>
+    <string name="thermal_app_recognized">Identifierad automatiskt</string>
+    <string name="thermal_app_your_choice">Ditt val</string>
+    <string name="thermal_app_own_profile">Använder en egen profil: %1$s</string>
+    <string name="thermal_recent_title">Senast tillämpade</string>
+    <string name="thermal_temperature_title">Telefonens temperatur</string>
+    <string name="thermal_info_intro">Vad varje profil begränsar när telefonen blir varmare.</string>
+    <string name="thermal_limits_title">Högsta hastighet</string>
+    <string name="thermal_limits_note">Detta är övre gränser. Telefonen går långsammare när den har mindre att göra. När den blir varm sjunker hastigheten steg för steg, men inte under dessa värden.</string>
+    <string name="thermal_fastest_core">Snabbaste kärnan</string>
+    <string name="thermal_performance_cores">Prestandakärnor</string>
+    <string name="thermal_graphics">Grafik</string>
+    <string name="thermal_below">Under %1$s</string>
+    <string name="thermal_from">Från %1$s</string>
+    <string name="thermal_never">Aldrig</string>
+    <string name="thermal_effects_title">Andra effekter av värme</string>
+    <string name="thermal_effect_charging">Laddningen går långsammare</string>
+    <string name="thermal_effect_brightness">Skärmen blir mörkare</string>
+    <string name="thermal_effect_hbm">Läget för hög ljusstyrka stängs av</string>
+    <string name="thermal_effect_data">Mobildatan blir långsammare</string>
+    <string name="thermal_effect_cores">Snabba kärnor pausas</string>
+    <string name="thermal_hot_confirm_title">Vill du använda ”%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Med den här profilen kan telefonen bli mycket varmare innan den saktar ned. Den används medan den här appen är öppen:\n\n%1$s\n%2$s</string>
+</resources>

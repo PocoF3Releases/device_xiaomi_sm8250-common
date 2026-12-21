@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profiili arkikäyttöön. Huippunopeutta on hieman rajoitettu, vaikka puhelin olisi viileä.</string>
+    <string name="thermal_about_calls">Aina matala nopeus ja hidas lataus, jotta puhelin pysyy viileänä korvaa vasten.</string>
+    <string name="thermal_about_camera">Täysi nopeus puhelimen ollessa viileä, mutta hidastuu aikaisin. Tarkoitettu kameralle.</string>
+    <string name="thermal_about_sustained_gaming">Nopea puhelimen ollessa viileä, sitten hidastuu vaiheittain. Pitkiin pelihetkiin.</string>
+    <string name="thermal_about_no_limits">Täysi nopeus kaikkein pisimpään. Kuumuus ei koskaan himmennä näyttöä eikä hidasta mobiilidataa. Kuumin profiili.</string>
+    <string name="thermal_about_per_normal">Kuten ”Tasapainotettu”, mutta täydellä nopeudella niin kauan kuin puhelin on viileä.</string>
+    <string name="thermal_headline">Enintään %1$s, hidastuu lämpötilassa %2$s</string>
+    <string name="thermal_automatic_title">Automaattiset profiilit</string>
+    <string name="thermal_automatic_summary">Pelit, kamera ja puhelut saavat sopivan profiilin. Omat valintasi ovat etusijalla.</string>
+    <string name="thermal_temperature_title">Puhelimen lämpötila</string>
+    <string name="thermal_info_intro">Mitä kukin profiili rajoittaa puhelimen lämmetessä.</string>
+    <string name="thermal_limits_title">Suurin nopeus</string>
+    <string name="thermal_limits_note">Nämä ovat ylärajoja. Puhelin toimii hitaammin aina, kun sillä on vähemmän tehtävää. Lämmetessä nopeus laskee vaiheittain, mutta ei näiden arvojen alle.</string>
+    <string name="thermal_fastest_core">Nopein ydin</string>
+    <string name="thermal_performance_cores">Suorituskykyiset ytimet</string>
+    <string name="thermal_graphics">Grafiikka</string>
+    <string name="thermal_below">Alle %1$s</string>
+    <string name="thermal_from">Alkaen %1$s</string>
+    <string name="thermal_never">Ei koskaan</string>
+    <string name="thermal_effects_title">Muut lämmön vaikutukset</string>
+    <string name="thermal_effect_charging">Lataus hidastuu</string>
+    <string name="thermal_effect_brightness">Näyttö himmenee</string>
+    <string name="thermal_effect_hbm">Korkean kirkkauden tila poistuu käytöstä</string>
+    <string name="thermal_effect_data">Mobiilidata hidastuu</string>
+    <string name="thermal_effect_cores">Nopeat ytimet pysäytetään tilapäisesti</string>
+    <string name="thermal_hot_confirm_title">Otetaanko ”%1$s” käyttöön?</string>
+    <string name="thermal_hot_confirm_summary">Tällä profiililla puhelin voi kuumentua paljon enemmän ennen kuin se hidastuu. Profiilia käytetään, kun tämä sovellus on auki:\n\n%1$s\n%2$s</string>
+</resources>

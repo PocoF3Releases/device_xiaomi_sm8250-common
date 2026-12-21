@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profyl foar deistich gebrûk. De topsnelheid is wat leger, ek as de telefoan koel is.</string>
+    <string name="thermal_about_calls">Altyd in lege snelheid en stadich opladen, sadat de telefoan koel bliuwt tsjin jo ear.</string>
+    <string name="thermal_about_camera">Folle snelheid as de telefoan koel is, mar fertraget al betiid. Makke foar de kamera.</string>
+    <string name="thermal_about_sustained_gaming">Fluch salang’t de tillefoan koel is, dêrnei stap foar stap stadiger. Foar lange sesjes.</string>
+    <string name="thermal_about_no_limits">It langst op folle snelheid. Waarmte makket it skerm nea tsjusterder en mobile data nea stadiger. It profyl dêr’t de telefoan it hjitst by wurdt.</string>
+    <string name="thermal_about_per_normal">Lykas ‘Lykwichtich’, mar op folle snelheid salang’t de telefoan koel is.</string>
+    <string name="thermal_headline">Oant %1$s, fertraget fan %2$s ôf</string>
+    <string name="thermal_automatic_title">Automatyske profilen</string>
+    <string name="thermal_automatic_summary">Spultsjes, de kamera en oproppen krije in passend profyl. Jo eigen karren gean foar.</string>
+    <string name="thermal_temperature_title">Telefoantemperatuer</string>
+    <string name="thermal_info_intro">Wat elk profyl beheint as de telefoan waarmer wurdt.</string>
+    <string name="thermal_limits_title">Heechste snelheid</string>
+    <string name="thermal_limits_note">Dit binne boppegrinzen. De telefoan wurket stadiger as der minder te dwaan is. By waarmte giet it stap foar stap stadiger, mar net ûnder dizze wearden.</string>
+    <string name="thermal_fastest_core">Fluchste kearn</string>
+    <string name="thermal_performance_cores">Prestaasjekearnen</string>
+    <string name="thermal_graphics">Grafyske prosessor</string>
+    <string name="thermal_below">Under %1$s</string>
+    <string name="thermal_from">Fan %1$s ôf</string>
+    <string name="thermal_never">Nea</string>
+    <string name="thermal_effects_title">Oare effekten fan waarmte</string>
+    <string name="thermal_effect_charging">Opladen giet stadiger</string>
+    <string name="thermal_effect_brightness">Skerm wurdt tsjusterder</string>
+    <string name="thermal_effect_hbm">Hege-helderheidsmodus giet út</string>
+    <string name="thermal_effect_data">Mobile data wurde stadiger</string>
+    <string name="thermal_effect_cores">Flugge kearnen pauzearje</string>
+    <string name="thermal_hot_confirm_title">‘%1$s’ brûke?</string>
+    <string name="thermal_hot_confirm_summary">Mei dit profyl wurdt de telefoan folle hjitter foardat er fertraget. It wurdt brûkt salang’t dizze app iepen is:\n\n%1$s\n%2$s</string>
+</resources>

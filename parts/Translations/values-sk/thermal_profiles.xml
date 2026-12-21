@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil na každý deň. Najvyššia rýchlosť je mierne znížená, aj keď je telefón chladný.</string>
+    <string name="thermal_about_calls">Trvalo nízka rýchlosť a pomalé nabíjanie, aby telefón pri uchu nehrial.</string>
+    <string name="thermal_about_camera">Plná rýchlosť, kým je telefón chladný, potom skoré spomalenie. Určené pre fotoaparát.</string>
+    <string name="thermal_about_sustained_gaming">Rýchly, kým je telefón chladný, potom postupne spomaľuje. Na dlhé hranie.</string>
+    <string name="thermal_about_no_limits">Najdlhšie udrží plnú rýchlosť. Teplo nikdy nestlmí obrazovku ani nespomalí mobilné dáta. Telefón sa zohrieva najviac zo všetkých profilov.</string>
+    <string name="thermal_about_per_normal">Ako „Vyvážený“, ale s plnou rýchlosťou, kým je telefón chladný.</string>
+    <string name="thermal_headline">Až %1$s, spomaľuje od %2$s</string>
+    <string name="thermal_automatic_title">Automatické profily</string>
+    <string name="thermal_automatic_summary">Hry, fotoaparát a hovory dostanú vhodný profil. Vaše vlastné voľby majú prednosť.</string>
+    <string name="thermal_temperature_title">Teplota telefónu</string>
+    <string name="thermal_info_intro">Čo jednotlivé profily obmedzujú, keď sa telefón zohrieva.</string>
+    <string name="thermal_limits_title">Najvyššia rýchlosť</string>
+    <string name="thermal_limits_note">Toto sú horné limity. Keď má telefón menej práce, beží pomalšie. Pri zahriatí spomaľuje postupne, ale nie pod tieto hodnoty.</string>
+    <string name="thermal_fastest_core">Najrýchlejšie jadro</string>
+    <string name="thermal_performance_cores">Výkonné jadrá</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">Pod %1$s</string>
+    <string name="thermal_from">Od %1$s</string>
+    <string name="thermal_never">Nikdy</string>
+    <string name="thermal_effects_title">Ďalšie účinky tepla</string>
+    <string name="thermal_effect_charging">Nabíjanie sa spomalí</string>
+    <string name="thermal_effect_brightness">Obrazovka sa stlmí</string>
+    <string name="thermal_effect_hbm">Režim vysokého jasu sa vypne</string>
+    <string name="thermal_effect_data">Mobilné dáta sa spomalia</string>
+    <string name="thermal_effect_cores">Rýchle jadrá sa pozastavia</string>
+    <string name="thermal_hot_confirm_title">Použiť profil „%1$s“?</string>
+    <string name="thermal_hot_confirm_summary">S týmto profilom sa telefón zohreje oveľa viac, než spomalí. Používa sa, keď je táto aplikácia otvorená:\n\n%1$s\n%2$s</string>
+</resources>

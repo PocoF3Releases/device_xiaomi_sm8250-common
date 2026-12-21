@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Perfil para el día a día. La velocidad máxima se reduce ligeramente, incluso con el teléfono frío.</string>
+    <string name="thermal_about_calls">Velocidad baja y carga lenta en todo momento, para que el teléfono no se caliente junto a la oreja.</string>
+    <string name="thermal_about_camera">Velocidad máxima con el teléfono frío; después, se reduce pronto. Pensado para la cámara.</string>
+    <string name="thermal_about_sustained_gaming">Rápido mientras el teléfono está frío; después baja poco a poco. Para sesiones largas.</string>
+    <string name="thermal_about_no_limits">Es el que más tiempo mantiene la velocidad máxima. El calor nunca atenúa la pantalla ni ralentiza los datos móviles. El perfil que más calienta el teléfono.</string>
+    <string name="thermal_about_per_normal">Como «Equilibrado», pero a máxima velocidad mientras el teléfono está frío.</string>
+    <string name="thermal_headline">Hasta %1$s, se ralentiza a partir de %2$s</string>
+    <string name="thermal_automatic_title">Perfiles automáticos</string>
+    <string name="thermal_automatic_summary">Los juegos, la cámara, las llamadas y la pantalla de inicio reciben un perfil adecuado en cualquier aplicación. Un juego mantiene su perfil durante una llamada. Los perfiles que asignes a una aplicación tienen prioridad.</string>
+    <string name="thermal_automatic_paused">En pausa porque el perfil del sistema de abajo se aplica a todas las aplicaciones. Elige Equilibrado para usar los perfiles automáticos.</string>
+    <string name="thermal_situation_games">Juegos</string>
+    <string name="thermal_situation_camera">Cámara y videollamadas</string>
+    <string name="thermal_situation_calls">Llamadas</string>
+    <string name="thermal_situation_home">Pantalla de inicio</string>
+    <string name="thermal_apps_title">Aplicaciones</string>
+    <string name="thermal_apps_games">Estas aplicaciones reciben el perfil de juegos mientras están visibles. Los juegos nuevos se añaden automáticamente.</string>
+    <string name="thermal_apps_camera">Estas aplicaciones reciben el perfil de cámara mientras usan la cámara. Usa los interruptores para añadir o quitar aplicaciones.</string>
+    <string name="thermal_apps_calls">Estas aplicaciones reciben el perfil de llamadas durante sus propias llamadas. Usa los interruptores para añadir o quitar aplicaciones.</string>
+    <string name="thermal_apps_home">Estos launchers reciben el perfil de la pantalla de inicio.</string>
+    <string name="thermal_app_recognized">Reconocida automáticamente</string>
+    <string name="thermal_app_your_choice">Tu elección</string>
+    <string name="thermal_app_own_profile">Usa su propio perfil: %1$s</string>
+    <string name="thermal_recent_title">Aplicados recientemente</string>
+    <string name="thermal_temperature_title">Temperatura del teléfono</string>
+    <string name="thermal_info_intro">Lo que limita cada perfil a medida que el teléfono se calienta.</string>
+    <string name="thermal_limits_title">Velocidad máxima</string>
+    <string name="thermal_limits_note">Estos son límites máximos. El teléfono funciona más despacio cuando tiene menos trabajo. Al calentarse, baja poco a poco, pero no por debajo de estos valores.</string>
+    <string name="thermal_fastest_core">Núcleo más rápido</string>
+    <string name="thermal_performance_cores">Núcleos de rendimiento</string>
+    <string name="thermal_graphics">Gráficos</string>
+    <string name="thermal_below">Por debajo de %1$s</string>
+    <string name="thermal_from">A partir de %1$s</string>
+    <string name="thermal_never">Nunca</string>
+    <string name="thermal_effects_title">Otros efectos del calor</string>
+    <string name="thermal_effect_charging">La carga se ralentiza</string>
+    <string name="thermal_effect_brightness">La pantalla se atenúa</string>
+    <string name="thermal_effect_hbm">El modo de alto brillo se desactiva</string>
+    <string name="thermal_effect_data">Los datos móviles se ralentizan</string>
+    <string name="thermal_effect_cores">Los núcleos rápidos se pausan</string>
+    <string name="thermal_hot_confirm_title">¿Usar «%1$s»?</string>
+    <string name="thermal_hot_confirm_summary">Este perfil permite que el teléfono se caliente mucho más antes de reducir la velocidad. Se usa mientras esta aplicación está abierta:\n\n%1$s\n%2$s</string>
+</resources>

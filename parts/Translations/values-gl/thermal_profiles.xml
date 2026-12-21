@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Perfil para o día a día. A velocidade máxima redúcese lixeiramente, mesmo co teléfono frío.</string>
+    <string name="thermal_about_calls">Velocidade baixa e carga lenta en todo momento, para que o teléfono non quente a carón da orella.</string>
+    <string name="thermal_about_camera">Velocidade máxima co teléfono frío; despois, redúcese cedo. Pensado para a cámara.</string>
+    <string name="thermal_about_sustained_gaming">Rápido mentres o teléfono está frío; despois baixa aos poucos. Para sesións longas.</string>
+    <string name="thermal_about_no_limits">É o que máis tempo mantén a velocidade máxima. A calor nunca atenúa a pantalla nin ralentiza os datos móbiles. O perfil que máis quenta o teléfono.</string>
+    <string name="thermal_about_per_normal">Como «Equilibrado», pero á máxima velocidade mentres o teléfono está frío.</string>
+    <string name="thermal_headline">Ata %1$s, ralentízase a partir de %2$s</string>
+    <string name="thermal_automatic_title">Perfís automáticos</string>
+    <string name="thermal_automatic_summary">Os xogos, a cámara e as chamadas reciben un perfil axeitado. As túas propias eleccións teñen prioridade.</string>
+    <string name="thermal_temperature_title">Temperatura do teléfono</string>
+    <string name="thermal_info_intro">O que limita cada perfil a medida que o teléfono quenta.</string>
+    <string name="thermal_limits_title">Velocidade máxima</string>
+    <string name="thermal_limits_note">Estes son límites máximos. O teléfono funciona máis amodo cando ten menos que facer. Ao quentar, baixa aos poucos, pero non por debaixo destes valores.</string>
+    <string name="thermal_fastest_core">Núcleo máis rápido</string>
+    <string name="thermal_performance_cores">Núcleos de rendemento</string>
+    <string name="thermal_graphics">Gráficos</string>
+    <string name="thermal_below">Por debaixo de %1$s</string>
+    <string name="thermal_from">A partir de %1$s</string>
+    <string name="thermal_never">Nunca</string>
+    <string name="thermal_effects_title">Outros efectos da calor</string>
+    <string name="thermal_effect_charging">A carga ralentízase</string>
+    <string name="thermal_effect_brightness">A pantalla atenúase</string>
+    <string name="thermal_effect_hbm">O modo de alto brillo desactívase</string>
+    <string name="thermal_effect_data">Os datos móbiles ralentízanse</string>
+    <string name="thermal_effect_cores">Os núcleos rápidos póñense en pausa</string>
+    <string name="thermal_hot_confirm_title">Queres usar «%1$s»?</string>
+    <string name="thermal_hot_confirm_summary">Este perfil permite que o teléfono quente moito máis antes de reducir a velocidade. Úsase mentres esta aplicación está aberta:\n\n%1$s\n%2$s</string>
+</resources>

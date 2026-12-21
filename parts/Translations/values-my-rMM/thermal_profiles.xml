@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">နေ့စဉ်သုံး ပရိုဖိုင်။ ဖုန်းမပူသည့်အခါတွင်ပင် အမြင့်ဆုံးအမြန်နှုန်းကို အနည်းငယ် လျှော့ထားသည်။</string>
+    <string name="thermal_about_calls">နားနှင့်ကပ်ထားချိန် မပူစေရန် အမြန်နှုန်းနိမ့်နိမ့်ဖြင့် အမြဲလုပ်ဆောင်ပြီး ဖြည်းဖြည်း အားသွင်းသည်။</string>
+    <string name="thermal_about_camera">ဖုန်းမပူချိန်တွင် အမြန်နှုန်းအပြည့်ဖြင့် လုပ်ဆောင်ပြီးနောက် စောစော အမြန်နှုန်းလျှော့သည်။ ကင်မရာအတွက် ပြုလုပ်ထားသည်။</string>
+    <string name="thermal_about_sustained_gaming">ဖုန်းအေးနေစဉ် မြန်ပြီး ထို့နောက် အဆင့်ဆင့် နှေးသွားသည်။ ကြာရှည်ကစားရန်။</string>
+    <string name="thermal_about_no_limits">အမြန်နှုန်းအပြည့်ကို အကြာဆုံး သုံးသည်။ ပူလာသော်လည်း ဖန်သားပြင်ကို မမှိန်စေဘဲ မိုဘိုင်းဒေတာကိုလည်း မနှေးစေပါ။ ဖုန်းအပူဆုံးဖြစ်စေသော ပရိုဖိုင်။</string>
+    <string name="thermal_about_per_normal">“ညီမျှ” နှင့် တူသော်လည်း ဖုန်းမပူချိန်တွင် အမြန်နှုန်းအပြည့်ဖြင့် လုပ်ဆောင်သည်။</string>
+    <string name="thermal_headline">အများဆုံး %1$s၊ %2$s မှစ၍ အမြန်နှုန်းလျှော့သည်</string>
+    <string name="thermal_automatic_title">အလိုအလျောက် ပရိုဖိုင်များ</string>
+    <string name="thermal_automatic_summary">ဂိမ်း၊ ကင်မရာနှင့် ဖုန်းခေါ်ဆိုမှုများသည် သင့်လျော်သော ပရိုဖိုင်ကို ရရှိသည်။ သင့်ရွေးချယ်မှုက ဦးစားပေးဖြစ်သည်။</string>
+    <string name="thermal_temperature_title">ဖုန်းအပူချိန်</string>
+    <string name="thermal_info_intro">ဖုန်းပူလာသည့်အခါ ပရိုဖိုင်တစ်ခုစီက ကန့်သတ်သည့်အရာများ။</string>
+    <string name="thermal_limits_title">အမြင့်ဆုံး အမြန်နှုန်း</string>
+    <string name="thermal_limits_note">ဤသည်တို့မှာ အမြင့်ဆုံး ကန့်သတ်ချက်များ ဖြစ်သည်။ လုပ်ဆောင်ရန် နည်းသည့်အခါ ဖုန်းသည် ပိုနှေးနှေး လုပ်ဆောင်သည်။ ပူလာလျှင် အမြန်နှုန်း အဆင့်ဆင့်ကျသော်လည်း ဤတန်ဖိုးများအောက်သို့ မကျပါ။</string>
+    <string name="thermal_fastest_core">အမြန်ဆုံး core</string>
+    <string name="thermal_performance_cores">စွမ်းဆောင်ရည်မြင့် core များ</string>
+    <string name="thermal_graphics">ဂရပ်ဖစ်</string>
+    <string name="thermal_below">%1$s အောက်</string>
+    <string name="thermal_from">%1$s မှစ၍</string>
+    <string name="thermal_never">ဘယ်တော့မှ</string>
+    <string name="thermal_effects_title">အပူ၏ အခြားသက်ရောက်မှုများ</string>
+    <string name="thermal_effect_charging">အားသွင်းခြင်း နှေးသွားသည်</string>
+    <string name="thermal_effect_brightness">ဖန်သားပြင် မှိန်သွားသည်</string>
+    <string name="thermal_effect_hbm">အလင်းအားမြင့်မုဒ် ပိတ်သွားသည်</string>
+    <string name="thermal_effect_data">မိုဘိုင်းဒေတာ နှေးသွားသည်</string>
+    <string name="thermal_effect_cores">အမြန် core များ ခဏရပ်သည်</string>
+    <string name="thermal_hot_confirm_title">“%1$s” ကို သုံးမလား။</string>
+    <string name="thermal_hot_confirm_summary">ဤပရိုဖိုင်သည် ဖုန်း အများကြီး ပိုပူလာမှသာ အမြန်နှုန်းကို လျှော့ချသည်။ ဤအက်ပ်ဖွင့်ထားစဉ် ၎င်းကို သုံးသည်:\n\n%1$s\n%2$s</string>
+</resources>

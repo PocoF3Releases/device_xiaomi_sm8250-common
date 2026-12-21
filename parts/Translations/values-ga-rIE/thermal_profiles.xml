@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Próifíl laethúil. Tá an luas uasta laghdaithe beagán, fiú nuair atá an fón fionnuar.</string>
+    <string name="thermal_about_calls">Luas íseal agus luchtú mall i gcónaí, chun an fón a choinneáil fionnuar le do chluas.</string>
+    <string name="thermal_about_camera">Lánluas nuair atá an fón fionnuar, ach moillíonn sé go luath. Déanta don cheamara.</string>
+    <string name="thermal_about_sustained_gaming">Tapa fad is atá an fón fuar, ansin moillíonn sé céim ar chéim. Le haghaidh seisiúin fhada.</string>
+    <string name="thermal_about_no_limits">Lánluas ar feadh an ama is faide. Ní laghdaíonn teas gile an scáileáin ná luas na sonraí móibíleacha riamh. An phróifíl is teo.</string>
+    <string name="thermal_about_per_normal">Cosúil le “Cothromaithe”, ach ar lánluas fad is atá an fón fionnuar.</string>
+    <string name="thermal_headline">Suas le %1$s, moillíonn sé ó %2$s</string>
+    <string name="thermal_automatic_title">Próifílí uathoibríocha</string>
+    <string name="thermal_automatic_summary">Faigheann cluichí, an ceamara agus glaonna próifíl oiriúnach. Tá tús áite ag do roghanna féin.</string>
+    <string name="thermal_temperature_title">Teocht an fóin</string>
+    <string name="thermal_info_intro">Na rudaí a chuireann gach próifíl teorainn leo de réir mar a théann an fón.</string>
+    <string name="thermal_limits_title">Luas is airde</string>
+    <string name="thermal_limits_note">Uasteorainneacha iad seo. Ritheann an fón níos moille aon uair a bhíonn níos lú le déanamh aige. Agus é ag téamh, moillíonn sé céim ar chéim, ach ní faoi bhun na luachanna seo.</string>
+    <string name="thermal_fastest_core">An croíleacán is tapúla</string>
+    <string name="thermal_performance_cores">Croíleacáin feidhmíochta</string>
+    <string name="thermal_graphics">Grafaic</string>
+    <string name="thermal_below">Faoi bhun %1$s</string>
+    <string name="thermal_from">Ó %1$s</string>
+    <string name="thermal_never">Riamh</string>
+    <string name="thermal_effects_title">Éifeachtaí eile teasa</string>
+    <string name="thermal_effect_charging">Moillíonn an luchtú</string>
+    <string name="thermal_effect_brightness">Éiríonn an scáileán níos dorcha</string>
+    <string name="thermal_effect_hbm">Castar an mód ardghile as</string>
+    <string name="thermal_effect_data">Moillíonn sonraí móibíleacha</string>
+    <string name="thermal_effect_cores">Cuirtear croíleacáin thapa ar sos</string>
+    <string name="thermal_hot_confirm_title">Úsáid “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Ligeann an phróifíl seo don fhón éirí i bhfad níos teo sula moillíonn sé. Úsáidtear í fad is atá an aip seo oscailte:\n\n%1$s\n%2$s</string>
+</resources>

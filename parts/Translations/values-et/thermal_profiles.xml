@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Igapäevane profiil. Tippkiirus on veidi piiratud isegi siis, kui telefon on jahe.</string>
+    <string name="thermal_about_calls">Alati väike kiirus ja aeglane laadimine, et telefon püsiks kõrva ääres jahe.</string>
+    <string name="thermal_about_camera">Jaheda telefoniga täiskiirus, kuid aeglustub varakult. Mõeldud kaamera jaoks.</string>
+    <string name="thermal_about_sustained_gaming">Kiire, kuni telefon on jahe, seejärel järk-järgult aeglasem. Pikkadeks mängudeks.</string>
+    <string name="thermal_about_no_limits">Täiskiirus kõige kauem. Kuumus ei tuhmista kunagi ekraani ega aeglusta mobiilset andmesidet. Kõige kuumem profiil.</string>
+    <string name="thermal_about_per_normal">Nagu „Tasakaalustatud“, kuid täiskiirusel seni, kuni telefon on jahe.</string>
+    <string name="thermal_headline">Kuni %1$s, aeglustub alates %2$s</string>
+    <string name="thermal_automatic_title">Automaatsed profiilid</string>
+    <string name="thermal_automatic_summary">Mängud, kaamera ja kõned saavad sobiva profiili. Sinu enda valikud on eelistatud.</string>
+    <string name="thermal_temperature_title">Telefoni temperatuur</string>
+    <string name="thermal_info_intro">Mida iga profiil telefoni soojenedes piirab.</string>
+    <string name="thermal_limits_title">Suurim kiirus</string>
+    <string name="thermal_limits_note">Need on ülempiirid. Telefon töötab aeglasemalt alati, kui tal on vähem teha. Kuumenedes aeglustub see järk-järgult, kuid mitte alla nende väärtuste.</string>
+    <string name="thermal_fastest_core">Kiireim tuum</string>
+    <string name="thermal_performance_cores">Jõudlustuumad</string>
+    <string name="thermal_graphics">Graafika</string>
+    <string name="thermal_below">Alla %1$s</string>
+    <string name="thermal_from">Alates %1$s</string>
+    <string name="thermal_never">Mitte kunagi</string>
+    <string name="thermal_effects_title">Kuumuse muud mõjud</string>
+    <string name="thermal_effect_charging">Laadimine aeglustub</string>
+    <string name="thermal_effect_brightness">Ekraan muutub tuhmimaks</string>
+    <string name="thermal_effect_hbm">Suure heleduse režiim lülitub välja</string>
+    <string name="thermal_effect_data">Mobiilne andmeside aeglustub</string>
+    <string name="thermal_effect_cores">Kiired tuumad peatatakse ajutiselt</string>
+    <string name="thermal_hot_confirm_title">Kas kasutada profiili „%1$s“?</string>
+    <string name="thermal_hot_confirm_summary">Selle profiiliga võib telefon enne aeglustumist palju kuumemaks minna. Seda kasutatakse siis, kui see rakendus on avatud:\n\n%1$s\n%2$s</string>
+</resources>

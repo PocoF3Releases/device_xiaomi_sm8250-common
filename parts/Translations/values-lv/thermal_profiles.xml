@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Ikdienas profils. Maksimālais ātrums ir nedaudz samazināts pat tad, ja tālrunis ir vēss.</string>
+    <string name="thermal_about_calls">Vienmēr mazs ātrums un lēna uzlāde, lai tālrunis pie auss nesakarstu.</string>
+    <string name="thermal_about_camera">Pilns ātrums, kamēr tālrunis ir vēss, pēc tam agrīna palēnināšanās. Paredzēts kamerai.</string>
+    <string name="thermal_about_sustained_gaming">Ātrs, kamēr tālrunis ir vēss, pēc tam pakāpeniski lēnāk. Ilgām spēlēm.</string>
+    <string name="thermal_about_no_limits">Visilgāk saglabā pilnu ātrumu. Karstums nekad neaptumšo ekrānu un nepalēnina mobilos datus. Tālrunis sakarst vairāk nekā ar citiem profiliem.</string>
+    <string name="thermal_about_per_normal">Kā “Līdzsvarots”, bet ar pilnu ātrumu, kamēr tālrunis ir vēss.</string>
+    <string name="thermal_headline">Līdz %1$s, palēninās no %2$s</string>
+    <string name="thermal_automatic_title">Automātiskie profili</string>
+    <string name="thermal_automatic_summary">Spēles, kamera un zvani saņem piemērotu profilu. Jūsu izvēlēm ir priekšroka.</string>
+    <string name="thermal_temperature_title">Tālruņa temperatūra</string>
+    <string name="thermal_info_intro">Ko katrs profils ierobežo, tālrunim sakarstot.</string>
+    <string name="thermal_limits_title">Maksimālais ātrums</string>
+    <string name="thermal_limits_note">Šīs ir augšējās robežas. Tālrunis darbojas lēnāk, ja tam ir mazāk darāmā. Sakarstot ātrums samazinās pakāpeniski, bet ne zem šīm vērtībām.</string>
+    <string name="thermal_fastest_core">Ātrākais kodols</string>
+    <string name="thermal_performance_cores">Veiktspējas kodoli</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">Zem %1$s</string>
+    <string name="thermal_from">No %1$s</string>
+    <string name="thermal_never">Nekad</string>
+    <string name="thermal_effects_title">Cita karstuma ietekme</string>
+    <string name="thermal_effect_charging">Uzlāde palēninās</string>
+    <string name="thermal_effect_brightness">Ekrāns kļūst tumšāks</string>
+    <string name="thermal_effect_hbm">Augsta spilgtuma režīms izslēdzas</string>
+    <string name="thermal_effect_data">Mobilie dati palēninās</string>
+    <string name="thermal_effect_cores">Ātrie kodoli īslaicīgi apstājas</string>
+    <string name="thermal_hot_confirm_title">Vai izmantot profilu “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Ar šo profilu tālrunis sakarst daudz vairāk, pirms tas palēninās. Tas tiek lietots, kamēr šī lietotne ir atvērta:\n\n%1$s\n%2$s</string>
+</resources>

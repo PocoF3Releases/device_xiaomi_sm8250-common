@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">פרופיל לשימוש יומיומי. המהירות המרבית מופחתת מעט, גם כשהטלפון קריר.</string>
+    <string name="thermal_about_calls">מהירות נמוכה וטעינה איטית כל הזמן, כדי שהטלפון יישאר קריר ליד האוזן.</string>
+    <string name="thermal_about_camera">מהירות מלאה כשהטלפון קריר, ואז האטה מוקדמת. מיועד למצלמה.</string>
+    <string name="thermal_about_sustained_gaming">מהיר כל עוד הטלפון קר, ואז האטה הדרגתית. למשחקים ארוכים.</string>
+    <string name="thermal_about_no_limits">מהירות מלאה למשך הזמן הארוך ביותר. החום אף פעם לא מעמעם את המסך ולא מאט את חבילת הגלישה. הפרופיל שבו הטלפון מתחמם הכי הרבה.</string>
+    <string name="thermal_about_per_normal">כמו “מאוזן”, אבל במהירות מלאה כל עוד הטלפון קריר.</string>
+    <string name="thermal_headline">עד %1$s, האטה החל מ-%2$s</string>
+    <string name="thermal_automatic_title">פרופילים אוטומטיים</string>
+    <string name="thermal_automatic_summary">משחקים, המצלמה ושיחות מקבלים פרופיל מתאים. לבחירות שלך יש עדיפות.</string>
+    <string name="thermal_temperature_title">טמפרטורת הטלפון</string>
+    <string name="thermal_info_intro">מה כל פרופיל מגביל כשהטלפון מתחמם.</string>
+    <string name="thermal_limits_title">מהירות מרבית</string>
+    <string name="thermal_limits_note">אלה מגבלות עליונות. הטלפון פועל לאט יותר כשיש לו פחות מה לעשות. כשהטלפון מתחמם המהירות יורדת בהדרגה, אך לא מתחת לערכים אלה.</string>
+    <string name="thermal_fastest_core">הליבה המהירה ביותר</string>
+    <string name="thermal_performance_cores">ליבות ביצועים</string>
+    <string name="thermal_graphics">גרפיקה</string>
+    <string name="thermal_below">מתחת ל-%1$s</string>
+    <string name="thermal_from">החל מ-%1$s</string>
+    <string name="thermal_never">אף פעם</string>
+    <string name="thermal_effects_title">השפעות נוספות של החום</string>
+    <string name="thermal_effect_charging">הטעינה מאטה</string>
+    <string name="thermal_effect_brightness">המסך מתעמעם</string>
+    <string name="thermal_effect_hbm">מצב בהירות גבוהה נכבה</string>
+    <string name="thermal_effect_data">הגלישה בנתונים סלולריים מאטה</string>
+    <string name="thermal_effect_cores">הליבות המהירות מושהות</string>
+    <string name="thermal_hot_confirm_title">להשתמש בפרופיל “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">הפרופיל הזה מאפשר לטלפון להתחמם הרבה יותר לפני שהוא מאט. הוא מופעל כשהאפליקציה הזו פתוחה:\n\n%1$s\n%2$s</string>
+</resources>

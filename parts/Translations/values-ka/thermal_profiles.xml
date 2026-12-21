@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">ყოველდღიური პროფილი. მაქსიმალური სიჩქარე ოდნავ შემცირებულია მაშინაც კი, როცა ტელეფონი გრილია.</string>
+    <string name="thermal_about_calls">ყოველთვის დაბალი სიჩქარე და ნელი დატენვა, რომ ტელეფონი ყურთან გრილი დარჩეს.</string>
+    <string name="thermal_about_camera">სრული სიჩქარე, როცა ტელეფონი გრილია, შემდეგ კი ადრეული შენელება. განკუთვნილია კამერისთვის.</string>
+    <string name="thermal_about_sustained_gaming">სწრაფია, სანამ ტელეფონი ცივია, შემდეგ ეტაპობრივად ნელდება. ხანგრძლივი თამაშისთვის.</string>
+    <string name="thermal_about_no_limits">სრული სიჩქარე ყველაზე დიდხანს. სიცხე არასოდეს ამცირებს ეკრანის სიკაშკაშეს და არ ანელებს მობილურ ინტერნეტს. ამ პროფილით ტელეფონი ყველაზე მეტად ცხელდება.</string>
+    <string name="thermal_about_per_normal">როგორც „დაბალანსებული“, მაგრამ სრული სიჩქარით, სანამ ტელეფონი გრილია.</string>
+    <string name="thermal_headline">მაქსიმუმ %1$s, ნელდება %2$s-დან</string>
+    <string name="thermal_automatic_title">ავტომატური პროფილები</string>
+    <string name="thermal_automatic_summary">თამაშები, კამერა და ზარები შესაფერის პროფილს იღებს. თქვენს არჩევანს უპირატესობა აქვს.</string>
+    <string name="thermal_temperature_title">ტელეფონის ტემპერატურა</string>
+    <string name="thermal_info_intro">რას ზღუდავს თითოეული პროფილი ტელეფონის გაცხელებისას.</string>
+    <string name="thermal_limits_title">მაქსიმალური სიჩქარე</string>
+    <string name="thermal_limits_note">ეს ზედა ზღვრებია. ტელეფონი უფრო ნელა მუშაობს, როცა ნაკლები საქმე აქვს. გაცხელებისას სიჩქარე ეტაპობრივად მცირდება, მაგრამ არა ამ მნიშვნელობებზე ქვემოთ.</string>
+    <string name="thermal_fastest_core">ყველაზე სწრაფი ბირთვი</string>
+    <string name="thermal_performance_cores">წარმადობის ბირთვები</string>
+    <string name="thermal_graphics">გრაფიკა</string>
+    <string name="thermal_below">%1$s-ზე ქვემოთ</string>
+    <string name="thermal_from">%1$s-დან</string>
+    <string name="thermal_never">არასოდეს</string>
+    <string name="thermal_effects_title">სიცხის სხვა ეფექტები</string>
+    <string name="thermal_effect_charging">დატენვა ნელდება</string>
+    <string name="thermal_effect_brightness">ეკრანის სიკაშკაშე მცირდება</string>
+    <string name="thermal_effect_hbm">მაღალი სიკაშკაშის რეჟიმი ითიშება</string>
+    <string name="thermal_effect_data">მობილური ინტერნეტი ნელდება</string>
+    <string name="thermal_effect_cores">სწრაფი ბირთვები დროებით ჩერდება</string>
+    <string name="thermal_hot_confirm_title">გსურთ „%1$s“ პროფილის გამოყენება?</string>
+    <string name="thermal_hot_confirm_summary">ეს პროფილი ტელეფონს შენელებამდე გაცილებით მეტად გაცხელების საშუალებას აძლევს. ის გამოიყენება, როცა ეს აპი გახსნილია:\n\n%1$s\n%2$s</string>
+</resources>

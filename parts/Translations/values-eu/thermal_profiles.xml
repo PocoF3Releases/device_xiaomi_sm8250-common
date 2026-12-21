@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Egunerokorako profila. Abiadura maximoa zertxobait murrizten da, telefonoa hotz dagoenean ere.</string>
+    <string name="thermal_about_calls">Abiadura txikia eta karga motela une oro, telefonoa belarriaren ondoan bero ez dadin.</string>
+    <string name="thermal_about_camera">Abiadura osoa telefonoa hotz dagoenean; gero, goiz moteltzen du. Kamerarako egina.</string>
+    <string name="thermal_about_sustained_gaming">Azkarra telefonoa hotz dagoen bitartean; gero, pixkanaka motelago. Saio luzeetarako.</string>
+    <string name="thermal_about_no_limits">Abiadura osoari denbora gehienez eusten diona. Beroak ez du inoiz pantaila iluntzen, ez eta datu-konexioa moteltzen ere. Telefonoa gehien berotzen duen profila.</string>
+    <string name="thermal_about_per_normal">“Orekatua” profilaren antzekoa, baina abiadura osoan telefonoa hotz dagoen bitartean.</string>
+    <string name="thermal_headline">Gehienez %1$s; moteldu egiten da %2$s edo gehiagorekin</string>
+    <string name="thermal_automatic_title">Profil automatikoak</string>
+    <string name="thermal_automatic_summary">Jokoek, kamerak eta deiek profil egokia jasotzen dute. Zure aukerek lehentasuna dute.</string>
+    <string name="thermal_temperature_title">Telefonoaren tenperatura</string>
+    <string name="thermal_info_intro">Profil bakoitzak zer mugatzen duen telefonoa berotu ahala.</string>
+    <string name="thermal_limits_title">Abiadura maximoa</string>
+    <string name="thermal_limits_note">Goiko mugak dira hauek. Telefonoak motelago funtzionatzen du egiteko gutxiago duenean. Berotzean, pixkanaka moteltzen da, baina ez balio hauen azpitik.</string>
+    <string name="thermal_fastest_core">Nukleorik azkarrena</string>
+    <string name="thermal_performance_cores">Errendimendu handiko nukleoak</string>
+    <string name="thermal_graphics">Grafikoak</string>
+    <string name="thermal_below">%1$s baino gutxiago</string>
+    <string name="thermal_from">%1$s edo gehiago</string>
+    <string name="thermal_never">Inoiz ez</string>
+    <string name="thermal_effects_title">Beroaren beste ondorio batzuk</string>
+    <string name="thermal_effect_charging">Karga moteldu egiten da</string>
+    <string name="thermal_effect_brightness">Pantaila ilundu egiten da</string>
+    <string name="thermal_effect_hbm">Distira handiko modua desaktibatu egiten da</string>
+    <string name="thermal_effect_data">Datu-konexioa moteldu egiten da</string>
+    <string name="thermal_effect_cores">Nukleo azkarrak pausatu egiten dira</string>
+    <string name="thermal_hot_confirm_title">“%1$s” erabili nahi duzu?</string>
+    <string name="thermal_hot_confirm_summary">Profil honekin, telefonoa askoz gehiago berotzen da moteldu aurretik. Aplikazio hau irekita dagoen bitartean erabiltzen da:\n\n%1$s\n%2$s</string>
+</resources>

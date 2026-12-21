@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profiel vir alledaagse gebruik. Die topspoed is effens laer, selfs wanneer die foon koel is.</string>
+    <string name="thermal_about_calls">Altyd lae spoed en stadige laai, sodat die foon koel bly teen jou oor.</string>
+    <string name="thermal_about_camera">Volle spoed wanneer die foon koel is, maar raak vroeg stadiger. Gemaak vir die kamera.</string>
+    <string name="thermal_about_sustained_gaming">Vinnig terwyl die foon koel is, dan stap vir stap stadiger. Vir lang sessies.</string>
+    <string name="thermal_about_no_limits">Volle spoed vir die langste tyd. Hitte verdof nooit die skerm nie en maak mobiele data nooit stadiger nie. Die profiel waarmee die foon die warmste word.</string>
+    <string name="thermal_about_per_normal">Soos “Gebalanseerd”, maar teen volle spoed terwyl die foon koel is.</string>
+    <string name="thermal_headline">Tot %1$s, raak stadiger vanaf %2$s</string>
+    <string name="thermal_automatic_title">Outomatiese profiele</string>
+    <string name="thermal_automatic_summary">Speletjies, die kamera en oproepe kry ’n geskikte profiel. Jou eie keuses kom eerste.</string>
+    <string name="thermal_temperature_title">Foontemperatuur</string>
+    <string name="thermal_info_intro">Wat elke profiel beperk namate die foon warmer word.</string>
+    <string name="thermal_limits_title">Hoogste spoed</string>
+    <string name="thermal_limits_note">Dit is boonste perke. Die foon werk stadiger wanneer dit minder het om te doen. Soos dit warmer word, vertraag dit stap vir stap tot hoogstens hierdie waardes.</string>
+    <string name="thermal_fastest_core">Vinnigste kern</string>
+    <string name="thermal_performance_cores">Werkverrigtingkerne</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">Onder %1$s</string>
+    <string name="thermal_from">Vanaf %1$s</string>
+    <string name="thermal_never">Nooit</string>
+    <string name="thermal_effects_title">Ander uitwerkings van hitte</string>
+    <string name="thermal_effect_charging">Laai word stadiger</string>
+    <string name="thermal_effect_brightness">Skerm word dowwer</string>
+    <string name="thermal_effect_hbm">Hoëhelderheidsmodus skakel af</string>
+    <string name="thermal_effect_data">Mobiele data word stadiger</string>
+    <string name="thermal_effect_cores">Vinnige kerne word onderbreek</string>
+    <string name="thermal_hot_confirm_title">Gebruik “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Hierdie profiel laat die foon baie warmer word voordat dit stadiger raak. Dit word gebruik terwyl hierdie toepassing oop is:\n\n%1$s\n%2$s</string>
+</resources>

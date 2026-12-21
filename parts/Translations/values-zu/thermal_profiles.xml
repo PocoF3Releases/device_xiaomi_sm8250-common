@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Iphrofayela yansuku zonke. Isivinini esiphezulu sincishiswa kancane, ngisho noma ifoni ingashisi.</string>
+    <string name="thermal_about_calls">Isivinini esiphansi nokushaja kancane ngaso sonke isikhathi, ukuze ifoni ingashisi endlebeni yakho.</string>
+    <string name="thermal_about_camera">Isivinini esigcwele uma ifoni ingashisi, bese yehlisa isivinini kusenesikhathi. Yenzelwe ikhamera.</string>
+    <string name="thermal_about_sustained_gaming">Iyashesha uma ifoni ipholile, bese yehla kancane kancane. Eyeseshini ezinde.</string>
+    <string name="thermal_about_no_limits">Isivinini esigcwele isikhathi eside kunazo zonke. Ukushisa akulokothi kufiphaze isikrini noma kwehlise isivinini sedatha yeselula. Iphrofayela eshisa kakhulu kunazo zonke.</string>
+    <string name="thermal_about_per_normal">Ifana ne-“Okulinganisekile”, kodwa isebenza ngesivinini esigcwele uma ifoni ingashisi.</string>
+    <string name="thermal_headline">Kufika ku-%1$s, isivinini sehla kusuka ku-%2$s</string>
+    <string name="thermal_automatic_title">Amaphrofayela azenzakalelayo</string>
+    <string name="thermal_automatic_summary">Amageyimu, ikhamera nezingcingo kuthola iphrofayela efanele. Okukhethayo wena kuza kuqala.</string>
+    <string name="thermal_temperature_title">Izinga lokushisa lefoni</string>
+    <string name="thermal_info_intro">Lokho okukhawulwa yiphrofayela ngayinye njengoba ifoni ifudumala.</string>
+    <string name="thermal_limits_title">Isivinini esiphezulu kakhulu</string>
+    <string name="thermal_limits_note">Le yimikhawulo ephezulu. Ifoni isebenza ngesivinini esiphansi uma kunomsebenzi omncane. Uma ishisa, isivinini yehla kancane kancane, kodwa hhayi ngaphansi kwalawa manani.</string>
+    <string name="thermal_fastest_core">I-core eshesha kakhulu</string>
+    <string name="thermal_performance_cores">Ama-core okusebenza okuphezulu</string>
+    <string name="thermal_graphics">Ihluzo</string>
+    <string name="thermal_below">Ngaphansi kuka-%1$s</string>
+    <string name="thermal_from">Kusuka ku-%1$s</string>
+    <string name="thermal_never">Akwenzeki</string>
+    <string name="thermal_effects_title">Eminye imithelela yokushisa</string>
+    <string name="thermal_effect_charging">Ukushaja kuyehla isivinini</string>
+    <string name="thermal_effect_brightness">Isikrini siyafiphala</string>
+    <string name="thermal_effect_hbm">Imodi yokukhanya okuphezulu iyavaleka</string>
+    <string name="thermal_effect_data">Idatha yeselula iyehla isivinini</string>
+    <string name="thermal_effect_cores">Ama-core asheshayo ayama okwesikhashana</string>
+    <string name="thermal_hot_confirm_title">Sebenzisa i-“%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Le phrofayela ivumela ifoni ishise kakhulu ngaphambi kokwehlisa isivinini. Isetshenziswa ngenkathi lolu hlelo lokusebenza luvuliwe:\n\n%1$s\n%2$s</string>
+</resources>

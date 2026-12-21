@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Профиль на каждый день. Максимальная скорость немного снижена, даже если телефон не нагрет.</string>
+    <string name="thermal_about_calls">Постоянно низкая скорость и медленная зарядка, чтобы телефон не грелся возле уха.</string>
+    <string name="thermal_about_camera">Полная скорость, пока телефон не нагрелся, затем раннее замедление. Создан для камеры.</string>
+    <string name="thermal_about_sustained_gaming">Быстро, пока телефон не нагрелся, затем постепенное замедление. Для долгих игр.</string>
+    <string name="thermal_about_no_limits">Дольше других профилей сохраняет полную скорость. Из-за нагрева экран не тускнеет, а мобильный интернет не замедляется. Самый горячий профиль.</string>
+    <string name="thermal_about_per_normal">Как «Сбалансированный», но с полной скоростью, пока телефон не нагрелся.</string>
+    <string name="thermal_headline">До %1$s, замедление от %2$s</string>
+    <string name="thermal_automatic_title">Автоматические профили</string>
+    <string name="thermal_automatic_summary">Игры, камера, звонки и главный экран получают подходящий профиль в любом приложении. Во время звонка игра сохраняет свой профиль. Профили, которые вы задали приложениям, важнее.</string>
+    <string name="thermal_automatic_paused">Приостановлено: выбранный ниже системный профиль действует для всех приложений. Чтобы использовать автоматические профили, выберите «Сбалансированный».</string>
+    <string name="thermal_situation_games">Игры</string>
+    <string name="thermal_situation_camera">Камера и видеозвонки</string>
+    <string name="thermal_situation_calls">Звонки</string>
+    <string name="thermal_situation_home">Главный экран</string>
+    <string name="thermal_apps_title">Приложения</string>
+    <string name="thermal_apps_games">Эти приложения получают профиль для игр, пока они видны на экране. Новые игры добавляются автоматически.</string>
+    <string name="thermal_apps_camera">Эти приложения получают профиль камеры, пока используют камеру. Добавляйте и убирайте приложения переключателями.</string>
+    <string name="thermal_apps_calls">Эти приложения получают профиль звонков во время своих звонков. Добавляйте и убирайте приложения переключателями.</string>
+    <string name="thermal_apps_home">Эти лаунчеры получают профиль главного экрана.</string>
+    <string name="thermal_app_recognized">Распознано автоматически</string>
+    <string name="thermal_app_your_choice">Ваш выбор</string>
+    <string name="thermal_app_own_profile">Использует собственный профиль: %1$s</string>
+    <string name="thermal_recent_title">Недавно применено</string>
+    <string name="thermal_temperature_title">Температура телефона</string>
+    <string name="thermal_info_intro">Что ограничивает каждый профиль по мере нагрева телефона.</string>
+    <string name="thermal_limits_title">Максимальная скорость</string>
+    <string name="thermal_limits_note">Это верхние пределы. При небольшой нагрузке телефон работает медленнее. При нагреве скорость снижается постепенно, но не ниже этих значений.</string>
+    <string name="thermal_fastest_core">Самое быстрое ядро</string>
+    <string name="thermal_performance_cores">Производительные ядра</string>
+    <string name="thermal_graphics">Графика</string>
+    <string name="thermal_below">Ниже %1$s</string>
+    <string name="thermal_from">От %1$s</string>
+    <string name="thermal_never">Никогда</string>
+    <string name="thermal_effects_title">Другие последствия нагрева</string>
+    <string name="thermal_effect_charging">Зарядка замедляется</string>
+    <string name="thermal_effect_brightness">Экран тускнеет</string>
+    <string name="thermal_effect_hbm">Режим высокой яркости отключается</string>
+    <string name="thermal_effect_data">Мобильный интернет замедляется</string>
+    <string name="thermal_effect_cores">Быстрые ядра приостанавливаются</string>
+    <string name="thermal_hot_confirm_title">Использовать профиль «%1$s»?</string>
+    <string name="thermal_hot_confirm_summary">С этим профилем телефон нагревается гораздо сильнее, прежде чем снизить скорость. Он действует, пока открыто это приложение:\n\n%1$s\n%2$s</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">அன்றாடப் பயன்பாட்டிற்கான சுயவிவரம். மொபைல் குளிர்ச்சியாக இருந்தாலும் அதிகபட்ச வேகம் சற்று குறைக்கப்பட்டிருக்கும்.</string>
+    <string name="thermal_about_calls">காதருகே மொபைல் குளிர்ச்சியாக இருக்க, எப்போதும் குறைந்த வேகம் மற்றும் மெதுவான சார்ஜிங்.</string>
+    <string name="thermal_about_camera">மொபைல் குளிர்ச்சியாக இருக்கும்போது முழு வேகம், பிறகு விரைவிலேயே வேகம் குறையும். கேமராவுக்காக உருவாக்கப்பட்டது.</string>
+    <string name="thermal_about_sustained_gaming">ஃபோன் குளிர்ச்சியாக இருக்கும்போது வேகம், பிறகு படிப்படியாகக் குறையும். நீண்ட நேரம் விளையாட.</string>
+    <string name="thermal_about_no_limits">மிக நீண்ட நேரம் முழு வேகம். வெப்பத்தால் திரை ஒருபோதும் மங்காது, மொபைல் டேட்டாவின் வேகமும் குறையாது. இந்தச் சுயவிவரத்தில்தான் மொபைல் மிக அதிகமாகச் சூடாகும்.</string>
+    <string name="thermal_about_per_normal">“சமநிலை” சுயவிவரத்தைப் போன்றது, ஆனால் மொபைல் குளிர்ச்சியாக இருக்கும்போது முழு வேகத்தில் இயங்கும்.</string>
+    <string name="thermal_headline">%1$s வரை, %2$s முதல் வேகம் குறையும்</string>
+    <string name="thermal_automatic_title">தானியங்கு சுயவிவரங்கள்</string>
+    <string name="thermal_automatic_summary">கேம்கள், கேமரா, அழைப்புகளுக்குப் பொருத்தமான சுயவிவரம் கிடைக்கும். உங்கள் தேர்வுகளுக்கே முன்னுரிமை.</string>
+    <string name="thermal_temperature_title">மொபைலின் வெப்பநிலை</string>
+    <string name="thermal_info_intro">மொபைல் சூடாகும்போது ஒவ்வொரு சுயவிவரமும் எவற்றைக் கட்டுப்படுத்துகிறது என்ற விவரம்.</string>
+    <string name="thermal_limits_title">அதிகபட்ச வேகம்</string>
+    <string name="thermal_limits_note">இவை அதிகபட்ச வரம்புகள். வேலை குறைவாக இருக்கும்போது மொபைல் இதைவிடக் குறைந்த வேகத்தில் இயங்கும். சூடாகும்போது வேகம் படிப்படியாகக் குறையும், ஆனால் இந்த மதிப்புகளுக்குக் கீழே செல்லாது.</string>
+    <string name="thermal_fastest_core">அதிவேக கோர்</string>
+    <string name="thermal_performance_cores">செயல்திறன் கோர்கள்</string>
+    <string name="thermal_graphics">கிராஃபிக்ஸ்</string>
+    <string name="thermal_below">%1$sக்குக் கீழ்</string>
+    <string name="thermal_from">%1$s முதல்</string>
+    <string name="thermal_never">ஒருபோதும் இல்லை</string>
+    <string name="thermal_effects_title">வெப்பத்தின் பிற விளைவுகள்</string>
+    <string name="thermal_effect_charging">சார்ஜிங் வேகம் குறையும்</string>
+    <string name="thermal_effect_brightness">திரை மங்கலாகும்</string>
+    <string name="thermal_effect_hbm">அதிக பிரகாச பயன்முறை முடக்கப்படும்</string>
+    <string name="thermal_effect_data">மொபைல் டேட்டா வேகம் குறையும்</string>
+    <string name="thermal_effect_cores">வேகமான கோர்கள் சிறிது நேரம் நிறுத்தப்படும்</string>
+    <string name="thermal_hot_confirm_title">“%1$s” சுயவிவரத்தைப் பயன்படுத்தவா?</string>
+    <string name="thermal_hot_confirm_summary">இந்தச் சுயவிவரத்தில், வேகம் குறைவதற்கு முன் மொபைல் மிகவும் அதிகமாகச் சூடாகலாம். இந்த ஆப்ஸ் திறந்திருக்கும்போது இது பயன்படுத்தப்படும்:\n\n%1$s\n%2$s</string>
+</resources>

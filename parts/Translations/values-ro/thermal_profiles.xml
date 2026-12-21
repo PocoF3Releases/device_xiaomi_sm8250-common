@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil pentru uz zilnic. Viteza maximă este puțin redusă, chiar și când telefonul este rece.</string>
+    <string name="thermal_about_calls">Viteză mică și încărcare lentă tot timpul, pentru ca telefonul să rămână rece la ureche.</string>
+    <string name="thermal_about_camera">Viteză maximă când telefonul este rece, apoi încetinește devreme. Creat pentru cameră.</string>
+    <string name="thermal_about_sustained_gaming">Rapid cât timp telefonul e rece, apoi scade treptat. Pentru sesiuni lungi.</string>
+    <string name="thermal_about_no_limits">Viteză maximă pentru cel mai mult timp. Căldura nu reduce niciodată luminozitatea ecranului și nu încetinește datele mobile. Profilul cu cea mai mare încălzire.</string>
+    <string name="thermal_about_per_normal">Ca „Echilibrat”, dar la viteză maximă cât timp telefonul este rece.</string>
+    <string name="thermal_headline">Până la %1$s, încetinește de la %2$s</string>
+    <string name="thermal_automatic_title">Profiluri automate</string>
+    <string name="thermal_automatic_summary">Jocurile, camera și apelurile primesc un profil potrivit. Alegerile tale au prioritate.</string>
+    <string name="thermal_temperature_title">Temperatura telefonului</string>
+    <string name="thermal_info_intro">Ce limitează fiecare profil pe măsură ce telefonul se încălzește.</string>
+    <string name="thermal_limits_title">Viteza maximă</string>
+    <string name="thermal_limits_note">Acestea sunt limite superioare. Telefonul funcționează mai lent ori de câte ori are mai puțin de lucru. Când se încălzește, viteza scade treptat, dar nu sub aceste valori.</string>
+    <string name="thermal_fastest_core">Cel mai rapid nucleu</string>
+    <string name="thermal_performance_cores">Nuclee de performanță</string>
+    <string name="thermal_graphics">Grafică</string>
+    <string name="thermal_below">Sub %1$s</string>
+    <string name="thermal_from">De la %1$s</string>
+    <string name="thermal_never">Niciodată</string>
+    <string name="thermal_effects_title">Alte efecte ale căldurii</string>
+    <string name="thermal_effect_charging">Încărcarea încetinește</string>
+    <string name="thermal_effect_brightness">Ecranul devine mai întunecat</string>
+    <string name="thermal_effect_hbm">Modul luminozitate ridicată se dezactivează</string>
+    <string name="thermal_effect_data">Datele mobile încetinesc</string>
+    <string name="thermal_effect_cores">Nucleele rapide intră în pauză</string>
+    <string name="thermal_hot_confirm_title">Folosești „%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Acest profil lasă telefonul să se încălzească mult mai tare înainte să încetinească. Este folosit cât timp această aplicație este deschisă:\n\n%1$s\n%2$s</string>
+</resources>

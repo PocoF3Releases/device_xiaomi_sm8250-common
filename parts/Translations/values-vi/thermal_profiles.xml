@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Cấu hình dùng hằng ngày. Tốc độ tối đa giảm nhẹ, ngay cả khi điện thoại còn mát.</string>
+    <string name="thermal_about_calls">Luôn chạy ở tốc độ thấp và sạc chậm để máy không nóng khi áp vào tai.</string>
+    <string name="thermal_about_camera">Chạy hết tốc độ khi máy còn mát, sau đó giảm tốc sớm. Dành cho máy ảnh.</string>
+    <string name="thermal_about_sustained_gaming">Nhanh khi điện thoại còn mát, sau đó giảm dần từng bước. Dành cho phiên chơi dài.</string>
+    <string name="thermal_about_no_limits">Chạy hết tốc độ lâu nhất. Nhiệt độ không bao giờ làm tối màn hình hay làm chậm dữ liệu di động. Đây là cấu hình khiến máy nóng nhất.</string>
+    <string name="thermal_about_per_normal">Giống như “Cân bằng”, nhưng chạy hết tốc độ khi điện thoại còn mát.</string>
+    <string name="thermal_headline">Tối đa %1$s, giảm tốc từ %2$s</string>
+    <string name="thermal_automatic_title">Hồ sơ tự động</string>
+    <string name="thermal_automatic_summary">Trò chơi, máy ảnh, cuộc gọi và màn hình chính nhận cấu hình phù hợp trong mọi ứng dụng. Trò chơi giữ nguyên cấu hình khi có cuộc gọi. Cấu hình bạn tự đặt cho ứng dụng được ưu tiên.</string>
+    <string name="thermal_automatic_paused">Đã tạm dừng vì cấu hình hệ thống bên dưới áp dụng cho mọi ứng dụng. Chọn Cân bằng để dùng cấu hình tự động.</string>
+    <string name="thermal_situation_games">Trò chơi</string>
+    <string name="thermal_situation_camera">Máy ảnh và cuộc gọi video</string>
+    <string name="thermal_situation_calls">Cuộc gọi</string>
+    <string name="thermal_situation_home">Màn hình chính</string>
+    <string name="thermal_apps_title">Ứng dụng</string>
+    <string name="thermal_apps_games">Các ứng dụng này nhận cấu hình trò chơi khi đang hiển thị. Trò chơi mới được thêm tự động.</string>
+    <string name="thermal_apps_camera">Các ứng dụng này nhận cấu hình máy ảnh khi dùng máy ảnh. Dùng các công tắc để thêm hoặc bớt ứng dụng.</string>
+    <string name="thermal_apps_calls">Các ứng dụng này nhận cấu hình cuộc gọi trong cuộc gọi của chính chúng. Dùng các công tắc để thêm hoặc bớt ứng dụng.</string>
+    <string name="thermal_apps_home">Các trình khởi chạy này nhận cấu hình màn hình chính.</string>
+    <string name="thermal_app_recognized">Được nhận dạng tự động</string>
+    <string name="thermal_app_your_choice">Lựa chọn của bạn</string>
+    <string name="thermal_app_own_profile">Dùng cấu hình riêng: %1$s</string>
+    <string name="thermal_recent_title">Áp dụng gần đây</string>
+    <string name="thermal_temperature_title">Nhiệt độ điện thoại</string>
+    <string name="thermal_info_intro">Những gì mỗi cấu hình giới hạn khi điện thoại nóng dần lên.</string>
+    <string name="thermal_limits_title">Tốc độ cao nhất</string>
+    <string name="thermal_limits_note">Đây là các giới hạn trên. Điện thoại chạy chậm hơn khi có ít việc cần xử lý. Khi nóng, tốc độ giảm dần từng bước nhưng không thấp hơn các giá trị này.</string>
+    <string name="thermal_fastest_core">Lõi nhanh nhất</string>
+    <string name="thermal_performance_cores">Lõi hiệu năng cao</string>
+    <string name="thermal_graphics">Đồ họa</string>
+    <string name="thermal_below">Dưới %1$s</string>
+    <string name="thermal_from">Từ %1$s</string>
+    <string name="thermal_never">Không bao giờ</string>
+    <string name="thermal_effects_title">Các ảnh hưởng khác của nhiệt</string>
+    <string name="thermal_effect_charging">Sạc chậm lại</string>
+    <string name="thermal_effect_brightness">Màn hình tối đi</string>
+    <string name="thermal_effect_hbm">Chế độ độ sáng cao tắt</string>
+    <string name="thermal_effect_data">Dữ liệu di động chậm lại</string>
+    <string name="thermal_effect_cores">Các lõi nhanh tạm ngừng</string>
+    <string name="thermal_hot_confirm_title">Dùng “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Cấu hình này để điện thoại nóng hơn nhiều rồi mới giảm tốc. Cấu hình được dùng khi ứng dụng này đang mở:\n\n%1$s\n%2$s</string>
+</resources>

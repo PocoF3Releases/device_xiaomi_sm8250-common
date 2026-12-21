@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">普段使い向けのプロファイルです。スマートフォンが熱くないときでも、最高速度を少し抑えます。</string>
+    <string name="thermal_about_calls">耳に当てても熱くならないよう、常に低速で動作し、ゆっくり充電します。</string>
+    <string name="thermal_about_camera">本体が熱くないときは最高速度で動作し、その後は早めに速度を落とします。カメラ向けです。</string>
+    <string name="thermal_about_sustained_gaming">本体が冷えている間は高速で動作し、その後は段階的に下げます。長時間のプレイ向けです。</string>
+    <string name="thermal_about_no_limits">最高速度を最も長く保ちます。熱くなっても画面を暗くしたり、モバイルデータを遅くしたりしません。最も高温になるプロファイルです。</string>
+    <string name="thermal_about_per_normal">「バランス」と同様ですが、本体が熱くないときは最高速度で動作します。</string>
+    <string name="thermal_headline">最大 %1$s、%2$sから減速</string>
+    <string name="thermal_automatic_title">自動プロファイル</string>
+    <string name="thermal_automatic_summary">ゲーム、カメラ、通話、ホーム画面には、どのアプリでも適切なプロファイルが使われます。通話中もゲームのプロファイルは変わりません。アプリに自分で設定したプロファイルが優先されます。</string>
+    <string name="thermal_automatic_paused">下のシステム プロファイルがすべてのアプリに適用されるため、一時停止中です。自動プロファイルを使うには「バランス」を選択してください。</string>
+    <string name="thermal_situation_games">ゲーム</string>
+    <string name="thermal_situation_camera">カメラとビデオ通話</string>
+    <string name="thermal_situation_calls">通話</string>
+    <string name="thermal_situation_home">ホーム画面</string>
+    <string name="thermal_apps_title">アプリ</string>
+    <string name="thermal_apps_games">表示されている間、ゲーム用のプロファイルが使われるアプリです。新しいゲームは自動的に追加されます。</string>
+    <string name="thermal_apps_camera">カメラの使用中にカメラ用のプロファイルが使われるアプリです。スイッチでアプリを追加または除外できます。</string>
+    <string name="thermal_apps_calls">そのアプリでの通話中に通話用のプロファイルが使われるアプリです。スイッチでアプリを追加または除外できます。</string>
+    <string name="thermal_apps_home">ホーム画面用のプロファイルが使われるランチャーです。</string>
+    <string name="thermal_app_recognized">自動的に認識</string>
+    <string name="thermal_app_your_choice">自分で選択</string>
+    <string name="thermal_app_own_profile">独自のプロファイルを使用: %1$s</string>
+    <string name="thermal_recent_title">最近の適用</string>
+    <string name="thermal_temperature_title">本体の温度</string>
+    <string name="thermal_info_intro">本体の温度が上がったときに各プロファイルが制限する内容です。</string>
+    <string name="thermal_limits_title">最高速度</string>
+    <string name="thermal_limits_note">これらは上限値です。処理が少ないときは、これより低い速度で動作します。温度が上がると段階的に遅くなりますが、これらの値より下がることはありません。</string>
+    <string name="thermal_fastest_core">最速コア</string>
+    <string name="thermal_performance_cores">高性能コア</string>
+    <string name="thermal_graphics">グラフィック</string>
+    <string name="thermal_below">%1$s未満</string>
+    <string name="thermal_from">%1$s以上</string>
+    <string name="thermal_never">なし</string>
+    <string name="thermal_effects_title">熱によるその他の影響</string>
+    <string name="thermal_effect_charging">充電が遅くなる</string>
+    <string name="thermal_effect_brightness">画面が暗くなる</string>
+    <string name="thermal_effect_hbm">高輝度モードがオフになる</string>
+    <string name="thermal_effect_data">モバイルデータが遅くなる</string>
+    <string name="thermal_effect_cores">高速コアが一時停止する</string>
+    <string name="thermal_hot_confirm_title">「%1$s」を使用しますか？</string>
+    <string name="thermal_hot_confirm_summary">このプロファイルでは、本体がかなり熱くなるまで速度が落ちません。次のアプリを開いている間に使用されます:\n\n%1$s\n%2$s</string>
+</resources>

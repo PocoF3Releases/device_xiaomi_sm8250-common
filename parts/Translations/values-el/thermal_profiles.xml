@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Προφίλ για καθημερινή χρήση. Η μέγιστη ταχύτητα είναι ελαφρώς μειωμένη, ακόμα και όταν το τηλέφωνο είναι δροσερό.</string>
+    <string name="thermal_about_calls">Χαμηλή ταχύτητα και αργή φόρτιση συνεχώς, για να μένει το τηλέφωνο δροσερό στο αυτί σας.</string>
+    <string name="thermal_about_camera">Πλήρης ταχύτητα όταν το τηλέφωνο είναι δροσερό, αλλά επιβραδύνει νωρίς. Σχεδιασμένο για την κάμερα.</string>
+    <string name="thermal_about_sustained_gaming">Γρήγορο όσο το τηλέφωνο είναι κρύο και μετά σταδιακή μείωση. Για πολύωρο παιχνίδι.</string>
+    <string name="thermal_about_no_limits">Πλήρης ταχύτητα για τον περισσότερο χρόνο. Η θερμότητα δεν μειώνει ποτέ τη φωτεινότητα της οθόνης ούτε επιβραδύνει τα δεδομένα κινητής τηλεφωνίας. Το πιο θερμό προφίλ.</string>
+    <string name="thermal_about_per_normal">Όπως το «Ισορροπημένο», αλλά με πλήρη ταχύτητα όσο το τηλέφωνο είναι δροσερό.</string>
+    <string name="thermal_headline">Έως %1$s, επιβραδύνει από τους %2$s</string>
+    <string name="thermal_automatic_title">Αυτόματα προφίλ</string>
+    <string name="thermal_automatic_summary">Τα παιχνίδια, η κάμερα και οι κλήσεις παίρνουν κατάλληλο προφίλ. Οι δικές σας επιλογές έχουν προτεραιότητα.</string>
+    <string name="thermal_temperature_title">Θερμοκρασία τηλεφώνου</string>
+    <string name="thermal_info_intro">Τι περιορίζει κάθε προφίλ καθώς ζεσταίνεται το τηλέφωνο.</string>
+    <string name="thermal_limits_title">Μέγιστη ταχύτητα</string>
+    <string name="thermal_limits_note">Αυτά είναι ανώτατα όρια. Το τηλέφωνο λειτουργεί πιο αργά όποτε έχει λιγότερη δουλειά. Όταν ζεσταίνεται, η ταχύτητα μειώνεται σταδιακά, αλλά όχι κάτω από αυτές τις τιμές.</string>
+    <string name="thermal_fastest_core">Ταχύτερος πυρήνας</string>
+    <string name="thermal_performance_cores">Πυρήνες απόδοσης</string>
+    <string name="thermal_graphics">Γραφικά</string>
+    <string name="thermal_below">Κάτω από %1$s</string>
+    <string name="thermal_from">Από %1$s</string>
+    <string name="thermal_never">Ποτέ</string>
+    <string name="thermal_effects_title">Άλλες επιδράσεις της θερμότητας</string>
+    <string name="thermal_effect_charging">Η φόρτιση επιβραδύνεται</string>
+    <string name="thermal_effect_brightness">Η οθόνη σκουραίνει</string>
+    <string name="thermal_effect_hbm">Η λειτουργία υψηλής φωτεινότητας απενεργοποιείται</string>
+    <string name="thermal_effect_data">Τα δεδομένα κινητής τηλεφωνίας επιβραδύνονται</string>
+    <string name="thermal_effect_cores">Οι γρήγοροι πυρήνες τίθενται σε παύση</string>
+    <string name="thermal_hot_confirm_title">Χρήση του προφίλ «%1$s»;</string>
+    <string name="thermal_hot_confirm_summary">Αυτό το προφίλ αφήνει το τηλέφωνο να ζεσταθεί πολύ περισσότερο πριν επιβραδύνει. Χρησιμοποιείται όσο αυτή η εφαρμογή είναι ανοικτή:\n\n%1$s\n%2$s</string>
+</resources>

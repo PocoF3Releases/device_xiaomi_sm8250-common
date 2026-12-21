@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">روزمرہ کا پروفائل۔ فون ٹھنڈا ہو تب بھی زیادہ سے زیادہ رفتار تھوڑی کم رہتی ہے۔</string>
+    <string name="thermal_about_calls">ہر وقت کم رفتار اور سست چارجنگ، تاکہ فون کان کے پاس ٹھنڈا رہے۔</string>
+    <string name="thermal_about_camera">فون ٹھنڈا ہو تو پوری رفتار، پھر رفتار جلد کم ہو جاتی ہے۔ کیمرے کے لیے بنایا گیا۔</string>
+    <string name="thermal_about_sustained_gaming">فون ٹھنڈا ہونے پر تیز، پھر مرحلہ وار سست۔ طویل سیشنز کے لیے۔</string>
+    <string name="thermal_about_no_limits">سب سے زیادہ دیر تک پوری رفتار۔ گرمی کی وجہ سے نہ کبھی اسکرین مدھم ہوتی ہے اور نہ موبائل ڈیٹا سست ہوتا ہے۔ اس پروفائل میں فون سب سے زیادہ گرم ہوتا ہے۔</string>
+    <string name="thermal_about_per_normal">“متوازن” جیسا، لیکن جب تک فون ٹھنڈا ہو پوری رفتار پر۔</string>
+    <string name="thermal_headline">%1$s تک، %2$s سے رفتار کم ہونا شروع</string>
+    <string name="thermal_automatic_title">خودکار پروفائلز</string>
+    <string name="thermal_automatic_summary">گیمز، کیمرا اور کالز کو مناسب پروفائل ملتا ہے۔ آپ کے اپنے انتخاب کو ترجیح حاصل ہے۔</string>
+    <string name="thermal_temperature_title">فون کا درجہ حرارت</string>
+    <string name="thermal_info_intro">فون گرم ہونے پر ہر پروفائل کن چیزوں کو محدود کرتا ہے۔</string>
+    <string name="thermal_limits_title">زیادہ سے زیادہ رفتار</string>
+    <string name="thermal_limits_note">یہ بالائی حدیں ہیں۔ جب کام کم ہو تو فون اس سے کم رفتار پر چلتا ہے۔ گرم ہونے پر رفتار مرحلہ وار کم ہوتی ہے، لیکن ان قدروں سے نیچے نہیں جاتی۔</string>
+    <string name="thermal_fastest_core">تیز ترین کور</string>
+    <string name="thermal_performance_cores">پرفارمنس کورز</string>
+    <string name="thermal_graphics">گرافکس</string>
+    <string name="thermal_below">%1$s سے کم</string>
+    <string name="thermal_from">%1$s سے</string>
+    <string name="thermal_never">کبھی نہیں</string>
+    <string name="thermal_effects_title">گرمی کے دیگر اثرات</string>
+    <string name="thermal_effect_charging">چارجنگ سست ہو جاتی ہے</string>
+    <string name="thermal_effect_brightness">اسکرین مدھم ہو جاتی ہے</string>
+    <string name="thermal_effect_hbm">زیادہ چمک موڈ بند ہو جاتا ہے</string>
+    <string name="thermal_effect_data">موبائل ڈیٹا سست ہو جاتا ہے</string>
+    <string name="thermal_effect_cores">تیز کورز عارضی طور پر رک جاتے ہیں</string>
+    <string name="thermal_hot_confirm_title">“%1$s” استعمال کریں؟</string>
+    <string name="thermal_hot_confirm_summary">یہ پروفائل رفتار کم کرنے سے پہلے فون کو کہیں زیادہ گرم ہونے دیتا ہے۔ یہ اس وقت استعمال ہوتا ہے جب یہ ایپ کھلی ہو:\n\n%1$s\n%2$s</string>
+</resources>

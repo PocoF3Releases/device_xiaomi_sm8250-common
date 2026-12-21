@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">रोज़मर्रा के इस्तेमाल के लिए प्रोफ़ाइल. फ़ोन ठंडा होने पर भी सबसे ज़्यादा स्पीड थोड़ी कम रखी जाती है.</string>
+    <string name="thermal_about_calls">हर समय कम स्पीड और धीमी चार्जिंग, ताकि कान से लगाने पर फ़ोन ठंडा रहे.</string>
+    <string name="thermal_about_camera">फ़ोन ठंडा होने पर पूरी स्पीड, फिर जल्दी ही स्पीड कम हो जाती है. कैमरे के लिए बनाया गया है.</string>
+    <string name="thermal_about_sustained_gaming">फ़ोन ठंडा रहने तक तेज़, फिर धीरे-धीरे धीमा. लंबे सेशन के लिए.</string>
+    <string name="thermal_about_no_limits">सबसे लंबे समय तक पूरी स्पीड. गर्मी की वजह से न कभी स्क्रीन की चमक कम होती है, न मोबाइल डेटा धीमा होता है. इस प्रोफ़ाइल में फ़ोन सबसे ज़्यादा गर्म होता है.</string>
+    <string name="thermal_about_per_normal">“संतुलित” प्रोफ़ाइल जैसा, लेकिन फ़ोन ठंडा रहने तक पूरी स्पीड.</string>
+    <string name="thermal_headline">%1$s तक, %2$s से स्पीड कम होने लगती है</string>
+    <string name="thermal_automatic_title">ऑटोमैटिक प्रोफ़ाइल</string>
+    <string name="thermal_automatic_summary">गेम, कैमरा और कॉल को सही प्रोफ़ाइल मिलती है. आपकी अपनी पसंद को प्राथमिकता मिलती है.</string>
+    <string name="thermal_temperature_title">फ़ोन का तापमान</string>
+    <string name="thermal_info_intro">फ़ोन गर्म होने पर हर प्रोफ़ाइल किन चीज़ों को सीमित करता है.</string>
+    <string name="thermal_limits_title">सबसे ज़्यादा स्पीड</string>
+    <string name="thermal_limits_note">ये ऊपरी सीमाएँ हैं. जब काम कम होता है, तब फ़ोन इससे धीमी स्पीड पर चलता है. गर्म होने पर स्पीड धीरे-धीरे कम होती है, लेकिन इन मानों से नीचे नहीं जाती.</string>
+    <string name="thermal_fastest_core">सबसे तेज़ कोर</string>
+    <string name="thermal_performance_cores">परफ़ॉर्मेंस कोर</string>
+    <string name="thermal_graphics">ग्राफ़िक्स</string>
+    <string name="thermal_below">%1$s से कम</string>
+    <string name="thermal_from">%1$s से</string>
+    <string name="thermal_never">कभी नहीं</string>
+    <string name="thermal_effects_title">गर्मी के दूसरे असर</string>
+    <string name="thermal_effect_charging">चार्जिंग धीमी होती है</string>
+    <string name="thermal_effect_brightness">स्क्रीन की चमक कम होती है</string>
+    <string name="thermal_effect_hbm">अधिक चमक वाला मोड बंद होता है</string>
+    <string name="thermal_effect_data">मोबाइल डेटा धीमा होता है</string>
+    <string name="thermal_effect_cores">तेज़ कोर कुछ देर के लिए रुकते हैं</string>
+    <string name="thermal_hot_confirm_title">“%1$s” का इस्तेमाल करें?</string>
+    <string name="thermal_hot_confirm_summary">इस प्रोफ़ाइल में स्पीड कम होने से पहले फ़ोन काफ़ी ज़्यादा गर्म हो सकता है. जब तक यह ऐप्लिकेशन खुला है, तब तक इसका इस्तेमाल होता है:\n\n%1$s\n%2$s</string>
+</resources>

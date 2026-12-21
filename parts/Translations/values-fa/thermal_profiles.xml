@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">نمایه روزمره. حداکثر سرعت حتی وقتی تلفن خنک است کمی کاهش می‌یابد.</string>
+    <string name="thermal_about_calls">سرعت کم و شارژ آهسته در همه حال، تا تلفن کنار گوشتان خنک بماند.</string>
+    <string name="thermal_about_camera">سرعت کامل وقتی تلفن خنک است، سپس کاهش زودهنگام سرعت. مخصوص دوربین.</string>
+    <string name="thermal_about_sustained_gaming">تا تلفن خنک است سریع، سپس مرحله‌به‌مرحله کندتر. برای بازی‌های طولانی.</string>
+    <string name="thermal_about_no_limits">سرعت کامل برای طولانی‌ترین مدت. گرما هرگز صفحه‌نمایش را کم‌نور یا داده تلفن همراه را کند نمی‌کند. تلفن با این نمایه بیش از همه داغ می‌شود.</string>
+    <string name="thermal_about_per_normal">مانند «متعادل»، اما تا وقتی تلفن خنک است با سرعت کامل.</string>
+    <string name="thermal_headline">تا %1$s، کاهش سرعت از %2$s</string>
+    <string name="thermal_automatic_title">نمایه‌های خودکار</string>
+    <string name="thermal_automatic_summary">بازی‌ها، دوربین و تماس‌ها نمایهٔ مناسب می‌گیرند. انتخاب‌های خودتان اولویت دارند.</string>
+    <string name="thermal_temperature_title">دمای تلفن</string>
+    <string name="thermal_info_intro">محدودیت‌هایی که هر نمایه با گرم شدن تلفن اعمال می‌کند.</string>
+    <string name="thermal_limits_title">حداکثر سرعت</string>
+    <string name="thermal_limits_note">این‌ها سقف سرعت هستند. هر وقت کار کمتری برای انجام دادن باشد، تلفن با سرعت پایین‌تری کار می‌کند. هنگام گرم شدن مرحله‌به‌مرحله کند می‌شود، اما از این مقادیر پایین‌تر نمی‌رود.</string>
+    <string name="thermal_fastest_core">سریع‌ترین هسته</string>
+    <string name="thermal_performance_cores">هسته‌های پرقدرت</string>
+    <string name="thermal_graphics">گرافیک</string>
+    <string name="thermal_below">کمتر از %1$s</string>
+    <string name="thermal_from">از %1$s</string>
+    <string name="thermal_never">هرگز</string>
+    <string name="thermal_effects_title">اثرهای دیگر گرما</string>
+    <string name="thermal_effect_charging">شارژ کند می‌شود</string>
+    <string name="thermal_effect_brightness">صفحه‌نمایش کم‌نورتر می‌شود</string>
+    <string name="thermal_effect_hbm">حالت روشنایی بالا خاموش می‌شود</string>
+    <string name="thermal_effect_data">داده تلفن همراه کند می‌شود</string>
+    <string name="thermal_effect_cores">هسته‌های سریع موقتاً متوقف می‌شوند</string>
+    <string name="thermal_hot_confirm_title">از «%1$s» استفاده شود؟</string>
+    <string name="thermal_hot_confirm_summary">این نمایه اجازه می‌دهد تلفن پیش از کاهش سرعت بسیار داغ‌تر شود. وقتی این برنامه باز است از آن استفاده می‌شود:\n\n%1$s\n%2$s</string>
+</resources>

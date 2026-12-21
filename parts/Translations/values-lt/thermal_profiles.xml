@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Kasdienis profilis. Didžiausia sparta šiek tiek sumažinta, net kai telefonas vėsus.</string>
+    <string name="thermal_about_calls">Visada maža sparta ir lėtas įkrovimas, kad telefonas prie ausies nekaistų.</string>
+    <string name="thermal_about_camera">Visa sparta, kol telefonas vėsus, tada ankstyvas sulėtėjimas. Skirta fotoaparatui.</string>
+    <string name="thermal_about_sustained_gaming">Greitas, kol telefonas vėsus, paskui lėtėja palaipsniui. Ilgam žaidimui.</string>
+    <string name="thermal_about_no_limits">Ilgiausiai išlaiko visą spartą. Dėl karščio ekranas niekada nepritemsta, o mobilusis internetas nesulėtėja. Telefonas įkaista labiau nei naudojant kitus profilius.</string>
+    <string name="thermal_about_per_normal">Kaip „Subalansuotas“, bet visa sparta, kol telefonas vėsus.</string>
+    <string name="thermal_headline">Iki %1$s, sulėtėja nuo %2$s</string>
+    <string name="thermal_automatic_title">Automatiniai profiliai</string>
+    <string name="thermal_automatic_summary">Žaidimai, kamera ir skambučiai gauna tinkamą profilį. Jūsų pasirinkimai svarbesni.</string>
+    <string name="thermal_temperature_title">Telefono temperatūra</string>
+    <string name="thermal_info_intro">Ką kiekvienas profilis riboja telefonui kaistant.</string>
+    <string name="thermal_limits_title">Didžiausia sparta</string>
+    <string name="thermal_limits_note">Tai viršutinės ribos. Kai telefonas turi mažiau darbo, jis veikia lėčiau. Kaisdamas telefonas lėtėja palaipsniui, bet ne žemiau šių reikšmių.</string>
+    <string name="thermal_fastest_core">Sparčiausias branduolys</string>
+    <string name="thermal_performance_cores">Našieji branduoliai</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">Žemiau %1$s</string>
+    <string name="thermal_from">Nuo %1$s</string>
+    <string name="thermal_never">Niekada</string>
+    <string name="thermal_effects_title">Kitas karščio poveikis</string>
+    <string name="thermal_effect_charging">Įkrovimas sulėtėja</string>
+    <string name="thermal_effect_brightness">Ekranas pritemsta</string>
+    <string name="thermal_effect_hbm">Didelio ryškumo režimas išsijungia</string>
+    <string name="thermal_effect_data">Mobilusis internetas sulėtėja</string>
+    <string name="thermal_effect_cores">Spartieji branduoliai pristabdomi</string>
+    <string name="thermal_hot_confirm_title">Naudoti profilį „%1$s“?</string>
+    <string name="thermal_hot_confirm_summary">Naudojant šį profilį telefonas įkaista daug labiau, kol sulėtėja. Jis naudojamas, kol ši programa atidaryta:\n\n%1$s\n%2$s</string>
+</resources>

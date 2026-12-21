@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Ամենօրյա պրոֆիլ։ Առավելագույն արագությունը մի փոքր նվազեցված է, նույնիսկ երբ հեռախոսը սառն է։</string>
+    <string name="thermal_about_calls">Միշտ ցածր արագություն և դանդաղ լիցքավորում, որպեսզի հեռախոսը չտաքանա ականջի մոտ։</string>
+    <string name="thermal_about_camera">Լրիվ արագություն, երբ հեռախոսը սառն է, այնուհետև վաղ դանդաղում։ Նախատեսված է տեսախցիկի համար։</string>
+    <string name="thermal_about_sustained_gaming">Արագ է, քանի դեռ հեռախոսը սառն է, ապա աստիճանաբար դանդաղում է։ Երկար խաղերի համար։</string>
+    <string name="thermal_about_no_limits">Լրիվ արագություն՝ ամենաերկար ժամանակ։ Տաքությունը երբեք չի խամրեցնում էկրանը և չի դանդաղեցնում բջջային ինտերնետը։ Այս պրոֆիլում հեռախոսն ամենաշատն է տաքանում։</string>
+    <string name="thermal_about_per_normal">Ինչպես «Հավասարակշռված» պրոֆիլը, բայց լրիվ արագությամբ, քանի դեռ հեռախոսը սառն է։</string>
+    <string name="thermal_headline">Մինչև %1$s, դանդաղում է %2$s-ից</string>
+    <string name="thermal_automatic_title">Ավտոմատ պրոֆիլներ</string>
+    <string name="thermal_automatic_summary">Խաղերը, տեսախցիկը և զանգերը ստանում են համապատասխան պրոֆիլ։ Ձեր ընտրությունն առաջնային է։</string>
+    <string name="thermal_temperature_title">Հեռախոսի ջերմաստիճանը</string>
+    <string name="thermal_info_intro">Ինչ է սահմանափակում յուրաքանչյուր պրոֆիլը, երբ հեռախոսը տաքանում է։</string>
+    <string name="thermal_limits_title">Առավելագույն արագություն</string>
+    <string name="thermal_limits_note">Սրանք վերին սահմաններ են։ Հեռախոսն ավելի դանդաղ է աշխատում, երբ անելիքը քիչ է։ Տաքանալիս արագությունն աստիճանաբար նվազում է, բայց ոչ այս արժեքներից ցածր։</string>
+    <string name="thermal_fastest_core">Ամենաարագ միջուկը</string>
+    <string name="thermal_performance_cores">Արտադրողական միջուկներ</string>
+    <string name="thermal_graphics">Գրաֆիկա</string>
+    <string name="thermal_below">%1$s-ից ցածր</string>
+    <string name="thermal_from">%1$s-ից</string>
+    <string name="thermal_never">Երբեք</string>
+    <string name="thermal_effects_title">Տաքության այլ ազդեցություններ</string>
+    <string name="thermal_effect_charging">Լիցքավորումը դանդաղում է</string>
+    <string name="thermal_effect_brightness">Էկրանը խամրում է</string>
+    <string name="thermal_effect_hbm">Բարձր պայծառության ռեժիմն անջատվում է</string>
+    <string name="thermal_effect_data">Բջջային ինտերնետը դանդաղում է</string>
+    <string name="thermal_effect_cores">Արագ միջուկները ժամանակավորապես կանգ են առնում</string>
+    <string name="thermal_hot_confirm_title">Օգտագործե՞լ «%1$s» պրոֆիլը</string>
+    <string name="thermal_hot_confirm_summary">Այս պրոֆիլը թույլ է տալիս, որ հեռախոսը շատ ավելի տաքանա, նախքան դանդաղելը։ Այն օգտագործվում է, երբ բաց է այս հավելվածը:\n\n%1$s\n%2$s</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">日常使用的配置。即使手机不热，最高速度也会略微降低。</string>
+    <string name="thermal_about_calls">始终保持低速运行和慢速充电，避免贴耳通话时烫耳。</string>
+    <string name="thermal_about_camera">手机不热时全速运行，随后较早降速。专为相机设计。</string>
+    <string name="thermal_about_sustained_gaming">手机较凉时速度快，之后逐级降速。适合长时间游戏。</string>
+    <string name="thermal_about_no_limits">全速运行时间最长。发热时不会调暗屏幕，也不会降低移动数据网速。手机温度最高的配置。</string>
+    <string name="thermal_about_per_normal">与“均衡”类似，但手机不热时全速运行。</string>
+    <string name="thermal_headline">最高 %1$s，%2$s 起降速</string>
+    <string name="thermal_automatic_title">自动配置</string>
+    <string name="thermal_automatic_summary">游戏、相机、通话和主屏幕会在任何应用中获得合适的配置。通话期间，游戏会保留其配置。您为应用设置的配置优先。</string>
+    <string name="thermal_automatic_paused">已暂停，因为下方的系统配置适用于所有应用。选择“均衡”即可使用自动配置。</string>
+    <string name="thermal_situation_games">游戏</string>
+    <string name="thermal_situation_camera">相机和视频通话</string>
+    <string name="thermal_situation_calls">通话</string>
+    <string name="thermal_situation_home">主屏幕</string>
+    <string name="thermal_apps_title">应用</string>
+    <string name="thermal_apps_games">这些应用在屏幕上可见时会使用游戏配置。新游戏会自动添加。</string>
+    <string name="thermal_apps_camera">这些应用在使用相机时会使用相机配置。使用开关添加或移除应用。</string>
+    <string name="thermal_apps_calls">这些应用在自己的通话期间会使用通话配置。使用开关添加或移除应用。</string>
+    <string name="thermal_apps_home">这些启动器会使用主屏幕的配置。</string>
+    <string name="thermal_app_recognized">自动识别</string>
+    <string name="thermal_app_your_choice">您的选择</string>
+    <string name="thermal_app_own_profile">使用自己的配置：%1$s</string>
+    <string name="thermal_recent_title">最近生效</string>
+    <string name="thermal_temperature_title">手机温度</string>
+    <string name="thermal_info_intro">各配置在手机升温时会限制哪些方面。</string>
+    <string name="thermal_limits_title">最高速度</string>
+    <string name="thermal_limits_note">这些是速度上限。负载较低时，手机的运行速度会更低。变热时会逐级降速，但不会低于这些数值。</string>
+    <string name="thermal_fastest_core">最快核心</string>
+    <string name="thermal_performance_cores">性能核心</string>
+    <string name="thermal_graphics">图形处理器</string>
+    <string name="thermal_below">低于 %1$s</string>
+    <string name="thermal_from">%1$s 起</string>
+    <string name="thermal_never">从不</string>
+    <string name="thermal_effects_title">发热的其他影响</string>
+    <string name="thermal_effect_charging">充电变慢</string>
+    <string name="thermal_effect_brightness">屏幕变暗</string>
+    <string name="thermal_effect_hbm">高亮度模式关闭</string>
+    <string name="thermal_effect_data">移动数据网速变慢</string>
+    <string name="thermal_effect_cores">高速核心暂停工作</string>
+    <string name="thermal_hot_confirm_title">要使用“%1$s”吗？</string>
+    <string name="thermal_hot_confirm_summary">使用此配置时，手机会在温度高得多时才降速。打开以下应用时会使用此配置：\n\n%1$s\n%2$s</string>
+</resources>

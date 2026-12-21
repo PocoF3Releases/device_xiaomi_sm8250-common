@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Өдөр тутмын профайл. Утас сэрүүн үед ч хамгийн өндөр хурдыг бага зэрэг бууруулна.</string>
+    <string name="thermal_about_calls">Утсыг чихэнд тань сэрүүн байлгахын тулд үргэлж бага хурдтай ажиллаж, удаан цэнэглэнэ.</string>
+    <string name="thermal_about_camera">Утас сэрүүн үед бүрэн хурдтай, дараа нь эрт удааширна. Камерт зориулсан.</string>
+    <string name="thermal_about_sustained_gaming">Утас сэрүүн үед хурдан, дараа нь алхам алхмаар удааширна. Удаан тоглоход.</string>
+    <string name="thermal_about_no_limits">Хамгийн удаан хугацаанд бүрэн хурдтай. Халалтаас болж дэлгэц хэзээ ч бүдгэрэхгүй, мобайл дата хэзээ ч удаашрахгүй. Утас хамгийн их халдаг профайл.</string>
+    <string name="thermal_about_per_normal">«Тэнцвэртэй» профайлтай адил боловч утас сэрүүн үед бүрэн хурдтай ажиллана.</string>
+    <string name="thermal_headline">Дээд тал нь %1$s, удааширч эхлэх температур: %2$s</string>
+    <string name="thermal_automatic_title">Автомат профайл</string>
+    <string name="thermal_automatic_summary">Тоглоом, камер болон дуудлага тохирох профайл авна. Таны өөрийн сонголт түрүүнд тооцогдоно.</string>
+    <string name="thermal_temperature_title">Утасны температур</string>
+    <string name="thermal_info_intro">Утас халах үед профайл бүр юуг хязгаарладаг вэ.</string>
+    <string name="thermal_limits_title">Хамгийн өндөр хурд</string>
+    <string name="thermal_limits_note">Эдгээр нь дээд хязгаар юм. Хийх ажил бага үед утас үүнээс удаан ажиллана. Халах үед хурд алхам алхмаар буурах боловч эдгээр утгаас доош орохгүй.</string>
+    <string name="thermal_fastest_core">Хамгийн хурдан цөм</string>
+    <string name="thermal_performance_cores">Гүйцэтгэлийн цөмүүд</string>
+    <string name="thermal_graphics">График</string>
+    <string name="thermal_below">%1$s-аас доош</string>
+    <string name="thermal_from">%1$s ба түүнээс дээш</string>
+    <string name="thermal_never">Хэзээ ч үгүй</string>
+    <string name="thermal_effects_title">Халалтын бусад нөлөө</string>
+    <string name="thermal_effect_charging">Цэнэглэлт удааширна</string>
+    <string name="thermal_effect_brightness">Дэлгэц бүдгэрнэ</string>
+    <string name="thermal_effect_hbm">Өндөр гэрэлтүүлгийн горим унтарна</string>
+    <string name="thermal_effect_data">Мобайл дата удааширна</string>
+    <string name="thermal_effect_cores">Хурдан цөмүүд түр зогсоно</string>
+    <string name="thermal_hot_confirm_title">«%1$s» профайлыг ашиглах уу?</string>
+    <string name="thermal_hot_confirm_summary">Энэ профайл нь удаашрахаасаа өмнө утсыг хамаагүй их халахыг зөвшөөрнө. Үүнийг энэ апп нээлттэй үед ашиглана:\n\n%1$s\n%2$s</string>
+</resources>

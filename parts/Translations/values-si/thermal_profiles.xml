@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">එදිනෙදා භාවිතය සඳහා පැතිකඩ. දුරකථනය සිසිල්ව තිබියදී පවා උපරිම වේගය මඳක් අඩු කර ඇත.</string>
+    <string name="thermal_about_calls">කනට තබා ගන්නා විට දුරකථනය සිසිල්ව තිබීමට සැම විටම අඩු වේගය සහ සෙමින් ආරෝපණය.</string>
+    <string name="thermal_about_camera">දුරකථනය සිසිල් විට සම්පූර්ණ වේගය, පසුව ඉක්මනින් වේගය අඩු වේ. කැමරාව සඳහා සාදන ලදි.</string>
+    <string name="thermal_about_sustained_gaming">දුරකථනය සිසිල්ව තිබෙන විට වේගවත්, පසුව පියවරෙන් පියවර අඩු වේ. දිගු ක්‍රීඩා සඳහා.</string>
+    <string name="thermal_about_no_limits">දිගම වේලාවක් සම්පූර්ණ වේගය. රත් වීම නිසා කිසි විටෙක තිරය අඳුරු වන්නේ හෝ ජංගම දත්ත මන්දගාමී වන්නේ නැත. දුරකථනය වැඩියෙන්ම රත් වන්නේ මෙම පැතිකඩෙහිය.</string>
+    <string name="thermal_about_per_normal">“සමබර” පැතිකඩ මෙන්ම වේ, නමුත් දුරකථනය සිසිල්ව පවතින තුරු සම්පූර්ණ වේගයෙන් ක්‍රියා කරයි.</string>
+    <string name="thermal_headline">%1$s දක්වා, %2$s සිට වේගය අඩු වේ</string>
+    <string name="thermal_automatic_title">ස්වයංක්‍රීය පැතිකඩ</string>
+    <string name="thermal_automatic_summary">ක්‍රීඩා, කැමරාව සහ ඇමතුම්වලට සුදුසු පැතිකඩක් ලැබේ. ඔබේම තේරීම්වලට ප්‍රමුඛතාව ඇත.</string>
+    <string name="thermal_temperature_title">දුරකථනයේ උෂ්ණත්වය</string>
+    <string name="thermal_info_intro">දුරකථනය රත් වන විට එක් එක් පැතිකඩ සීමා කරන දේ.</string>
+    <string name="thermal_limits_title">උපරිම වේගය</string>
+    <string name="thermal_limits_note">මේවා ඉහළ සීමා වේ. වැඩ අඩු විට දුරකථනය මීට වඩා අඩු වේගයකින් ක්‍රියා කරයි. රත් වන විට වේගය පියවරෙන් පියවර අඩු වේ, නමුත් මෙම අගයන්ට වඩා පහළට නොයයි.</string>
+    <string name="thermal_fastest_core">වේගවත්ම හරය</string>
+    <string name="thermal_performance_cores">කාර්යසාධන හර</string>
+    <string name="thermal_graphics">ග්‍රැෆික්ස්</string>
+    <string name="thermal_below">%1$s ට අඩු</string>
+    <string name="thermal_from">%1$s සිට</string>
+    <string name="thermal_never">කිසි විටෙක නැත</string>
+    <string name="thermal_effects_title">රත් වීමේ වෙනත් බලපෑම්</string>
+    <string name="thermal_effect_charging">ආරෝපණය මන්දගාමී වේ</string>
+    <string name="thermal_effect_brightness">තිරය අඳුරු වේ</string>
+    <string name="thermal_effect_hbm">ඉහළ දීප්ති ප්‍රකාරය ක්‍රියාවිරහිත වේ</string>
+    <string name="thermal_effect_data">ජංගම දත්ත මන්දගාමී වේ</string>
+    <string name="thermal_effect_cores">වේගවත් හර ටික වේලාවක් නතර වේ</string>
+    <string name="thermal_hot_confirm_title">“%1$s” භාවිත කරන්නද?</string>
+    <string name="thermal_hot_confirm_summary">මෙම පැතිකඩෙහි වේගය අඩු වීමට පෙර දුරකථනය බොහෝ සේ රත් විය හැකිය. මෙම යෙදුම විවෘතව ඇති විට එය භාවිත වේ:\n\n%1$s\n%2$s</string>
+</resources>

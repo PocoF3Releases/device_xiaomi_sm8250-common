@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil për përdorim të përditshëm. Shpejtësia maksimale është pak e ulur, edhe kur telefoni është i ftohtë.</string>
+    <string name="thermal_about_calls">Shpejtësi e ulët dhe karikim i ngadaltë gjatë gjithë kohës, që telefoni të qëndrojë i freskët pranë veshit.</string>
+    <string name="thermal_about_camera">Shpejtësi e plotë kur telefoni është i ftohtë, pastaj ngadalësohet herët. I krijuar për kamerën.</string>
+    <string name="thermal_about_sustained_gaming">I shpejtë kur telefoni është i ftohtë, pastaj ngadalësohet hap pas hapi. Për seanca të gjata.</string>
+    <string name="thermal_about_no_limits">Shpejtësi e plotë për kohën më të gjatë. Nxehtësia nuk e errëson kurrë ekranin dhe nuk i ngadalëson kurrë të dhënat celulare. Profili që nxehet më shumë.</string>
+    <string name="thermal_about_per_normal">Si “I balancuar”, por me shpejtësi të plotë për sa kohë që telefoni është i ftohtë.</string>
+    <string name="thermal_headline">Deri në %1$s, ngadalësohet nga %2$s</string>
+    <string name="thermal_automatic_title">Profile automatike</string>
+    <string name="thermal_automatic_summary">Lojërat, kamera dhe telefonatat marrin një profil të përshtatshëm. Zgjedhjet e tua kanë përparësi.</string>
+    <string name="thermal_temperature_title">Temperatura e telefonit</string>
+    <string name="thermal_info_intro">Çfarë kufizon secili profil kur telefoni ngrohet.</string>
+    <string name="thermal_limits_title">Shpejtësia maksimale</string>
+    <string name="thermal_limits_note">Këta janë kufij të sipërm. Telefoni punon më ngadalë sa herë që ka më pak për të bërë. Kur nxehet, shpejtësia ulet hap pas hapi, por jo nën këto vlera.</string>
+    <string name="thermal_fastest_core">Bërthama më e shpejtë</string>
+    <string name="thermal_performance_cores">Bërthamat e performancës</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">Nën %1$s</string>
+    <string name="thermal_from">Nga %1$s</string>
+    <string name="thermal_never">Asnjëherë</string>
+    <string name="thermal_effects_title">Efekte të tjera të nxehtësisë</string>
+    <string name="thermal_effect_charging">Karikimi ngadalësohet</string>
+    <string name="thermal_effect_brightness">Ekrani errësohet</string>
+    <string name="thermal_effect_hbm">Modaliteti i ndriçimit të lartë çaktivizohet</string>
+    <string name="thermal_effect_data">Të dhënat celulare ngadalësohen</string>
+    <string name="thermal_effect_cores">Bërthamat e shpejta ndalen përkohësisht</string>
+    <string name="thermal_hot_confirm_title">Të përdoret “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Ky profil e lë telefonin të nxehet shumë më tepër para se të ngadalësohet. Përdoret kur ky aplikacion është i hapur:\n\n%1$s\n%2$s</string>
+</resources>

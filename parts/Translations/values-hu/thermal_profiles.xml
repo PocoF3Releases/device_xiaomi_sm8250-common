@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Mindennapos profil. A csúcssebesség kissé csökkentett, még akkor is, ha a telefon hűvös.</string>
+    <string name="thermal_about_calls">Mindig alacsony sebesség és lassú töltés, hogy a telefon hűvös maradjon a fülnél.</string>
+    <string name="thermal_about_camera">Teljes sebesség, amíg a telefon hűvös, majd korán lassít. A kamerához készült.</string>
+    <string name="thermal_about_sustained_gaming">Gyors, amíg a telefon hűvös, utána fokozatosan lassul. Hosszú játékhoz.</string>
+    <string name="thermal_about_no_limits">A leghosszabb ideig tartó teljes sebesség. A hő soha nem halványítja el a képernyőt, és nem lassítja a mobiladat-kapcsolatot. A legforróbb profil.</string>
+    <string name="thermal_about_per_normal">Olyan, mint a(z) „Kiegyensúlyozott” profil, de teljes sebességgel, amíg a telefon hűvös.</string>
+    <string name="thermal_headline">Legfeljebb %1$s, %2$s-tól lassul</string>
+    <string name="thermal_automatic_title">Automatikus profilok</string>
+    <string name="thermal_automatic_summary">A játékok, a kamera és a hívások megfelelő profilt kapnak. A saját választásaid elsőbbséget élveznek.</string>
+    <string name="thermal_temperature_title">Telefon hőmérséklete</string>
+    <string name="thermal_info_intro">Mit korlátoznak az egyes profilok, ahogy a telefon melegszik.</string>
+    <string name="thermal_limits_title">Legnagyobb sebesség</string>
+    <string name="thermal_limits_note">Ezek felső határok. A telefon lassabban fut, amikor kevesebb a dolga. Melegedéskor fokozatosan lassul, de nem ezen értékek alá.</string>
+    <string name="thermal_fastest_core">Leggyorsabb mag</string>
+    <string name="thermal_performance_cores">Teljesítménymagok</string>
+    <string name="thermal_graphics">Grafika</string>
+    <string name="thermal_below">%1$s alatt</string>
+    <string name="thermal_from">%1$s-tól</string>
+    <string name="thermal_never">Soha</string>
+    <string name="thermal_effects_title">A hő egyéb hatásai</string>
+    <string name="thermal_effect_charging">Lelassul a töltés</string>
+    <string name="thermal_effect_brightness">Elhalványul a képernyő</string>
+    <string name="thermal_effect_hbm">Kikapcsol a nagy fényerejű mód</string>
+    <string name="thermal_effect_data">Lelassul a mobiladat-kapcsolat</string>
+    <string name="thermal_effect_cores">Szünetelnek a gyors magok</string>
+    <string name="thermal_hot_confirm_title">Használja a(z) „%1$s” profilt?</string>
+    <string name="thermal_hot_confirm_summary">Ezzel a profillal a telefon sokkal jobban felforrósodhat, mielőtt lelassul. A profil akkor aktív, amikor ez az alkalmazás meg van nyitva:\n\n%1$s\n%2$s</string>
+</resources>

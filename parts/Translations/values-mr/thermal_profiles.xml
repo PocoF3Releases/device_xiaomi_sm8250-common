@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">दैनंदिन वापरासाठी प्रोफाइल. फोन थंड असतानाही कमाल वेग थोडा कमी ठेवला जातो.</string>
+    <string name="thermal_about_calls">फोन कानाला लावल्यावर थंड राहावा यासाठी नेहमी कमी वेग आणि धीमे चार्जिंग.</string>
+    <string name="thermal_about_camera">फोन थंड असताना पूर्ण वेग, त्यानंतर लवकरच वेग कमी होतो. कॅमेऱ्यासाठी तयार केलेले.</string>
+    <string name="thermal_about_sustained_gaming">फोन थंड असताना वेगवान, नंतर टप्प्याटप्प्याने हळू. दीर्घ सत्रांसाठी.</string>
+    <string name="thermal_about_no_limits">सर्वाधिक काळ पूर्ण वेग. उष्णतेमुळे स्क्रीन कधीही मंद होत नाही किंवा मोबाइल डेटा धीमा होत नाही. या प्रोफाइलमध्ये फोन सर्वात जास्त गरम होतो.</string>
+    <string name="thermal_about_per_normal">“संतुलित” प्रोफाइलसारखे, पण फोन थंड असेपर्यंत पूर्ण वेग.</string>
+    <string name="thermal_headline">%1$s पर्यंत, %2$s पासून वेग कमी होतो</string>
+    <string name="thermal_automatic_title">ऑटोमॅटिक प्रोफाइल</string>
+    <string name="thermal_automatic_summary">गेम, कॅमेरा आणि कॉलना योग्य प्रोफाइल मिळते. तुमच्या स्वतःच्या निवडींना प्राधान्य असते.</string>
+    <string name="thermal_temperature_title">फोनचे तापमान</string>
+    <string name="thermal_info_intro">फोन गरम होत जातो तसे प्रत्येक प्रोफाइल कशावर मर्यादा घालते ते येथे दिले आहे.</string>
+    <string name="thermal_limits_title">कमाल वेग</string>
+    <string name="thermal_limits_note">या कमाल मर्यादा आहेत. काम कमी असते तेव्हा फोन यापेक्षा कमी वेगाने चालतो. गरम झाल्यावर वेग टप्प्याटप्प्याने कमी होतो, पण या मूल्यांखाली जात नाही.</string>
+    <string name="thermal_fastest_core">सर्वात वेगवान कोअर</string>
+    <string name="thermal_performance_cores">परफॉर्मन्स कोअर</string>
+    <string name="thermal_graphics">ग्राफिक्स</string>
+    <string name="thermal_below">%1$s पेक्षा कमी</string>
+    <string name="thermal_from">%1$s पासून</string>
+    <string name="thermal_never">कधीही नाही</string>
+    <string name="thermal_effects_title">उष्णतेचे इतर परिणाम</string>
+    <string name="thermal_effect_charging">चार्जिंग धीमे होते</string>
+    <string name="thermal_effect_brightness">स्क्रीन मंद होते</string>
+    <string name="thermal_effect_hbm">उच्च ब्राइटनेस मोड बंद होतो</string>
+    <string name="thermal_effect_data">मोबाइल डेटा धीमा होतो</string>
+    <string name="thermal_effect_cores">वेगवान कोअर काही काळ थांबतात</string>
+    <string name="thermal_hot_confirm_title">“%1$s” वापरायचे का?</string>
+    <string name="thermal_hot_confirm_summary">या प्रोफाइलमध्ये वेग कमी होण्यापूर्वी फोन बराच जास्त गरम होऊ शकतो. हे अॅप उघडे असताना ते वापरले जाते:\n\n%1$s\n%2$s</string>
+</resources>

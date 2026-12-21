@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">రోజువారీ వినియోగానికి ప్రొఫైల్. ఫోన్ చల్లగా ఉన్నప్పుడు కూడా గరిష్ఠ వేగం కొద్దిగా తగ్గించి ఉంటుంది.</string>
+    <string name="thermal_about_calls">చెవి దగ్గర ఫోన్ చల్లగా ఉండేలా ఎల్లప్పుడూ తక్కువ వేగం, నెమ్మదైన ఛార్జింగ్.</string>
+    <string name="thermal_about_camera">ఫోన్ చల్లగా ఉన్నప్పుడు పూర్తి వేగం, ఆ తర్వాత త్వరగానే వేగం తగ్గుతుంది. కెమెరా కోసం రూపొందించబడింది.</string>
+    <string name="thermal_about_sustained_gaming">ఫోన్ చల్లగా ఉన్నప్పుడు వేగం, తర్వాత దశలవారీగా తగ్గుతుంది. సుదీర్ఘ ఆటల కోసం.</string>
+    <string name="thermal_about_no_limits">అత్యంత ఎక్కువ సేపు పూర్తి వేగం. వేడి వల్ల స్క్రీన్ ఎప్పుడూ మసకబారదు, మొబైల్ డేటా నెమ్మదించదు. ఈ ప్రొఫైల్‌లో ఫోన్ అన్నింటికంటే ఎక్కువగా వేడెక్కుతుంది.</string>
+    <string name="thermal_about_per_normal">“సమతుల్యం” ప్రొఫైల్ లాంటిదే, కానీ ఫోన్ చల్లగా ఉన్నంత సేపు పూర్తి వేగంతో పని చేస్తుంది.</string>
+    <string name="thermal_headline">%1$s వరకు, %2$s నుండి వేగం తగ్గుతుంది</string>
+    <string name="thermal_automatic_title">ఆటోమేటిక్ ప్రొఫైల్‌లు</string>
+    <string name="thermal_automatic_summary">గేమ్‌లు, కెమెరా, కాల్స్‌కు తగిన ప్రొఫైల్ లభిస్తుంది. మీ సొంత ఎంపికలకు ప్రాధాన్యత ఉంటుంది.</string>
+    <string name="thermal_temperature_title">ఫోన్ ఉష్ణోగ్రత</string>
+    <string name="thermal_info_intro">ఫోన్ వేడెక్కే కొద్దీ ప్రతి ప్రొఫైల్ వేటిని పరిమితం చేస్తుందో ఇక్కడ చూడవచ్చు.</string>
+    <string name="thermal_limits_title">గరిష్ఠ వేగం</string>
+    <string name="thermal_limits_note">ఇవి గరిష్ఠ పరిమితులు. పని తక్కువగా ఉన్నప్పుడు ఫోన్ ఇంతకంటే తక్కువ వేగంతో నడుస్తుంది. వేడెక్కినప్పుడు వేగం దశలవారీగా తగ్గుతుంది, కానీ ఈ విలువల కంటే తగ్గదు.</string>
+    <string name="thermal_fastest_core">అత్యంత వేగవంతమైన కోర్</string>
+    <string name="thermal_performance_cores">పెర్ఫార్మెన్స్ కోర్‌లు</string>
+    <string name="thermal_graphics">గ్రాఫిక్స్</string>
+    <string name="thermal_below">%1$s కంటే తక్కువ</string>
+    <string name="thermal_from">%1$s నుండి</string>
+    <string name="thermal_never">ఎప్పుడూ కాదు</string>
+    <string name="thermal_effects_title">వేడి వల్ల కలిగే ఇతర ప్రభావాలు</string>
+    <string name="thermal_effect_charging">ఛార్జింగ్ నెమ్మదిస్తుంది</string>
+    <string name="thermal_effect_brightness">స్క్రీన్ మసకబారుతుంది</string>
+    <string name="thermal_effect_hbm">అధిక ప్రకాశ మోడ్ ఆఫ్ అవుతుంది</string>
+    <string name="thermal_effect_data">మొబైల్ డేటా నెమ్మదిస్తుంది</string>
+    <string name="thermal_effect_cores">వేగవంతమైన కోర్‌లు కాసేపు ఆగుతాయి</string>
+    <string name="thermal_hot_confirm_title">“%1$s”ను ఉపయోగించాలా?</string>
+    <string name="thermal_hot_confirm_summary">ఈ ప్రొఫైల్‌లో వేగం తగ్గడానికి ముందు ఫోన్ చాలా ఎక్కువగా వేడెక్కవచ్చు. ఈ యాప్ తెరిచి ఉన్నప్పుడు ఇది ఉపయోగించబడుతుంది:\n\n%1$s\n%2$s</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">โปรไฟล์สำหรับใช้งานทั่วไป ความเร็วสูงสุดจะลดลงเล็กน้อยแม้โทรศัพท์ไม่ร้อน</string>
+    <string name="thermal_about_calls">ใช้ความเร็วต่ำและชาร์จช้าตลอดเวลา เพื่อไม่ให้เครื่องร้อนเมื่อแนบหู</string>
+    <string name="thermal_about_camera">ทำงานเต็มความเร็วเมื่อเครื่องไม่ร้อน แล้วลดความเร็วตั้งแต่เนิ่นๆ ออกแบบมาสำหรับกล้อง</string>
+    <string name="thermal_about_sustained_gaming">เร็วเมื่อโทรศัพท์ยังเย็น จากนั้นลดลงทีละขั้น สำหรับการเล่นนานๆ</string>
+    <string name="thermal_about_no_limits">ทำงานเต็มความเร็วได้นานที่สุด ความร้อนจะไม่ทำให้หน้าจอหรี่ลงหรืออินเทอร์เน็ตมือถือช้าลง เป็นโปรไฟล์ที่เครื่องร้อนที่สุด</string>
+    <string name="thermal_about_per_normal">เหมือนกับ “สมดุล” แต่ทำงานเต็มความเร็วเมื่อโทรศัพท์ไม่ร้อน</string>
+    <string name="thermal_headline">สูงสุด %1$s ลดความเร็วตั้งแต่ %2$s</string>
+    <string name="thermal_automatic_title">โปรไฟล์อัตโนมัติ</string>
+    <string name="thermal_automatic_summary">เกม กล้อง และการโทรจะใช้โปรไฟล์ที่เหมาะสม โดยตัวเลือกของคุณมีความสำคัญก่อน</string>
+    <string name="thermal_temperature_title">อุณหภูมิโทรศัพท์</string>
+    <string name="thermal_info_intro">สิ่งที่แต่ละโปรไฟล์จำกัดเมื่อโทรศัพท์ร้อนขึ้น</string>
+    <string name="thermal_limits_title">ความเร็วสูงสุด</string>
+    <string name="thermal_limits_note">ค่าเหล่านี้คือขีดจำกัดสูงสุด โทรศัพท์จะทำงานช้ากว่านี้เมื่อมีงานน้อยลง เมื่อร้อน ความเร็วจะลดลงทีละขั้น แต่ไม่ต่ำกว่าค่าเหล่านี้</string>
+    <string name="thermal_fastest_core">คอร์ที่เร็วที่สุด</string>
+    <string name="thermal_performance_cores">คอร์ประสิทธิภาพสูง</string>
+    <string name="thermal_graphics">กราฟิก</string>
+    <string name="thermal_below">ต่ำกว่า %1$s</string>
+    <string name="thermal_from">ตั้งแต่ %1$s</string>
+    <string name="thermal_never">ไม่เลย</string>
+    <string name="thermal_effects_title">ผลกระทบอื่นๆ จากความร้อน</string>
+    <string name="thermal_effect_charging">ชาร์จช้าลง</string>
+    <string name="thermal_effect_brightness">หน้าจอหรี่ลง</string>
+    <string name="thermal_effect_hbm">โหมดความสว่างสูงปิด</string>
+    <string name="thermal_effect_data">อินเทอร์เน็ตมือถือช้าลง</string>
+    <string name="thermal_effect_cores">คอร์ความเร็วสูงหยุดชั่วคราว</string>
+    <string name="thermal_hot_confirm_title">ใช้ “%1$s” ไหม</string>
+    <string name="thermal_hot_confirm_summary">โปรไฟล์นี้ปล่อยให้โทรศัพท์ร้อนขึ้นมากก่อนจะลดความเร็ว และจะใช้เมื่อเปิดแอปนี้อยู่:\n\n%1$s\n%2$s</string>
+</resources>

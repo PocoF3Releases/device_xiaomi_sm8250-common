@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil untuk kegunaan harian. Kelajuan puncak dikurangkan sedikit, walaupun telefon tidak panas.</string>
+    <string name="thermal_about_calls">Kelajuan rendah dan pengecasan perlahan pada setiap masa, supaya telefon tidak panas di telinga.</string>
+    <string name="thermal_about_camera">Kelajuan penuh semasa telefon tidak panas, kemudian menjadi perlahan lebih awal. Dibuat untuk kamera.</string>
+    <string name="thermal_about_sustained_gaming">Pantas semasa telefon sejuk, kemudian perlahan secara berperingkat. Untuk sesi panjang.</string>
+    <string name="thermal_about_no_limits">Kelajuan penuh paling lama. Haba tidak akan memalapkan skrin atau memperlahankan data mudah alih. Profil yang paling panas.</string>
+    <string name="thermal_about_per_normal">Seperti “Seimbang”, tetapi pada kelajuan penuh semasa telefon tidak panas.</string>
+    <string name="thermal_headline">Hingga %1$s, menjadi perlahan mulai %2$s</string>
+    <string name="thermal_automatic_title">Profil automatik</string>
+    <string name="thermal_automatic_summary">Permainan, kamera dan panggilan mendapat profil yang sesuai. Pilihan anda sendiri diutamakan.</string>
+    <string name="thermal_temperature_title">Suhu telefon</string>
+    <string name="thermal_info_intro">Perkara yang dihadkan oleh setiap profil apabila telefon semakin panas.</string>
+    <string name="thermal_limits_title">Kelajuan tertinggi</string>
+    <string name="thermal_limits_note">Ini ialah had atas. Telefon berjalan lebih perlahan apabila kurang kerja yang perlu dilakukan. Apabila panas, kelajuan menurun secara berperingkat, tetapi tidak di bawah nilai ini.</string>
+    <string name="thermal_fastest_core">Teras terpantas</string>
+    <string name="thermal_performance_cores">Teras prestasi</string>
+    <string name="thermal_graphics">Grafik</string>
+    <string name="thermal_below">Di bawah %1$s</string>
+    <string name="thermal_from">Mulai %1$s</string>
+    <string name="thermal_never">Tidak sekali-kali</string>
+    <string name="thermal_effects_title">Kesan haba yang lain</string>
+    <string name="thermal_effect_charging">Pengecasan menjadi perlahan</string>
+    <string name="thermal_effect_brightness">Skrin menjadi malap</string>
+    <string name="thermal_effect_hbm">Mod kecerahan tinggi dimatikan</string>
+    <string name="thermal_effect_data">Data mudah alih menjadi perlahan</string>
+    <string name="thermal_effect_cores">Teras pantas dijeda</string>
+    <string name="thermal_hot_confirm_title">Gunakan “%1$s”?</string>
+    <string name="thermal_hot_confirm_summary">Profil ini membiarkan telefon menjadi jauh lebih panas sebelum menjadi perlahan. Profil ini digunakan semasa apl ini dibuka:\n\n%1$s\n%2$s</string>
+</resources>

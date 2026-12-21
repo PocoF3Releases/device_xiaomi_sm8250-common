@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Профил за сваки дан. Највећа брзина је мало смањена, чак и када је телефон хладан.</string>
+    <string name="thermal_about_calls">Стално ниска брзина и споро пуњење да се телефон не би грејао уз ухо.</string>
+    <string name="thermal_about_camera">Пуна брзина док је телефон хладан, а затим рано успоравање. Намењено камери.</string>
+    <string name="thermal_about_sustained_gaming">Брзо док је телефон хладан, затим постепено спорије. За дуге сесије.</string>
+    <string name="thermal_about_no_limits">Најдуже одржава пуну брзину. Топлота никада не затамњује екран нити успорава мобилне податке. Телефон се загрева више него са било којим другим профилом.</string>
+    <string name="thermal_about_per_normal">Као „Уравнотежено“, али са пуном брзином док је телефон хладан.</string>
+    <string name="thermal_headline">До %1$s, успорава од %2$s</string>
+    <string name="thermal_automatic_title">Аутоматски профили</string>
+    <string name="thermal_automatic_summary">Игре, камера и позиви добијају одговарајући профил. Ваши избори имају предност.</string>
+    <string name="thermal_temperature_title">Температура телефона</string>
+    <string name="thermal_info_intro">Шта сваки профил ограничава док се телефон загрева.</string>
+    <string name="thermal_limits_title">Највећа брзина</string>
+    <string name="thermal_limits_note">Ово су горње границе. Телефон ради спорије када има мање посла. Кад се загреје, успорава постепено, али не испод ових вредности.</string>
+    <string name="thermal_fastest_core">Најбрже језгро</string>
+    <string name="thermal_performance_cores">Језгра високих перформанси</string>
+    <string name="thermal_graphics">Графика</string>
+    <string name="thermal_below">Испод %1$s</string>
+    <string name="thermal_from">Од %1$s</string>
+    <string name="thermal_never">Никада</string>
+    <string name="thermal_effects_title">Други ефекти топлоте</string>
+    <string name="thermal_effect_charging">Пуњење се успорава</string>
+    <string name="thermal_effect_brightness">Екран се затамњује</string>
+    <string name="thermal_effect_hbm">Режим високе осветљености се искључује</string>
+    <string name="thermal_effect_data">Мобилни подаци се успоравају</string>
+    <string name="thermal_effect_cores">Брза језгра се паузирају</string>
+    <string name="thermal_hot_confirm_title">Желите да користите профил „%1$s“?</string>
+    <string name="thermal_hot_confirm_summary">Са овим профилом телефон се много више загреје пре него што успори. Користи се док је ова апликација отворена:\n\n%1$s\n%2$s</string>
+</resources>

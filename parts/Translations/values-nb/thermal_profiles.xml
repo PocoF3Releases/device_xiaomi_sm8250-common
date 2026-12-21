@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Profil for daglig bruk. Høyeste hastighet er litt redusert, selv når telefonen er kjølig.</string>
+    <string name="thermal_about_calls">Lav hastighet og langsom lading hele tiden, så telefonen holder seg kjølig mot øret.</string>
+    <string name="thermal_about_camera">Full hastighet når telefonen er kjølig, men senker den tidlig. Laget for kameraet.</string>
+    <string name="thermal_about_sustained_gaming">Rask mens telefonen er kjølig, deretter saktere trinn for trinn. For lange økter.</string>
+    <string name="thermal_about_no_limits">Full hastighet lengst av alle. Varme demper aldri skjermen og gjør aldri mobildata tregere. Den varmeste profilen.</string>
+    <string name="thermal_about_per_normal">Som «Balansert», men med full hastighet så lenge telefonen er kjølig.</string>
+    <string name="thermal_headline">Opptil %1$s, saktere fra %2$s</string>
+    <string name="thermal_automatic_title">Automatiske profiler</string>
+    <string name="thermal_automatic_summary">Spill, kamera og anrop får en passende profil. Dine egne valg går først.</string>
+    <string name="thermal_temperature_title">Telefontemperatur</string>
+    <string name="thermal_info_intro">Hva hver profil begrenser når telefonen blir varmere.</string>
+    <string name="thermal_limits_title">Høyeste hastighet</string>
+    <string name="thermal_limits_note">Dette er øvre grenser. Telefonen går saktere når den har mindre å gjøre. Når den blir varm, går det saktere trinn for trinn, men ikke under disse verdiene.</string>
+    <string name="thermal_fastest_core">Raskeste kjerne</string>
+    <string name="thermal_performance_cores">Ytelseskjerner</string>
+    <string name="thermal_graphics">Grafikk</string>
+    <string name="thermal_below">Under %1$s</string>
+    <string name="thermal_from">Fra %1$s</string>
+    <string name="thermal_never">Aldri</string>
+    <string name="thermal_effects_title">Andre virkninger av varme</string>
+    <string name="thermal_effect_charging">Ladingen går saktere</string>
+    <string name="thermal_effect_brightness">Skjermen blir mørkere</string>
+    <string name="thermal_effect_hbm">Modus for høy lysstyrke slås av</string>
+    <string name="thermal_effect_data">Mobildata blir tregere</string>
+    <string name="thermal_effect_cores">Raske kjerner settes på pause</string>
+    <string name="thermal_hot_confirm_title">Vil du bruke «%1$s»?</string>
+    <string name="thermal_hot_confirm_summary">Med denne profilen kan telefonen bli mye varmere før den senker hastigheten. Den brukes mens denne appen er åpen:\n\n%1$s\n%2$s</string>
+</resources>

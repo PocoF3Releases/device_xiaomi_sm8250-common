@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="thermal_about_normal">Күнүмдүк профиль. Телефон салкын кезде да эң жогорку ылдамдык бир аз төмөндөтүлөт.</string>
+    <string name="thermal_about_calls">Телефон кулагыңызда салкын туруш үчүн ар дайым төмөн ылдамдык жана жай кубаттоо.</string>
+    <string name="thermal_about_camera">Телефон салкын кезде толук ылдамдык, андан кийин эрте жайлайт. Камера үчүн түзүлгөн.</string>
+    <string name="thermal_about_sustained_gaming">Телефон муздак кезде тез, андан кийин акырындап жайлайт. Узак оюндар үчүн.</string>
+    <string name="thermal_about_no_limits">Эң узак убакыт толук ылдамдык. Ысык эч качан экранды күңүрттөтпөйт жана мобилдик интернетти жайлатпайт. Телефон эң катуу ысый турган профиль.</string>
+    <string name="thermal_about_per_normal">«Тең салмактуу» сыяктуу, бирок телефон салкын кезде толук ылдамдыкта иштейт.</string>
+    <string name="thermal_headline">Эң көбү %1$s, жайлай баштаган температура: %2$s</string>
+    <string name="thermal_automatic_title">Автоматтык профилдер</string>
+    <string name="thermal_automatic_summary">Оюндар, камера жана чалуулар ылайыктуу профиль алат. Өз тандооңуз биринчи турат.</string>
+    <string name="thermal_temperature_title">Телефондун температурасы</string>
+    <string name="thermal_info_intro">Телефон ысыган сайын ар бир профиль эмнени чектей турганы.</string>
+    <string name="thermal_limits_title">Эң жогорку ылдамдык</string>
+    <string name="thermal_limits_note">Булар жогорку чектер. Аткара турган иш аз болгондо, телефон жайыраак иштейт. Ысыганда ылдамдык акырындап төмөндөйт, бирок бул маанилерден төмөн түшпөйт.</string>
+    <string name="thermal_fastest_core">Эң ылдам өзөк</string>
+    <string name="thermal_performance_cores">Өндүрүмдүү өзөктөр</string>
+    <string name="thermal_graphics">Графика</string>
+    <string name="thermal_below">%1$s чегинен төмөн</string>
+    <string name="thermal_from">%1$s жана андан жогору</string>
+    <string name="thermal_never">Эч качан</string>
+    <string name="thermal_effects_title">Ысыктын башка таасирлери</string>
+    <string name="thermal_effect_charging">Кубаттоо жайлайт</string>
+    <string name="thermal_effect_brightness">Экран күңүрттөйт</string>
+    <string name="thermal_effect_hbm">Жогорку жарыктык режими өчөт</string>
+    <string name="thermal_effect_data">Мобилдик интернет жайлайт</string>
+    <string name="thermal_effect_cores">Ылдам өзөктөр убактылуу токтойт</string>
+    <string name="thermal_hot_confirm_title">«%1$s» колдонулсунбу?</string>
+    <string name="thermal_hot_confirm_summary">Бул профиль телефондун жайлаганга чейин алда канча катуу ысышына жол берет. Ал бул колдонмо ачык турганда колдонулат:\n\n%1$s\n%2$s</string>
+</resources>
