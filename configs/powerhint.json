@@ -211,6 +211,15 @@
       "ResetOnInit": true
     },
     {
+      "Name": "ForegroundStuneBoost",
+      "Path": "/dev/stune/foreground/schedtune.boost",
+      "Values": [
+        "10",
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
       "Name": "LLCCBWMinFreq",
       "Path": "/sys/class/devfreq/soc:qcom,cpu-llcc-ddr-bw/min_freq",
       "Values": [
@@ -401,6 +410,10 @@
       "Value": "2597"
     },
     {
+      "PowerHint": "INTERACTION",
+      "Node": "ForegroundStuneBoost",
+      "Duration": 0,
+      "Value": "10"
     },
     {
       "PowerHint": "LAUNCH",
