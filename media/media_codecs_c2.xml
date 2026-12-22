@@ -204,6 +204,7 @@
             <Limit name="performance-point-4096x2160" value="120" />
             <Limit name="performance-point-7680x4320" value="60" />
             <Limit name="performance-point-8192x4320" value="48" />
+            <Feature name="low-latency" />
         </MediaCodec>
         <MediaCodec name="OMX.qcom.video.decoder.avc.secure" type="video/avc" >
             <Quirk name="requires-allocate-on-input-ports" />
@@ -284,6 +285,7 @@
             <Limit name="performance-point-4096x2160" value="120" />
             <Limit name="performance-point-7680x4320" value="60" />
             <Limit name="performance-point-8192x4320" value="48" />
+            <Feature name="low-latency" />
         </MediaCodec>
         <MediaCodec name="OMX.qcom.video.decoder.vp9.secure" type="video/x-vnd.on2.vp9" >
             <Quirk name="requires-allocate-on-input-ports" />
@@ -319,6 +321,7 @@
             <Limit name="performance-point-4096x2160" value="120" />
             <Limit name="performance-point-7680x4320" value="60" />
             <Limit name="performance-point-8192x4320" value="48" />
+            <Feature name="low-latency" />
         </MediaCodec>
         <MediaCodec name="OMX.qcom.video.decoder.hevc.secure" type="video/hevc" >
             <Quirk name="requires-allocate-on-input-ports" />

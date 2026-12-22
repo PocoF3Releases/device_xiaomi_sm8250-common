@@ -26,6 +26,7 @@ Quick Settings tiles exist for refresh rate, anti-flicker, high brightness and M
 
 - **Quicker where you wait.** The processor speeds up when the screen wakes, a game loads or the camera opens. Battery Saver now really limits it.
 - **Dolby and MiSound.** The Dolby effects, codecs and app are included, with Xiaomi's media volume steps.
+- **Video.** The hardware video decoders and encoders of the stock software are back, and low latency mode is announced to apps.
 - **Hotspot.** It avoids radar channels, where it would need a minute or more to appear.
 - **Removed:** support for phones with a pop-up camera, including `lmi`.
 
