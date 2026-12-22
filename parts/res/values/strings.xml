@@ -52,4 +52,5 @@
     <!-- Power-off alarm -->
     <string name="parts_apply_failed">Could not apply this setting. Please try again.</string>
     <!-- Live value at the top of the display page -->
+    <string name="display_brightness_title">Screen brightness</string>
 </resources>
