@@ -141,6 +141,9 @@
     <!-- Telephony qualified networks service package name to bind to by default. -->
     <string name="config_qualified_networks_service_package">vendor.qti.iwlan</string>
 
+    <!-- Whether a handover to or from Wi-Fi calling needs the target network to report service.
+         The IWLAN service does not always report it, and stock does not check. -->
+    <bool name="config_enhanced_iwlan_handover_check">false</bool>
 
     <!-- Config determines whether to update phone object when voice registration
          state changes. Voice radio tech change will always trigger an update of
