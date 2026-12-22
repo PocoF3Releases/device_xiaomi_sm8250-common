@@ -14,4 +14,8 @@
          channels this should be empty. Values is a comma separated channel string and/or channel
          range string like '36-48,149'. -->
     <string name="config_wifiSoftap6gChannelList" />
+
+    <!-- TCP buffers for Wi-Fi in bytes: rmem_min,rmem_def,rmem_max,wmem_min,wmem_def,wmem_max.
+         Same as stock, the default maximum limits a single connection. -->
+    <string name="config_wifi_tcp_buffers" translatable="false">524288,1048576,16777216,262144,524288,16777216</string>
 </resources>
