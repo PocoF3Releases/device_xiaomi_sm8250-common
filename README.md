@@ -29,6 +29,7 @@ Quick Settings tiles exist for refresh rate, anti-flicker, high brightness and M
 - **Dolby and MiSound.** The Dolby effects, codecs and app are included, with Xiaomi's media volume steps.
 - **Video.** The hardware video decoders and encoders of the stock software are back, and low latency mode is announced to apps.
 - **Hotspot.** It avoids radar channels, where it would need a minute or more to appear.
+- **Webcam.** The phone offers Android's USB webcam mode.
 - **Removed:** support for phones with a pop-up camera, including `lmi`.
 
 ## Use it
