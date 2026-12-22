@@ -1,0 +1,27 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "android.hardware.thermal-service.xiaomi_sm8250",
+    relative_install_path: "hw",
+    vendor: true,
+    init_rc: ["android.hardware.thermal-service.xiaomi_sm8250.rc"],
+    vintf_fragments: ["android.hardware.thermal-service.xiaomi_sm8250.xml"],
+    srcs: [
+        "Thermal.cpp",
+        "main.cpp",
+    ],
+    shared_libs: [
+        "android.hardware.thermal-V3-ndk",
+        "libbase",
+        "libbinder_ndk",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+        "-Wextra",
+    ],
+}

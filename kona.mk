@@ -334,6 +334,10 @@ PRODUCT_PACKAGES += \
     vendor_dsp_mountpoint \
     vendor_firmware_mnt_mountpoint
 
+# Thermal
+PRODUCT_PACKAGES += \
+    android.hardware.thermal-service.xiaomi_sm8250
+
 # Power
 PRODUCT_PACKAGES += \
     android.hardware.power-service.lineage-libperfmgr \

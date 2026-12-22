@@ -1,0 +1,4 @@
+service vendor.thermal-hal /vendor/bin/hw/android.hardware.thermal-service.xiaomi_sm8250
+    class hal
+    user system
+    group system
