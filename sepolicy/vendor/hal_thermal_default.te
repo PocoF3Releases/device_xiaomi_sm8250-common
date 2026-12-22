@@ -1,0 +1,2 @@
+# Allow hal_thermal_default to read the skin temperature from mi_thermald
+r_dir_file(hal_thermal_default, sysfs_thermal)

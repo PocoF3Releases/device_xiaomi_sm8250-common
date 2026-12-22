@@ -24,6 +24,7 @@ Quick Settings tiles exist for refresh rate, anti-flicker, high brightness and M
 
 ## What else is different here
 
+- **Heat is visible to Android.** Apps and games can read how warm the phone is. Xiaomi's thermal service still does the limiting.
 - **Quicker where you wait.** The processor speeds up when the screen wakes, a game loads or the camera opens. Battery Saver now really limits it.
 - **Dolby and MiSound.** The Dolby effects, codecs and app are included, with Xiaomi's media volume steps.
 - **Video.** The hardware video decoders and encoders of the stock software are back, and low latency mode is announced to apps.
