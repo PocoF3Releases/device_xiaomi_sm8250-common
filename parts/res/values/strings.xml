@@ -55,6 +55,9 @@
     <!-- Per-app refresh rate -->
 
     <!-- Clear Speaker -->
+    <string name="clear_speaker_title">Clear speaker</string>
+    <string name="clear_speaker_summary">Play a 30-second speaker-cleaning tone</string>
+    <string name="clear_speaker_description">Hold the phone upright with the bottom speaker facing down. The tone cleans both speakers and works best at full media volume, so it is loud.\n\nFor stubborn dust, repeat it a few times while gently moving the phone. Disconnect headphones before starting.</string>
 
     <!-- MiSound settings: Headset types -->
     <string name="misound_headset_earbuds" translatable="false">Mi Earbuds</string>
