@@ -35,4 +35,9 @@
 
     <!-- Whether to show a alarm dialog when device's usb port is overheating. -->
     <integer name="config_showUsbPortAlarm">1</integer>
+
+    <!-- The CPU temperature sensor path: cpu-1-7-usr, the prime core, in millidegrees.
+         Zone 0 is the always-on subsystem. -->
+    <string name="config_cpuTempSensor" translatable="false">/sys/class/thermal/thermal_zone14/temp</string>
+    <integer name="config_cpuTempDivider" translatable="false">1000</integer>
 </resources>
