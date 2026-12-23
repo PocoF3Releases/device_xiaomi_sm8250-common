@@ -1,1 +1,4 @@
 dontaudit vendor_ims vendor_diag_device:chr_file rw_file_perms;
+
+# The sensors HAL tries the diagnostics device again and again. It works without it.
+dontaudit hal_sensors_default vendor_diag_device:chr_file rw_file_perms;
