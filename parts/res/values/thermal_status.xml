@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="thermal_current_profile_unknown" translatable="false">#%1$d</string>
+    <string name="thermal_current_profile_unavailable">Profile selection is unavailable</string>
+</resources>
