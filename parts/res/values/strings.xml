@@ -124,6 +124,9 @@
     <string name="display_heat_hbm_summary">Turns off high brightness mode from about 40°C. If off, the screen can get very hot and age faster.</string>
 
     <!-- Power-off alarm -->
+    <string name="power_off_alarm_title">Turn on for alarms</string>
+    <string name="power_off_alarm_summary">If the phone is off, it starts 2 minutes before your next alarm</string>
+
     <string name="misound_unavailable">MiSound is temporarily unavailable</string>
     <string name="misound_apply_failed">Could not apply MiSound settings. Please try again.</string>
     <string name="misound_speaker_title">Speaker output</string>
