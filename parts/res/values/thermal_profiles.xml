@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- What each profile is for. Speeds and temperatures are added from the thermal policy. -->
+    <string name="thermal_about_normal">Everyday profile. Peak speed is slightly reduced, even on a cool phone.</string>
+    <string name="thermal_about_cool">Slows down early and charges more slowly while warm, to stay cool.</string>
+    <string name="thermal_about_calls">Low speed and slow charging at all times, to stay cool against your ear.</string>
+    <string name="thermal_about_camera">Full speed on a cool phone, then slows down early. Made for the camera.</string>
+    <string name="thermal_about_sustained_gaming">Full speed until the phone is warm, then slower step by step. Games use it automatically.</string>
+    <string name="thermal_about_no_limits">Full speed for longest, also with a cooler. Heat never dims the screen or slows mobile data. The phone gets very hot.</string>
+    <string name="thermal_about_per_normal">Like Balanced, but at full speed while the phone is cool.</string>
+    <!-- Example: Up to 2.75 GHz, slows down from 39°C -->
+    <string name="thermal_headline">Up to %1$s, slows down from %2$s</string>
+
+    <string name="thermal_automatic_title">Automatic profiles</string>
+    <string name="thermal_automatic_summary">Games, cameras, calls and the home screen get a suitable profile, in any app. A game keeps its profile during a call. Profiles you give to an app come first.</string>
+    <string name="thermal_automatic_paused">Paused, because the system profile below applies to all apps. Choose Balanced to use automatic profiles.</string>
+    <string name="thermal_situation_games">Games</string>
+    <string name="thermal_situation_camera">Camera and video calls</string>
+    <string name="thermal_situation_calls">Calls</string>
+    <string name="thermal_situation_home">Home screen</string>
+    <string name="thermal_apps_title">Apps</string>
+    <string name="thermal_apps_games">These apps get the profile for games while you can see them. New games are added automatically.</string>
+    <string name="thermal_apps_camera">These apps get the camera profile while they use the camera. Use the switches to add or remove apps.</string>
+    <string name="thermal_apps_calls">These apps get the calls profile during their own calls. Use the switches to add or remove apps.</string>
+    <string name="thermal_apps_home">These launchers get the profile for the home screen.</string>
+    <string name="thermal_app_recognized">Recognized automatically</string>
+    <string name="thermal_app_your_choice">Your choice</string>
+    <!-- %1$s is a profile name -->
+    <string name="thermal_app_own_profile">Uses its own profile: %1$s</string>
+    <string name="thermal_recent_title">Recently applied</string>
+    <string name="thermal_temperature_title">Phone temperature</string>
+    <string name="thermal_info_intro">What each profile limits as the phone warms up.</string>
+    <string name="thermal_temperature_note">All temperatures are the phone temperature shown above: an estimate of how warm the surface is, from seven sensors on the board and the battery. The chip inside is much hotter.</string>
+    <string name="thermal_limits_title">Highest speed</string>
+    <string name="thermal_limits_note">These are upper limits. The phone runs slower whenever it has less to do. As the phone warms up, it slows down step by step, but not below these values.</string>
+    <string name="thermal_fastest_core">Fastest core</string>
+    <string name="thermal_performance_cores">Performance cores</string>
+    <string name="thermal_graphics">Graphics</string>
+    <!-- Temperature ranges, for example: Below 39°C / From 39°C -->
+    <string name="thermal_below">Below %1$s</string>
+    <string name="thermal_from">From %1$s</string>
+    <string name="thermal_never">Never</string>
+    <string name="thermal_effects_title">Other effects of heat</string>
+    <string name="thermal_effect_charging">Charging slows down</string>
+    <string name="thermal_effect_brightness">Screen gets dimmer</string>
+    <string name="thermal_effect_hbm">High brightness mode turns off</string>
+    <string name="thermal_effect_data">Mobile data slows down</string>
+    <string name="thermal_effect_cores">Fast cores pause</string>
+    <!-- %1$s is a profile name -->
+    <string name="thermal_hot_confirm_title">Use %1$s?</string>
+    <string name="thermal_hot_confirm_summary">This profile lets the phone get much hotter before it slows down. It is used while this app is open:\n\n%1$s\n%2$s</string>
+</resources>
