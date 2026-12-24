@@ -58,6 +58,13 @@
     <string name="hbm_enable_summary_not_supported">High brightness mode is not supported by the current kernel</string>
 
     <!-- What the display does on its own -->
+    <string name="display_sunlight_title">Extra brightness in sunlight</string>
+    <string name="display_sunlight_summary">Automatic brightness and HDR video can go beyond the normal maximum. Uses more power.</string>
+    <string name="display_heat_dimming_title">Dim the screen when hot</string>
+    <string name="display_heat_dimming_summary">Lowers the highest brightness step by step as the phone warms up. If off, the phone can get hotter.</string>
+    <string name="display_heat_hbm_title">Limit high brightness when hot</string>
+    <string name="display_heat_hbm_summary">Turns off high brightness mode from about 40°C. If off, the screen can get very hot and age faster.</string>
+
     <!-- Power-off alarm -->
     <string name="parts_apply_failed">Could not apply this setting. Please try again.</string>
     <!-- Live value at the top of the display page -->
