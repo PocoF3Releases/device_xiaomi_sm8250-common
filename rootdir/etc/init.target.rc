@@ -159,6 +159,14 @@ on boot
     chown system system /sys/devices/platform/soc/soc:qcom,dsi-display-primary/hbm
     chmod 0660 /sys/devices/platform/soc/soc:qcom,dsi-display-primary/hbm
 
+    # What the display may do on its own, see Xiaomi Parts
+    chown system system /sys/devices/platform/soc/soc:qcom,dsi-display-primary/auto_hbm
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,dsi-display-primary/auto_hbm
+    chown system system /sys/devices/platform/soc/soc:qcom,dsi-display-primary/thermal_dimming
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,dsi-display-primary/thermal_dimming
+    chown system system /sys/devices/platform/soc/soc:qcom,dsi-display-primary/thermal_hbm_limit
+    chmod 0660 /sys/devices/platform/soc/soc:qcom,dsi-display-primary/thermal_hbm_limit
+
     chown system system /sys/class/touch/touch_dev/palm_sensor
     chown system system /sys/class/touch/touch_dev/partial_diff_data
 
