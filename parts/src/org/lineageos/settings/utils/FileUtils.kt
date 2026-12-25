@@ -48,22 +48,4 @@ object FileUtils {
 
     @JvmStatic
     fun isFileWritable(fileName: String) = File(fileName).let { it.exists() && it.canWrite() }
-
-    @JvmStatic
-    fun delete(fileName: String): Boolean =
-        try {
-            File(fileName).delete()
-        } catch (error: SecurityException) {
-            Log.w("FileUtils", "Cannot delete $fileName", error)
-            false
-        }
-
-    @JvmStatic
-    fun rename(srcPath: String, dstPath: String): Boolean =
-        try {
-            File(srcPath).renameTo(File(dstPath))
-        } catch (error: SecurityException) {
-            Log.w("FileUtils", "Cannot rename $srcPath", error)
-            false
-        }
 }
