@@ -11,6 +11,7 @@ package org.lineageos.settings
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.os.UserHandle
 import android.util.Log
 import org.lineageos.settings.misound.MiSoundUtils
 import org.lineageos.settings.display.DisplayUtils
@@ -21,7 +22,8 @@ class BootCompletedReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent?) {
         if (intent?.action != Intent.ACTION_LOCKED_BOOT_COMPLETED) return
         try {
-            MiSoundUtils.getInstance(context)
+            // One sound effect for the phone: a work profile must not take it over.
+            if (UserHandle.myUserId() == UserHandle.USER_SYSTEM) MiSoundUtils.getInstance(context)
         } catch (error: RuntimeException) {
             Log.w("XiaomiParts", "Cannot initialize MiSound", error)
         }
