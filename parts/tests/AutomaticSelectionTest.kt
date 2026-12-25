@@ -93,6 +93,12 @@ class AutomaticSelectionTest {
     }
 
     @Test
+    fun theHomeScreenDoesNotSpeedUpACallAtTheEar() {
+        assertEquals(Situation.CALL, pick(focus(home), call = true, atEar = true).situation)
+        assertEquals(Situation.HOME, pick(focus(home), call = true, atEar = false).situation)
+    }
+
+    @Test
     fun videoCallsUseTheCameraProfile() {
         val caller = chat.copy(inCall = true, usesCamera = true)
         assertEquals(Situation.CAMERA, pick(focus(caller)).situation)

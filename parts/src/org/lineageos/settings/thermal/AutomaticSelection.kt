@@ -66,7 +66,6 @@ object AutomaticSelection {
         atEar: Boolean,
         automatic: Boolean = true,
     ): Pick {
-        // The proximity sensor turns the screen off when the phone is at the ear.
         if (!screenOn)
             return if (automatic && callActive) Pick(situation = Situation.CALL) else Pick()
 
@@ -89,7 +88,10 @@ object AutomaticSelection {
                 awayFromEar = !caller.phoneApp && !atEar,
                 app = caller.name,
             )
-        windows.firstOrNull { it.home && it.focused }?.let { return by(it, Situation.HOME) }
+        windows.firstOrNull { it.home && it.focused }?.let {
+            // At the ear the panel goes dark, but Android still counts the screen as on.
+            return by(it, if (callActive && atEar) Situation.CALL else Situation.HOME)
+        }
         return Pick()
     }
 
