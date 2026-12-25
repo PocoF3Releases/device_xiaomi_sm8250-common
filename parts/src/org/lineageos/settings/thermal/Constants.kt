@@ -13,18 +13,10 @@
  */
 package org.lineageos.settings.thermal
 object Constants {
-    const val TOUCH_GAME_MODE = 0
-    const val TOUCH_RESPONSE = 1
-    const val TOUCH_SENSITIVITY = 2
-    const val TOUCH_RESISTANT = 3
     const val MODE_TOUCH_GAME_MODE = 0
     const val MODE_TOUCH_ACTIVE_MODE = 1
     const val MODE_TOUCH_UP_THRESHOLD = 2
     const val MODE_TOUCH_TOLERANCE = 3
     const val MODE_TOUCH_EDGE_FILTER = 7
     const val MODE_TOUCH_ROTATION = 8
-    const val PREF_TOUCH_GAME_MODE = "touch_game_mode"
-    const val PREF_TOUCH_RESISTANT = "touch_resistant"
-    const val PREF_TOUCH_RESPONSE = "touch_response"
-    const val PREF_TOUCH_SENSITIVITY = "touch_sensitivity"
 }
