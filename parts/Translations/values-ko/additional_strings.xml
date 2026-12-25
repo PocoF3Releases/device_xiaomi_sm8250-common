@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"스피커 청소"</string>
     <string name="clear_speaker_summary">"30초 동안 스피커 청소음을 재생합니다"</string>
-    <string name="clear_speaker_description">"스피커가 아래를 향하도록 하고 청소음을 재생하세요. 잘 제거되지 않는 먼지는 휴대전화를 부드럽게 움직이면서 몇 번 반복하세요.\n\n시작하기 전에 헤드폰 연결을 해제하세요."</string>
+    <string name="clear_speaker_description">아래쪽 스피커가 아래를 향하도록 휴대전화를 세워서 잡으세요. 청소음은 두 스피커를 모두 청소하며 미디어 볼륨이 최대일 때 가장 효과적이므로 소리가 큽니다.\n\n잘 빠지지 않는 먼지는 휴대전화를 살살 움직이면서 몇 번 반복하세요. 시작하기 전에 헤드폰을 분리하세요.</string>
     <string name="misound_preset_live">"라이브"</string>
     <string name="misound_preset_balanced">"균형"</string>
     <string name="misound_preset_bass_reduction">"베이스 감소"</string>

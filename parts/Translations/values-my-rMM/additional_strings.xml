@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"စပီကာ သန့်ရှင်းရေး"</string>
     <string name="clear_speaker_summary">"30 စက္ကန့်ကြာ စပီကာသန့်ရှင်းရေးအသံကို ဖွင့်ပါ"</string>
-    <string name="clear_speaker_description">"စပီကာကို အောက်သို့ မျက်နှာမူစေပြီး သန့်ရှင်းရေးအသံကို ဖွင့်ပါ။ ဖယ်ရှားရခက်သော ဖုန်အတွက် ဖုန်းကို ညင်သာစွာ လှုပ်ရှားရင်း အကြိမ်အနည်းငယ် ထပ်လုပ်ပါ။\n\nမစတင်မီ နားကြပ်ကို ဖြုတ်ပါ။"</string>
+    <string name="clear_speaker_description">အောက်ခြေစပီကာကို အောက်သို့ လှည့်ထားပြီး ဖုန်းကို ထောင်လျက်ကိုင်ပါ။ ဤအသံသည် စပီကာနှစ်ခုလုံးကို သန့်ရှင်းပေးပြီး မီဒီယာအသံ အပြည့်တွင် အကောင်းဆုံး အလုပ်လုပ်သောကြောင့် အသံကျယ်ပါသည်။\n\nထွက်ခဲသော ဖုန်မှုန့်အတွက် ဖုန်းကို ညင်သာစွာ လှုပ်ရင်း အကြိမ်အနည်းငယ် ထပ်လုပ်ပါ။ မစတင်မီ နားကြပ်များကို ဖြုတ်ပါ။</string>
     <string name="misound_preset_live">"တိုက်ရိုက်"</string>
     <string name="misound_preset_balanced">"ညီမျှ"</string>
     <string name="misound_preset_bass_reduction">"ဘေ့စ် လျှော့"</string>

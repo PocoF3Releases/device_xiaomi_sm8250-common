@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"স্পিকার পরিষ্কার করুন"</string>
     <string name="clear_speaker_summary">"30 সেকেন্ডের স্পিকার পরিষ্কারের টোন চালান"</string>
-    <string name="clear_speaker_description">"স্পিকার নিচের দিকে রেখে পরিষ্কারের টোন চালান। শক্ত ধুলোর জন্য ফোনটি আলতো করে নাড়তে নাড়তে কয়েকবার পুনরাবৃত্তি করুন।\n\nশুরু করার আগে হেডফোন বিচ্ছিন্ন করুন।"</string>
+    <string name="clear_speaker_description">নিচের স্পিকার নিচের দিকে রেখে ফোনটি সোজা করে ধরুন। টোনটি দুটি স্পিকারই পরিষ্কার করে এবং পূর্ণ মিডিয়া ভলিউমে সবচেয়ে ভালো কাজ করে, তাই এটি জোরে বাজে।\n\nজেদি ধুলোর জন্য ফোনটি আলতোভাবে নাড়াতে নাড়াতে কয়েকবার চালান। শুরু করার আগে হেডফোন খুলে নিন।</string>
     <string name="misound_preset_live">"লাইভ"</string>
     <string name="misound_preset_balanced">"সামঞ্জস্যপূর্ণ"</string>
     <string name="misound_preset_bass_reduction">"বেস কমানো"</string>

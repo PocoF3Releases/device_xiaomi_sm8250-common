@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Neteja l’altaveu"</string>
     <string name="clear_speaker_summary">"Reprodueix un to de neteja de l’altaveu durant 30 segons"</string>
-    <string name="clear_speaker_description">"Reprodueix el to de neteja amb l’altaveu orientat cap avall. Si la pols és persistent, repeteix-ho unes quantes vegades mentre mous suaument el telèfon.\n\nDesconnecta els auriculars abans de començar."</string>
+    <string name="clear_speaker_description">Mantén el telèfon vertical amb l’altaveu inferior cap avall. El to neteja tots dos altaveus i funciona millor amb el volum multimèdia al màxim, per tant sona fort.\n\nSi la pols no surt, repeteix-ho unes quantes vegades movent suaument el telèfon. Desconnecta els auriculars abans de començar.</string>
     <string name="misound_preset_live">"En directe"</string>
     <string name="misound_preset_balanced">"Equilibrat"</string>
     <string name="misound_preset_bass_reduction">"Reducció de greus"</string>

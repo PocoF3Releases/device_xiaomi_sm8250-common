@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"ਸਪੀਕਰ ਸਾਫ਼ ਕਰੋ"</string>
     <string name="clear_speaker_summary">"30 ਸਕਿੰਟ ਦਾ ਸਪੀਕਰ ਸਫਾਈ ਟੋਨ ਚਲਾਓ"</string>
-    <string name="clear_speaker_description">"ਸਪੀਕਰ ਨੂੰ ਹੇਠਾਂ ਵੱਲ ਰੱਖ ਕੇ ਸਫਾਈ ਟੋਨ ਚਲਾਓ। ਜਿੱਦੀ ਧੂੜ ਲਈ ਫੋਨ ਨੂੰ ਹੌਲੀ-ਹੌਲੀ ਹਿਲਾਉਂਦੇ ਹੋਏ ਕੁਝ ਵਾਰ ਦੁਹਰਾਓ।\n\nਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਹੈੱਡਫੋਨ ਡਿਸਕਨੈਕਟ ਕਰੋ।"</string>
+    <string name="clear_speaker_description">ਹੇਠਲੇ ਸਪੀਕਰ ਨੂੰ ਹੇਠਾਂ ਵੱਲ ਰੱਖਦੇ ਹੋਏ ਫ਼ੋਨ ਨੂੰ ਸਿੱਧਾ ਖੜ੍ਹਾ ਫੜੋ। ਇਹ ਟੋਨ ਦੋਵੇਂ ਸਪੀਕਰ ਸਾਫ਼ ਕਰਦਾ ਹੈ ਅਤੇ ਪੂਰੀ ਮੀਡੀਆ ਆਵਾਜ਼ \'ਤੇ ਸਭ ਤੋਂ ਵਧੀਆ ਕੰਮ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਉੱਚੀ ਵੱਜਦਾ ਹੈ।\n\nਅੜੀਅਲ ਧੂੜ ਲਈ ਫ਼ੋਨ ਨੂੰ ਹੌਲੀ-ਹੌਲੀ ਹਿਲਾਉਂਦੇ ਹੋਏ ਇਸ ਨੂੰ ਕੁਝ ਵਾਰ ਦੁਹਰਾਓ। ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਹੈੱਡਫ਼ੋਨ ਹਟਾਓ।</string>
     <string name="misound_preset_live">"ਲਾਈਵ"</string>
     <string name="misound_preset_balanced">"ਸੰਤੁਲਿਤ"</string>
     <string name="misound_preset_bass_reduction">"ਬੇਸ ਘਟਾਓ"</string>

@@ -43,7 +43,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Maak luidspreker skoon"</string>
     <string name="clear_speaker_summary">"Speel ’n luidspreker-skoonmaaktoon vir 30 sekondes"</string>
-    <string name="clear_speaker_description">"Speel die skoonmaaktoon met die luidspreker na onder. Vir hardnekkige stof, herhaal dit ’n paar keer terwyl jy die foon liggies beweeg.\n\nOntkoppel oorfone voordat jy begin."</string>
+    <string name="clear_speaker_description">Hou die foon regop met die onderste luidspreker na onder. Die toon maak albei luidsprekers skoon en werk die beste teen volle mediavolume, dus is dit hard.\n\nHerhaal dit ’n paar keer vir hardnekkige stof terwyl jy die foon saggies beweeg. Ontkoppel oorfone voordat jy begin.</string>
     <string name="misound_preset_live">"Lewendig"</string>
     <string name="misound_preset_balanced">"Gebalanseerd"</string>
     <string name="misound_preset_bass_reduction">"Basvermindering"</string>

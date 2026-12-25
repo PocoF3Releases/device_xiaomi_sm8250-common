@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"ياڭراتقۇنى تازىلاش"</string>
     <string name="clear_speaker_summary">"30 سېكۇنتلۇق ياڭراتقۇ تازىلاش ئاۋازىنى قويۇش"</string>
-    <string name="clear_speaker_description">"ياڭراتقۇنى تۆۋەنگە قارىتىپ تازىلاش ئاۋازىنى قويۇڭ. چىداملىق چاڭ-توزان ئۈچۈن تېلېفوننى ئاستا ھەرىكەتلەندۈرۈپ بىر نەچچە قېتىم تەكرارلاڭ.\n\nباشلاشتىن بۇرۇن تىڭشىغۇچنى ئۈزۈڭ."</string>
+    <string name="clear_speaker_description">تېلېفوننى تىك تۇتۇپ، ئاستىدىكى ياڭراتقۇنى تۆۋەنگە قارىتىڭ. بۇ ئاۋاز ھەر ئىككى ياڭراتقۇنى تازىلايدۇ، مېدىيا ئاۋازى تولۇق بولغاندا ئۈنۈمى ئەڭ ياخشى بولىدۇ، شۇڭا ئاۋازى يۇقىرى.\n\nچىقمايدىغان چاڭ-توزان بولسا، تېلېفوننى ئاستا مىدىرلىتىپ تۇرۇپ بىرنەچچە قېتىم تەكرارلاڭ. باشلاشتىن بۇرۇن تىڭشىغۇچنى ئۈزۈڭ.</string>
     <string name="misound_preset_live">"جانلىق"</string>
     <string name="misound_preset_balanced">"تەڭپۇڭ"</string>
     <string name="misound_preset_bass_reduction">"باسنى ئازايتىش"</string>

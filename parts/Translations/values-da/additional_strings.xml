@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Rens højttaler"</string>
     <string name="clear_speaker_summary">"Afspil en 30-sekunders tone til rensning af højttaleren"</string>
-    <string name="clear_speaker_description">"Afspil rensningstonen med højttaleren vendt nedad. Ved genstridigt støv skal du gentage det et par gange, mens du forsigtigt bevæger telefonen.\n\nFrakobl hovedtelefoner før start."</string>
+    <string name="clear_speaker_description">Hold telefonen lodret med den nederste højttaler nedad. Tonen renser begge højttalere og virker bedst ved fuld medielydstyrke, så den er høj.\n\nVed fastsiddende støv kan du gentage det nogle gange, mens du bevæger telefonen forsigtigt. Frakobl hovedtelefoner, før du starter.</string>
     <string name="misound_preset_live">"Live"</string>
     <string name="misound_preset_balanced">"Balanceret"</string>
     <string name="misound_preset_bass_reduction">"Basreduktion"</string>

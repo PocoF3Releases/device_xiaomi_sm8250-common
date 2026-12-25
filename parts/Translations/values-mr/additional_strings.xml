@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"स्पीकर स्वच्छ करा"</string>
     <string name="clear_speaker_summary">"30 सेकंदांचा स्पीकर स्वच्छता टोन वाजवा"</string>
-    <string name="clear_speaker_description">"स्पीकर खाली ठेवून स्वच्छता टोन वाजवा. हट्टी धुळीसाठी फोन हलके हलवत काही वेळा पुनरावृत्ती करा.\n\nसुरू करण्यापूर्वी हेडफोन डिस्कनेक्ट करा."</string>
+    <string name="clear_speaker_description">खालचा स्पीकर खाली ठेवून फोन सरळ उभा धरा. हा टोन दोन्ही स्पीकर स्वच्छ करतो आणि पूर्ण मीडिया व्हॉल्यूमवर सर्वोत्तम काम करतो, त्यामुळे तो मोठ्याने वाजतो.\n\nचिकटलेल्या धुळीसाठी फोन हलकेच हलवत हे काही वेळा पुन्हा करा. सुरू करण्यापूर्वी हेडफोन काढा.</string>
     <string name="misound_preset_live">"लाइव्ह"</string>
     <string name="misound_preset_balanced">"संतुलित"</string>
     <string name="misound_preset_bass_reduction">"बास कमी"</string>

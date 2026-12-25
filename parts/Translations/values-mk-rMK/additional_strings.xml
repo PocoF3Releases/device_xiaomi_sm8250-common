@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Исчисти го звучникот"</string>
     <string name="clear_speaker_summary">"Пушти 30-секунден тон за чистење на звучникот"</string>
-    <string name="clear_speaker_description">"Пуштете го тонот за чистење со звучникот свртен надолу. За тврдокорна прашина, повторете неколку пати додека нежно го движите телефонот.\n\nИсклучете ги слушалките пред да започнете."</string>
+    <string name="clear_speaker_description">Држете го телефонот исправено со долниот звучник свртен надолу. Тонот ги чисти двата звучника и најдобро делува при максимална јачина на звукот за медиуми, па затоа е гласен.\n\nЗа тврдокорна прашина, повторете неколку пати додека нежно го движите телефонот. Исклучете ги слушалките пред да почнете.</string>
     <string name="misound_preset_live">"Во живо"</string>
     <string name="misound_preset_balanced">"Балансирано"</string>
     <string name="misound_preset_bass_reduction">"Намалување на бас"</string>

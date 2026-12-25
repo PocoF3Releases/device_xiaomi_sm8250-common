@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"پاک‌سازی بلندگو"</string>
     <string name="clear_speaker_summary">"پخش صدای پاک‌سازی بلندگو به مدت 30 ثانیه"</string>
-    <string name="clear_speaker_description">"صدای پاک‌سازی را در حالی پخش کنید که بلندگو رو به پایین است. برای گردوغبار مقاوم، هنگام حرکت آرام تلفن چند بار تکرار کنید.\n\nپیش از شروع هدفون را جدا کنید."</string>
+    <string name="clear_speaker_description">تلفن را عمودی نگه دارید، طوری که بلندگوی پایینی رو به پایین باشد. این صدا هر دو بلندگو را پاک می‌کند و با بیشترین میزان صدای رسانه بهترین نتیجه را می‌دهد، بنابراین بلند است.\n\nبرای گردوغبار سرسخت، چند بار تکرارش کنید و تلفن را آرام تکان دهید. پیش از شروع، هدفون را جدا کنید.</string>
     <string name="misound_preset_live">"زنده"</string>
     <string name="misound_preset_balanced">"متعادل"</string>
     <string name="misound_preset_bass_reduction">"کاهش باس"</string>

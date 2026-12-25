@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"ניקוי רמקול"</string>
     <string name="clear_speaker_summary">"הפעל צליל ניקוי רמקול למשך 30 שניות"</string>
-    <string name="clear_speaker_description">"הפעל את צליל הניקוי כשהרמקול פונה כלפי מטה. לאבק עיקש, חזור על הפעולה כמה פעמים תוך הזזה עדינה של הטלפון.\n\nנתק אוזניות לפני ההתחלה."</string>
+    <string name="clear_speaker_description">יש להחזיק את הטלפון זקוף, כשהרמקול התחתון פונה כלפי מטה. הצליל מנקה את שני הרמקולים ופועל הכי טוב בעוצמת מדיה מלאה, ולכן הוא חזק.\n\nלאבק עקשן, כדאי לחזור על הפעולה כמה פעמים תוך הזזה עדינה של הטלפון. יש לנתק אוזניות לפני שמתחילים.</string>
     <string name="misound_preset_live">"חי"</string>
     <string name="misound_preset_balanced">"מאוזן"</string>
     <string name="misound_preset_bass_reduction">"הפחתת בס"</string>

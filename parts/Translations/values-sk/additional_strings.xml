@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Vyčistiť reproduktor"</string>
     <string name="clear_speaker_summary">"Prehrať 30-sekundový tón na čistenie reproduktora"</string>
-    <string name="clear_speaker_description">"Prehrávajte čistiaci tón s reproduktorom smerujúcim nadol. Pri odolnom prachu ho niekoľkokrát zopakujte a telefón pritom jemne pohybujte.\n\nPred spustením odpojte slúchadlá."</string>
+    <string name="clear_speaker_description">Držte telefón zvislo so spodným reproduktorom smerom nadol. Tón čistí oba reproduktory a najlepšie funguje pri maximálnej hlasitosti médií, preto je hlasný.\n\nPri odolnom prachu ho niekoľkokrát zopakujte a pritom telefónom jemne pohybujte. Pred spustením odpojte slúchadlá.</string>
     <string name="misound_preset_live">"Naživo"</string>
     <string name="misound_preset_balanced">"Vyvážený"</string>
     <string name="misound_preset_bass_reduction">"Zníženie basov"</string>

@@ -26,7 +26,7 @@
     <string name="refresh_summary">"Maximale Bildwiederholrate für jede App festlegen"</string>
     <string name="clear_speaker_title">"Lautsprecher reinigen"</string>
     <string name="clear_speaker_summary">"Einen 30-sekündigen Lautsprecher-Reinigungston abspielen"</string>
-    <string name="clear_speaker_description">"Spiele den Reinigungston mit nach unten gerichtetem Lautsprecher ab. Bei hartnäckigem Staub mehrmals wiederholen und das Telefon dabei vorsichtig bewegen.\n\nVor dem Start Kopfhörer trennen."</string>
+    <string name="clear_speaker_description">Halte das Smartphone aufrecht, mit dem unteren Lautsprecher nach unten. Der Ton reinigt beide Lautsprecher und wirkt am besten bei voller Medienlautstärke, deshalb ist er laut.\n\nBei hartnäckigem Staub mehrmals wiederholen und dabei das Smartphone leicht bewegen. Trenne vor dem Start die Kopfhörer.</string>
     <string name="misound_preset_live">"Live"</string>
     <string name="misound_preset_bass_reduction">"Bassabsenkung"</string>
     <string name="misound_preset_treble_reduction">"Höhenabsenkung"</string>

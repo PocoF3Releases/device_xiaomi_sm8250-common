@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Očisti zvučnik"</string>
     <string name="clear_speaker_summary">"Reproduciraj 30-sekundni ton za čišćenje zvučnika"</string>
-    <string name="clear_speaker_description">"Reproducirajte ton za čišćenje sa zvučnikom okrenutim prema dolje. Za tvrdokornu prašinu ponovite nekoliko puta uz lagano pomicanje telefona.\n\nPrije pokretanja isključite slušalice."</string>
+    <string name="clear_speaker_description">Držite telefon uspravno tako da donji zvučnik bude okrenut prema dolje. Ton čisti oba zvučnika i najbolje djeluje pri punoj jačini zvuka medija, pa je glasan.\n\nZa tvrdokornu prašinu ponovite nekoliko puta dok lagano pomičete telefon. Prije početka isključite slušalice.</string>
     <string name="misound_preset_live">"Uživo"</string>
     <string name="misound_preset_balanced">"Uravnoteženo"</string>
     <string name="misound_preset_bass_reduction">"Smanjenje basa"</string>

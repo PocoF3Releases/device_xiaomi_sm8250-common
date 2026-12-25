@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"დინამიკის გაწმენდა"</string>
     <string name="clear_speaker_summary">"დინამიკის გასაწმენდი 30-წამიანი ტონის დაკვრა"</string>
-    <string name="clear_speaker_description">"დაუკარით გასაწმენდი ტონი დინამიკით ქვემოთ. ჯიუტი მტვრისთვის გაიმეორეთ რამდენჯერმე და ტელეფონი ნაზად ამოძრავეთ.\n\nდაწყებამდე გათიშეთ ყურსასმენები."</string>
+    <string name="clear_speaker_description">დაიჭირეთ ტელეფონი ვერტიკალურად, ქვედა დინამიკით ქვემოთ. ტონი ორივე დინამიკს წმენდს და საუკეთესოდ მუშაობს მედიის მაქსიმალურ ხმაზე, ამიტომ ხმამაღალია.\n\nჩარჩენილი მტვრის შემთხვევაში გაიმეორეთ რამდენჯერმე და თან ტელეფონი ნაზად ამოძრავეთ. დაწყებამდე გამოაერთეთ ყურსასმენები.</string>
     <string name="misound_preset_live">"ცოცხალი"</string>
     <string name="misound_preset_balanced">"დაბალანსებული"</string>
     <string name="misound_preset_bass_reduction">"ბასის შემცირება"</string>

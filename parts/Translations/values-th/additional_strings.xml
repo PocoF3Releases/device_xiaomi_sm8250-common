@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"ทำความสะอาดลำโพง"</string>
     <string name="clear_speaker_summary">"เล่นเสียงทำความสะอาดลำโพงเป็นเวลา 30 วินาที"</string>
-    <string name="clear_speaker_description">"เล่นเสียงทำความสะอาดโดยหันลำโพงลง สำหรับฝุ่นที่กำจัดยาก ให้ทำซ้ำสองสามครั้งพร้อมกับขยับโทรศัพท์เบาๆ\n\nถอดหูฟังก่อนเริ่ม"</string>
+    <string name="clear_speaker_description">ถือโทรศัพท์ในแนวตั้งโดยให้ลำโพงด้านล่างคว่ำลง เสียงนี้จะทำความสะอาดลำโพงทั้งสองตัว และได้ผลดีที่สุดเมื่อเปิดระดับเสียงสื่อสูงสุด จึงมีเสียงดัง\n\nหากมีฝุ่นติดแน่น ให้ทำซ้ำสองสามครั้งพร้อมขยับโทรศัพท์เบาๆ ถอดหูฟังก่อนเริ่ม</string>
     <string name="misound_preset_live">"สด"</string>
     <string name="misound_preset_balanced">"สมดุล"</string>
     <string name="misound_preset_bass_reduction">"ลดเสียงเบส"</string>

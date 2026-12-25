@@ -43,7 +43,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Lautspriecher botzen"</string>
     <string name="clear_speaker_summary">"30 Sekonne laang e Lautspriecher-Botztoun ofspillen"</string>
-    <string name="clear_speaker_description">"De Botztoun mam Lautspriecher no ënnen ofspillen. Bei haartnäckege Stëbs e puer Mol widderhuelen, wärend den Telefon sanft beweegt gëtt.\n\nKopfhörer trennen, ier Dir ufänkt."</string>
+    <string name="clear_speaker_description">Hal den Telefon riicht, mam ënneschte Lautspriecher no ënnen. Den Toun botzt béid Lautspriecher a wierkt am beschte bei voller Medienlautstäerkt, dofir ass en haart.\n\nBei haartnäckegem Stëbs widderhuel en e puermol a beweeg den Telefon dobäi virsiichteg. Trenn d’Kopfhörer, ier s de ufänks.</string>
     <string name="misound_preset_live">"Live"</string>
     <string name="misound_preset_balanced">"Ausgeglach"</string>
     <string name="misound_preset_bass_reduction">"Bass reduzéieren"</string>

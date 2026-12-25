@@ -43,7 +43,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Hreinsa hátalara"</string>
     <string name="clear_speaker_summary">"Spila 30 sekúndna hreinsitón fyrir hátalara"</string>
-    <string name="clear_speaker_description">"Spila hreinsitóninn með hátalarann niður. Fyrir þrálátt ryk skaltu endurtaka nokkrum sinnum á meðan síminn er hreyfður varlega.\n\nAftengdu heyrnartól áður en byrjað er."</string>
+    <string name="clear_speaker_description">Haltu símanum uppréttum með neðri hátalarann niður. Tónninn hreinsar báða hátalarana og virkar best með margmiðlunarhljóðstyrk í botni, svo hann er hávær.\n\nEf rykið situr fast skaltu endurtaka þetta nokkrum sinnum og hreyfa símann varlega á meðan. Aftengdu heyrnartól áður en þú byrjar.</string>
     <string name="misound_preset_live">"Lifandi"</string>
     <string name="misound_preset_balanced">"Jafnvægi"</string>
     <string name="misound_preset_bass_reduction">"Minnka bassa"</string>

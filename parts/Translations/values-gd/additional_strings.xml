@@ -43,7 +43,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Glan an glaodhaire"</string>
     <string name="clear_speaker_summary">"Cluich tòna glanaidh glaodhaire airson 30 diog"</string>
-    <string name="clear_speaker_description">"Cluich an tòna glanaidh leis a' ghlaodhaire a' coimhead sìos. Airson duslach doirbh, dèan a-rithist e beagan thursan fhad 's a ghluaiseas tu am fòn gu socair.\n\nDì-cheangail fònaichean-cluaise mus tòisich thu."</string>
+    <string name="clear_speaker_description">Cùm am fòn dìreach suas leis an ghlaodhaire ìosal a’ coimhead sìos. Glanaidh an tòna an dà ghlaodhaire agus obraichidh e as fheàrr aig làn-àirde nam meadhanan, mar sin bidh e àrd.\n\nAirson duslach rag, dèan a-rithist e beagan thursan agus am fòn ga ghluasad gu socair. Dì-cheangail na fònaichean-cluaise mus tòisich thu.</string>
     <string name="misound_preset_live">"Beò"</string>
     <string name="misound_preset_balanced">"Cothromach"</string>
     <string name="misound_preset_bass_reduction">"Lùghdachadh bas"</string>

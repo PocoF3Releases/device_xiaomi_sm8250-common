@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Išvalyti garsiakalbį"</string>
     <string name="clear_speaker_summary">"Leisti 30 sekundžių garsiakalbio valymo toną"</string>
-    <string name="clear_speaker_description">"Leiskite valymo toną laikydami garsiakalbį nukreiptą žemyn. Jei dulkės įsisenėjusios, pakartokite kelis kartus švelniai judindami telefoną.\n\nPrieš pradėdami atjunkite ausines."</string>
+    <string name="clear_speaker_description">Laikykite telefoną vertikaliai, apatiniu garsiakalbiu žemyn. Tonas valo abu garsiakalbius ir geriausiai veikia nustačius didžiausią medijos garsumą, todėl jis garsus.\n\nJei dulkės įsisenėjusios, pakartokite kelis kartus švelniai judindami telefoną. Prieš pradėdami atjunkite ausines.</string>
     <string name="misound_preset_live">"Gyvai"</string>
     <string name="misound_preset_balanced">"Subalansuotas"</string>
     <string name="misound_preset_bass_reduction">"Žemųjų dažnių mažinimas"</string>

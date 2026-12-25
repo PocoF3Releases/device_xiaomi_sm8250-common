@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Динамикті тазалау"</string>
     <string name="clear_speaker_summary">"30 секундтық динамик тазалау дыбысын ойнату"</string>
-    <string name="clear_speaker_description">"Динамикті төмен қаратып тазалау дыбысын ойнатыңыз. Қатты шаң үшін телефонды жай қозғап тұрып бірнеше рет қайталаңыз.\n\nБастамас бұрын құлаққаптарды ажыратыңыз."</string>
+    <string name="clear_speaker_description">Телефонды төменгі динамигі төмен қарайтындай тік ұстаңыз. Дыбыс екі динамикті де тазалайды және мультимедианың толық дыбыс деңгейінде жақсы жұмыс істейді, сондықтан ол қатты шығады.\n\nКетпейтін шаң болса, телефонды ақырын қозғалтып, бірнеше рет қайталаңыз. Бастамас бұрын құлаққапты ажыратыңыз.</string>
     <string name="misound_preset_live">"Жанды"</string>
     <string name="misound_preset_balanced">"Теңгерімді"</string>
     <string name="misound_preset_bass_reduction">"Басты азайту"</string>

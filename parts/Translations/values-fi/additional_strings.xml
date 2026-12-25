@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Puhdista kaiutin"</string>
     <string name="clear_speaker_summary">"Toista 30 sekunnin kaiuttimen puhdistusääni"</string>
-    <string name="clear_speaker_description">"Toista puhdistusääni kaiutin alaspäin. Jos pöly on sitkeää, toista muutaman kerran samalla kun liikutat puhelinta varovasti.\n\nIrrota kuulokkeet ennen aloittamista."</string>
+    <string name="clear_speaker_description">Pidä puhelinta pystyssä alakaiutin alaspäin. Ääni puhdistaa molemmat kaiuttimet ja toimii parhaiten suurimmalla median äänenvoimakkuudella, joten se on kova.\n\nJos pöly ei irtoa, toista muutaman kerran ja liikuttele puhelinta varovasti. Irrota kuulokkeet ennen aloittamista.</string>
     <string name="misound_preset_live">"Live"</string>
     <string name="misound_preset_balanced">"Tasapainotettu"</string>
     <string name="misound_preset_bass_reduction">"Basson vähennys"</string>

@@ -3,7 +3,7 @@
 <resources>
     <string name="alioth_touch_aim">"Unyeti wa kulenga"</string>
     <string name="alioth_touch_stability">"Uthabiti wa kugusa"</string>
-    <string name="clear_speaker_description">"Cheza sauti ya kusafisha huku spika ikielekea chini. Kwa vumbi sugu, rudia mara chache huku ukisogeza simu taratibu.\n\nOndoa vipokea sauti kabla ya kuanza."</string>
+    <string name="clear_speaker_description">Shikilia simu wima huku spika ya chini ikitazama chini. Sauti husafisha spika zote mbili na hufanya kazi vizuri zaidi kwa sauti kamili ya maudhui, kwa hivyo ni kubwa.\n\nKwa vumbi lililokwama, rudia mara kadhaa huku ukisogeza simu taratibu. Chomoa vipokea sauti vya masikioni kabla ya kuanza.</string>
     <string name="clear_speaker_summary">"Cheza sauti ya kusafisha spika kwa sekunde 30"</string>
     <string name="clear_speaker_title">"Safisha spika"</string>
     <string name="dc_dimming_enable_summary">"Punguza kumeta kwa mwangaza mdogo. Usahihi wa rangi unaweza kuathiriwa."</string>

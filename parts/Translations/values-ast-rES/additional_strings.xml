@@ -43,7 +43,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Llimpiar l'altavoz"</string>
     <string name="clear_speaker_summary">"Reproduz un tonu de llimpieza del altavoz de 30 segundos"</string>
-    <string name="clear_speaker_description">"Reproduz el tonu de llimpieza col altavoz mirando p'abaxo. Pa polvu resistente, repítelo unes poques vegaes mientres mueves el teléfonu con cuidáu.\n\nDesconecta los auriculares enantes d'entamar."</string>
+    <string name="clear_speaker_description">Ten el teléfonu en vertical col altavoz d’abaxo mirando pa baxo. El tonu llimpia los dos altavoces y funciona meyor col volume multimedia al máximu, polo que suena fuerte.\n\nPa la puxarra resistente, repítilo dalgunes vegaes mentanto mueves el teléfonu adulces. Desconecta los auriculares enantes d’entamar.</string>
     <string name="misound_preset_live">"En direuto"</string>
     <string name="misound_preset_balanced">"Equilibráu"</string>
     <string name="misound_preset_bass_reduction">"Reducción de baxos"</string>

@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Karnayni tozalash"</string>
     <string name="clear_speaker_summary">"30 soniyalik karnay tozalash tovushini ijro etish"</string>
-    <string name="clear_speaker_description">"Karnay pastga qaratilgan holda tozalash tovushini ijro eting. Qattiq chang uchun telefonni sekin harakatlantirib, bir necha marta takrorlang.\n\nBoshlashdan oldin quloqchinlarni uzing."</string>
+    <string name="clear_speaker_description">Telefonni pastki karnayi pastga qaragan holda tik tuting. Tovush ikkala karnayni ham tozalaydi va media tovushi eng baland bo‘lganda yaxshi ishlaydi, shuning uchun u baland.\n\nQattiq o‘rnashgan chang uchun telefonni ohista qimirlatib, bir necha marta takrorlang. Boshlashdan oldin quloqchinlarni uzing.</string>
     <string name="misound_preset_live">"Jonli"</string>
     <string name="misound_preset_balanced">"Muvozanatli"</string>
     <string name="misound_preset_bass_reduction">"Basni kamaytirish"</string>

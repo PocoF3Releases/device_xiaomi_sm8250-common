@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Καθαρισμός ηχείου"</string>
     <string name="clear_speaker_summary">"Αναπαραγωγή τόνου καθαρισμού ηχείου 30 δευτερολέπτων"</string>
-    <string name="clear_speaker_description">"Αναπαράγετε τον τόνο καθαρισμού με το ηχείο στραμμένο προς τα κάτω. Για επίμονη σκόνη, επαναλάβετε μερικές φορές κινώντας απαλά το τηλέφωνο.\n\nΑποσυνδέστε τα ακουστικά πριν ξεκινήσετε."</string>
+    <string name="clear_speaker_description">Κρατήστε το τηλέφωνο όρθιο με το κάτω ηχείο στραμμένο προς τα κάτω. Ο τόνος καθαρίζει και τα δύο ηχεία και αποδίδει καλύτερα στη μέγιστη ένταση πολυμέσων, γι’ αυτό είναι δυνατός.\n\nΓια επίμονη σκόνη, επαναλάβετε μερικές φορές κουνώντας απαλά το τηλέφωνο. Αποσυνδέστε τα ακουστικά πριν ξεκινήσετε.</string>
     <string name="misound_preset_live">"Ζωντανά"</string>
     <string name="misound_preset_balanced">"Ισορροπημένο"</string>
     <string name="misound_preset_bass_reduction">"Μείωση μπάσων"</string>

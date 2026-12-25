@@ -26,7 +26,7 @@
     <string name="refresh_summary">"Definir a taxa de atualização máxima de cada app"</string>
     <string name="clear_speaker_title">"Limpar alto-falante"</string>
     <string name="clear_speaker_summary">"Reproduzir um tom de limpeza do alto-falante por 30 segundos"</string>
-    <string name="clear_speaker_description">"Reproduza o tom de limpeza com o alto-falante voltado para baixo. Para poeira persistente, repita algumas vezes movendo o telefone suavemente.\n\nDesconecte os fones de ouvido antes de começar."</string>
+    <string name="clear_speaker_description">Segure o smartphone em pé, com o alto-falante inferior voltado para baixo. O tom limpa os dois alto-falantes e funciona melhor com o volume de mídia no máximo, por isso é alto.\n\nPara poeira persistente, repita algumas vezes movendo o smartphone com cuidado. Desconecte os fones de ouvido antes de começar.</string>
     <string name="misound_preset_live">"Ao vivo"</string>
     <string name="misound_preset_bass_reduction">"Redução de graves"</string>
     <string name="misound_preset_treble_reduction">"Redução de agudos"</string>

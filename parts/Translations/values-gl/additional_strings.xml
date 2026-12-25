@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Limpar altofalante"</string>
     <string name="clear_speaker_summary">"Reproduce un ton de limpeza do altofalante durante 30 segundos"</string>
-    <string name="clear_speaker_description">"Reproduce o ton de limpeza co altofalante orientado cara abaixo. Para o po persistente, repíteo unhas cantas veces mentres moves suavemente o teléfono.\n\nDesconecta os auriculares antes de comezar."</string>
+    <string name="clear_speaker_description">Sostén o teléfono en vertical co altofalante inferior cara abaixo. O ton limpa os dous altofalantes e funciona mellor co volume multimedia ao máximo, así que soa forte.\n\nPara o po resistente, repíteo varias veces mentres moves o teléfono con suavidade. Desconecta os auriculares antes de comezar.</string>
     <string name="misound_preset_live">"En directo"</string>
     <string name="misound_preset_balanced">"Equilibrado"</string>
     <string name="misound_preset_bass_reduction">"Redución de graves"</string>

@@ -3,7 +3,7 @@
 <resources>
     <string name="alioth_touch_aim">"የማነጣጠር ስሜት"</string>
     <string name="alioth_touch_stability">"የመታ መረጋጋት"</string>
-    <string name="clear_speaker_description">"ድምፅ ማጉያውን ወደ ታች በማዞር የማጽጃ ቃናውን ያጫውቱ። የተጣበቀ አቧራ ካለ፣ ስልኩን በቀስታ እያንቀሳቀሱ ጥቂት ጊዜ ይድገሙ።\n\nከመጀመርዎ በፊት የጆሮ ማዳመጫዎችን ያላቅቁ።"</string>
+    <string name="clear_speaker_description">የታችኛው ድምፅ ማጉያ ወደ ታች እንዲያይ ስልኩን ቀጥ አድርገው ይያዙ። ቃናው ሁለቱንም ድምፅ ማጉያዎች ያጸዳል፣ በሙሉ የሚዲያ ድምፅ መጠን ምርጥ ይሠራል፣ ስለዚህ ጮክ ያለ ነው።\n\nለማይለቅ አቧራ ስልኩን በቀስታ እያንቀሳቀሱ ጥቂት ጊዜ ይድገሙት። ከመጀመርዎ በፊት የጆሮ ማዳመጫዎችን ይንቀሉ።</string>
     <string name="clear_speaker_summary">"ለ30 ሰከንድ የድምፅ ማጉያ ማጽጃ ቃና ያጫውቱ"</string>
     <string name="clear_speaker_title">"ድምፅ ማጉያ አጽዳ"</string>
     <string name="dc_dimming_enable_summary">"በዝቅተኛ ብሩህነት የሚታይ መንቀጥቀጥን ይቀንሱ። የቀለም ትክክለኛነት ሊጎዳ ይችላል።"</string>

@@ -26,7 +26,7 @@
     <string name="refresh_summary">"Her uygulama için en yüksek yenileme hızını ayarla"</string>
     <string name="clear_speaker_title">"Hoparlörü temizle"</string>
     <string name="clear_speaker_summary">"30 saniyelik hoparlör temizleme sesi çal"</string>
-    <string name="clear_speaker_description">"Temizleme sesini hoparlör aşağı bakarken çalın. İnatçı tozlar için telefonu hafifçe hareket ettirerek birkaç kez tekrarlayın.\n\nBaşlamadan önce kulaklıkları çıkarın."</string>
+    <string name="clear_speaker_description">Telefonu, alttaki hoparlör aşağı bakacak şekilde dik tutun. Ses her iki hoparlörü de temizler ve en iyi sonucu tam medya ses düzeyinde verir, bu yüzden yüksek seslidir.\n\nİnatçı tozlar için telefonu hafifçe hareket ettirerek birkaç kez tekrarlayın. Başlamadan önce kulaklıkların bağlantısını kesin.</string>
     <string name="misound_preset_live">"Canlı"</string>
     <string name="misound_preset_bass_reduction">"Bas azaltma"</string>
     <string name="misound_preset_treble_reduction">"Tiz azaltma"</string>

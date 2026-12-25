@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"清潔喇叭"</string>
     <string name="clear_speaker_summary">"播放 30 秒的喇叭清潔音"</string>
-    <string name="clear_speaker_description">"讓喇叭朝下播放清潔音。若灰塵較頑固，可一邊輕輕移動手機一邊重複幾次。\n\n開始前請中斷耳機連線。"</string>
+    <string name="clear_speaker_description">將手機直立握住，讓底部喇叭朝下。提示音會清潔兩個喇叭，媒體音量開到最大時效果最好，因此聲音很大。\n\n若有頑固灰塵，請輕輕晃動手機並重複數次。開始前請拔除耳機。</string>
     <string name="misound_preset_live">"現場"</string>
     <string name="misound_preset_balanced">"平衡"</string>
     <string name="misound_preset_bass_reduction">"降低低音"</string>

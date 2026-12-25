@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Garbitu bozgorailua"</string>
     <string name="clear_speaker_summary">"Erreproduzitu 30 segundoko bozgorailua garbitzeko tonua"</string>
-    <string name="clear_speaker_description">"Erreproduzitu garbiketa-tonua bozgorailua beherantz dagoela. Hauts tematiarentzat, errepikatu zenbait aldiz telefonoa leunki mugitzen duzun bitartean.\n\nDeskonektatu entzungailuak hasi aurretik."</string>
+    <string name="clear_speaker_description">Eutsi telefonoa zutik, beheko bozgorailua behera begira duela. Tonuak bi bozgorailuak garbitzen ditu eta multimediaren bolumen osoan funtzionatzen du ondoen, beraz, ozena da.\n\nHauts itsatsia kentzeko, errepikatu zenbait aldiz telefonoa poliki mugitzen duzun bitartean. Hasi aurretik, deskonektatu entzungailuak.</string>
     <string name="misound_preset_live">"Zuzenean"</string>
     <string name="misound_preset_balanced">"Orekatua"</string>
     <string name="misound_preset_bass_reduction">"Baxuen murrizketa"</string>

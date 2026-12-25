@@ -43,7 +43,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"پاککردنەوەی بڵندگۆ"</string>
     <string name="clear_speaker_summary">"دەنگی پاککردنەوەی بڵندگۆ بۆ 30 چرکە لێبدە"</string>
-    <string name="clear_speaker_description">"دەنگی پاککردنەوە لێبدە و بڵندگۆ بەرەو خوار بێت. بۆ تۆزی چەسپاو، چەند جار دووبارەی بکەوە لە کاتێکدا تەلەفۆنەکە بە هێواشی دەجوڵێنیت.\n\nپێش دەستپێکردن گوێگرەکان داببڕە."</string>
+    <string name="clear_speaker_description">مۆبایلەکە بە ستوونی ڕابگرە و بڵندگۆی خوارەوە ڕووی لە خوارەوە بێت. دەنگەکە هەردوو بڵندگۆکە پاک دەکاتەوە و بە بەرزترین دەنگی میدیا باشترین کار دەکات، بۆیە دەنگەکەی بەرزە.\n\nبۆ تۆزی سەرسەخت، چەند جارێک دووبارەی بکەرەوە و لە هەمان کاتدا بە هێواشی مۆبایلەکە بجوڵێنە. پێش دەستپێکردن گوێگرەکان لێبکەرەوە.</string>
     <string name="misound_preset_live">"ڕاستەوخۆ"</string>
     <string name="misound_preset_balanced">"هاوسەنگ"</string>
     <string name="misound_preset_bass_reduction">"کەمکردنەوەی باس"</string>

@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Մաքրել բարձրախոսը"</string>
     <string name="clear_speaker_summary">"Նվագարկել 30 վայրկյանանոց բարձրախոսի մաքրման ազդանշան"</string>
-    <string name="clear_speaker_description">"Նվագարկեք մաքրման ազդանշանը՝ բարձրախոսը դեպի ներքև պահելով։ Համառ փոշու դեպքում կրկնեք մի քանի անգամ՝ հեռախոսը նրբորեն շարժելով։\n\nՍկսելուց առաջ անջատեք ականջակալները։"</string>
+    <string name="clear_speaker_description">Պահեք հեռախոսը ուղղահայաց՝ ստորին բարձրախոսը դեպի ներքև։ Ազդանշանը մաքրում է երկու բարձրախոսներն էլ և լավագույնս գործում է մեդիայի առավելագույն ձայնի դեպքում, ուստի այն բարձր է։\n\nՀամառ փոշու դեպքում կրկնեք մի քանի անգամ՝ հեռախոսը մեղմ շարժելով։ Սկսելուց առաջ անջատեք ականջակալները։</string>
     <string name="misound_preset_live">"Կենդանի"</string>
     <string name="misound_preset_balanced">"Հավասարակշռված"</string>
     <string name="misound_preset_bass_reduction">"Բասի նվազեցում"</string>

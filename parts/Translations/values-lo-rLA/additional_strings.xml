@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"ລ້າງລຳໂພງ"</string>
     <string name="clear_speaker_summary">"ຫຼິ້ນສຽງລ້າງລຳໂພງ 30 ວິນາທີ"</string>
-    <string name="clear_speaker_description">"ຫຼິ້ນສຽງລ້າງໂດຍຫັນລຳໂພງລົງລຸ່ມ. ສຳລັບຝຸ່ນທີ່ຕິດແນ່ນ ໃຫ້ເຮັດຊ້ຳສອງສາມຄັ້ງພ້ອມກັບຂະຍັບໂທລະສັບຄ່ອຍໆ.\n\nຖອດຫູຟັງກ່ອນເລີ່ມ."</string>
+    <string name="clear_speaker_description">ຖືໂທລະສັບຕັ້ງຊື່ໂດຍໃຫ້ລຳໂພງລຸ່ມຫັນລົງ. ສຽງນີ້ຈະລ້າງລຳໂພງທັງສອງ ແລະ ໄດ້ຜົນດີທີ່ສຸດເມື່ອເປີດສຽງມີເດຍສຸດ, ດັ່ງນັ້ນສຽງຈຶ່ງດັງ.\n\nສຳລັບຂີ້ຝຸ່ນທີ່ອອກຍາກ, ໃຫ້ເຮັດຊ້ຳສອງສາມເທື່ອໂດຍຂະຫຍັບໂທລະສັບຄ່ອຍໆ. ຖອດຫູຟັງກ່ອນເລີ່ມ.</string>
     <string name="misound_preset_live">"ສົດ"</string>
     <string name="misound_preset_balanced">"ສົມດຸນ"</string>
     <string name="misound_preset_bass_reduction">"ຫຼຸດສຽງເບສ"</string>

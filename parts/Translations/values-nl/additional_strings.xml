@@ -26,7 +26,7 @@
     <string name="refresh_summary">"De maximale verversingssnelheid voor elke app instellen"</string>
     <string name="clear_speaker_title">"Luidspreker reinigen"</string>
     <string name="clear_speaker_summary">"Een reinigingstoon van 30 seconden afspelen"</string>
-    <string name="clear_speaker_description">"Speel de reinigingstoon af met de luidspreker naar beneden. Herhaal dit bij hardnekkig stof enkele keren terwijl je de telefoon voorzichtig beweegt.\n\nKoppel de hoofdtelefoon los voordat je begint."</string>
+    <string name="clear_speaker_description">Houd de telefoon rechtop met de onderste luidspreker naar beneden. De toon reinigt beide luidsprekers en werkt het best op het hoogste mediavolume, dus hij is luid.\n\nBij hardnekkig stof herhaal je dit een paar keer terwijl je de telefoon voorzichtig beweegt. Koppel hoofdtelefoons los voordat je begint.</string>
     <string name="misound_preset_live">"Live"</string>
     <string name="misound_preset_bass_reduction">"Minder bas"</string>
     <string name="misound_preset_treble_reduction">"Minder hoge tonen"</string>

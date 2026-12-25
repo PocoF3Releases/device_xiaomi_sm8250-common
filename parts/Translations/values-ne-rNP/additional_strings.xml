@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"स्पिकर सफा गर्नुहोस्"</string>
     <string name="clear_speaker_summary">"30 सेकेन्डको स्पिकर सफाइ टोन बजाउनुहोस्"</string>
-    <string name="clear_speaker_description">"स्पिकर तल फर्काएर सफाइ टोन बजाउनुहोस्। अड्किएको धुलोका लागि फोनलाई हल्का चलाउँदै केही पटक दोहोर्याउनुहोस्।\n\nसुरु गर्नुअघि हेडफोन विच्छेद गर्नुहोस्।"</string>
+    <string name="clear_speaker_description">तल्लो स्पिकर तलतिर फर्काएर फोनलाई ठाडो समात्नुहोस्। यो टोनले दुवै स्पिकर सफा गर्छ र पूरा मिडिया भोल्युममा सबैभन्दा राम्रो काम गर्छ, त्यसैले यो ठूलो आवाजमा बज्छ।\n\nटाँसिएको धुलोका लागि फोनलाई बिस्तारै हल्लाउँदै केही पटक दोहोर्‍याउनुहोस्। सुरु गर्नुअघि हेडफोन निकाल्नुहोस्।</string>
     <string name="misound_preset_live">"लाइभ"</string>
     <string name="misound_preset_balanced">"सन्तुलित"</string>
     <string name="misound_preset_bass_reduction">"बास घटाउने"</string>

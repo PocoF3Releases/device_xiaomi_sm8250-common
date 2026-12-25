@@ -3,7 +3,7 @@
 <resources>
     <string name="alioth_touch_aim">"निशाना लगाने की संवेदनशीलता"</string>
     <string name="alioth_touch_stability">"टैप की स्थिरता"</string>
-    <string name="clear_speaker_description">"स्पीकर को नीचे की ओर रखकर सफ़ाई की ध्वनि चलाएँ. जमी हुई धूल के लिए फ़ोन को धीरे से हिलाते हुए कुछ बार दोहराएँ.\n\nशुरू करने से पहले हेडफ़ोन निकालें."</string>
+    <string name="clear_speaker_description">फ़ोन को सीधा पकड़ें और नीचे वाले स्पीकर को नीचे की ओर रखें. यह टोन दोनों स्पीकर साफ़ करती है और मीडिया की पूरी आवाज़ पर सबसे अच्छा काम करती है, इसलिए यह तेज़ होती है.\n\nज़िद्दी धूल के लिए, फ़ोन को धीरे-धीरे हिलाते हुए इसे कुछ बार दोहराएँ. शुरू करने से पहले हेडफ़ोन हटा दें.</string>
     <string name="clear_speaker_summary">"स्पीकर साफ़ करने के लिए 30 सेकंड की ध्वनि चलाएँ"</string>
     <string name="clear_speaker_title">"स्पीकर साफ़ करें"</string>
     <string name="dc_dimming_enable_summary">"कम चमक पर झिलमिलाहट घटाएँ. रंगों की सटीकता प्रभावित हो सकती है."</string>

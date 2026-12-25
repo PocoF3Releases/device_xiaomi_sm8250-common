@@ -3,7 +3,7 @@
 <resources>
     <string name="alioth_touch_aim">"Ukuzwela kokukhomba"</string>
     <string name="alioth_touch_stability">"Ukuzinza kokuthepha"</string>
-    <string name="clear_speaker_description">"Dlala ithoni yokuhlanza isipikha sibheke phansi. Ngothuli olunenkani, phinda izikhathi ezimbalwa ngenkathi unyakazisa ifoni ngobumnene.\n\nNqamula ama-headphone ngaphambi kokuqala."</string>
+    <string name="clear_speaker_description">Bamba ifoni iqonde ngesipikha esingezansi sibheke phansi. Lo msindo uhlanza zombili izipikha futhi usebenza kahle kakhulu uma ivolumu yemidiya igcwele, ngakho uzwakala kakhulu.\n\nUkuze uthole uthuli olunamathele, phinda izikhathi ezimbalwa ngenkathi unyakazisa ifoni kancane. Nqamula ama-headphone ngaphambi kokuqala.</string>
     <string name="clear_speaker_summary">"Dlala ithoni yokuhlanza isipikha yemizuzwana engu-30"</string>
     <string name="clear_speaker_title">"Hlanza isipikha"</string>
     <string name="dc_dimming_enable_summary">"Nciphisa ukucwayiza lapho ukukhanya kuphansi. Ukunemba kombala kungathinteka."</string>

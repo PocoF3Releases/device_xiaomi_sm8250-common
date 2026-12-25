@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Puhasta kõlar"</string>
     <string name="clear_speaker_summary">"Esita 30-sekundiline kõlari puhastustoon"</string>
-    <string name="clear_speaker_description">"Esita puhastustoon kõlariga allapoole. Tõrksa tolmu korral korda seda paar korda, liigutades telefoni õrnalt.\n\nEnne alustamist ühenda kõrvaklapid lahti."</string>
+    <string name="clear_speaker_description">Hoia telefoni püsti, alumine kõlar allpool. Toon puhastab mõlemat kõlarit ja toimib kõige paremini täisvalju meediaheliga, seega on see vali.\n\nKinnijäänud tolmu korral korda mõned korrad, telefoni samal ajal õrnalt liigutades. Enne alustamist eemalda kõrvaklapid.</string>
     <string name="misound_preset_live">"Live"</string>
     <string name="misound_preset_balanced">"Tasakaalustatud"</string>
     <string name="misound_preset_bass_reduction">"Bassi vähendamine"</string>

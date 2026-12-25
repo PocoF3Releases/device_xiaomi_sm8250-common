@@ -3,7 +3,7 @@
 <resources>
     <string name="alioth_touch_aim">"Sensibilitât de mire"</string>
     <string name="alioth_touch_stability">"Stabilitât dai tocs"</string>
-    <string name="clear_speaker_description">"Riprodûs il ton di netisie cul altoparlant voltât in jù. Pe polvar persistente, torne a provâ cualchi volte movint il telefon cun delicatece.\n\nDisconet lis scufis prime di scomençâ."</string>
+    <string name="clear_speaker_description">Ten il telefon dret cul altoparlant inferiôr voltât in bas. Il ton al nete ducj i doi i altoparlants e al funzione miôr cul volum multimediâl al massim, duncje al è fuart.\n\nPe polvar tacade, ripet cualchi volte movint planc il telefon. Distache lis scufis prime di scomençâ.</string>
     <string name="clear_speaker_summary">"Riprodûs un ton di 30 seconts par netâ l’altoparlant"</string>
     <string name="clear_speaker_title">"Nete altoparlant"</string>
     <string name="dc_dimming_enable_summary">"Ridûs il sfarfalio a basse luminositât. La precision dai colôrs e podarès jessi influençade."</string>

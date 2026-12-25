@@ -26,7 +26,7 @@
     <string name="refresh_summary">"Définir la fréquence de rafraîchissement maximale de chaque application"</string>
     <string name="clear_speaker_title">"Nettoyer le haut-parleur"</string>
     <string name="clear_speaker_summary">"Lire un son de nettoyage du haut-parleur pendant 30 secondes"</string>
-    <string name="clear_speaker_description">"Lancez le son de nettoyage avec le haut-parleur orienté vers le bas. Si la poussière persiste, répétez l’opération plusieurs fois en bougeant doucement le téléphone.\n\nDébranchez les écouteurs avant de commencer."</string>
+    <string name="clear_speaker_description">Tenez le téléphone à la verticale, haut-parleur du bas vers le bas. Le son nettoie les deux haut-parleurs et agit au mieux avec le volume multimédia au maximum : il est donc fort.\n\nPour la poussière tenace, répétez l’opération plusieurs fois en remuant doucement le téléphone. Débranchez les écouteurs avant de commencer.</string>
     <string name="misound_preset_live">"Concert"</string>
     <string name="misound_preset_bass_reduction">"Réduction des basses"</string>
     <string name="misound_preset_treble_reduction">"Réduction des aigus"</string>

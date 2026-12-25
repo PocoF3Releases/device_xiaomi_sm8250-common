@@ -3,7 +3,7 @@
 <resources>
     <string name="alioth_touch_aim">"Osetljivost nišanjenja"</string>
     <string name="alioth_touch_stability">"Stabilnost dodira"</string>
-    <string name="clear_speaker_description">"Pustite ton za čišćenje sa zvučnikom okrenutim nadole. Za tvrdokornu prašinu ponovite nekoliko puta uz lagano pomeranje telefona.\n\nPre pokretanja isključite slušalice."</string>
+    <string name="clear_speaker_description">Držite telefon uspravno tako da donji zvučnik bude okrenut nadole. Ton čisti oba zvučnika i najbolje deluje pri punoj jačini zvuka medija, pa je glasan.\n\nZa tvrdokornu prašinu ponovite nekoliko puta dok lagano pomerate telefon. Pre početka isključite slušalice.</string>
     <string name="clear_speaker_summary">"Pusti 30-sekundni ton za čišćenje zvučnika"</string>
     <string name="clear_speaker_title">"Očisti zvučnik"</string>
     <string name="dc_dimming_enable_summary">"Smanjuje treperenje pri niskoj osvetljenosti. Tačnost boja može biti pogođena."</string>

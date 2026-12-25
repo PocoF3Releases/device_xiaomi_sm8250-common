@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Làm sạch loa"</string>
     <string name="clear_speaker_summary">"Phát âm thanh làm sạch loa trong 30 giây"</string>
-    <string name="clear_speaker_description">"Phát âm thanh làm sạch với loa hướng xuống. Với bụi khó loại bỏ, hãy lặp lại vài lần trong khi nhẹ nhàng di chuyển điện thoại.\n\nNgắt kết nối tai nghe trước khi bắt đầu."</string>
+    <string name="clear_speaker_description">Giữ điện thoại thẳng đứng, loa dưới hướng xuống. Âm này làm sạch cả hai loa và hiệu quả nhất ở âm lượng đa phương tiện tối đa, nên sẽ rất to.\n\nVới bụi bám chặt, hãy lặp lại vài lần trong khi di chuyển nhẹ điện thoại. Ngắt kết nối tai nghe trước khi bắt đầu.</string>
     <string name="misound_preset_live">"Trực tiếp"</string>
     <string name="misound_preset_balanced">"Cân bằng"</string>
     <string name="misound_preset_bass_reduction">"Giảm âm trầm"</string>

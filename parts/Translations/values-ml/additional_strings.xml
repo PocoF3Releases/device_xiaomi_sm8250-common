@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"സ്പീക്കർ വൃത്തിയാക്കുക"</string>
     <string name="clear_speaker_summary">"30 സെക്കൻഡ് സ്പീക്കർ ക്ലീനിംഗ് ടോൺ പ്ലേ ചെയ്യുക"</string>
-    <string name="clear_speaker_description">"സ്പീക്കർ താഴേക്ക് തിരിച്ച് ക്ലീനിംഗ് ടോൺ പ്ലേ ചെയ്യുക. നീക്കം ചെയ്യാൻ ബുദ്ധിമുട്ടുള്ള പൊടിക്കായി ഫോൺ മൃദുവായി നീക്കിക്കൊണ്ട് കുറച്ച് തവണ ആവർത്തിക്കുക.\n\nആരംഭിക്കുന്നതിന് മുമ്പ് ഹെഡ്‌ഫോണുകൾ വിച്ഛേദിക്കുക."</string>
+    <string name="clear_speaker_description">താഴത്തെ സ്പീക്കർ താഴേക്ക് വരുന്ന രീതിയിൽ ഫോൺ നേരെ പിടിക്കുക. ഈ ടോൺ രണ്ട് സ്പീക്കറുകളും വൃത്തിയാക്കും, മീഡിയ വോളിയം പരമാവധിയിൽ ഇത് ഏറ്റവും നന്നായി പ്രവർത്തിക്കും, അതിനാൽ ശബ്ദം ഉച്ചത്തിലായിരിക്കും.\n\nവിട്ടുപോകാത്ത പൊടിക്ക്, ഫോൺ പതുക്കെ ചലിപ്പിച്ചുകൊണ്ട് കുറച്ച് തവണ ആവർത്തിക്കുക. തുടങ്ങുന്നതിന് മുമ്പ് ഹെഡ്‌ഫോണുകൾ വിച്ഛേദിക്കുക.</string>
     <string name="misound_preset_live">"ലൈവ്"</string>
     <string name="misound_preset_balanced">"സമതുലിതം"</string>
     <string name="misound_preset_bass_reduction">"ബാസ് കുറയ്ക്കൽ"</string>

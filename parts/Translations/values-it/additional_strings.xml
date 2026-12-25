@@ -26,7 +26,7 @@
     <string name="refresh_summary">"Imposta la frequenza di aggiornamento massima per ogni app"</string>
     <string name="clear_speaker_title">"Pulisci altoparlante"</string>
     <string name="clear_speaker_summary">"Riproduci un tono di pulizia dell’altoparlante per 30 secondi"</string>
-    <string name="clear_speaker_description">"Riproduci il tono di pulizia con l’altoparlante rivolto verso il basso. Per la polvere ostinata, ripeti alcune volte muovendo delicatamente il telefono.\n\nScollega le cuffie prima di iniziare."</string>
+    <string name="clear_speaker_description">Tieni il telefono in verticale con l’altoparlante inferiore rivolto verso il basso. Il tono pulisce entrambi gli altoparlanti e funziona meglio al volume multimediale massimo, quindi è forte.\n\nPer la polvere ostinata, ripeti alcune volte muovendo delicatamente il telefono. Scollega le cuffie prima di iniziare.</string>
     <string name="misound_preset_live">"Dal vivo"</string>
     <string name="misound_preset_bass_reduction">"Riduzione bassi"</string>
     <string name="misound_preset_treble_reduction">"Riduzione alti"</string>

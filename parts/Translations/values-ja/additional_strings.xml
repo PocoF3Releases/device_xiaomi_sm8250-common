@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"スピーカーをクリーニング"</string>
     <string name="clear_speaker_summary">"30秒間のスピーカー清掃音を再生します"</string>
-    <string name="clear_speaker_description">"スピーカーを下向きにして清掃音を再生します。落ちにくいほこりには、端末を優しく動かしながら数回繰り返してください。\n\n開始前にヘッドホンを取り外してください。"</string>
+    <string name="clear_speaker_description">下側のスピーカーを下に向けて、スマートフォンを縦に持ちます。この音は両方のスピーカーをクリーニングします。メディアの音量が最大のときに最も効果があるため、大きな音が出ます。\n\n落ちにくいほこりには、本体をゆっくり動かしながら何度か繰り返してください。開始前にヘッドホンを外してください。</string>
     <string name="misound_preset_live">"ライブ"</string>
     <string name="misound_preset_balanced">"バランス"</string>
     <string name="misound_preset_bass_reduction">"低音を抑える"</string>

@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"تنظيف مكبر الصوت"</string>
     <string name="clear_speaker_summary">"تشغيل نغمة لتنظيف مكبر الصوت لمدة 30 ثانية"</string>
-    <string name="clear_speaker_description">"شغّل نغمة التنظيف مع توجيه مكبر الصوت إلى الأسفل. للغبار العنيد، كررها عدة مرات مع تحريك الهاتف برفق.\n\nافصل سماعات الرأس قبل البدء."</string>
+    <string name="clear_speaker_description">أمسك الهاتف بوضع عمودي بحيث يكون مكبر الصوت السفلي متجهًا إلى الأسفل. تنظّف النغمة مكبري الصوت كليهما، وتعمل بأفضل شكل عند أعلى مستوى لصوت الوسائط، لذا سيكون صوتها عاليًا.\n\nللغبار العنيد، كرّرها عدة مرات مع تحريك الهاتف برفق. افصل سماعات الرأس قبل البدء.</string>
     <string name="misound_preset_live">"مباشر"</string>
     <string name="misound_preset_balanced">"متوازن"</string>
     <string name="misound_preset_bass_reduction">"خفض الجهير"</string>

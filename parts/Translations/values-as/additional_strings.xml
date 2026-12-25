@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"স্পীকাৰ পৰিষ্কাৰ কৰক"</string>
     <string name="clear_speaker_summary">"30 ছেকেণ্ডৰ স্পীকাৰ পৰিষ্কাৰ কৰা টোন বজাওক"</string>
-    <string name="clear_speaker_description">"স্পীকাৰটো তললৈ ৰাখি পৰিষ্কাৰ কৰা টোন বজাওক। কঠিন ধূলিৰ বাবে ফোনটো লাহে লাহে লৰাই কেইবাবাৰো পুনৰাবৃত্তি কৰক।\n\nআৰম্ভ কৰাৰ আগতে হেডফোন বিচ্ছিন্ন কৰক।"</string>
+    <string name="clear_speaker_description">তলৰ স্পীকাৰটো তললৈ ৰাখি ফ’নটো থিয়কৈ ধৰক। টোনটোৱে দুয়োটা স্পীকাৰ পৰিষ্কাৰ কৰে আৰু মিডিয়াৰ সম্পূৰ্ণ ভলিউমত সকলোতকৈ ভালকৈ কাম কৰে, সেয়েহে ই ডাঙৰকৈ বাজে।\n\nএৰাব নোখোজা ধূলিৰ বাবে ফ’নটো লাহেকৈ লৰচৰ কৰি কেইবাবাৰো পুনৰ কৰক। আৰম্ভ কৰাৰ আগতে হেডফোন বিচ্ছিন্ন কৰক।</string>
     <string name="misound_preset_live">"লাইভ"</string>
     <string name="misound_preset_balanced">"সামঞ্জস্যপূৰ্ণ"</string>
     <string name="misound_preset_bass_reduction">"বেছ হ্ৰাস"</string>

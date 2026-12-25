@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Pastro altoparlantin"</string>
     <string name="clear_speaker_summary">"Luaj një ton 30-sekondësh për pastrimin e altoparlantit"</string>
-    <string name="clear_speaker_description">"Luaj tonin e pastrimit me altoparlantin të drejtuar poshtë. Për pluhur kokëfortë, përsërite disa herë duke lëvizur butësisht telefonin.\n\nShkëput kufjet para fillimit."</string>
+    <string name="clear_speaker_description">Mbajeni telefonin drejt, me altoparlantin e poshtëm të kthyer poshtë. Toni pastron të dy altoparlantët dhe funksionon më mirë me volumin e medias në maksimum, prandaj është i zhurmshëm.\n\nPër pluhurin këmbëngulës, përsëriteni disa herë duke e lëvizur lehtë telefonin. Shkëputni kufjet para se të filloni.</string>
     <string name="misound_preset_live">"Live"</string>
     <string name="misound_preset_balanced">"I balancuar"</string>
     <string name="misound_preset_bass_reduction">"Reduktim basi"</string>

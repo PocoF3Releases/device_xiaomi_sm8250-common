@@ -26,7 +26,7 @@
     <string name="refresh_summary">"Establecer la frecuencia de actualización máxima de cada aplicación"</string>
     <string name="clear_speaker_title">"Limpiar el altavoz"</string>
     <string name="clear_speaker_summary">"Reproducir un tono de limpieza del altavoz durante 30 segundos"</string>
-    <string name="clear_speaker_description">"Reproduce el tono de limpieza con el altavoz hacia abajo. Si persiste el polvo, repite varias veces mientras mueves suavemente el teléfono.\n\nDesconecta los auriculares antes de empezar."</string>
+    <string name="clear_speaker_description">Sujeta el teléfono en vertical con el altavoz inferior hacia abajo. El tono limpia los dos altavoces y funciona mejor con el volumen multimedia al máximo, así que suena fuerte.\n\nSi el polvo se resiste, repítelo varias veces moviendo suavemente el teléfono. Desconecta los auriculares antes de empezar.</string>
     <string name="misound_preset_live">"En directo"</string>
     <string name="misound_preset_bass_reduction">"Reducción de graves"</string>
     <string name="misound_preset_treble_reduction">"Reducción de agudos"</string>

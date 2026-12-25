@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Dinamiki təmizlə"</string>
     <string name="clear_speaker_summary">"30 saniyəlik dinamik təmizləmə tonu səsləndir"</string>
-    <string name="clear_speaker_description">"Təmizləmə tonunu dinamik aşağıya baxacaq şəkildə səsləndirin. İnadkar toz üçün telefonu yüngülcə hərəkət etdirərək bir neçə dəfə təkrarlayın.\n\nBaşlamazdan əvvəl qulaqlıqları ayırın."</string>
+    <string name="clear_speaker_description">Telefonu aşağı dinamik aşağıya baxmaqla dik tutun. Ton hər iki dinamiki təmizləyir və tam media səs səviyyəsində ən yaxşı işləyir, ona görə də səsi ucadır.\n\nÇətin çıxan toz üçün telefonu yavaşca tərpədərək bunu bir neçə dəfə təkrarlayın. Başlamazdan əvvəl qulaqlıqları ayırın.</string>
     <string name="misound_preset_live">"Canlı"</string>
     <string name="misound_preset_balanced">"Balanslı"</string>
     <string name="misound_preset_bass_reduction">"Basın azaldılması"</string>

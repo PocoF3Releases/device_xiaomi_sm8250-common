@@ -43,7 +43,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Sprekker skjinmeitsje"</string>
     <string name="clear_speaker_summary">"Spylje in 30-sekonden sprekker-skjinmaktoan"</string>
-    <string name="clear_speaker_description">"Spylje de skjinmaktoan mei de sprekker nei ûnderen. Foar hurdnekkich stof, werhelje it in pear kear wylst de telefoan foarsichtich beweecht.\n\nKoppel koptelefoanen los foardat jo begjinne."</string>
+    <string name="clear_speaker_description">Hâld de telefoan rjochtop mei de ûnderste sprekker nei ûnderen. De toan makket beide sprekkers skjin en wurket it bêste op it heechste mediafolume, dus hy klinkt lûd.\n\nBy hardnekkich stof kinne jo it in pear kear werhelje wylst jo de telefoan foarsichtich bewege. Keppel koptelefoans los foardat jo begjinne.</string>
     <string name="misound_preset_live">"Live"</string>
     <string name="misound_preset_balanced">"Lykwichtich"</string>
     <string name="misound_preset_bass_reduction">"Basreduksje"</string>

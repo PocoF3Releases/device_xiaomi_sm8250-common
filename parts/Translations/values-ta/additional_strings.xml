@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"ஸ்பீக்கரை சுத்தம் செய்"</string>
     <string name="clear_speaker_summary">"30 விநாடி ஸ்பீக்கர் சுத்தப்படுத்தும் ஒலியை இயக்கவும்"</string>
-    <string name="clear_speaker_description">"ஸ்பீக்கரை கீழ்நோக்கி வைத்து சுத்தப்படுத்தும் ஒலியை இயக்கவும். பிடிவாதமான தூசிக்கு, தொலைபேசியை மெதுவாக நகர்த்திக்கொண்டே சில முறை மீண்டும் செய்யவும்.\n\nதொடங்குவதற்கு முன் ஹெட்ஃபோன்களை துண்டிக்கவும்."</string>
+    <string name="clear_speaker_description">கீழ் ஸ்பீக்கர் கீழ்நோக்கி இருக்குமாறு மொபைலை நேராகப் பிடிக்கவும். இந்த ஒலி இரண்டு ஸ்பீக்கர்களையும் சுத்தம் செய்யும்; முழு மீடியா ஒலியளவில் சிறப்பாகச் செயல்படும், எனவே சத்தமாக இருக்கும்.\n\nவிடாப்பிடியான தூசிக்கு, மொபைலை மெதுவாக அசைத்தபடி சில முறை மீண்டும் இயக்கவும். தொடங்கும் முன் ஹெட்ஃபோன்களைத் துண்டிக்கவும்.</string>
     <string name="misound_preset_live">"நேரலை"</string>
     <string name="misound_preset_balanced">"சமநிலை"</string>
     <string name="misound_preset_bass_reduction">"பேஸ் குறைப்பு"</string>

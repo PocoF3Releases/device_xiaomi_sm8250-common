@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Notīrīt skaļruni"</string>
     <string name="clear_speaker_summary">"Atskaņot 30 sekunžu skaļruņa tīrīšanas signālu"</string>
-    <string name="clear_speaker_description">"Atskaņojiet tīrīšanas signālu ar skaļruni uz leju. Ja putekļi ir noturīgi, atkārtojiet vairākas reizes, viegli kustinot tālruni.\n\nPirms sākšanas atvienojiet austiņas."</string>
+    <string name="clear_speaker_description">Turiet tālruni vertikāli ar apakšējo skaļruni uz leju. Signāls tīra abus skaļruņus un vislabāk darbojas ar maksimālo multivides skaļumu, tāpēc tas ir skaļš.\n\nJa putekļi nepadodas, atkārtojiet to dažas reizes, viegli kustinot tālruni. Pirms sākšanas atvienojiet austiņas.</string>
     <string name="misound_preset_live">"Tiešraide"</string>
     <string name="misound_preset_balanced">"Līdzsvarots"</string>
     <string name="misound_preset_bass_reduction">"Basu samazināšana"</string>

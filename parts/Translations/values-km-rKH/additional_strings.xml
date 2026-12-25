@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"សម្អាតឧបករណ៍បំពងសំឡេង"</string>
     <string name="clear_speaker_summary">"ចាក់សំឡេងសម្អាតឧបករណ៍បំពងរយៈពេល 30 វិនាទី"</string>
-    <string name="clear_speaker_description">"ចាក់សំឡេងសម្អាតដោយបង្វែរឧបករណ៍បំពងចុះក្រោម។ សម្រាប់ធូលីជាប់ខ្លាំង សូមធ្វើម្ដងទៀតពីរបីដង ពេលរំកិលទូរសព្ទថ្នមៗ។\n\nផ្ដាច់កាសមុនពេលចាប់ផ្ដើម។"</string>
+    <string name="clear_speaker_description">កាន់ទូរសព្ទឱ្យត្រង់ ដោយឱ្យឧបករណ៍បំពងសំឡេងខាងក្រោមបែរចុះក្រោម។ សំឡេងនេះសម្អាតឧបករណ៍បំពងសំឡេងទាំងពីរ ហើយដំណើរការល្អបំផុតនៅកម្រិតសំឡេងមេឌៀពេញ ដូច្នេះវាឮខ្លាំង។\n\nសម្រាប់ធូលីដែលពិបាកចេញ សូមចាក់ម្ដងទៀតពីរបីដង ខណៈពេលកម្រើកទូរសព្ទថ្នមៗ។ ផ្ដាច់កាសមុនពេលចាប់ផ្ដើម។</string>
     <string name="misound_preset_live">"ផ្ទាល់"</string>
     <string name="misound_preset_balanced">"មានតុល្យភាព"</string>
     <string name="misound_preset_bass_reduction">"កាត់បន្ថយបាស"</string>

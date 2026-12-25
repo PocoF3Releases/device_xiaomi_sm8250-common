@@ -26,7 +26,7 @@
     <string name="refresh_summary">"Ustaw maksymalną częstotliwość odświeżania dla każdej aplikacji"</string>
     <string name="clear_speaker_title">"Wyczyść głośnik"</string>
     <string name="clear_speaker_summary">"Odtwórz 30-sekundowy dźwięk czyszczenia głośnika"</string>
-    <string name="clear_speaker_description">"Odtwórz dźwięk czyszczenia z głośnikiem skierowanym w dół. W przypadku uporczywego kurzu powtórz kilka razy, delikatnie poruszając telefonem.\n\nPrzed rozpoczęciem odłącz słuchawki."</string>
+    <string name="clear_speaker_description">Trzymaj telefon pionowo, z dolnym głośnikiem skierowanym w dół. Dźwięk czyści oba głośniki i działa najlepiej przy maksymalnej głośności multimediów, więc jest głośny.\n\nW przypadku uporczywego kurzu powtórz kilka razy, delikatnie poruszając telefonem. Przed rozpoczęciem odłącz słuchawki.</string>
     <string name="misound_preset_live">"Na żywo"</string>
     <string name="misound_preset_bass_reduction">"Redukcja basów"</string>
     <string name="misound_preset_treble_reduction">"Redukcja wysokich tonów"</string>

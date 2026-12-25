@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"સ્પીકર સાફ કરો"</string>
     <string name="clear_speaker_summary">"30 સેકન્ડનો સ્પીકર-સફાઈ ટોન વગાડો"</string>
-    <string name="clear_speaker_description">"સ્પીકર નીચેની તરફ રાખીને સફાઈ ટોન વગાડો. કઠિન ધૂળ માટે ફોનને હળવેથી હલાવતા થોડા વખત પુનરાવર્તન કરો.\n\nશરૂ કરતાં પહેલાં હેડફોન ડિસ્કનેક્ટ કરો."</string>
+    <string name="clear_speaker_description">ફોનને સીધો પકડો અને નીચેનું સ્પીકર નીચેની તરફ રાખો. આ ટોન બંને સ્પીકર સાફ કરે છે અને પૂરા મીડિયા વૉલ્યૂમ પર સૌથી સારું કામ કરે છે, તેથી તેનો અવાજ મોટો હોય છે.\n\nચોંટેલી ધૂળ માટે, ફોનને હળવેથી હલાવતાં તેને થોડી વાર ફરી વગાડો. શરૂ કરતાં પહેલાં હેડફોન ડિસ્કનેક્ટ કરો.</string>
     <string name="misound_preset_live">"લાઇવ"</string>
     <string name="misound_preset_balanced">"સંતુલિત"</string>
     <string name="misound_preset_bass_reduction">"બેસ ઘટાડો"</string>

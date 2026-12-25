@@ -43,7 +43,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Glan an callaire"</string>
     <string name="clear_speaker_summary">"Seinn ton glantacháin callaire ar feadh 30 soicind"</string>
-    <string name="clear_speaker_description">"Seinn an ton glantacháin agus an callaire ag féachaint síos. I gcás deannaigh dhosháraithe, déan arís é cúpla uair agus an fón á bhogadh go réidh.\n\nDícheangail cluasáin sula dtosaíonn tú."</string>
+    <string name="clear_speaker_description">Coinnigh an fón ina sheasamh agus an callaire íochtair ag féachaint síos. Glanann an ton an dá challaire agus is fearr a oibríonn sé ag lán-airde na meán, mar sin tá sé ard.\n\nLe haghaidh deannaigh dheacair, déan arís é cúpla uair agus tú ag bogadh an fhóin go réidh. Dícheangail cluasáin sula dtosaíonn tú.</string>
     <string name="misound_preset_live">"Beo"</string>
     <string name="misound_preset_balanced">"Cothromaithe"</string>
     <string name="misound_preset_bass_reduction">"Laghdú dord"</string>

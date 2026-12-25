@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Hangszóró tisztítása"</string>
     <string name="clear_speaker_summary">"30 másodperces hangszórótisztító hang lejátszása"</string>
-    <string name="clear_speaker_description">"Játssza le a tisztítóhangot lefelé néző hangszóróval. Makacs por esetén ismételje meg néhányszor, miközben finoman mozgatja a telefont.\n\nIndítás előtt válassza le a fejhallgatót."</string>
+    <string name="clear_speaker_description">Tartsd a telefont függőlegesen, az alsó hangszóróval lefelé. A hang mindkét hangszórót tisztítja, és teljes médiahangerőn működik a legjobban, ezért hangos.\n\nMakacs por esetén ismételd meg néhányszor, közben finoman mozgasd a telefont. Indítás előtt húzd ki a fejhallgatót.</string>
     <string name="misound_preset_live">"Élő"</string>
     <string name="misound_preset_balanced">"Kiegyensúlyozott"</string>
     <string name="misound_preset_bass_reduction">"Basszuscsökkentés"</string>

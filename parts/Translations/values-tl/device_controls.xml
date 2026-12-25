@@ -3,7 +3,7 @@
 <resources>
     <string name="alioth_touch_aim">"Sensitivity sa pag-asinta"</string>
     <string name="alioth_touch_stability">"Katatagan ng tap"</string>
-    <string name="clear_speaker_description">"Patugtugin ang panlinis na tono habang nakaharap pababa ang speaker. Para sa matigas na dumi, ulitin nang ilang beses habang marahang iginagalaw ang telepono.\n\nTanggalin muna ang headphones bago magsimula."</string>
+    <string name="clear_speaker_description">Hawakan nang patayo ang telepono na nakaharap pababa ang speaker sa ibaba. Nililinis ng tono ang dalawang speaker at pinakamabisa ito sa buong media volume, kaya malakas ito.\n\nPara sa matigas na alikabok, ulitin ito nang ilang beses habang marahang ginagalaw ang telepono. Idiskonekta ang headphones bago magsimula.</string>
     <string name="clear_speaker_summary">"Magpatugtog ng 30-segundong tono para linisin ang speaker"</string>
     <string name="clear_speaker_title">"Linisin ang speaker"</string>
     <string name="dc_dimming_enable_summary">"Bawasan ang pagkutitap sa mababang liwanag. Maaaring maapektuhan ang katumpakan ng kulay."</string>

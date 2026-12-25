@@ -43,7 +43,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Purigi laŭtparolilon"</string>
     <string name="clear_speaker_summary">"Ludu 30-sekundan laŭtparolilan purigan tonon"</string>
-    <string name="clear_speaker_description">"Ludu la purigan tonon kun la laŭtparolilo direktita malsupren. Por obstina polvo, ripetu kelkfoje dum vi milde movas la telefonon.\n\nMalkonektu aŭdilojn antaŭ ol komenci."</string>
+    <string name="clear_speaker_description">Tenu la telefonon vertikale kun la malsupra laŭtparolilo malsupren. La tono purigas ambaŭ laŭtparolilojn kaj plej bone funkcias ĉe plena laŭteco de aŭdvidaĵoj, do ĝi estas laŭta.\n\nPor obstina polvo, ripetu ĝin kelkfoje dum vi milde movas la telefonon. Malkonektu kapaŭskultilojn antaŭ ol komenci.</string>
     <string name="misound_preset_live">"Viva"</string>
     <string name="misound_preset_balanced">"Ekvilibra"</string>
     <string name="misound_preset_bass_reduction">"Bas-redukto"</string>

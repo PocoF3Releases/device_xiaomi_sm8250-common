@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"స్పీకర్ శుభ్రం చేయండి"</string>
     <string name="clear_speaker_summary">"30 సెకన్ల స్పీకర్ శుభ్రపరిచే టోన్‌ను ప్లే చేయండి"</string>
-    <string name="clear_speaker_description">"స్పీకర్‌ను కిందకు ఉంచి శుభ్రపరిచే టోన్‌ను ప్లే చేయండి. మొండి ధూళి కోసం ఫోన్‌ను మెల్లగా కదుపుతూ కొన్ని సార్లు పునరావృతం చేయండి.\n\nప్రారంభించే ముందు హెడ్‌ఫోన్‌లను డిస్‌కనెక్ట్ చేయండి."</string>
+    <string name="clear_speaker_description">కింది స్పీకర్ కిందికి ఉండేలా ఫోన్‌ను నిటారుగా పట్టుకోండి. ఈ టోన్ రెండు స్పీకర్‌లను శుభ్రం చేస్తుంది, పూర్తి మీడియా వాల్యూమ్‌లో ఉత్తమంగా పని చేస్తుంది, కాబట్టి శబ్దం బిగ్గరగా ఉంటుంది.\n\nవదలని దుమ్ము కోసం, ఫోన్‌ను నెమ్మదిగా కదుపుతూ కొన్నిసార్లు మళ్లీ చేయండి. ప్రారంభించే ముందు హెడ్‌ఫోన్‌లను డిస్‌కనెక్ట్ చేయండి.</string>
     <string name="misound_preset_live">"లైవ్"</string>
     <string name="misound_preset_balanced">"సమతుల్యం"</string>
     <string name="misound_preset_bass_reduction">"బాస్ తగ్గింపు"</string>

@@ -39,7 +39,7 @@
     <string name="refresh_extreme">120 Гц</string>
     <string name="clear_speaker_title">Очищення динаміка</string>
     <string name="clear_speaker_summary">Відтворити 30-секундний очищувальний тон</string>
-    <string name="clear_speaker_description">Відтворюйте очищувальний тон, спрямувавши динамік вниз. За сильного забруднення повторіть кілька разів, злегка рухаючи телефон.\n\nПеред запуском від’єднайте навушники.</string>
+    <string name="clear_speaker_description">Тримайте телефон вертикально, нижнім динаміком донизу. Звук очищує обидва динаміки та найкраще діє на максимальній гучності медіа, тому він гучний.\n\nЯкщо пил не виходить, повторіть кілька разів, обережно рухаючи телефон. Перед початком від’єднайте навушники.</string>
     <string name="misound_preset_live">Концерт</string>
     <string name="misound_preset_balanced">Збалансований</string>
     <string name="misound_preset_bass_reduction">Зменшення баса</string>

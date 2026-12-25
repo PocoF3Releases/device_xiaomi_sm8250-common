@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Ачысціць дынамік"</string>
     <string name="clear_speaker_summary">"Прайграць 30-секундны тон для ачысткі дынаміка"</string>
-    <string name="clear_speaker_description">"Прайгравайце ачышчальны тон, трымаючы дынамік накіраваным уніз. Пры ўстойлівым пыле паўтарыце некалькі разоў, акуратна рухаючы тэлефон.\n\nПерад пачаткам адключыце навушнікі."</string>
+    <string name="clear_speaker_description">Трымайце тэлефон вертыкальна, ніжнім дынамікам уніз. Сігнал чысціць абодва дынамікі і найлепш працуе на максімальнай гучнасці медыя, таму ён гучны.\n\nКалі пыл не выходзіць, паўтарыце некалькі разоў, асцярожна рухаючы тэлефон. Перад пачаткам адключыце навушнікі.</string>
     <string name="misound_preset_live">"Ужывую"</string>
     <string name="misound_preset_balanced">"Збалансаваны"</string>
     <string name="misound_preset_bass_reduction">"Зніжэнне басаў"</string>

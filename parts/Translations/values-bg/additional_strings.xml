@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Почистване на високоговорителя"</string>
     <string name="clear_speaker_summary">"Възпроизвеждане на 30-секунден тон за почистване на високоговорителя"</string>
-    <string name="clear_speaker_description">"Възпроизведете тона за почистване с високоговорителя надолу. При упорит прах повторете няколко пъти, като леко движите телефона.\n\nИзключете слушалките преди започване."</string>
+    <string name="clear_speaker_description">Дръжте телефона изправен, с долния високоговорител надолу. Тонът почиства и двата високоговорителя и действа най-добре при максимална сила на мултимедията, затова е силен.\n\nПри упорит прах го повторете няколко пъти, като леко движите телефона. Изключете слушалките, преди да започнете.</string>
     <string name="misound_preset_live">"На живо"</string>
     <string name="misound_preset_balanced">"Балансиран"</string>
     <string name="misound_preset_bass_reduction">"Намаляване на басите"</string>

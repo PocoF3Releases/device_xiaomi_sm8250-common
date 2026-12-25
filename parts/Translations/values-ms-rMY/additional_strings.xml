@@ -33,7 +33,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"Bersihkan pembesar suara"</string>
     <string name="clear_speaker_summary">"Mainkan nada pembersihan pembesar suara selama 30 saat"</string>
-    <string name="clear_speaker_description">"Mainkan nada pembersihan dengan pembesar suara menghala ke bawah. Untuk habuk degil, ulang beberapa kali sambil menggerakkan telefon dengan perlahan.\n\nPutuskan sambungan fon kepala sebelum bermula."</string>
+    <string name="clear_speaker_description">Pegang telefon secara menegak dengan pembesar suara bawah menghala ke bawah. Nada ini membersihkan kedua-dua pembesar suara dan paling berkesan pada kelantangan media penuh, jadi bunyinya kuat.\n\nUntuk habuk yang degil, ulanginya beberapa kali sambil menggerakkan telefon perlahan-lahan. Tanggalkan fon kepala sebelum bermula.</string>
     <string name="misound_preset_live">"Langsung"</string>
     <string name="misound_preset_balanced">"Seimbang"</string>
     <string name="misound_preset_bass_reduction">"Pengurangan bes"</string>

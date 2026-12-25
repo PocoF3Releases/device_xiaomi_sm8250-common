@@ -26,7 +26,7 @@
     <string name="refresh_summary">"Atur kecepatan refresh maksimum untuk tiap aplikasi"</string>
     <string name="clear_speaker_title">"Bersihkan speaker"</string>
     <string name="clear_speaker_summary">"Putar nada pembersih speaker selama 30 detik"</string>
-    <string name="clear_speaker_description">"Putar nada pembersih dengan speaker menghadap ke bawah. Untuk debu membandel, ulangi beberapa kali sambil menggerakkan ponsel perlahan.\n\nLepaskan headphone sebelum memulai."</string>
+    <string name="clear_speaker_description">Pegang ponsel tegak dengan speaker bawah menghadap ke bawah. Nada ini membersihkan kedua speaker dan bekerja paling baik pada volume media penuh, jadi suaranya keras.\n\nUntuk debu yang membandel, ulangi beberapa kali sambil menggerakkan ponsel dengan lembut. Lepaskan headphone sebelum memulai.</string>
     <string name="misound_preset_live">"Langsung"</string>
     <string name="misound_preset_bass_reduction">"Pengurangan bas"</string>
     <string name="misound_preset_treble_reduction">"Pengurangan treble"</string>

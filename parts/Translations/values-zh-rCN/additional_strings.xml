@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"清洁扬声器"</string>
     <string name="clear_speaker_summary">"播放 30 秒的扬声器清洁音"</string>
-    <string name="clear_speaker_description">"让扬声器朝下播放清洁音。对于顽固灰尘，可在轻轻移动手机时重复几次。\n\n开始前请断开耳机。"</string>
+    <string name="clear_speaker_description">请竖直握持手机，让底部扬声器朝下。该提示音会同时清洁两个扬声器，在媒体音量最大时效果最佳，因此声音很响。\n\n如有顽固灰尘，请轻轻晃动手机并重复几次。开始前请断开耳机。</string>
     <string name="misound_preset_live">"现场"</string>
     <string name="misound_preset_balanced">"均衡"</string>
     <string name="misound_preset_bass_reduction">"减少低音"</string>

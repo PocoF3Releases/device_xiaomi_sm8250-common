@@ -26,7 +26,7 @@
     <string name="refresh_summary">"Definir a taxa de atualização máxima de cada aplicação"</string>
     <string name="clear_speaker_title">"Limpar altifalante"</string>
     <string name="clear_speaker_summary">"Reproduzir um tom de limpeza do altifalante por 30 segundos"</string>
-    <string name="clear_speaker_description">"Reproduza o tom de limpeza com o altifalante voltado para baixo. Para poeira persistente, repita algumas vezes movendo o telefone suavemente.\n\nDesligue os auscultadores antes de começar."</string>
+    <string name="clear_speaker_description">Segure o telemóvel na vertical, com o altifalante inferior virado para baixo. O som limpa os dois altifalantes e funciona melhor com o volume multimédia no máximo, por isso é alto.\n\nPara pó difícil, repita algumas vezes enquanto move suavemente o telemóvel. Desligue os auscultadores antes de começar.</string>
     <string name="misound_preset_live">"Ao vivo"</string>
     <string name="misound_preset_bass_reduction">"Redução de graves"</string>
     <string name="misound_preset_treble_reduction">"Redução de agudos"</string>

@@ -32,7 +32,7 @@
     <string name="refresh_extreme">"120Hz"</string>
     <string name="clear_speaker_title">"ସ୍ପିକର ସଫା କରନ୍ତୁ"</string>
     <string name="clear_speaker_summary">"30 ସେକେଣ୍ଡର ସ୍ପିକର ସଫା ଟୋନ୍ ଚଲାନ୍ତୁ"</string>
-    <string name="clear_speaker_description">"ସ୍ପିକରକୁ ତଳକୁ ରଖି ସଫା ଟୋନ୍ ଚଲାନ୍ତୁ। ଜିଦ୍ଦି ଧୂଳି ପାଇଁ ଫୋନ୍‌କୁ ଧୀରେ ହଲାଇ କିଛି ଥର ପୁନରାବୃତ୍ତି କରନ୍ତୁ।\n\nଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ହେଡଫୋନ୍ ବିଚ୍ଛିନ୍ନ କରନ୍ତୁ।"</string>
+    <string name="clear_speaker_description">ତଳ ସ୍ପିକର ତଳକୁ ରଖି ଫୋନ୍‌କୁ ସିଧା ଧରନ୍ତୁ। ଟୋନ୍‌ଟି ଉଭୟ ସ୍ପିକର ସଫା କରେ ଏବଂ ମିଡିଆର ପୂର୍ଣ୍ଣ ଭଲ୍ୟୁମରେ ସବୁଠାରୁ ଭଲ କାମ କରେ, ତେଣୁ ଏହା ଜୋରରେ ବାଜେ।\n\nଜିଦ୍‌ଖୋର ଧୂଳି ପାଇଁ, ଫୋନ୍‌କୁ ଧୀରେ ହଲାଇ ଏହାକୁ କିଛି ଥର ପୁନରାବୃତ୍ତି କରନ୍ତୁ। ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ହେଡଫୋନ୍ ବିଚ୍ଛିନ୍ନ କରନ୍ତୁ।</string>
     <string name="misound_preset_live">"ଲାଇଭ୍"</string>
     <string name="misound_preset_balanced">"ସନ୍ତୁଳିତ"</string>
     <string name="misound_preset_bass_reduction">"ବେସ୍ କମାନ୍ତୁ"</string>
