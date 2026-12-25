@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">روزمرہ کا پروفائل۔ فون ٹھنڈا ہو تب بھی زیادہ سے زیادہ رفتار تھوڑی کم رہتی ہے۔</string>
     <string name="thermal_about_calls">ہر وقت کم رفتار اور سست چارجنگ، تاکہ فون کان کے پاس ٹھنڈا رہے۔</string>
     <string name="thermal_about_camera">فون ٹھنڈا ہو تو پوری رفتار، پھر رفتار جلد کم ہو جاتی ہے۔ کیمرے کے لیے بنایا گیا۔</string>
-    <string name="thermal_about_sustained_gaming">فون ٹھنڈا ہونے پر تیز، پھر مرحلہ وار سست۔ طویل سیشنز کے لیے۔</string>
-    <string name="thermal_about_no_limits">سب سے زیادہ دیر تک پوری رفتار۔ گرمی کی وجہ سے نہ کبھی اسکرین مدھم ہوتی ہے اور نہ موبائل ڈیٹا سست ہوتا ہے۔ اس پروفائل میں فون سب سے زیادہ گرم ہوتا ہے۔</string>
+    <string name="thermal_about_sustained_gaming">فون گرم ہونے تک پوری رفتار، پھر مرحلہ وار سست۔ گیمز اسے خودکار طور پر استعمال کرتی ہیں۔</string>
+    <string name="thermal_about_no_limits">کولر کے ساتھ بھی سب سے زیادہ دیر تک پوری رفتار۔ گرمی کی وجہ سے نہ کبھی اسکرین مدھم ہوتی ہے اور نہ موبائل ڈیٹا سست ہوتا ہے۔ فون بہت گرم ہو جاتا ہے۔</string>
     <string name="thermal_about_per_normal">“متوازن” جیسا، لیکن جب تک فون ٹھنڈا ہو پوری رفتار پر۔</string>
     <string name="thermal_headline">%1$s تک، %2$s سے رفتار کم ہونا شروع</string>
     <string name="thermal_automatic_title">خودکار پروفائلز</string>

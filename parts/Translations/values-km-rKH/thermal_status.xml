@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="thermal_current_profile_unavailable">មិនមានព័ត៌មានការជ្រើសរើសទម្រង់ទេ</string>
+    <string name="thermal_current_profile_unavailable">មិនអាចជ្រើសរើសប្រវត្តិរូបបានទេ</string>
 </resources>

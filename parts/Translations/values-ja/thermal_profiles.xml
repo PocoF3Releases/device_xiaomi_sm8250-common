@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">普段使い向けのプロファイルです。スマートフォンが熱くないときでも、最高速度を少し抑えます。</string>
     <string name="thermal_about_calls">耳に当てても熱くならないよう、常に低速で動作し、ゆっくり充電します。</string>
     <string name="thermal_about_camera">本体が熱くないときは最高速度で動作し、その後は早めに速度を落とします。カメラ向けです。</string>
-    <string name="thermal_about_sustained_gaming">本体が冷えている間は高速で動作し、その後は段階的に下げます。長時間のプレイ向けです。</string>
-    <string name="thermal_about_no_limits">最高速度を最も長く保ちます。熱くなっても画面を暗くしたり、モバイルデータを遅くしたりしません。最も高温になるプロファイルです。</string>
+    <string name="thermal_about_sustained_gaming">本体が温まるまでは最高速度で動作し、その後は段階的に下げます。ゲームでは自動的に使用されます。</string>
+    <string name="thermal_about_no_limits">クーラー使用時も含め、最高速度を最も長く保ちます。熱くなっても画面を暗くしたり、モバイルデータを遅くしたりしません。本体はとても熱くなります。</string>
     <string name="thermal_about_per_normal">「バランス」と同様ですが、本体が熱くないときは最高速度で動作します。</string>
     <string name="thermal_headline">最大 %1$s、%2$sから減速</string>
     <string name="thermal_automatic_title">自動プロファイル</string>

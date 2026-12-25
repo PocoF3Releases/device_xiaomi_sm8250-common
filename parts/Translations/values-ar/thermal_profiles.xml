@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">ملف التعريف اليومي. تنخفض السرعة القصوى قليلاً حتى عندما يكون الهاتف باردًا.</string>
     <string name="thermal_about_calls">سرعة منخفضة وشحن بطيء طوال الوقت، ليبقى الهاتف باردًا على أذنك.</string>
     <string name="thermal_about_camera">سرعة كاملة عندما يكون الهاتف باردًا، ثم تنخفض مبكرًا. مخصّص للكاميرا.</string>
-    <string name="thermal_about_sustained_gaming">سريع والهاتف بارد، ثم تنخفض السرعة تدريجيًا. للجلسات الطويلة.</string>
-    <string name="thermal_about_no_limits">سرعة كاملة لأطول فترة. لا تؤدي الحرارة أبدًا إلى تعتيم الشاشة أو إبطاء بيانات الجوّال. يسخن الهاتف مع هذا الملف أكثر من أي ملف آخر.</string>
+    <string name="thermal_about_sustained_gaming">سرعة كاملة إلى أن يسخن الهاتف، ثم تنخفض تدريجيًا. تستخدمه الألعاب تلقائيًا.</string>
+    <string name="thermal_about_no_limits">سرعة كاملة لأطول فترة، وكذلك مع مبرّد. لا تؤدي الحرارة أبدًا إلى تعتيم الشاشة أو إبطاء بيانات الجوّال. يسخن الهاتف كثيرًا.</string>
     <string name="thermal_about_per_normal">مثل “متوازن”، ولكن بسرعة كاملة ما دام الهاتف باردًا.</string>
     <string name="thermal_headline">حتى %1$s، وتنخفض السرعة بدءًا من %2$s</string>
     <string name="thermal_automatic_title">ملفات تلقائية</string>

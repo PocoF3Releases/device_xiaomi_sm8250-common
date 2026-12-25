@@ -28,8 +28,8 @@
     <string name="thermal_normal">"Equilibráu"</string>
     <string name="thermal_calls">"Llamaes"</string>
     <string name="thermal_camera">"Cámara"</string>
-    <string name="thermal_sustained_gaming">"Xuegu sosteníu"</string>
-    <string name="thermal_no_limits">"Llendáu mínimu"</string>
+    <string name="thermal_sustained_gaming">"Xuegu"</string>
+    <string name="thermal_no_limits">"Ensin llendes"</string>
     <string name="thermal_info_title">"Referencia de perfiles"</string>
     <string name="refresh_rate_tile_title">"Tasa de refrescu"</string>
     <string name="touch_game_mode_title">"Usar controles táctiles de xuegu"</string>

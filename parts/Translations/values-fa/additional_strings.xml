@@ -17,8 +17,8 @@
     <string name="thermal_normal">"متعادل"</string>
     <string name="thermal_calls">"تماس‌ها"</string>
     <string name="thermal_camera">"دوربین"</string>
-    <string name="thermal_sustained_gaming">"بازی پایدار"</string>
-    <string name="thermal_no_limits">"حداقل محدودسازی"</string>
+    <string name="thermal_sustained_gaming">"بازی"</string>
+    <string name="thermal_no_limits">"بدون محدودیت"</string>
     <string name="thermal_info_title">"مرجع نمایه"</string>
     <string name="refresh_rate_tile_title">"نرخ تازه‌سازی"</string>
     <string name="touch_game_mode_title">"استفاده از کنترل‌های لمسی بازی"</string>

@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil për përdorim të përditshëm. Shpejtësia maksimale është pak e ulur, edhe kur telefoni është i ftohtë.</string>
     <string name="thermal_about_calls">Shpejtësi e ulët dhe karikim i ngadaltë gjatë gjithë kohës, që telefoni të qëndrojë i freskët pranë veshit.</string>
     <string name="thermal_about_camera">Shpejtësi e plotë kur telefoni është i ftohtë, pastaj ngadalësohet herët. I krijuar për kamerën.</string>
-    <string name="thermal_about_sustained_gaming">I shpejtë kur telefoni është i ftohtë, pastaj ngadalësohet hap pas hapi. Për seanca të gjata.</string>
-    <string name="thermal_about_no_limits">Shpejtësi e plotë për kohën më të gjatë. Nxehtësia nuk e errëson kurrë ekranin dhe nuk i ngadalëson kurrë të dhënat celulare. Profili që nxehet më shumë.</string>
+    <string name="thermal_about_sustained_gaming">Shpejtësi e plotë derisa telefoni të ngrohet, pastaj ngadalësohet hap pas hapi. Lojërat e përdorin automatikisht.</string>
+    <string name="thermal_about_no_limits">Shpejtësi e plotë për kohën më të gjatë, edhe me një ftohës. Nxehtësia nuk e errëson kurrë ekranin dhe nuk i ngadalëson kurrë të dhënat celulare. Telefoni nxehet shumë.</string>
     <string name="thermal_about_per_normal">Si “I balancuar”, por me shpejtësi të plotë për sa kohë që telefoni është i ftohtë.</string>
     <string name="thermal_headline">Deri në %1$s, ngadalësohet nga %2$s</string>
     <string name="thermal_automatic_title">Profile automatike</string>

@@ -61,10 +61,10 @@
     <string name="thermal_calls">"ጥሪዎች"</string>
     <string name="thermal_camera">"ካሜራ"</string>
     <string name="thermal_info_title">"የመገለጫ ማጣቀሻ"</string>
-    <string name="thermal_no_limits">"አነስተኛ የአፈጻጸም ገደብ"</string>
+    <string name="thermal_no_limits">"ገደብ የለም"</string>
     <string name="thermal_normal">"ሚዛናዊ"</string>
     <string name="thermal_summary">"የስርዓት እና የእያንዳንዱ መተግበሪያ የXiaomi ሙቀት ፖሊሲዎች"</string>
-    <string name="thermal_sustained_gaming">"የረጅም ጊዜ ጨዋታ"</string>
+    <string name="thermal_sustained_gaming">"ጨዋታ"</string>
     <string name="thermal_system_default">"የስርዓት መገለጫ"</string>
     <string name="thermal_system_profile_title">"የስርዓት መገለጫ"</string>
     <string name="thermal_title">"የሙቀት መገለጫዎች"</string>

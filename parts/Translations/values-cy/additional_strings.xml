@@ -28,8 +28,8 @@
     <string name="thermal_normal">"Cytbwys"</string>
     <string name="thermal_calls">"Galwadau"</string>
     <string name="thermal_camera">"Camera"</string>
-    <string name="thermal_sustained_gaming">"Gemau parhaus"</string>
-    <string name="thermal_no_limits">"Cyfyngu lleiaf"</string>
+    <string name="thermal_sustained_gaming">"Gemau"</string>
+    <string name="thermal_no_limits">"Dim cyfyngiadau"</string>
     <string name="thermal_info_title">"Cyfeirnod proffil"</string>
     <string name="refresh_rate_tile_title">"Cyfradd adnewyddu"</string>
     <string name="touch_game_mode_title">"Defnyddio rheolyddion cyffwrdd gemau"</string>

@@ -17,8 +17,8 @@
     <string name="thermal_normal">"Vyvážený"</string>
     <string name="thermal_calls">"Hovory"</string>
     <string name="thermal_camera">"Fotoaparát"</string>
-    <string name="thermal_sustained_gaming">"Dlouhé hraní"</string>
-    <string name="thermal_no_limits">"Minimální omezování"</string>
+    <string name="thermal_sustained_gaming">"Hraní"</string>
+    <string name="thermal_no_limits">"Bez omezení"</string>
     <string name="thermal_info_title">"Přehled profilů"</string>
     <string name="refresh_rate_tile_title">"Obnovovací frekvence"</string>
     <string name="touch_game_mode_title">"Používat herní dotykové ovládání"</string>

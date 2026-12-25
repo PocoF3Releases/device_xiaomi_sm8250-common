@@ -24,8 +24,8 @@
     <string name="thermal_normal">Сбалансированный</string>
     <string name="thermal_calls">Звонки</string>
     <string name="thermal_camera">Камера</string>
-    <string name="thermal_sustained_gaming">Длительная игра</string>
-    <string name="thermal_no_limits">Минимальный троттлинг</string>
+    <string name="thermal_sustained_gaming">Игровой</string>
+    <string name="thermal_no_limits">Без ограничений</string>
     <string name="thermal_info_title">Справочник профилей</string>
     <string name="refresh_rate_tile_title">Частота обновления</string>
     <string name="touch_game_mode_title">Использовать игровое управление касаниями</string>

@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil pro každý den. Nejvyšší rychlost je mírně snížená, i když je telefon chladný.</string>
     <string name="thermal_about_calls">Trvale nízká rychlost a pomalé nabíjení, aby telefon u ucha nehřál.</string>
     <string name="thermal_about_camera">Plná rychlost, dokud je telefon chladný, potom brzké zpomalení. Určeno pro fotoaparát.</string>
-    <string name="thermal_about_sustained_gaming">Rychlý, dokud je telefon chladný, pak postupně zpomaluje. Pro dlouhé hraní.</string>
-    <string name="thermal_about_no_limits">Nejdéle udrží plnou rychlost. Teplo nikdy neztlumí obrazovku ani nezpomalí mobilní data. Telefon se zahřívá nejvíce ze všech profilů.</string>
+    <string name="thermal_about_sustained_gaming">Plná rychlost, dokud se telefon nezahřeje, pak postupně zpomaluje. Hry ho používají automaticky.</string>
+    <string name="thermal_about_no_limits">Nejdéle udrží plnou rychlost, i s chladičem. Teplo nikdy neztlumí obrazovku ani nezpomalí mobilní data. Telefon se velmi zahřívá.</string>
     <string name="thermal_about_per_normal">Jako „Vyvážený“, ale s plnou rychlostí, dokud je telefon chladný.</string>
     <string name="thermal_headline">Až %1$s, zpomaluje od %2$s</string>
     <string name="thermal_automatic_title">Automatické profily</string>

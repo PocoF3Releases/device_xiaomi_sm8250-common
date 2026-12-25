@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Kundalik profil. Telefon salqin bo‘lsa ham, eng yuqori tezlik biroz pasaytiriladi.</string>
     <string name="thermal_about_calls">Telefon qulog‘ingizda salqin turishi uchun doim past tezlik va sekin quvvatlash.</string>
     <string name="thermal_about_camera">Telefon salqin paytda to‘liq tezlik, keyin erta sekinlashadi. Kamera uchun mo‘ljallangan.</string>
-    <string name="thermal_about_sustained_gaming">Telefon salqin paytda tez, keyin bosqichma-bosqich sekinlashadi. Uzoq o‘yinlar uchun.</string>
-    <string name="thermal_about_no_limits">Eng uzoq vaqt to‘liq tezlik. Issiqlik hech qachon ekranni xiralashtirmaydi va mobil internetni sekinlashtirmaydi. Telefon eng ko‘p qiziydigan profil.</string>
+    <string name="thermal_about_sustained_gaming">Telefon iliguncha to‘liq tezlik, keyin bosqichma-bosqich sekinlashadi. O‘yinlar undan avtomatik foydalanadi.</string>
+    <string name="thermal_about_no_limits">Eng uzoq vaqt to‘liq tezlik, sovutgich bilan ham. Issiqlik hech qachon ekranni xiralashtirmaydi va mobil internetni sekinlashtirmaydi. Telefon juda qizib ketadi.</string>
     <string name="thermal_about_per_normal">“Muvozanatli” kabi, lekin telefon salqin paytda to‘liq tezlikda ishlaydi.</string>
     <string name="thermal_headline">%1$s gacha, %2$s dan boshlab sekinlashadi</string>
     <string name="thermal_automatic_title">Avtomatik profillar</string>

@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil pentru uz zilnic. Viteza maximă este puțin redusă, chiar și când telefonul este rece.</string>
     <string name="thermal_about_calls">Viteză mică și încărcare lentă tot timpul, pentru ca telefonul să rămână rece la ureche.</string>
     <string name="thermal_about_camera">Viteză maximă când telefonul este rece, apoi încetinește devreme. Creat pentru cameră.</string>
-    <string name="thermal_about_sustained_gaming">Rapid cât timp telefonul e rece, apoi scade treptat. Pentru sesiuni lungi.</string>
-    <string name="thermal_about_no_limits">Viteză maximă pentru cel mai mult timp. Căldura nu reduce niciodată luminozitatea ecranului și nu încetinește datele mobile. Profilul cu cea mai mare încălzire.</string>
+    <string name="thermal_about_sustained_gaming">Viteză maximă până când telefonul se încălzește, apoi scade treptat. Jocurile îl folosesc automat.</string>
+    <string name="thermal_about_no_limits">Viteză maximă pentru cel mai mult timp, inclusiv cu un cooler. Căldura nu reduce niciodată luminozitatea ecranului și nu încetinește datele mobile. Telefonul se încălzește foarte tare.</string>
     <string name="thermal_about_per_normal">Ca „Echilibrat”, dar la viteză maximă cât timp telefonul este rece.</string>
     <string name="thermal_headline">Până la %1$s, încetinește de la %2$s</string>
     <string name="thermal_automatic_title">Profiluri automate</string>

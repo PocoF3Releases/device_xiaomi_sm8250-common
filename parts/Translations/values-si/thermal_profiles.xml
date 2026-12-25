@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">එදිනෙදා භාවිතය සඳහා පැතිකඩ. දුරකථනය සිසිල්ව තිබියදී පවා උපරිම වේගය මඳක් අඩු කර ඇත.</string>
     <string name="thermal_about_calls">කනට තබා ගන්නා විට දුරකථනය සිසිල්ව තිබීමට සැම විටම අඩු වේගය සහ සෙමින් ආරෝපණය.</string>
     <string name="thermal_about_camera">දුරකථනය සිසිල් විට සම්පූර්ණ වේගය, පසුව ඉක්මනින් වේගය අඩු වේ. කැමරාව සඳහා සාදන ලදි.</string>
-    <string name="thermal_about_sustained_gaming">දුරකථනය සිසිල්ව තිබෙන විට වේගවත්, පසුව පියවරෙන් පියවර අඩු වේ. දිගු ක්‍රීඩා සඳහා.</string>
-    <string name="thermal_about_no_limits">දිගම වේලාවක් සම්පූර්ණ වේගය. රත් වීම නිසා කිසි විටෙක තිරය අඳුරු වන්නේ හෝ ජංගම දත්ත මන්දගාමී වන්නේ නැත. දුරකථනය වැඩියෙන්ම රත් වන්නේ මෙම පැතිකඩෙහිය.</string>
+    <string name="thermal_about_sustained_gaming">දුරකථනය උණුසුම් වන තුරු සම්පූර්ණ වේගය, පසුව පියවරෙන් පියවර අඩු වේ. ක්‍රීඩා මෙය ස්වයංක්‍රීයව භාවිත කරයි.</string>
+    <string name="thermal_about_no_limits">සිසිලකයක් සමඟ වුවද දිගම වේලාවක් සම්පූර්ණ වේගය. රත් වීම නිසා කිසි විටෙක තිරය අඳුරු වන්නේ හෝ ජංගම දත්ත මන්දගාමී වන්නේ නැත. දුරකථනය ඉතා රත් වේ.</string>
     <string name="thermal_about_per_normal">“සමබර” පැතිකඩ මෙන්ම වේ, නමුත් දුරකථනය සිසිල්ව පවතින තුරු සම්පූර්ණ වේගයෙන් ක්‍රියා කරයි.</string>
     <string name="thermal_headline">%1$s දක්වා, %2$s සිට වේගය අඩු වේ</string>
     <string name="thermal_automatic_title">ස්වයංක්‍රීය පැතිකඩ</string>

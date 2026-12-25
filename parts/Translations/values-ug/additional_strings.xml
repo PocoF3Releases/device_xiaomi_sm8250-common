@@ -17,8 +17,8 @@
     <string name="thermal_normal">"تەڭپۇڭ"</string>
     <string name="thermal_calls">"تېلېفون"</string>
     <string name="thermal_camera">"كامېرا"</string>
-    <string name="thermal_sustained_gaming">"ئۇزاق ئويۇن"</string>
-    <string name="thermal_no_limits">"ئەڭ ئاز چەكلەش"</string>
+    <string name="thermal_sustained_gaming">"ئويۇن"</string>
+    <string name="thermal_no_limits">"چەكلىمىسىز"</string>
     <string name="thermal_info_title">"ئارخىپ ئۇچۇرى"</string>
     <string name="refresh_rate_tile_title">"يېڭىلاش چاستوتىسى"</string>
     <string name="touch_game_mode_title">"ئويۇن سېزىمچان كونتروللىرىنى ئىشلىتىش"</string>

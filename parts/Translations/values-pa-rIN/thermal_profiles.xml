@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ ਲਈ ਪ੍ਰੋਫਾਈਲ। ਫ਼ੋਨ ਠੰਢਾ ਹੋਣ \'ਤੇ ਵੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਤੀ ਥੋੜ੍ਹੀ ਘੱਟ ਰੱਖੀ ਜਾਂਦੀ ਹੈ।</string>
     <string name="thermal_about_calls">ਹਰ ਵੇਲੇ ਘੱਟ ਗਤੀ ਅਤੇ ਹੌਲੀ ਚਾਰਜਿੰਗ, ਤਾਂ ਜੋ ਕੰਨ ਨਾਲ ਲਾਉਣ \'ਤੇ ਫ਼ੋਨ ਠੰਢਾ ਰਹੇ।</string>
     <string name="thermal_about_camera">ਫ਼ੋਨ ਠੰਢਾ ਹੋਣ \'ਤੇ ਪੂਰੀ ਗਤੀ, ਫਿਰ ਛੇਤੀ ਹੀ ਗਤੀ ਘਟ ਜਾਂਦੀ ਹੈ। ਕੈਮਰੇ ਲਈ ਬਣਾਇਆ ਗਿਆ।</string>
-    <string name="thermal_about_sustained_gaming">ਫ਼ੋਨ ਠੰਢਾ ਹੋਣ ’ਤੇ ਤੇਜ਼, ਫਿਰ ਹੌਲੀ-ਹੌਲੀ ਘੱਟ। ਲੰਮੇ ਸੈਸ਼ਨਾਂ ਲਈ।</string>
-    <string name="thermal_about_no_limits">ਸਭ ਤੋਂ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਪੂਰੀ ਗਤੀ। ਗਰਮੀ ਕਰਕੇ ਕਦੇ ਵੀ ਸਕ੍ਰੀਨ ਦੀ ਚਮਕ ਨਹੀਂ ਘਟਦੀ ਅਤੇ ਨਾ ਹੀ ਮੋਬਾਈਲ ਡਾਟਾ ਹੌਲੀ ਹੁੰਦਾ ਹੈ। ਇਸ ਪ੍ਰੋਫਾਈਲ ਵਿੱਚ ਫ਼ੋਨ ਸਭ ਤੋਂ ਵੱਧ ਗਰਮ ਹੁੰਦਾ ਹੈ।</string>
+    <string name="thermal_about_sustained_gaming">ਫ਼ੋਨ ਗਰਮ ਹੋਣ ਤੱਕ ਪੂਰੀ ਗਤੀ, ਫਿਰ ਹੌਲੀ-ਹੌਲੀ ਘੱਟ। ਗੇਮਾਂ ਇਸਨੂੰ ਆਪਣੇ-ਆਪ ਵਰਤਦੀਆਂ ਹਨ।</string>
+    <string name="thermal_about_no_limits">ਕੂਲਰ ਨਾਲ ਵੀ ਸਭ ਤੋਂ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਪੂਰੀ ਗਤੀ। ਗਰਮੀ ਕਰਕੇ ਕਦੇ ਵੀ ਸਕ੍ਰੀਨ ਦੀ ਚਮਕ ਨਹੀਂ ਘਟਦੀ ਅਤੇ ਨਾ ਹੀ ਮੋਬਾਈਲ ਡਾਟਾ ਹੌਲੀ ਹੁੰਦਾ ਹੈ। ਫ਼ੋਨ ਬਹੁਤ ਗਰਮ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
     <string name="thermal_about_per_normal">“ਸੰਤੁਲਿਤ” ਪ੍ਰੋਫਾਈਲ ਵਰਗਾ, ਪਰ ਫ਼ੋਨ ਠੰਢਾ ਰਹਿਣ ਤੱਕ ਪੂਰੀ ਗਤੀ।</string>
     <string name="thermal_headline">%1$s ਤੱਕ, %2$s ਤੋਂ ਗਤੀ ਘਟਦੀ ਹੈ</string>
     <string name="thermal_automatic_title">ਸਵੈਚਲਿਤ ਪ੍ਰੋਫਾਈਲ</string>

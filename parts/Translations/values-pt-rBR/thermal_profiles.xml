@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Perfil para o dia a dia. A velocidade máxima é um pouco reduzida, mesmo com o smartphone frio.</string>
     <string name="thermal_about_calls">Velocidade baixa e carregamento lento o tempo todo, para o smartphone não esquentar junto ao ouvido.</string>
     <string name="thermal_about_camera">Velocidade máxima com o smartphone frio; depois, a velocidade é reduzida cedo. Feito para a câmera.</string>
-    <string name="thermal_about_sustained_gaming">Rápido enquanto o telefone está frio; depois diminui aos poucos. Para sessões longas.</string>
-    <string name="thermal_about_no_limits">Mantém a velocidade máxima por mais tempo. O calor nunca escurece a tela nem deixa os dados móveis mais lentos. É o perfil que mais esquenta.</string>
+    <string name="thermal_about_sustained_gaming">Velocidade máxima até o smartphone esquentar; depois diminui aos poucos. Os jogos usam este perfil automaticamente.</string>
+    <string name="thermal_about_no_limits">Mantém a velocidade máxima por mais tempo, também com um cooler. O calor nunca escurece a tela nem deixa os dados móveis mais lentos. O smartphone esquenta muito.</string>
     <string name="thermal_about_per_normal">Como o perfil “Equilibrado”, mas na velocidade máxima enquanto o smartphone está frio.</string>
     <string name="thermal_headline">Até %1$s, fica mais lento a partir de %2$s</string>
     <string name="thermal_automatic_title">Perfis automáticos</string>

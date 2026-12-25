@@ -17,8 +17,8 @@
     <string name="thermal_normal">"I balancuar"</string>
     <string name="thermal_calls">"Telefonata"</string>
     <string name="thermal_camera">"Kamera"</string>
-    <string name="thermal_sustained_gaming">"Lojë e qëndrueshme"</string>
-    <string name="thermal_no_limits">"Kufizim minimal"</string>
+    <string name="thermal_sustained_gaming">"Lojëra"</string>
+    <string name="thermal_no_limits">"Pa kufizime"</string>
     <string name="thermal_info_title">"Referenca e profileve"</string>
     <string name="refresh_rate_tile_title">"Shpejtësia e rifreskimit"</string>
     <string name="touch_game_mode_title">"Përdor kontrollet me prekje për lojëra"</string>

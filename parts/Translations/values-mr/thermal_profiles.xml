@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">दैनंदिन वापरासाठी प्रोफाइल. फोन थंड असतानाही कमाल वेग थोडा कमी ठेवला जातो.</string>
     <string name="thermal_about_calls">फोन कानाला लावल्यावर थंड राहावा यासाठी नेहमी कमी वेग आणि धीमे चार्जिंग.</string>
     <string name="thermal_about_camera">फोन थंड असताना पूर्ण वेग, त्यानंतर लवकरच वेग कमी होतो. कॅमेऱ्यासाठी तयार केलेले.</string>
-    <string name="thermal_about_sustained_gaming">फोन थंड असताना वेगवान, नंतर टप्प्याटप्प्याने हळू. दीर्घ सत्रांसाठी.</string>
-    <string name="thermal_about_no_limits">सर्वाधिक काळ पूर्ण वेग. उष्णतेमुळे स्क्रीन कधीही मंद होत नाही किंवा मोबाइल डेटा धीमा होत नाही. या प्रोफाइलमध्ये फोन सर्वात जास्त गरम होतो.</string>
+    <string name="thermal_about_sustained_gaming">फोन गरम होईपर्यंत पूर्ण वेग, नंतर टप्प्याटप्प्याने हळू. गेम हे आपोआप वापरतात.</string>
+    <string name="thermal_about_no_limits">कूलर वापरतानाही सर्वाधिक काळ पूर्ण वेग. उष्णतेमुळे स्क्रीन कधीही मंद होत नाही किंवा मोबाइल डेटा धीमा होत नाही. फोन खूप गरम होतो.</string>
     <string name="thermal_about_per_normal">“संतुलित” प्रोफाइलसारखे, पण फोन थंड असेपर्यंत पूर्ण वेग.</string>
     <string name="thermal_headline">%1$s पर्यंत, %2$s पासून वेग कमी होतो</string>
     <string name="thermal_automatic_title">ऑटोमॅटिक प्रोफाइल</string>

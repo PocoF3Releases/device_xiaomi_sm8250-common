@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil für den Alltag. Die Höchstgeschwindigkeit ist etwas reduziert, auch wenn das Smartphone kühl ist.</string>
     <string name="thermal_about_calls">Durchgehend niedrige Geschwindigkeit und langsames Laden, damit das Smartphone am Ohr kühl bleibt.</string>
     <string name="thermal_about_camera">Volle Geschwindigkeit bei kühlem Smartphone, drosselt dann frühzeitig. Für die Kamera gedacht.</string>
-    <string name="thermal_about_sustained_gaming">Schnell, solange das Telefon kühl ist, danach schrittweise langsamer. Für lange Sitzungen.</string>
-    <string name="thermal_about_no_limits">Am längsten volle Geschwindigkeit. Hitze führt nie zu einem dunkleren Display oder langsameren mobilen Daten. Das Profil mit der stärksten Erwärmung.</string>
+    <string name="thermal_about_sustained_gaming">Volle Geschwindigkeit, bis das Smartphone warm ist, danach schrittweise langsamer. Spiele nutzen es automatisch.</string>
+    <string name="thermal_about_no_limits">Am längsten volle Geschwindigkeit, auch mit Kühler. Hitze dunkelt nie das Display ab und bremst nie mobile Daten. Das Smartphone wird sehr heiß.</string>
     <string name="thermal_about_per_normal">Wie „Ausgewogen“, aber mit voller Geschwindigkeit, solange das Smartphone kühl ist.</string>
     <string name="thermal_headline">Bis zu %1$s, drosselt ab %2$s</string>
     <string name="thermal_automatic_title">Automatische Profile</string>

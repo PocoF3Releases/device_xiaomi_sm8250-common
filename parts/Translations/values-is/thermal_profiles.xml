@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Snið til daglegra nota. Hámarkshraðinn er aðeins lækkaður, jafnvel þegar síminn er kaldur.</string>
     <string name="thermal_about_calls">Lítill hraði og hæg hleðsla öllum stundum, svo síminn haldist svalur við eyrað.</string>
     <string name="thermal_about_camera">Fullur hraði þegar síminn er kaldur en hægir snemma á sér. Ætlað fyrir myndavélina.</string>
-    <string name="thermal_about_sustained_gaming">Hraður meðan síminn er kaldur, síðan hægir á skref fyrir skref. Fyrir langar lotur.</string>
-    <string name="thermal_about_no_limits">Fullur hraði sem lengst. Hiti dekkir aldrei skjáinn né hægir á farsímagögnum. Heitasta sniðið.</string>
+    <string name="thermal_about_sustained_gaming">Fullur hraði þar til síminn hitnar, síðan hægir á skref fyrir skref. Leikir nota þetta sjálfkrafa.</string>
+    <string name="thermal_about_no_limits">Fullur hraði sem lengst, líka með kæli. Hiti dekkir aldrei skjáinn né hægir á farsímagögnum. Síminn verður mjög heitur.</string>
     <string name="thermal_about_per_normal">Eins og „Jafnvægi“ en með fullum hraða á meðan síminn er kaldur.</string>
     <string name="thermal_headline">Allt að %1$s, hægir á sér frá %2$s</string>
     <string name="thermal_automatic_title">Sjálfvirk snið</string>

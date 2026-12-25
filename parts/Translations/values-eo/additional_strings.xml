@@ -28,8 +28,8 @@
     <string name="thermal_normal">"Ekvilibra"</string>
     <string name="thermal_calls">"Vokoj"</string>
     <string name="thermal_camera">"Kamerao"</string>
-    <string name="thermal_sustained_gaming">"Daŭra ludado"</string>
-    <string name="thermal_no_limits">"Minimuma limigado"</string>
+    <string name="thermal_sustained_gaming">"Ludado"</string>
+    <string name="thermal_no_limits">"Sen limoj"</string>
     <string name="thermal_info_title">"Profila referenco"</string>
     <string name="refresh_rate_tile_title">"Refreŝiga ofteco"</string>
     <string name="touch_game_mode_title">"Uzi ludajn tuŝregilojn"</string>

@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">দৈনন্দিন ব্যৱহাৰৰ প্ৰ’ফাইল। ফ’নটো ঠাণ্ডা হৈ থাকিলেও সৰ্বাধিক গতি অলপ কমাই ৰখা হয়।</string>
     <string name="thermal_about_calls">কাণৰ কাষত ফ’নটো ঠাণ্ডা ৰাখিবলৈ সদায় কম গতি আৰু লেহেমীয়া চাৰ্জিং।</string>
     <string name="thermal_about_camera">ফ’নটো ঠাণ্ডা হৈ থাকিলে সম্পূৰ্ণ গতি, তাৰ পাছত সোনকালে গতি কমে। কেমেৰাৰ বাবে তৈয়াৰ কৰা।</string>
-    <string name="thermal_about_sustained_gaming">ফ’ন ঠাণ্ডা থাকোঁতে দ্ৰুত, তাৰ পিছত পৰ্যায়ক্ৰমে লেহেমীয়া। দীঘলীয়া গেমৰ বাবে।</string>
-    <string name="thermal_about_no_limits">আটাইতকৈ বেছি সময়লৈ সম্পূৰ্ণ গতি। গৰমৰ বাবে কেতিয়াও স্ক্ৰীনৰ উজ্জ্বলতা নকমে বা ম’বাইল ডেটা লেহেমীয়া নহয়। এই প্ৰ’ফাইলত ফ’নটো আটাইতকৈ বেছি গৰম হয়।</string>
+    <string name="thermal_about_sustained_gaming">ফ’ন গৰম নোহোৱালৈকে সম্পূৰ্ণ গতি, তাৰ পিছত পৰ্যায়ক্ৰমে লেহেমীয়া। গেমবোৰে ইয়াক স্বয়ংক্ৰিয়ভাৱে ব্যৱহাৰ কৰে।</string>
+    <string name="thermal_about_no_limits">আটাইতকৈ বেছি সময়লৈ সম্পূৰ্ণ গতি, কুলাৰৰ সৈতেও। গৰমৰ বাবে কেতিয়াও স্ক্ৰীনৰ উজ্জ্বলতা নকমে বা ম’বাইল ডেটা লেহেমীয়া নহয়। ফ’নটো অতি গৰম হয়।</string>
     <string name="thermal_about_per_normal">“সামঞ্জস্যপূৰ্ণ” প্ৰ’ফাইলৰ দৰে, কিন্তু ফ’নটো ঠাণ্ডা হৈ থাকিলে সম্পূৰ্ণ গতিত চলে।</string>
     <string name="thermal_headline">%1$s লৈকে, %2$sৰ পৰা গতি কমে</string>
     <string name="thermal_automatic_title">স্বয়ংক্ৰিয় প্ৰ’ফাইল</string>

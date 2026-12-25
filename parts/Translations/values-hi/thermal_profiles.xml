@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">रोज़मर्रा के इस्तेमाल के लिए प्रोफ़ाइल. फ़ोन ठंडा होने पर भी सबसे ज़्यादा स्पीड थोड़ी कम रखी जाती है.</string>
     <string name="thermal_about_calls">हर समय कम स्पीड और धीमी चार्जिंग, ताकि कान से लगाने पर फ़ोन ठंडा रहे.</string>
     <string name="thermal_about_camera">फ़ोन ठंडा होने पर पूरी स्पीड, फिर जल्दी ही स्पीड कम हो जाती है. कैमरे के लिए बनाया गया है.</string>
-    <string name="thermal_about_sustained_gaming">फ़ोन ठंडा रहने तक तेज़, फिर धीरे-धीरे धीमा. लंबे सेशन के लिए.</string>
-    <string name="thermal_about_no_limits">सबसे लंबे समय तक पूरी स्पीड. गर्मी की वजह से न कभी स्क्रीन की चमक कम होती है, न मोबाइल डेटा धीमा होता है. इस प्रोफ़ाइल में फ़ोन सबसे ज़्यादा गर्म होता है.</string>
+    <string name="thermal_about_sustained_gaming">फ़ोन गर्म होने तक पूरी स्पीड, फिर धीरे-धीरे धीमा. गेम इसे अपने-आप इस्तेमाल करते हैं.</string>
+    <string name="thermal_about_no_limits">सबसे लंबे समय तक पूरी स्पीड, कूलर के साथ भी. गर्मी की वजह से न कभी स्क्रीन की चमक कम होती है, न मोबाइल डेटा धीमा होता है. फ़ोन बहुत गर्म हो जाता है.</string>
     <string name="thermal_about_per_normal">“संतुलित” प्रोफ़ाइल जैसा, लेकिन फ़ोन ठंडा रहने तक पूरी स्पीड.</string>
     <string name="thermal_headline">%1$s तक, %2$s से स्पीड कम होने लगती है</string>
     <string name="thermal_automatic_title">ऑटोमैटिक प्रोफ़ाइल</string>

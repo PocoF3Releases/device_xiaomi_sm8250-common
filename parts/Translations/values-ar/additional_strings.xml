@@ -18,8 +18,8 @@
     <string name="thermal_normal">"متوازن"</string>
     <string name="thermal_calls">"المكالمات"</string>
     <string name="thermal_camera">"الكاميرا"</string>
-    <string name="thermal_sustained_gaming">"ألعاب طويلة المدة"</string>
-    <string name="thermal_no_limits">"أدنى تقييد"</string>
+    <string name="thermal_sustained_gaming">"الألعاب"</string>
+    <string name="thermal_no_limits">"بلا قيود"</string>
     <string name="thermal_info_title">"مرجع ملفات التعريف"</string>
     <string name="refresh_rate_tile_title">"معدل التحديث"</string>
     <string name="touch_game_mode_title">"استخدام عناصر تحكم اللمس للألعاب"</string>

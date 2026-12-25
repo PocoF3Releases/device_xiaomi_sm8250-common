@@ -17,8 +17,8 @@
     <string name="thermal_normal">"สมดุล"</string>
     <string name="thermal_calls">"การโทร"</string>
     <string name="thermal_camera">"กล้อง"</string>
-    <string name="thermal_sustained_gaming">"เล่นเกมต่อเนื่อง"</string>
-    <string name="thermal_no_limits">"ลดการจำกัดความเร็วให้น้อยที่สุด"</string>
+    <string name="thermal_sustained_gaming">"เล่นเกม"</string>
+    <string name="thermal_no_limits">"ไม่จำกัด"</string>
     <string name="thermal_info_title">"ข้อมูลอ้างอิงโปรไฟล์"</string>
     <string name="refresh_rate_tile_title">"อัตรารีเฟรช"</string>
     <string name="touch_game_mode_title">"ใช้การควบคุมการสัมผัสสำหรับเกม"</string>

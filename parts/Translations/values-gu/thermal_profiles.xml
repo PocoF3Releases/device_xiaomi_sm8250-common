@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">રોજિંદા ઉપયોગ માટેની પ્રોફાઇલ. ફોન ઠંડો હોય ત્યારે પણ મહત્તમ ઝડપ થોડી ઓછી રખાય છે.</string>
     <string name="thermal_about_calls">કાન પાસે ફોન ઠંડો રહે તે માટે હંમેશાં ઓછી ઝડપ અને ધીમું ચાર્જિંગ.</string>
     <string name="thermal_about_camera">ફોન ઠંડો હોય ત્યારે પૂરી ઝડપ, પછી વહેલી ઝડપ ઘટે છે. કૅમેરા માટે બનાવેલી.</string>
-    <string name="thermal_about_sustained_gaming">ફોન ઠંડો હોય ત્યારે ઝડપી, પછી તબક્કાવાર ધીમો. લાંબા સત્રો માટે.</string>
-    <string name="thermal_about_no_limits">સૌથી લાંબા સમય સુધી પૂરી ઝડપ. ગરમીને કારણે ક્યારેય સ્ક્રીન ઝાંખી થતી નથી કે મોબાઇલ ડેટા ધીમો પડતો નથી. આ પ્રોફાઇલમાં ફોન સૌથી વધુ ગરમ થાય છે.</string>
+    <string name="thermal_about_sustained_gaming">ફોન ગરમ થાય ત્યાં સુધી પૂરી ઝડપ, પછી તબક્કાવાર ધીમો. ગેમ આનો ઑટોમૅટિક રીતે ઉપયોગ કરે છે.</string>
+    <string name="thermal_about_no_limits">સૌથી લાંબા સમય સુધી પૂરી ઝડપ, કૂલર સાથે પણ. ગરમીને કારણે ક્યારેય સ્ક્રીન ઝાંખી થતી નથી કે મોબાઇલ ડેટા ધીમો પડતો નથી. ફોન ખૂબ ગરમ થાય છે.</string>
     <string name="thermal_about_per_normal">“સંતુલિત” પ્રોફાઇલ જેવી, પણ ફોન ઠંડો હોય ત્યાં સુધી પૂરી ઝડપ.</string>
     <string name="thermal_headline">%1$s સુધી, %2$sથી ઝડપ ઘટે છે</string>
     <string name="thermal_automatic_title">ઑટોમૅટિક પ્રોફાઇલ</string>

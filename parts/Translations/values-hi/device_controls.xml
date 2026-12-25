@@ -61,10 +61,10 @@
     <string name="thermal_calls">"कॉल"</string>
     <string name="thermal_camera">"कैमरा"</string>
     <string name="thermal_info_title">"प्रोफ़ाइल संदर्भ"</string>
-    <string name="thermal_no_limits">"न्यूनतम थ्रॉटलिंग"</string>
+    <string name="thermal_no_limits">"कोई सीमा नहीं"</string>
     <string name="thermal_normal">"संतुलित"</string>
     <string name="thermal_summary">"सिस्टम और हर ऐप्लिकेशन के लिए Xiaomi की तापीय नीतियाँ"</string>
-    <string name="thermal_sustained_gaming">"लंबे समय तक गेमिंग"</string>
+    <string name="thermal_sustained_gaming">"गेमिंग"</string>
     <string name="thermal_system_default">"सिस्टम प्रोफ़ाइल"</string>
     <string name="thermal_system_profile_title">"सिस्टम प्रोफ़ाइल"</string>
     <string name="thermal_title">"तापीय प्रोफ़ाइल"</string>

@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil za svaki dan. Najveća brzina malo je smanjena, čak i kad je telefon hladan.</string>
     <string name="thermal_about_calls">Stalno niska brzina i sporo punjenje kako se telefon ne bi grijao uz uho.</string>
     <string name="thermal_about_camera">Puna brzina dok je telefon hladan, a zatim rano usporavanje. Namijenjeno fotoaparatu.</string>
-    <string name="thermal_about_sustained_gaming">Brzo dok je telefon hladan, zatim postupno sporije. Za duge sesije.</string>
-    <string name="thermal_about_no_limits">Najdulje održava punu brzinu. Toplina nikad ne zatamnjuje zaslon niti usporava mobilne podatke. Telefon se zagrijava više nego s bilo kojim drugim profilom.</string>
+    <string name="thermal_about_sustained_gaming">Puna brzina dok se telefon ne zagrije, zatim postupno sporije. Igre ga koriste automatski.</string>
+    <string name="thermal_about_no_limits">Najdulje održava punu brzinu, i uz hladnjak. Toplina nikad ne zatamnjuje zaslon niti usporava mobilne podatke. Telefon se jako zagrijava.</string>
     <string name="thermal_about_per_normal">Kao „Uravnoteženo”, ali s punom brzinom dok je telefon hladan.</string>
     <string name="thermal_headline">Do %1$s, usporava od %2$s</string>
     <string name="thermal_automatic_title">Automatski profili</string>

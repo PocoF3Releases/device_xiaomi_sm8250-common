@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil til daglig brug. Den højeste hastighed er sat lidt ned, også når telefonen er kølig.</string>
     <string name="thermal_about_calls">Lav hastighed og langsom opladning hele tiden, så telefonen holder sig kølig mod øret.</string>
     <string name="thermal_about_camera">Fuld hastighed, når telefonen er kølig, men sænker den tidligt. Beregnet til kameraet.</string>
-    <string name="thermal_about_sustained_gaming">Hurtig, mens telefonen er kølig, derefter langsommere trin for trin. Til lange sessioner.</string>
-    <string name="thermal_about_no_limits">Fuld hastighed i længst tid. Varme dæmper aldrig skærmen og gør aldrig mobildata langsommere. Den varmeste profil.</string>
+    <string name="thermal_about_sustained_gaming">Fuld hastighed, indtil telefonen bliver varm, derefter langsommere trin for trin. Spil bruger den automatisk.</string>
+    <string name="thermal_about_no_limits">Fuld hastighed i længst tid, også med en køler. Varme dæmper aldrig skærmen og gør aldrig mobildata langsommere. Telefonen bliver meget varm.</string>
     <string name="thermal_about_per_normal">Som “Balanceret”, men med fuld hastighed, så længe telefonen er kølig.</string>
     <string name="thermal_headline">Op til %1$s, langsommere fra %2$s</string>
     <string name="thermal_automatic_title">Automatiske profiler</string>

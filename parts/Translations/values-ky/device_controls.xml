@@ -61,10 +61,10 @@
     <string name="thermal_calls">"Чалуулар"</string>
     <string name="thermal_camera">"Камера"</string>
     <string name="thermal_info_title">"Профиль маалымдамасы"</string>
-    <string name="thermal_no_limits">"Минималдуу чектөө"</string>
+    <string name="thermal_no_limits">"Чектөөсүз"</string>
     <string name="thermal_normal">"Тең салмактуу"</string>
     <string name="thermal_summary">"Система жана ар бир колдонмо үчүн Xiaomi жылуулук саясаттары"</string>
-    <string name="thermal_sustained_gaming">"Узакка оюн ойноо"</string>
+    <string name="thermal_sustained_gaming">"Оюн"</string>
     <string name="thermal_system_default">"Система профили"</string>
     <string name="thermal_system_profile_title">"Система профили"</string>
     <string name="thermal_title">"Жылуулук профилдери"</string>

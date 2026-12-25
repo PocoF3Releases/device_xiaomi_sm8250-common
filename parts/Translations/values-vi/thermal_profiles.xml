@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Cấu hình dùng hằng ngày. Tốc độ tối đa giảm nhẹ, ngay cả khi điện thoại còn mát.</string>
     <string name="thermal_about_calls">Luôn chạy ở tốc độ thấp và sạc chậm để máy không nóng khi áp vào tai.</string>
     <string name="thermal_about_camera">Chạy hết tốc độ khi máy còn mát, sau đó giảm tốc sớm. Dành cho máy ảnh.</string>
-    <string name="thermal_about_sustained_gaming">Nhanh khi điện thoại còn mát, sau đó giảm dần từng bước. Dành cho phiên chơi dài.</string>
-    <string name="thermal_about_no_limits">Chạy hết tốc độ lâu nhất. Nhiệt độ không bao giờ làm tối màn hình hay làm chậm dữ liệu di động. Đây là cấu hình khiến máy nóng nhất.</string>
+    <string name="thermal_about_sustained_gaming">Chạy hết tốc độ cho đến khi điện thoại ấm lên, sau đó giảm dần từng bước. Trò chơi tự động dùng cấu hình này.</string>
+    <string name="thermal_about_no_limits">Chạy hết tốc độ lâu nhất, kể cả khi dùng quạt tản nhiệt. Nhiệt độ không bao giờ làm tối màn hình hay làm chậm dữ liệu di động. Điện thoại sẽ rất nóng.</string>
     <string name="thermal_about_per_normal">Giống như “Cân bằng”, nhưng chạy hết tốc độ khi điện thoại còn mát.</string>
     <string name="thermal_headline">Tối đa %1$s, giảm tốc từ %2$s</string>
     <string name="thermal_automatic_title">Hồ sơ tự động</string>

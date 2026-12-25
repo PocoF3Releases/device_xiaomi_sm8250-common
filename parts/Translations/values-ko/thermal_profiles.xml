@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">일상용 프로필입니다. 휴대전화가 뜨겁지 않을 때도 최고 속도를 약간 낮춥니다.</string>
     <string name="thermal_about_calls">귀에 대도 뜨겁지 않도록 항상 낮은 속도로 작동하고 느리게 충전합니다.</string>
     <string name="thermal_about_camera">휴대전화가 뜨겁지 않을 때는 최고 속도로 작동하다가 일찍 속도를 낮춥니다. 카메라용 프로필입니다.</string>
-    <string name="thermal_about_sustained_gaming">휴대전화가 시원할 때는 빠르고, 이후 단계적으로 느려집니다. 장시간 플레이용입니다.</string>
-    <string name="thermal_about_no_limits">최고 속도를 가장 오래 유지합니다. 뜨거워져도 화면이 어두워지거나 모바일 데이터가 느려지지 않습니다. 휴대전화가 가장 뜨거워지는 프로필입니다.</string>
+    <string name="thermal_about_sustained_gaming">휴대전화가 따뜻해질 때까지 최고 속도로 작동하다가 이후 단계적으로 느려집니다. 게임에서 자동으로 사용됩니다.</string>
+    <string name="thermal_about_no_limits">쿨러를 사용할 때도 최고 속도를 가장 오래 유지합니다. 뜨거워져도 화면이 어두워지거나 모바일 데이터가 느려지지 않습니다. 휴대전화가 매우 뜨거워집니다.</string>
     <string name="thermal_about_per_normal">‘균형’ 프로필과 비슷하지만 휴대전화가 뜨겁지 않을 때는 최고 속도로 작동합니다.</string>
     <string name="thermal_headline">최대 %1$s, %2$s부터 속도 저하</string>
     <string name="thermal_automatic_title">자동 프로필</string>

@@ -17,8 +17,8 @@
     <string name="thermal_normal">"Echilibrat"</string>
     <string name="thermal_calls">"Apeluri"</string>
     <string name="thermal_camera">"Cameră"</string>
-    <string name="thermal_sustained_gaming">"Joc susținut"</string>
-    <string name="thermal_no_limits">"Limitare minimă"</string>
+    <string name="thermal_sustained_gaming">"Jocuri"</string>
+    <string name="thermal_no_limits">"Fără limite"</string>
     <string name="thermal_info_title">"Referință profiluri"</string>
     <string name="refresh_rate_tile_title">"Rată de reîmprospătare"</string>
     <string name="touch_game_mode_title">"Folosește controalele tactile pentru jocuri"</string>

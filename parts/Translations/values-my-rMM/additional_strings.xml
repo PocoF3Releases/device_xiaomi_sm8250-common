@@ -18,8 +18,8 @@
     <string name="thermal_normal">"ညီမျှ"</string>
     <string name="thermal_calls">"ဖုန်းခေါ်ဆိုမှု"</string>
     <string name="thermal_camera">"ကင်မရာ"</string>
-    <string name="thermal_sustained_gaming">"ကြာရှည် ဂိမ်းကစားခြင်း"</string>
-    <string name="thermal_no_limits">"အနည်းဆုံး လျှော့ချမှု"</string>
+    <string name="thermal_sustained_gaming">"ဂိမ်းကစားခြင်း"</string>
+    <string name="thermal_no_limits">"ကန့်သတ်ချက်မရှိ"</string>
     <string name="thermal_info_title">"ပရိုဖိုင် အကိုးအကား"</string>
     <string name="refresh_rate_tile_title">"ပြန်လည်ဆန်းသစ်နှုန်း"</string>
     <string name="touch_game_mode_title">"ဂိမ်း ထိတွေ့ထိန်းချုပ်မှုများကို အသုံးပြုပါ"</string>

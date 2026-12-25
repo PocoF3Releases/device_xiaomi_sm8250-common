@@ -17,8 +17,8 @@
     <string name="thermal_normal">"சமநிலை"</string>
     <string name="thermal_calls">"அழைப்புகள்"</string>
     <string name="thermal_camera">"கேமரா"</string>
-    <string name="thermal_sustained_gaming">"நீடித்த கேமிங்"</string>
-    <string name="thermal_no_limits">"குறைந்தபட்ச த்ராட்டிலிங்"</string>
+    <string name="thermal_sustained_gaming">"கேமிங்"</string>
+    <string name="thermal_no_limits">"வரம்புகள் இல்லை"</string>
     <string name="thermal_info_title">"சுயவிவர குறிப்பு"</string>
     <string name="refresh_rate_tile_title">"புதுப்பிப்பு வீதம்"</string>
     <string name="touch_game_mode_title">"கேம் தொடு கட்டுப்பாடுகளைப் பயன்படுத்தவும்"</string>

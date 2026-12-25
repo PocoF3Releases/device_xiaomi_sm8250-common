@@ -17,8 +17,8 @@
     <string name="thermal_normal">"ಸಮತೋಲನ"</string>
     <string name="thermal_calls">"ಕರೆಗಳು"</string>
     <string name="thermal_camera">"ಕ್ಯಾಮೆರಾ"</string>
-    <string name="thermal_sustained_gaming">"ನಿರಂತರ ಗೇಮಿಂಗ್"</string>
-    <string name="thermal_no_limits">"ಕನಿಷ್ಠ ಥ್ರಾಟ್ಲಿಂಗ್"</string>
+    <string name="thermal_sustained_gaming">"ಗೇಮಿಂಗ್"</string>
+    <string name="thermal_no_limits">"ಯಾವುದೇ ಮಿತಿಗಳಿಲ್ಲ"</string>
     <string name="thermal_info_title">"ಪ್ರೊಫೈಲ್ ಉಲ್ಲೇಖ"</string>
     <string name="refresh_rate_tile_title">"ರಿಫ್ರೆಶ್ ದರ"</string>
     <string name="touch_game_mode_title">"ಗೇಮ್ ಟಚ್ ನಿಯಂತ್ರಣಗಳನ್ನು ಬಳಸಿ"</string>

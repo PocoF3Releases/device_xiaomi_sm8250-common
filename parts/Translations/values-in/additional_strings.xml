@@ -14,8 +14,8 @@
     <string name="thermal_normal">"Seimbang"</string>
     <string name="thermal_calls">"Panggilan"</string>
     <string name="thermal_camera">"Kamera"</string>
-    <string name="thermal_sustained_gaming">"Game berkelanjutan"</string>
-    <string name="thermal_no_limits">"Pembatasan minimal"</string>
+    <string name="thermal_sustained_gaming">"Game"</string>
+    <string name="thermal_no_limits">"Tanpa batas"</string>
     <string name="thermal_info_title">"Referensi profil"</string>
     <string name="refresh_rate_tile_title">"Kecepatan refresh"</string>
     <string name="touch_game_mode_title">"Gunakan kontrol sentuh game"</string>

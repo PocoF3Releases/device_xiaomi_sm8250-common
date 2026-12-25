@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profiili arkikäyttöön. Huippunopeutta on hieman rajoitettu, vaikka puhelin olisi viileä.</string>
     <string name="thermal_about_calls">Aina matala nopeus ja hidas lataus, jotta puhelin pysyy viileänä korvaa vasten.</string>
     <string name="thermal_about_camera">Täysi nopeus puhelimen ollessa viileä, mutta hidastuu aikaisin. Tarkoitettu kameralle.</string>
-    <string name="thermal_about_sustained_gaming">Nopea puhelimen ollessa viileä, sitten hidastuu vaiheittain. Pitkiin pelihetkiin.</string>
-    <string name="thermal_about_no_limits">Täysi nopeus kaikkein pisimpään. Kuumuus ei koskaan himmennä näyttöä eikä hidasta mobiilidataa. Kuumin profiili.</string>
+    <string name="thermal_about_sustained_gaming">Täysi nopeus, kunnes puhelin lämpenee, sitten hidastuu vaiheittain. Pelit käyttävät sitä automaattisesti.</string>
+    <string name="thermal_about_no_limits">Täysi nopeus kaikkein pisimpään, myös jäähdyttimen kanssa. Kuumuus ei koskaan himmennä näyttöä eikä hidasta mobiilidataa. Puhelin kuumenee erittäin paljon.</string>
     <string name="thermal_about_per_normal">Kuten ”Tasapainotettu”, mutta täydellä nopeudella niin kauan kuin puhelin on viileä.</string>
     <string name="thermal_headline">Enintään %1$s, hidastuu lämpötilassa %2$s</string>
     <string name="thermal_automatic_title">Automaattiset profiilit</string>

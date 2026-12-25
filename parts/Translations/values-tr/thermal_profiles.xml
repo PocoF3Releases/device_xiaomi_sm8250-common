@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Günlük kullanım profili. En yüksek hız, telefon serinken bile biraz düşürülür.</string>
     <string name="thermal_about_calls">Telefonun kulağınızda serin kalması için her zaman düşük hız ve yavaş şarj.</string>
     <string name="thermal_about_camera">Telefon serinken tam hız, ardından erken yavaşlama. Kamera için hazırlanmıştır.</string>
-    <string name="thermal_about_sustained_gaming">Telefon serinken hızlı, ardından kademeli olarak yavaşlar. Uzun oyunlar için.</string>
-    <string name="thermal_about_no_limits">En uzun süre tam hız. Isı hiçbir zaman ekran parlaklığını düşürmez veya mobil veriyi yavaşlatmaz. Telefonun en çok ısındığı profildir.</string>
+    <string name="thermal_about_sustained_gaming">Telefon ısınana kadar tam hız, ardından kademeli olarak yavaşlar. Oyunlar bunu otomatik olarak kullanır.</string>
+    <string name="thermal_about_no_limits">Soğutucu kullanırken de en uzun süre tam hız. Isı hiçbir zaman ekran parlaklığını düşürmez veya mobil veriyi yavaşlatmaz. Telefon çok ısınır.</string>
     <string name="thermal_about_per_normal">“Dengeli” gibidir ancak telefon serinken tam hızda çalışır.</string>
     <string name="thermal_headline">En fazla %1$s, yavaşlama başlangıcı %2$s</string>
     <string name="thermal_automatic_title">Otomatik profiller</string>

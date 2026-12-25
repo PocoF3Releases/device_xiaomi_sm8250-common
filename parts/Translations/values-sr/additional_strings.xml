@@ -17,8 +17,8 @@
     <string name="thermal_normal">"Уравнотежено"</string>
     <string name="thermal_calls">"Позиви"</string>
     <string name="thermal_camera">"Камера"</string>
-    <string name="thermal_sustained_gaming">"Продужено играње"</string>
-    <string name="thermal_no_limits">"Минимално ограничавање"</string>
+    <string name="thermal_sustained_gaming">"Играње"</string>
+    <string name="thermal_no_limits">"Без ограничења"</string>
     <string name="thermal_info_title">"Референца профила"</string>
     <string name="refresh_rate_tile_title">"Брзина освежавања"</string>
     <string name="touch_game_mode_title">"Користи контроле додира за игре"</string>

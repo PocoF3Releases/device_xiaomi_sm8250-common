@@ -61,10 +61,10 @@
     <string name="thermal_calls">"Simu"</string>
     <string name="thermal_camera">"Kamera"</string>
     <string name="thermal_info_title">"Rejea ya wasifu"</string>
-    <string name="thermal_no_limits">"Upunguzaji mdogo wa utendaji"</string>
+    <string name="thermal_no_limits">"Bila vikomo"</string>
     <string name="thermal_normal">"Iliyosawazishwa"</string>
     <string name="thermal_summary">"Sera za joto za Xiaomi za mfumo na za kila programu"</string>
-    <string name="thermal_sustained_gaming">"Michezo ya muda mrefu"</string>
+    <string name="thermal_sustained_gaming">"Michezo"</string>
     <string name="thermal_system_default">"Wasifu wa mfumo"</string>
     <string name="thermal_system_profile_title">"Wasifu wa mfumo"</string>
     <string name="thermal_title">"Wasifu wa joto"</string>

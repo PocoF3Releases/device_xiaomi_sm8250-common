@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">日常使用的配置。即使手机不热，最高速度也会略微降低。</string>
     <string name="thermal_about_calls">始终保持低速运行和慢速充电，避免贴耳通话时烫耳。</string>
     <string name="thermal_about_camera">手机不热时全速运行，随后较早降速。专为相机设计。</string>
-    <string name="thermal_about_sustained_gaming">手机较凉时速度快，之后逐级降速。适合长时间游戏。</string>
-    <string name="thermal_about_no_limits">全速运行时间最长。发热时不会调暗屏幕，也不会降低移动数据网速。手机温度最高的配置。</string>
+    <string name="thermal_about_sustained_gaming">手机发热前全速运行，之后逐级降速。游戏会自动使用此配置。</string>
+    <string name="thermal_about_no_limits">全速运行时间最长，搭配散热器时也是如此。发热时绝不会调暗屏幕，也不会降低移动数据网速。手机会非常烫。</string>
     <string name="thermal_about_per_normal">与“均衡”类似，但手机不热时全速运行。</string>
     <string name="thermal_headline">最高 %1$s，%2$s 起降速</string>
     <string name="thermal_automatic_title">自动配置</string>

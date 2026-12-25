@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">פרופיל לשימוש יומיומי. המהירות המרבית מופחתת מעט, גם כשהטלפון קריר.</string>
     <string name="thermal_about_calls">מהירות נמוכה וטעינה איטית כל הזמן, כדי שהטלפון יישאר קריר ליד האוזן.</string>
     <string name="thermal_about_camera">מהירות מלאה כשהטלפון קריר, ואז האטה מוקדמת. מיועד למצלמה.</string>
-    <string name="thermal_about_sustained_gaming">מהיר כל עוד הטלפון קר, ואז האטה הדרגתית. למשחקים ארוכים.</string>
-    <string name="thermal_about_no_limits">מהירות מלאה למשך הזמן הארוך ביותר. החום אף פעם לא מעמעם את המסך ולא מאט את חבילת הגלישה. הפרופיל שבו הטלפון מתחמם הכי הרבה.</string>
+    <string name="thermal_about_sustained_gaming">מהירות מלאה עד שהטלפון מתחמם, ואז האטה הדרגתית. משחקים משתמשים בו באופן אוטומטי.</string>
+    <string name="thermal_about_no_limits">מהירות מלאה למשך הזמן הארוך ביותר, גם עם מקרר. החום אף פעם לא מעמעם את המסך ולא מאט את הגלישה בנתונים סלולריים. הטלפון מתחמם מאוד.</string>
     <string name="thermal_about_per_normal">כמו “מאוזן”, אבל במהירות מלאה כל עוד הטלפון קריר.</string>
     <string name="thermal_headline">עד %1$s, האטה החל מ-%2$s</string>
     <string name="thermal_automatic_title">פרופילים אוטומטיים</string>

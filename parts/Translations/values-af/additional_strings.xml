@@ -28,8 +28,8 @@
     <string name="thermal_normal">"Gebalanseerd"</string>
     <string name="thermal_calls">"Oproepe"</string>
     <string name="thermal_camera">"Kamera"</string>
-    <string name="thermal_sustained_gaming">"Volgehoue spel"</string>
-    <string name="thermal_no_limits">"Minimale versmoring"</string>
+    <string name="thermal_sustained_gaming">"Speletjies"</string>
+    <string name="thermal_no_limits">"Geen perke"</string>
     <string name="thermal_info_title">"Profielverwysing"</string>
     <string name="refresh_rate_tile_title">"Verfristempo"</string>
     <string name="touch_game_mode_title">"Gebruik spel-aanraakbeheer"</string>

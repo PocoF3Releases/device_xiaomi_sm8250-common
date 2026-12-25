@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">ଦୈନନ୍ଦିନ ବ୍ୟବହାର ପାଇଁ ପ୍ରୋଫାଇଲ୍। ଫୋନ୍ ଥଣ୍ଡା ଥିଲେ ମଧ୍ୟ ସର୍ବାଧିକ ବେଗ ସାମାନ୍ୟ କମ୍ ରଖାଯାଏ।</string>
     <string name="thermal_about_calls">କାନ ପାଖରେ ଫୋନ୍‌କୁ ଥଣ୍ଡା ରଖିବା ପାଇଁ ସବୁବେଳେ କମ୍ ବେଗ ଏବଂ ଧୀର ଚାର୍ଜିଂ।</string>
     <string name="thermal_about_camera">ଫୋନ୍ ଥଣ୍ଡା ଥିଲେ ପୂର୍ଣ୍ଣ ବେଗ, ତା’ପରେ ଶୀଘ୍ର ବେଗ କମିଯାଏ। କ୍ୟାମେରା ପାଇଁ ପ୍ରସ୍ତୁତ।</string>
-    <string name="thermal_about_sustained_gaming">ଫୋନ୍ ଥଣ୍ଡା ଥିବା ବେଳେ ଦ୍ରୁତ, ତା’ପରେ ଧାପ ଧାପ କରି କମେ। ଲମ୍ବା ଖେଳ ପାଇଁ।</string>
-    <string name="thermal_about_no_limits">ସବୁଠାରୁ ଅଧିକ ସମୟ ପର୍ଯ୍ୟନ୍ତ ପୂର୍ଣ୍ଣ ବେଗ। ଗରମ ଯୋଗୁଁ ସ୍କ୍ରିନର ଉଜ୍ଜ୍ୱଳତା କେବେ କମେ ନାହିଁ କିମ୍ବା ମୋବାଇଲ୍ ଡାଟା ଧୀର ହୁଏ ନାହିଁ। ଏହି ପ୍ରୋଫାଇଲ୍‌ରେ ଫୋନ୍ ସବୁଠାରୁ ଅଧିକ ଗରମ ହୁଏ।</string>
+    <string name="thermal_about_sustained_gaming">ଫୋନ୍ ଉଷୁମ ହେବା ପର୍ଯ୍ୟନ୍ତ ପୂର୍ଣ୍ଣ ବେଗ, ତା’ପରେ ଧାପ ଧାପ କରି କମେ। ଗେମ୍‌ଗୁଡ଼ିକ ଏହାକୁ ସ୍ୱତଃ ବ୍ୟବହାର କରେ।</string>
+    <string name="thermal_about_no_limits">କୁଲର୍ ସହିତ ମଧ୍ୟ ସବୁଠାରୁ ଅଧିକ ସମୟ ପର୍ଯ୍ୟନ୍ତ ପୂର୍ଣ୍ଣ ବେଗ। ଗରମ ଯୋଗୁଁ ସ୍କ୍ରିନର ଉଜ୍ଜ୍ୱଳତା କେବେ କମେ ନାହିଁ କିମ୍ବା ମୋବାଇଲ୍ ଡାଟା ଧୀର ହୁଏ ନାହିଁ। ଫୋନ୍ ବହୁତ ଗରମ ହୁଏ।</string>
     <string name="thermal_about_per_normal">“ସନ୍ତୁଳିତ” ପ୍ରୋଫାଇଲ୍ ପରି, କିନ୍ତୁ ଫୋନ୍ ଥଣ୍ଡା ଥିବା ପର୍ଯ୍ୟନ୍ତ ପୂର୍ଣ୍ଣ ବେଗ।</string>
     <string name="thermal_headline">%1$s ପର୍ଯ୍ୟନ୍ତ, %2$s ଠାରୁ ବେଗ କମେ</string>
     <string name="thermal_automatic_title">ସ୍ୱଚାଳିତ ପ୍ରୋଫାଇଲ</string>

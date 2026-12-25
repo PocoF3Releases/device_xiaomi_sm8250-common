@@ -14,8 +14,8 @@
     <string name="thermal_normal">"Zrównoważony"</string>
     <string name="thermal_calls">"Połączenia"</string>
     <string name="thermal_camera">"Aparat"</string>
-    <string name="thermal_sustained_gaming">"Długie granie"</string>
-    <string name="thermal_no_limits">"Minimalne ograniczanie"</string>
+    <string name="thermal_sustained_gaming">"Granie"</string>
+    <string name="thermal_no_limits">"Bez ograniczeń"</string>
     <string name="thermal_info_title">"Informacje o profilach"</string>
     <string name="refresh_rate_tile_title">"Częstotliwość odświeżania"</string>
     <string name="touch_game_mode_title">"Używaj sterowania dotykiem w grach"</string>

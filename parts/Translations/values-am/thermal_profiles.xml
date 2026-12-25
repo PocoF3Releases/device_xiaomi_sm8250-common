@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">የዕለት ተዕለት መገለጫ። ስልኩ ቀዝቃዛ ቢሆንም እንኳ ከፍተኛው ፍጥነት በትንሹ ይቀነሳል።</string>
     <string name="thermal_about_calls">ስልኩ ጆሮዎ ላይ ቀዝቃዛ ሆኖ እንዲቆይ ሁልጊዜ ዝቅተኛ ፍጥነት እና ቀስ ያለ ኃይል መሙላት።</string>
     <string name="thermal_about_camera">ስልኩ ቀዝቃዛ ሲሆን ሙሉ ፍጥነት፣ ከዚያ ቀደም ብሎ ፍጥነት ይቀንሳል። ለካሜራ የተዘጋጀ።</string>
-    <string name="thermal_about_sustained_gaming">ስልኩ ቀዝቃዛ ሲሆን ፈጣን፣ ከዚያ ደረጃ በደረጃ ይቀንሳል። ለረጅም ጨዋታዎች።</string>
-    <string name="thermal_about_no_limits">ከሁሉም ለረዘመ ጊዜ ሙሉ ፍጥነት። ሙቀት ማያ ገጹን በፍጹም አያደበዝዝም፣ የተንቀሳቃሽ ስልክ ውሂብንም አያዘገይም። ስልኩ ከሁሉም በላይ የሚሞቅበት መገለጫ።</string>
+    <string name="thermal_about_sustained_gaming">ስልኩ እስኪሞቅ ድረስ ሙሉ ፍጥነት፣ ከዚያ ደረጃ በደረጃ ይቀንሳል። ጨዋታዎች በራስ-ሰር ይጠቀሙበታል።</string>
+    <string name="thermal_about_no_limits">ለረጅሙ ጊዜ ሙሉ ፍጥነት፣ ከማቀዝቀዣ ጋርም። ሙቀት ማያ ገጹን በፍጹም አያደበዝዝም፣ የተንቀሳቃሽ ስልክ ውሂብንም አያዘገይም። ስልኩ በጣም ይሞቃል።</string>
     <string name="thermal_about_per_normal">እንደ «ሚዛናዊ»፣ ነገር ግን ስልኩ ቀዝቃዛ እስከሆነ ድረስ በሙሉ ፍጥነት።</string>
     <string name="thermal_headline">እስከ %1$s፣ ከ%2$s ጀምሮ ፍጥነት ይቀንሳል</string>
     <string name="thermal_automatic_title">ራስ-ሰር መገለጫዎች</string>

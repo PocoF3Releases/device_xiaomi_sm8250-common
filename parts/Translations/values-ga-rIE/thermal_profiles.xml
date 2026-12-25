@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Próifíl laethúil. Tá an luas uasta laghdaithe beagán, fiú nuair atá an fón fionnuar.</string>
     <string name="thermal_about_calls">Luas íseal agus luchtú mall i gcónaí, chun an fón a choinneáil fionnuar le do chluas.</string>
     <string name="thermal_about_camera">Lánluas nuair atá an fón fionnuar, ach moillíonn sé go luath. Déanta don cheamara.</string>
-    <string name="thermal_about_sustained_gaming">Tapa fad is atá an fón fuar, ansin moillíonn sé céim ar chéim. Le haghaidh seisiúin fhada.</string>
-    <string name="thermal_about_no_limits">Lánluas ar feadh an ama is faide. Ní laghdaíonn teas gile an scáileáin ná luas na sonraí móibíleacha riamh. An phróifíl is teo.</string>
+    <string name="thermal_about_sustained_gaming">Lánluas go dtí go n-éiríonn an fón te, ansin moillíonn sé céim ar chéim. Úsáideann cluichí í go huathoibríoch.</string>
+    <string name="thermal_about_no_limits">Lánluas ar feadh an ama is faide, le fuaraitheoir freisin. Ní laghdaíonn teas gile an scáileáin ná luas na sonraí móibíleacha riamh. Éiríonn an fón an-te.</string>
     <string name="thermal_about_per_normal">Cosúil le “Cothromaithe”, ach ar lánluas fad is atá an fón fionnuar.</string>
     <string name="thermal_headline">Suas le %1$s, moillíonn sé ó %2$s</string>
     <string name="thermal_automatic_title">Próifílí uathoibríocha</string>

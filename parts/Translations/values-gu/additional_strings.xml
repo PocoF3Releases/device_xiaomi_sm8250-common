@@ -17,8 +17,8 @@
     <string name="thermal_normal">"સંતુલિત"</string>
     <string name="thermal_calls">"કૉલ"</string>
     <string name="thermal_camera">"કૅમેરા"</string>
-    <string name="thermal_sustained_gaming">"સતત ગેમિંગ"</string>
-    <string name="thermal_no_limits">"ન્યૂનતમ થ્રોટલિંગ"</string>
+    <string name="thermal_sustained_gaming">"ગેમિંગ"</string>
+    <string name="thermal_no_limits">"કોઈ મર્યાદા નહીં"</string>
     <string name="thermal_info_title">"પ્રોફાઇલ સંદર્ભ"</string>
     <string name="refresh_rate_tile_title">"રિફ્રેશ રેટ"</string>
     <string name="touch_game_mode_title">"ગેમ ટચ નિયંત્રણો વાપરો"</string>

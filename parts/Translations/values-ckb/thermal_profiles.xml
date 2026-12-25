@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">پرۆفایلی ڕۆژانە. زۆرترین خێرایی کەمێک کەم کراوەتەوە، تەنانەت کاتێک مۆبایلەکە ساردە.</string>
     <string name="thermal_about_calls">هەمیشە خێرایی کەم و بارگاویکردنی خاو، بۆ ئەوەی مۆبایلەکە لەسەر گوێت بە ساردی بمێنێتەوە.</string>
     <string name="thermal_about_camera">خێرایی تەواو کاتێک مۆبایلەکە ساردە، پاشان زوو خاو دەبێتەوە. بۆ کامێرا دروست کراوە.</string>
-    <string name="thermal_about_sustained_gaming">خێرایە کاتێک مۆبایلەکە ساردە، پاشان هەنگاو بە هەنگاو خاو دەبێتەوە. بۆ یاری درێژ.</string>
-    <string name="thermal_about_no_limits">خێرایی تەواو بۆ درێژترین ماوە. گەرمی هەرگیز ڕووناکی شاشە کەم ناکاتەوە و داتای مۆبایل خاو ناکاتەوە. لەم پرۆفایلەدا مۆبایلەکە لە هەموویان زیاتر گەرم دەبێت.</string>
+    <string name="thermal_about_sustained_gaming">خێرایی تەواو تا مۆبایلەکە گەرم دەبێت، پاشان هەنگاو بە هەنگاو خاو دەبێتەوە. یارییەکان خۆکارانە بەکاری دەهێنن.</string>
+    <string name="thermal_about_no_limits">خێرایی تەواو بۆ درێژترین ماوە، لەگەڵ ساردکەرەوەش. گەرمی هەرگیز ڕووناکی شاشە کەم ناکاتەوە و داتای مۆبایل خاو ناکاتەوە. مۆبایلەکە زۆر گەرم دەبێت.</string>
     <string name="thermal_about_per_normal">وەک «هاوسەنگ»، بەڵام بە خێرایی تەواو تا مۆبایلەکە سارد بێت.</string>
     <string name="thermal_headline">تا %1$s، لە %2$sـەوە خاو دەبێتەوە</string>
     <string name="thermal_automatic_title">پرۆفایلی خۆکار</string>

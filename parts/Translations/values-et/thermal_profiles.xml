@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Igapäevane profiil. Tippkiirus on veidi piiratud isegi siis, kui telefon on jahe.</string>
     <string name="thermal_about_calls">Alati väike kiirus ja aeglane laadimine, et telefon püsiks kõrva ääres jahe.</string>
     <string name="thermal_about_camera">Jaheda telefoniga täiskiirus, kuid aeglustub varakult. Mõeldud kaamera jaoks.</string>
-    <string name="thermal_about_sustained_gaming">Kiire, kuni telefon on jahe, seejärel järk-järgult aeglasem. Pikkadeks mängudeks.</string>
-    <string name="thermal_about_no_limits">Täiskiirus kõige kauem. Kuumus ei tuhmista kunagi ekraani ega aeglusta mobiilset andmesidet. Kõige kuumem profiil.</string>
+    <string name="thermal_about_sustained_gaming">Täiskiirus, kuni telefon soojeneb, seejärel järk-järgult aeglasem. Mängud kasutavad seda automaatselt.</string>
+    <string name="thermal_about_no_limits">Täiskiirus kõige kauem, ka jahutiga. Kuumus ei tuhmista kunagi ekraani ega aeglusta mobiilset andmesidet. Telefon läheb väga kuumaks.</string>
     <string name="thermal_about_per_normal">Nagu „Tasakaalustatud“, kuid täiskiirusel seni, kuni telefon on jahe.</string>
     <string name="thermal_headline">Kuni %1$s, aeglustub alates %2$s</string>
     <string name="thermal_automatic_title">Automaatsed profiilid</string>

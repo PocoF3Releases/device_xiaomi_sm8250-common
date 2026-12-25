@@ -18,8 +18,8 @@
     <string name="thermal_normal">"Теңгерімді"</string>
     <string name="thermal_calls">"Қоңыраулар"</string>
     <string name="thermal_camera">"Камера"</string>
-    <string name="thermal_sustained_gaming">"Ұзақ ойын"</string>
-    <string name="thermal_no_limits">"Ең аз шектеу"</string>
+    <string name="thermal_sustained_gaming">"Ойын"</string>
+    <string name="thermal_no_limits">"Шектеусіз"</string>
     <string name="thermal_info_title">"Профиль анықтамасы"</string>
     <string name="refresh_rate_tile_title">"Жаңарту жиілігі"</string>
     <string name="touch_game_mode_title">"Ойынға арналған сенсорлық басқаруды пайдалану"</string>

@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil untuk kegunaan harian. Kelajuan puncak dikurangkan sedikit, walaupun telefon tidak panas.</string>
     <string name="thermal_about_calls">Kelajuan rendah dan pengecasan perlahan pada setiap masa, supaya telefon tidak panas di telinga.</string>
     <string name="thermal_about_camera">Kelajuan penuh semasa telefon tidak panas, kemudian menjadi perlahan lebih awal. Dibuat untuk kamera.</string>
-    <string name="thermal_about_sustained_gaming">Pantas semasa telefon sejuk, kemudian perlahan secara berperingkat. Untuk sesi panjang.</string>
-    <string name="thermal_about_no_limits">Kelajuan penuh paling lama. Haba tidak akan memalapkan skrin atau memperlahankan data mudah alih. Profil yang paling panas.</string>
+    <string name="thermal_about_sustained_gaming">Kelajuan penuh sehingga telefon menjadi panas, kemudian perlahan secara berperingkat. Permainan menggunakannya secara automatik.</string>
+    <string name="thermal_about_no_limits">Kelajuan penuh paling lama, juga dengan penyejuk. Haba tidak akan memalapkan skrin atau memperlahankan data mudah alih. Telefon menjadi sangat panas.</string>
     <string name="thermal_about_per_normal">Seperti “Seimbang”, tetapi pada kelajuan penuh semasa telefon tidak panas.</string>
     <string name="thermal_headline">Hingga %1$s, menjadi perlahan mulai %2$s</string>
     <string name="thermal_automatic_title">Profil automatik</string>

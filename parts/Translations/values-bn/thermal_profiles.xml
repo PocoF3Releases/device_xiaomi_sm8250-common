@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">প্রতিদিনের ব্যবহারের প্রোফাইল। ফোন ঠান্ডা থাকলেও সর্বোচ্চ গতি সামান্য কমানো থাকে।</string>
     <string name="thermal_about_calls">কানের কাছে ফোন ঠান্ডা রাখতে সবসময় কম গতি ও ধীর চার্জিং।</string>
     <string name="thermal_about_camera">ফোন ঠান্ডা থাকলে পূর্ণ গতি, তারপর তাড়াতাড়ি গতি কমে যায়। ক্যামেরার জন্য তৈরি।</string>
-    <string name="thermal_about_sustained_gaming">ফোন ঠান্ডা থাকলে দ্রুত, তারপর ধাপে ধাপে কমে। দীর্ঘ সেশনের জন্য।</string>
-    <string name="thermal_about_no_limits">সবচেয়ে বেশি সময় ধরে পূর্ণ গতি। গরমের কারণে কখনও স্ক্রিনের উজ্জ্বলতা কমে না বা মোবাইল ডেটা ধীর হয় না। এই প্রোফাইলে ফোন সবচেয়ে বেশি গরম হয়।</string>
+    <string name="thermal_about_sustained_gaming">ফোন গরম না হওয়া পর্যন্ত পূর্ণ গতি, তারপর ধাপে ধাপে কমে। গেমগুলি এটি নিজে থেকেই ব্যবহার করে।</string>
+    <string name="thermal_about_no_limits">সবচেয়ে বেশি সময় ধরে পূর্ণ গতি, কুলার লাগানো থাকলেও। গরমের কারণে কখনও স্ক্রিনের উজ্জ্বলতা কমে না বা মোবাইল ডেটা ধীর হয় না। ফোন খুব গরম হয়।</string>
     <string name="thermal_about_per_normal">“সামঞ্জস্যপূর্ণ” প্রোফাইলের মতো, তবে ফোন ঠান্ডা থাকলে পূর্ণ গতিতে চলে।</string>
     <string name="thermal_headline">%1$s পর্যন্ত, %2$s থেকে গতি কমে</string>
     <string name="thermal_automatic_title">স্বয়ংক্রিয় প্রোফাইল</string>

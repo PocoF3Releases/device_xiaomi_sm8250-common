@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil fir all Dag. D’Héchstgeschwindegkeet ass liicht reduzéiert, och wann den Telefon kill ass.</string>
     <string name="thermal_about_calls">Zu all Moment niddreg Geschwindegkeet a luest Lueden, fir datt den Telefon um Ouer kill bleift.</string>
     <string name="thermal_about_camera">Voll Geschwindegkeet, wann den Telefon kill ass, duerno drosselt e fréi. Fir d’Kamera geduecht.</string>
-    <string name="thermal_about_sustained_gaming">Séier, soulaang den Telefon kill ass, duerno Schrëtt fir Schrëtt méi lues. Fir laang Sessiounen.</string>
-    <string name="thermal_about_no_limits">Am längste voll Geschwindegkeet. Hëtzt mécht den Ecran ni méi däischter an déi mobil Daten ni méi lues. De Profil, bei deem den Telefon am wäermste gëtt.</string>
+    <string name="thermal_about_sustained_gaming">Voll Geschwindegkeet, bis den Telefon waarm ass, duerno Schrëtt fir Schrëtt méi lues. Spiller benotzen en automatesch.</string>
+    <string name="thermal_about_no_limits">Am längste voll Geschwindegkeet, och mat engem Cooler. Hëtzt mécht den Ecran ni méi däischter an déi mobil Daten ni méi lues. Den Telefon gëtt ganz waarm.</string>
     <string name="thermal_about_per_normal">Wéi „Ausgeglach“, mee mat voller Geschwindegkeet, soulaang den Telefon kill ass.</string>
     <string name="thermal_headline">Bis zu %1$s, drosselt ab %2$s</string>
     <string name="thermal_automatic_title">Automatesch Profiler</string>

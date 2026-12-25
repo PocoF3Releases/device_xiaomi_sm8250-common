@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="thermal_current_profile_unavailable">ไม่สามารถอ่านโปรไฟล์ที่เลือกได้</string>
+    <string name="thermal_current_profile_unavailable">เลือกโปรไฟล์ไม่ได้</string>
 </resources>

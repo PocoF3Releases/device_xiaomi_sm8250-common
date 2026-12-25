@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="thermal_current_profile_unavailable">ບໍ່ມີຂໍ້ມູນການເລືອກໂປຣໄຟລ໌</string>
+    <string name="thermal_current_profile_unavailable">ບໍ່ສາມາດເລືອກໂປຣໄຟລ໌ໄດ້</string>
 </resources>

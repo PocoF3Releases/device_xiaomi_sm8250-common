@@ -18,8 +18,8 @@
     <string name="thermal_normal">"متوازن"</string>
     <string name="thermal_calls">"کالز"</string>
     <string name="thermal_camera">"کیمرہ"</string>
-    <string name="thermal_sustained_gaming">"مسلسل گیمنگ"</string>
-    <string name="thermal_no_limits">"کم سے کم تھروٹلنگ"</string>
+    <string name="thermal_sustained_gaming">"گیمنگ"</string>
+    <string name="thermal_no_limits">"کوئی حد نہیں"</string>
     <string name="thermal_info_title">"پروفائل حوالہ"</string>
     <string name="refresh_rate_tile_title">"ریفریش ریٹ"</string>
     <string name="touch_game_mode_title">"گیم ٹچ کنٹرولز استعمال کریں"</string>

@@ -17,8 +17,8 @@
     <string name="thermal_normal">"균형"</string>
     <string name="thermal_calls">"통화"</string>
     <string name="thermal_camera">"카메라"</string>
-    <string name="thermal_sustained_gaming">"지속 게임"</string>
-    <string name="thermal_no_limits">"최소 스로틀링"</string>
+    <string name="thermal_sustained_gaming">"게임"</string>
+    <string name="thermal_no_limits">"제한 없음"</string>
     <string name="thermal_info_title">"프로필 참조"</string>
     <string name="refresh_rate_tile_title">"새로 고침 빈도"</string>
     <string name="touch_game_mode_title">"게임 터치 제어 사용"</string>

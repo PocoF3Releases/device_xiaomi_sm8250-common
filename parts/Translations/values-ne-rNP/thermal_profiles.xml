@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">दैनिक प्रयोगका लागि प्रोफाइल। फोन चिसो हुँदा पनि अधिकतम गति अलिकति घटाइएको हुन्छ।</string>
     <string name="thermal_about_calls">कानमा राख्दा फोन चिसो रहोस् भनेर सधैँ कम गति र ढिलो चार्जिङ।</string>
     <string name="thermal_about_camera">फोन चिसो हुँदा पूरा गति, त्यसपछि चाँडै गति घट्छ। क्यामेराका लागि बनाइएको।</string>
-    <string name="thermal_about_sustained_gaming">फोन चिसो हुँदा छिटो, त्यसपछि क्रमशः ढिलो। लामो सत्रका लागि।</string>
-    <string name="thermal_about_no_limits">सबैभन्दा लामो समयसम्म पूरा गति। तापका कारण स्क्रिन कहिल्यै मधुरो हुँदैन र मोबाइल डेटा कहिल्यै ढिलो हुँदैन। यो प्रोफाइलमा फोन सबैभन्दा बढी तात्छ।</string>
+    <string name="thermal_about_sustained_gaming">फोन तातो नहुन्जेल पूरा गति, त्यसपछि क्रमशः ढिलो। गेमहरूले यसलाई स्वतः प्रयोग गर्छन्।</string>
+    <string name="thermal_about_no_limits">कुलर प्रयोग गर्दा पनि सबैभन्दा लामो समयसम्म पूरा गति। तापका कारण स्क्रिन कहिल्यै मधुरो हुँदैन र मोबाइल डेटा कहिल्यै ढिलो हुँदैन। फोन धेरै तात्छ।</string>
     <string name="thermal_about_per_normal">“सन्तुलित” प्रोफाइल जस्तै, तर फोन चिसो रहुन्जेल पूरा गति।</string>
     <string name="thermal_headline">%1$s सम्म, %2$s देखि गति घट्छ</string>
     <string name="thermal_automatic_title">स्वचालित प्रोफाइल</string>

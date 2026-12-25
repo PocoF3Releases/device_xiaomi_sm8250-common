@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="thermal_current_profile_unavailable">无法获取配置选择</string>
+    <string name="thermal_current_profile_unavailable">无法选择配置</string>
 </resources>

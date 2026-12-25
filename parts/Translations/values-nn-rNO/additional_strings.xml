@@ -28,8 +28,8 @@
     <string name="thermal_normal">"Balansert"</string>
     <string name="thermal_calls">"Samtaler"</string>
     <string name="thermal_camera">"Kamera"</string>
-    <string name="thermal_sustained_gaming">"Langvarig speling"</string>
-    <string name="thermal_no_limits">"Minimal begrensning"</string>
+    <string name="thermal_sustained_gaming">"Speling"</string>
+    <string name="thermal_no_limits">"Ingen grenser"</string>
     <string name="thermal_info_title">"Profilreferanse"</string>
     <string name="refresh_rate_tile_title">"Oppdateringsfrekvens"</string>
     <string name="touch_game_mode_title">"Bruk berøringskontroller for spel"</string>

@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">نمایه روزمره. حداکثر سرعت حتی وقتی تلفن خنک است کمی کاهش می‌یابد.</string>
     <string name="thermal_about_calls">سرعت کم و شارژ آهسته در همه حال، تا تلفن کنار گوشتان خنک بماند.</string>
     <string name="thermal_about_camera">سرعت کامل وقتی تلفن خنک است، سپس کاهش زودهنگام سرعت. مخصوص دوربین.</string>
-    <string name="thermal_about_sustained_gaming">تا تلفن خنک است سریع، سپس مرحله‌به‌مرحله کندتر. برای بازی‌های طولانی.</string>
-    <string name="thermal_about_no_limits">سرعت کامل برای طولانی‌ترین مدت. گرما هرگز صفحه‌نمایش را کم‌نور یا داده تلفن همراه را کند نمی‌کند. تلفن با این نمایه بیش از همه داغ می‌شود.</string>
+    <string name="thermal_about_sustained_gaming">سرعت کامل تا وقتی تلفن گرم شود، سپس مرحله‌به‌مرحله کندتر. بازی‌ها به‌طور خودکار از آن استفاده می‌کنند.</string>
+    <string name="thermal_about_no_limits">سرعت کامل برای طولانی‌ترین مدت، همراه با خنک‌کننده هم. گرما هرگز صفحه‌نمایش را کم‌نور یا داده تلفن همراه را کند نمی‌کند. تلفن بسیار داغ می‌شود.</string>
     <string name="thermal_about_per_normal">مانند «متعادل»، اما تا وقتی تلفن خنک است با سرعت کامل.</string>
     <string name="thermal_headline">تا %1$s، کاهش سرعت از %2$s</string>
     <string name="thermal_automatic_title">نمایه‌های خودکار</string>

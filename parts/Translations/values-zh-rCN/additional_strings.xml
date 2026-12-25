@@ -17,8 +17,8 @@
     <string name="thermal_normal">"均衡"</string>
     <string name="thermal_calls">"通话"</string>
     <string name="thermal_camera">"相机"</string>
-    <string name="thermal_sustained_gaming">"持续游戏"</string>
-    <string name="thermal_no_limits">"最少限制"</string>
+    <string name="thermal_sustained_gaming">"游戏"</string>
+    <string name="thermal_no_limits">"无限制"</string>
     <string name="thermal_info_title">"配置参考"</string>
     <string name="refresh_rate_tile_title">"刷新率"</string>
     <string name="touch_game_mode_title">"使用游戏触控"</string>

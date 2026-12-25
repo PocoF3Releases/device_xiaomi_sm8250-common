@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Mindennapos profil. A csúcssebesség kissé csökkentett, még akkor is, ha a telefon hűvös.</string>
     <string name="thermal_about_calls">Mindig alacsony sebesség és lassú töltés, hogy a telefon hűvös maradjon a fülnél.</string>
     <string name="thermal_about_camera">Teljes sebesség, amíg a telefon hűvös, majd korán lassít. A kamerához készült.</string>
-    <string name="thermal_about_sustained_gaming">Gyors, amíg a telefon hűvös, utána fokozatosan lassul. Hosszú játékhoz.</string>
-    <string name="thermal_about_no_limits">A leghosszabb ideig tartó teljes sebesség. A hő soha nem halványítja el a képernyőt, és nem lassítja a mobiladat-kapcsolatot. A legforróbb profil.</string>
+    <string name="thermal_about_sustained_gaming">Teljes sebesség, amíg a telefon fel nem melegszik, utána fokozatosan lassul. A játékok automatikusan ezt használják.</string>
+    <string name="thermal_about_no_limits">A leghosszabb ideig tartó teljes sebesség, hűtővel is. A hő soha nem halványítja el a képernyőt, és nem lassítja a mobiladat-kapcsolatot. A telefon nagyon felforrósodik.</string>
     <string name="thermal_about_per_normal">Olyan, mint a(z) „Kiegyensúlyozott” profil, de teljes sebességgel, amíg a telefon hűvös.</string>
     <string name="thermal_headline">Legfeljebb %1$s, %2$s-tól lassul</string>
     <string name="thermal_automatic_title">Automatikus profilok</string>

@@ -18,8 +18,8 @@
     <string name="thermal_normal">"ສົມດຸນ"</string>
     <string name="thermal_calls">"ການໂທ"</string>
     <string name="thermal_camera">"ກ້ອງ"</string>
-    <string name="thermal_sustained_gaming">"ເກມຕໍ່ເນື່ອງ"</string>
-    <string name="thermal_no_limits">"ຈຳກັດໜ້ອຍທີ່ສຸດ"</string>
+    <string name="thermal_sustained_gaming">"ເກມ"</string>
+    <string name="thermal_no_limits">"ບໍ່ຈຳກັດ"</string>
     <string name="thermal_info_title">"ຂໍ້ມູນໂປຣໄຟລ໌"</string>
     <string name="refresh_rate_tile_title">"ອັດຕາຣີເຟຣຊ"</string>
     <string name="touch_game_mode_title">"ໃຊ້ການຄວບຄຸມສຳຜັດເກມ"</string>

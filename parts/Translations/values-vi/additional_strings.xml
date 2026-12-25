@@ -17,8 +17,8 @@
     <string name="thermal_normal">"Cân bằng"</string>
     <string name="thermal_calls">"Cuộc gọi"</string>
     <string name="thermal_camera">"Máy ảnh"</string>
-    <string name="thermal_sustained_gaming">"Chơi game duy trì"</string>
-    <string name="thermal_no_limits">"Giảm điều tiết tối thiểu"</string>
+    <string name="thermal_sustained_gaming">"Chơi game"</string>
+    <string name="thermal_no_limits">"Không giới hạn"</string>
     <string name="thermal_info_title">"Tham chiếu cấu hình"</string>
     <string name="refresh_rate_tile_title">"Tần số quét"</string>
     <string name="touch_game_mode_title">"Dùng điều khiển cảm ứng khi chơi game"</string>

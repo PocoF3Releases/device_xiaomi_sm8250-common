@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="thermal_current_profile_unavailable">Выбранный профиль недоступен</string>
+    <string name="thermal_current_profile_unavailable">Выбор профиля недоступен</string>
 </resources>

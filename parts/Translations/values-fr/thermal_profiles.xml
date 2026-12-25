@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil pour un usage quotidien. La vitesse maximale est légèrement réduite, même lorsque le téléphone est froid.</string>
     <string name="thermal_about_calls">Vitesse faible et recharge lente en permanence, pour que le téléphone reste frais contre l’oreille.</string>
     <string name="thermal_about_camera">Pleine vitesse lorsque le téléphone est froid, puis ralentissement précoce. Conçu pour l’appareil photo.</string>
-    <string name="thermal_about_sustained_gaming">Rapide tant que le téléphone est froid, puis ralentissement progressif. Pour les longues sessions.</string>
-    <string name="thermal_about_no_limits">Pleine vitesse le plus longtemps. La chaleur n’assombrit jamais l’écran et ne ralentit jamais les données mobiles. C’est le profil qui chauffe le plus.</string>
+    <string name="thermal_about_sustained_gaming">Pleine vitesse jusqu’à ce que le téléphone chauffe, puis ralentissement progressif. Les jeux l’utilisent automatiquement.</string>
+    <string name="thermal_about_no_limits">Pleine vitesse le plus longtemps, aussi avec un refroidisseur. La chaleur n’assombrit jamais l’écran et ne ralentit jamais les données mobiles. Le téléphone chauffe beaucoup.</string>
     <string name="thermal_about_per_normal">Comme le profil « Équilibré », mais à pleine vitesse tant que le téléphone est froid.</string>
     <string name="thermal_headline">Jusqu’à %1$s, ralentit à partir de %2$s</string>
     <string name="thermal_automatic_title">Profils automatiques</string>

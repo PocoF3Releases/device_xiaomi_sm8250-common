@@ -61,10 +61,10 @@
     <string name="thermal_calls">"ඇමතුම්"</string>
     <string name="thermal_camera">"කැමරාව"</string>
     <string name="thermal_info_title">"පැතිකඩ යොමුව"</string>
-    <string name="thermal_no_limits">"අවම වේග සීමා කිරීම"</string>
+    <string name="thermal_no_limits">"සීමා නැත"</string>
     <string name="thermal_normal">"සමබර"</string>
     <string name="thermal_summary">"පද්ධතිය සහ එක් එක් යෙදුම සඳහා Xiaomi තාප ප්‍රතිපත්ති"</string>
-    <string name="thermal_sustained_gaming">"දිගුකාලීන ක්‍රීඩා"</string>
+    <string name="thermal_sustained_gaming">"ක්‍රීඩා"</string>
     <string name="thermal_system_default">"පද්ධති පැතිකඩ"</string>
     <string name="thermal_system_profile_title">"පද්ධති පැතිකඩ"</string>
     <string name="thermal_title">"තාප පැතිකඩ"</string>

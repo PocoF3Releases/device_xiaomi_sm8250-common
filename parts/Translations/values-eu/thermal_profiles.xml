@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Egunerokorako profila. Abiadura maximoa zertxobait murrizten da, telefonoa hotz dagoenean ere.</string>
     <string name="thermal_about_calls">Abiadura txikia eta karga motela une oro, telefonoa belarriaren ondoan bero ez dadin.</string>
     <string name="thermal_about_camera">Abiadura osoa telefonoa hotz dagoenean; gero, goiz moteltzen du. Kamerarako egina.</string>
-    <string name="thermal_about_sustained_gaming">Azkarra telefonoa hotz dagoen bitartean; gero, pixkanaka motelago. Saio luzeetarako.</string>
-    <string name="thermal_about_no_limits">Abiadura osoari denbora gehienez eusten diona. Beroak ez du inoiz pantaila iluntzen, ez eta datu-konexioa moteltzen ere. Telefonoa gehien berotzen duen profila.</string>
+    <string name="thermal_about_sustained_gaming">Abiadura osoa telefonoa berotu arte; gero, pixkanaka motelago. Jokoek automatikoki erabiltzen dute.</string>
+    <string name="thermal_about_no_limits">Abiadura osoari denbora gehienez eusten dio, baita hozgailu batekin ere. Beroak ez du inoiz pantaila iluntzen, ez eta datu-konexioa moteltzen ere. Telefonoa asko berotzen da.</string>
     <string name="thermal_about_per_normal">“Orekatua” profilaren antzekoa, baina abiadura osoan telefonoa hotz dagoen bitartean.</string>
     <string name="thermal_headline">Gehienez %1$s; moteldu egiten da %2$s edo gehiagorekin</string>
     <string name="thermal_automatic_title">Profil automatikoak</string>

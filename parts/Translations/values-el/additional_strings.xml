@@ -17,8 +17,8 @@
     <string name="thermal_normal">"Ισορροπημένο"</string>
     <string name="thermal_calls">"Κλήσεις"</string>
     <string name="thermal_camera">"Κάμερα"</string>
-    <string name="thermal_sustained_gaming">"Παρατεταμένο παιχνίδι"</string>
-    <string name="thermal_no_limits">"Ελάχιστος περιορισμός"</string>
+    <string name="thermal_sustained_gaming">"Παιχνίδια"</string>
+    <string name="thermal_no_limits">"Χωρίς όρια"</string>
     <string name="thermal_info_title">"Αναφορά προφίλ"</string>
     <string name="refresh_rate_tile_title">"Ρυθμός ανανέωσης"</string>
     <string name="touch_game_mode_title">"Χρήση χειριστηρίων αφής παιχνιδιών"</string>

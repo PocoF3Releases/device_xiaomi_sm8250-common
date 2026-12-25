@@ -17,8 +17,8 @@
     <string name="thermal_normal">"Uravnoteženo"</string>
     <string name="thermal_calls">"Klici"</string>
     <string name="thermal_camera">"Kamera"</string>
-    <string name="thermal_sustained_gaming">"Dolgotrajno igranje"</string>
-    <string name="thermal_no_limits">"Minimalno omejevanje"</string>
+    <string name="thermal_sustained_gaming">"Igranje"</string>
+    <string name="thermal_no_limits">"Brez omejitev"</string>
     <string name="thermal_info_title">"Referenca profilov"</string>
     <string name="refresh_rate_tile_title">"Hitrost osveževanja"</string>
     <string name="touch_game_mode_title">"Uporabi kontrolnike dotika za igre"</string>

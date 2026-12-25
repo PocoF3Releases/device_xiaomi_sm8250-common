@@ -17,8 +17,8 @@
     <string name="thermal_normal">"Збалансаваны"</string>
     <string name="thermal_calls">"Выклікі"</string>
     <string name="thermal_camera">"Камера"</string>
-    <string name="thermal_sustained_gaming">"Працяглая гульня"</string>
-    <string name="thermal_no_limits">"Мінімальнае абмежаванне"</string>
+    <string name="thermal_sustained_gaming">"Гульні"</string>
+    <string name="thermal_no_limits">"Без абмежаванняў"</string>
     <string name="thermal_info_title">"Даведка па профілях"</string>
     <string name="refresh_rate_tile_title">"Частата абнаўлення"</string>
     <string name="touch_game_mode_title">"Выкарыстоўваць сэнсарныя элементы кіравання гульнямі"</string>

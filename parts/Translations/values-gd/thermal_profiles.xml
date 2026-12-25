@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Pròifil làitheil. Tha an luaths as àirde air a lùghdachadh beagan, fiù ’s nuair a tha am fòn fionnar.</string>
     <string name="thermal_about_calls">Luaths ìosal agus teàirrdseadh slaodach fad na h-ùine, gus am fòn a chumail fionnar rid chluais.</string>
     <string name="thermal_about_camera">Làn-luaths nuair a tha am fòn fionnar, ach nì e maille gu tràth. Air a dhèanamh airson a’ chamara.</string>
-    <string name="thermal_about_sustained_gaming">Luath fhad ’s a tha am fòn fionnar, an uair sin nas slaodaiche ceum air cheum. Airson seiseanan fada.</string>
-    <string name="thermal_about_no_limits">Làn-luaths airson na h-ùine as fhaide. Cha doilleirich teas an sgrìn agus cha chuir e maille air dàta mobile uair sam bith. A’ phròifil as teotha.</string>
+    <string name="thermal_about_sustained_gaming">Làn-luaths gus am fàs am fòn blàth, an uair sin nas slaodaiche ceum air cheum. Cleachdaidh geamannan i gu fèin-obrachail.</string>
+    <string name="thermal_about_no_limits">Làn-luaths airson na h-ùine as fhaide, le inneal-fuarachaidh cuideachd. Cha doilleirich teas an sgrìn agus cha chuir e maille air dàta mobile uair sam bith. Fàsaidh am fòn glè theth.</string>
     <string name="thermal_about_per_normal">Coltach ri “Cothromach”, ach aig làn-luaths fhad ’s a tha am fòn fionnar.</string>
     <string name="thermal_headline">Suas ri %1$s, nas slaodaiche o %2$s</string>
     <string name="thermal_automatic_title">Pròifilean fèin-obrachail</string>

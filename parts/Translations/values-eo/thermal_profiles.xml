@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Ĉiutaga profilo. La plej alta rapido estas iomete reduktita, eĉ kiam la telefono estas malvarmeta.</string>
     <string name="thermal_about_calls">Ĉiam malalta rapido kaj malrapida ŝargado, por ke la telefono restu malvarmeta ĉe via orelo.</string>
     <string name="thermal_about_camera">Plena rapido, kiam la telefono estas malvarmeta, sed frua malrapidiĝo. Farita por la fotilo.</string>
-    <string name="thermal_about_sustained_gaming">Rapida dum la telefono estas malvarma, poste paŝo post paŝo malpli rapida. Por longaj ludoj.</string>
-    <string name="thermal_about_no_limits">Plena rapido dum la plej longa tempo. Varmo neniam malheligas la ekranon nek malrapidigas poŝtelefonajn datumojn. La plej varma profilo.</string>
+    <string name="thermal_about_sustained_gaming">Plena rapido ĝis la telefono varmiĝas, poste paŝo post paŝo malpli rapida. Ludoj uzas ĝin aŭtomate.</string>
+    <string name="thermal_about_no_limits">Plena rapido dum la plej longa tempo, ankaŭ kun malvarmigilo. Varmo neniam malheligas la ekranon nek malrapidigas poŝtelefonajn datumojn. La telefono tre varmiĝas.</string>
     <string name="thermal_about_per_normal">Kiel “Ekvilibra”, sed kun plena rapido, dum la telefono estas malvarmeta.</string>
     <string name="thermal_headline">Ĝis %1$s, malrapidiĝas ekde %2$s</string>
     <string name="thermal_automatic_title">Aŭtomataj profiloj</string>

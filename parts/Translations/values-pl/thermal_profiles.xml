@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profil na co dzień. Maksymalna szybkość jest nieco obniżona, nawet gdy telefon jest chłodny.</string>
     <string name="thermal_about_calls">Stale niska szybkość i wolne ładowanie, aby telefon nie nagrzewał się przy uchu.</string>
     <string name="thermal_about_camera">Pełna szybkość, gdy telefon jest chłodny, potem wczesne spowolnienie. Stworzony dla aparatu.</string>
-    <string name="thermal_about_sustained_gaming">Szybko, dopóki telefon jest chłodny, potem stopniowe zwalnianie. Do długiej gry.</string>
-    <string name="thermal_about_no_limits">Najdłużej utrzymuje pełną szybkość. Ciepło nigdy nie przyciemnia ekranu ani nie spowalnia mobilnej transmisji danych. Najgorętszy profil.</string>
+    <string name="thermal_about_sustained_gaming">Pełna szybkość, dopóki telefon się nie nagrzeje, potem stopniowe zwalnianie. Gry używają go automatycznie.</string>
+    <string name="thermal_about_no_limits">Najdłużej utrzymuje pełną szybkość, także z coolerem. Ciepło nigdy nie przyciemnia ekranu ani nie spowalnia mobilnej transmisji danych. Telefon bardzo się nagrzewa.</string>
     <string name="thermal_about_per_normal">Jak „Zrównoważony”, ale z pełną szybkością, dopóki telefon jest chłodny.</string>
     <string name="thermal_headline">Do %1$s, zwalnia od %2$s</string>
     <string name="thermal_automatic_title">Profile automatyczne</string>

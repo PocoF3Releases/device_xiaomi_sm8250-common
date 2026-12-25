@@ -18,8 +18,8 @@
     <string name="thermal_normal">"មានតុល្យភាព"</string>
     <string name="thermal_calls">"ការហៅទូរសព្ទ"</string>
     <string name="thermal_camera">"កាមេរ៉ា"</string>
-    <string name="thermal_sustained_gaming">"លេងហ្គេមបន្ត"</string>
-    <string name="thermal_no_limits">"កាត់បន្ថយការរឹតបន្តឹង"</string>
+    <string name="thermal_sustained_gaming">"លេងហ្គេម"</string>
+    <string name="thermal_no_limits">"គ្មានដែនកំណត់"</string>
     <string name="thermal_info_title">"សេចក្ដីយោងប្រវត្តិរូប"</string>
     <string name="refresh_rate_tile_title">"អត្រាធ្វើឱ្យស្រស់"</string>
     <string name="touch_game_mode_title">"ប្រើការគ្រប់គ្រងប៉ះសម្រាប់ហ្គេម"</string>

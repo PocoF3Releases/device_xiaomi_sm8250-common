@@ -17,8 +17,8 @@
     <string name="thermal_normal">"バランス"</string>
     <string name="thermal_calls">"通話"</string>
     <string name="thermal_camera">"カメラ"</string>
-    <string name="thermal_sustained_gaming">"持続ゲーム"</string>
-    <string name="thermal_no_limits">"最小スロットリング"</string>
+    <string name="thermal_sustained_gaming">"ゲーム"</string>
+    <string name="thermal_no_limits">"制限なし"</string>
     <string name="thermal_info_title">"プロファイル参照"</string>
     <string name="refresh_rate_tile_title">"リフレッシュレート"</string>
     <string name="touch_game_mode_title">"ゲーム用タッチコントロールを使用"</string>

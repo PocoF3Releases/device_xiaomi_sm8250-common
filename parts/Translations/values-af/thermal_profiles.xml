@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profiel vir alledaagse gebruik. Die topspoed is effens laer, selfs wanneer die foon koel is.</string>
     <string name="thermal_about_calls">Altyd lae spoed en stadige laai, sodat die foon koel bly teen jou oor.</string>
     <string name="thermal_about_camera">Volle spoed wanneer die foon koel is, maar raak vroeg stadiger. Gemaak vir die kamera.</string>
-    <string name="thermal_about_sustained_gaming">Vinnig terwyl die foon koel is, dan stap vir stap stadiger. Vir lang sessies.</string>
-    <string name="thermal_about_no_limits">Volle spoed vir die langste tyd. Hitte verdof nooit die skerm nie en maak mobiele data nooit stadiger nie. Die profiel waarmee die foon die warmste word.</string>
+    <string name="thermal_about_sustained_gaming">Volle spoed totdat die foon warm is, dan stap vir stap stadiger. Speletjies gebruik dit outomaties.</string>
+    <string name="thermal_about_no_limits">Volle spoed vir die langste tyd, ook met ’n verkoeler. Hitte verdof nooit die skerm nie en maak mobiele data nooit stadiger nie. Die foon word baie warm.</string>
     <string name="thermal_about_per_normal">Soos “Gebalanseerd”, maar teen volle spoed terwyl die foon koel is.</string>
     <string name="thermal_headline">Tot %1$s, raak stadiger vanaf %2$s</string>
     <string name="thermal_automatic_title">Outomatiese profiele</string>

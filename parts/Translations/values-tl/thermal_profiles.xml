@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Profile para sa pang-araw-araw. Bahagyang binabawasan ang pinakamataas na bilis, kahit hindi mainit ang telepono.</string>
     <string name="thermal_about_calls">Palaging mababa ang bilis at mabagal ang pag-charge, para hindi uminit sa tainga mo.</string>
     <string name="thermal_about_camera">Buong bilis kapag hindi mainit ang telepono, pagkatapos ay maagang bumabagal. Ginawa para sa camera.</string>
-    <string name="thermal_about_sustained_gaming">Mabilis habang malamig ang telepono, saka unti-unting bumabagal. Para sa matagal na laro.</string>
-    <string name="thermal_about_no_limits">Pinakamatagal sa buong bilis. Hindi kailanman pinapadilim ng init ang screen o pinapabagal ang mobile data. Ito ang pinakamainit na profile.</string>
+    <string name="thermal_about_sustained_gaming">Buong bilis hanggang uminit ang telepono, saka unti-unting bumabagal. Awtomatiko itong ginagamit ng mga laro.</string>
+    <string name="thermal_about_no_limits">Pinakamatagal sa buong bilis, kahit may cooler. Hindi kailanman pinapadilim ng init ang screen o pinapabagal ang mobile data. Umiinit nang husto ang telepono.</string>
     <string name="thermal_about_per_normal">Katulad ng “Balanse”, pero nasa buong bilis habang hindi mainit ang telepono.</string>
     <string name="thermal_headline">Hanggang %1$s, bumabagal simula %2$s</string>
     <string name="thermal_automatic_title">Mga awtomatikong profile</string>

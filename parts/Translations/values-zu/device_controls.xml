@@ -61,10 +61,10 @@
     <string name="thermal_calls">"Izingcingo"</string>
     <string name="thermal_camera">"Ikhamera"</string>
     <string name="thermal_info_title">"Inkomba yamaphrofayela"</string>
-    <string name="thermal_no_limits">"Ukunciphisa ukusebenza okuncane kakhulu"</string>
+    <string name="thermal_no_limits">"Ayikho imikhawulo"</string>
     <string name="thermal_normal">"Okulinganisekile"</string>
     <string name="thermal_summary">"Izinqubomgomo zokushisa ze-Xiaomi zesistimu nezohlelo ngalunye"</string>
-    <string name="thermal_sustained_gaming">"Ukudlala okuqhubekayo"</string>
+    <string name="thermal_sustained_gaming">"Ukudlala amageyimu"</string>
     <string name="thermal_system_default">"Iphrofayela yesistimu"</string>
     <string name="thermal_system_profile_title">"Iphrofayela yesistimu"</string>
     <string name="thermal_title">"Amaphrofayela okushisa"</string>

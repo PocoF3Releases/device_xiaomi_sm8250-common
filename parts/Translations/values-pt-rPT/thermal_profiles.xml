@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Perfil para o dia a dia. A velocidade máxima é ligeiramente reduzida, mesmo com o telemóvel frio.</string>
     <string name="thermal_about_calls">Velocidade baixa e carregamento lento em todos os momentos, para o telemóvel não aquecer junto ao ouvido.</string>
     <string name="thermal_about_camera">Velocidade máxima com o telemóvel frio, mas abranda cedo. Concebido para a câmara.</string>
-    <string name="thermal_about_sustained_gaming">Rápido enquanto o telemóvel está frio; depois diminui gradualmente. Para sessões longas.</string>
-    <string name="thermal_about_no_limits">Mantém a velocidade máxima durante mais tempo. O calor nunca escurece o ecrã nem abranda os dados móveis. É o perfil que mais aquece.</string>
+    <string name="thermal_about_sustained_gaming">Velocidade máxima até o telemóvel aquecer; depois diminui gradualmente. Os jogos utilizam este perfil automaticamente.</string>
+    <string name="thermal_about_no_limits">Mantém a velocidade máxima durante mais tempo, também com um cooler. O calor nunca escurece o ecrã nem abranda os dados móveis. O telemóvel aquece muito.</string>
     <string name="thermal_about_per_normal">Como o perfil “Equilibrado”, mas à velocidade máxima enquanto o telemóvel está frio.</string>
     <string name="thermal_headline">Até %1$s, abranda a partir de %2$s</string>
     <string name="thermal_automatic_title">Perfis automáticos</string>

@@ -14,8 +14,8 @@
     <string name="thermal_normal">"Equilibrado"</string>
     <string name="thermal_calls">"Llamadas"</string>
     <string name="thermal_camera">"Cámara"</string>
-    <string name="thermal_sustained_gaming">"Juego prolongado"</string>
-    <string name="thermal_no_limits">"Limitación mínima"</string>
+    <string name="thermal_sustained_gaming">"Juegos"</string>
+    <string name="thermal_no_limits">"Sin límites"</string>
     <string name="thermal_info_title">"Referencia de perfiles"</string>
     <string name="refresh_rate_tile_title">"Frecuencia de actualización"</string>
     <string name="touch_game_mode_title">"Usar controles táctiles para juegos"</string>

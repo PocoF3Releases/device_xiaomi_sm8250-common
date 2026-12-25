@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">ໂປຣໄຟລ໌ສຳລັບໃຊ້ປະຈຳວັນ. ຄວາມໄວສູງສຸດຈະຫຼຸດລົງເລັກນ້ອຍ ເຖິງແມ່ນໂທລະສັບບໍ່ຮ້ອນ.</string>
     <string name="thermal_about_calls">ໃຊ້ຄວາມໄວຕ່ຳ ແລະ ສາກຊ້າຕະຫຼອດເວລາ ເພື່ອບໍ່ໃຫ້ເຄື່ອງຮ້ອນເມື່ອແນບຫູ.</string>
     <string name="thermal_about_camera">ເຮັດວຽກເຕັມຄວາມໄວເມື່ອເຄື່ອງບໍ່ຮ້ອນ, ຈາກນັ້ນຈະຫຼຸດຄວາມໄວແຕ່ຫົວທີ. ອອກແບບມາສຳລັບກ້ອງ.</string>
-    <string name="thermal_about_sustained_gaming">ໄວໃນຂະນະທີ່ໂທລະສັບເຢັນ, ຈາກນັ້ນຊ້າລົງເທື່ອລະຂັ້ນ. ສຳລັບການຫຼິ້ນດົນໆ.</string>
-    <string name="thermal_about_no_limits">ເຮັດວຽກເຕັມຄວາມໄວໄດ້ດົນທີ່ສຸດ. ຄວາມຮ້ອນຈະບໍ່ເຮັດໃຫ້ໜ້າຈໍມືດລົງ ຫຼື ອິນເຕີເນັດມືຖືຊ້າລົງ. ເປັນໂປຣໄຟລ໌ທີ່ເຄື່ອງຮ້ອນທີ່ສຸດ.</string>
+    <string name="thermal_about_sustained_gaming">ເຮັດວຽກເຕັມຄວາມໄວຈົນກວ່າໂທລະສັບຈະອຸ່ນ, ຈາກນັ້ນຊ້າລົງເທື່ອລະຂັ້ນ. ເກມຈະໃຊ້ໂດຍອັດຕະໂນມັດ.</string>
+    <string name="thermal_about_no_limits">ເຮັດວຽກເຕັມຄວາມໄວໄດ້ດົນທີ່ສຸດ, ລວມທັງເມື່ອໃຊ້ພັດລົມລະບາຍຄວາມຮ້ອນ. ຄວາມຮ້ອນຈະບໍ່ເຮັດໃຫ້ໜ້າຈໍມືດລົງ ຫຼື ອິນເຕີເນັດມືຖືຊ້າລົງ. ໂທລະສັບຈະຮ້ອນຫຼາຍ.</string>
     <string name="thermal_about_per_normal">ຄືກັບ “ສົມດຸນ” ແຕ່ເຮັດວຽກເຕັມຄວາມໄວເມື່ອໂທລະສັບບໍ່ຮ້ອນ.</string>
     <string name="thermal_headline">ສູງສຸດ %1$s, ຫຼຸດຄວາມໄວຕັ້ງແຕ່ %2$s</string>
     <string name="thermal_automatic_title">ໂປຣໄຟລ໌ອັດຕະໂນມັດ</string>

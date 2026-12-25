@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">โปรไฟล์สำหรับใช้งานทั่วไป ความเร็วสูงสุดจะลดลงเล็กน้อยแม้โทรศัพท์ไม่ร้อน</string>
     <string name="thermal_about_calls">ใช้ความเร็วต่ำและชาร์จช้าตลอดเวลา เพื่อไม่ให้เครื่องร้อนเมื่อแนบหู</string>
     <string name="thermal_about_camera">ทำงานเต็มความเร็วเมื่อเครื่องไม่ร้อน แล้วลดความเร็วตั้งแต่เนิ่นๆ ออกแบบมาสำหรับกล้อง</string>
-    <string name="thermal_about_sustained_gaming">เร็วเมื่อโทรศัพท์ยังเย็น จากนั้นลดลงทีละขั้น สำหรับการเล่นนานๆ</string>
-    <string name="thermal_about_no_limits">ทำงานเต็มความเร็วได้นานที่สุด ความร้อนจะไม่ทำให้หน้าจอหรี่ลงหรืออินเทอร์เน็ตมือถือช้าลง เป็นโปรไฟล์ที่เครื่องร้อนที่สุด</string>
+    <string name="thermal_about_sustained_gaming">ทำงานเต็มความเร็วจนกว่าโทรศัพท์จะอุ่น จากนั้นลดลงทีละขั้น เกมจะใช้โปรไฟล์นี้โดยอัตโนมัติ</string>
+    <string name="thermal_about_no_limits">ทำงานเต็มความเร็วได้นานที่สุด รวมถึงเมื่อใช้พัดลมระบายความร้อน ความร้อนจะไม่ทำให้หน้าจอหรี่ลงหรืออินเทอร์เน็ตมือถือช้าลง โทรศัพท์จะร้อนมาก</string>
     <string name="thermal_about_per_normal">เหมือนกับ “สมดุล” แต่ทำงานเต็มความเร็วเมื่อโทรศัพท์ไม่ร้อน</string>
     <string name="thermal_headline">สูงสุด %1$s ลดความเร็วตั้งแต่ %2$s</string>
     <string name="thermal_automatic_title">โปรไฟล์อัตโนมัติ</string>

@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Kasdienis profilis. Didžiausia sparta šiek tiek sumažinta, net kai telefonas vėsus.</string>
     <string name="thermal_about_calls">Visada maža sparta ir lėtas įkrovimas, kad telefonas prie ausies nekaistų.</string>
     <string name="thermal_about_camera">Visa sparta, kol telefonas vėsus, tada ankstyvas sulėtėjimas. Skirta fotoaparatui.</string>
-    <string name="thermal_about_sustained_gaming">Greitas, kol telefonas vėsus, paskui lėtėja palaipsniui. Ilgam žaidimui.</string>
-    <string name="thermal_about_no_limits">Ilgiausiai išlaiko visą spartą. Dėl karščio ekranas niekada nepritemsta, o mobilusis internetas nesulėtėja. Telefonas įkaista labiau nei naudojant kitus profilius.</string>
+    <string name="thermal_about_sustained_gaming">Visa sparta, kol telefonas sušyla, paskui lėtėja palaipsniui. Žaidimai jį naudoja automatiškai.</string>
+    <string name="thermal_about_no_limits">Ilgiausiai išlaiko visą spartą, taip pat naudojant aušintuvą. Dėl karščio ekranas niekada nepritemsta, o mobilusis internetas nesulėtėja. Telefonas labai įkaista.</string>
     <string name="thermal_about_per_normal">Kaip „Subalansuotas“, bet visa sparta, kol telefonas vėsus.</string>
     <string name="thermal_headline">Iki %1$s, sulėtėja nuo %2$s</string>
     <string name="thermal_automatic_title">Automatiniai profiliai</string>

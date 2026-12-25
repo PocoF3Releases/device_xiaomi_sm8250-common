@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">Iphrofayela yansuku zonke. Isivinini esiphezulu sincishiswa kancane, ngisho noma ifoni ingashisi.</string>
     <string name="thermal_about_calls">Isivinini esiphansi nokushaja kancane ngaso sonke isikhathi, ukuze ifoni ingashisi endlebeni yakho.</string>
     <string name="thermal_about_camera">Isivinini esigcwele uma ifoni ingashisi, bese yehlisa isivinini kusenesikhathi. Yenzelwe ikhamera.</string>
-    <string name="thermal_about_sustained_gaming">Iyashesha uma ifoni ipholile, bese yehla kancane kancane. Eyeseshini ezinde.</string>
-    <string name="thermal_about_no_limits">Isivinini esigcwele isikhathi eside kunazo zonke. Ukushisa akulokothi kufiphaze isikrini noma kwehlise isivinini sedatha yeselula. Iphrofayela eshisa kakhulu kunazo zonke.</string>
+    <string name="thermal_about_sustained_gaming">Isivinini esigcwele ifoni ize ifudumale, bese yehla kancane kancane. Amageyimu ayisebenzisa ngokuzenzakalelayo.</string>
+    <string name="thermal_about_no_limits">Isivinini esigcwele isikhathi eside kunazo zonke, nangesipholisi. Ukushisa akulokothi kufiphaze isikrini noma kwehlise isivinini sedatha yeselula. Ifoni ishisa kakhulu.</string>
     <string name="thermal_about_per_normal">Ifana ne-“Okulinganisekile”, kodwa isebenza ngesivinini esigcwele uma ifoni ingashisi.</string>
     <string name="thermal_headline">Kufika ku-%1$s, isivinini sehla kusuka ku-%2$s</string>
     <string name="thermal_automatic_title">Amaphrofayela azenzakalelayo</string>

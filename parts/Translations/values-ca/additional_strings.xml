@@ -17,8 +17,8 @@
     <string name="thermal_normal">"Equilibrat"</string>
     <string name="thermal_calls">"Trucades"</string>
     <string name="thermal_camera">"Càmera"</string>
-    <string name="thermal_sustained_gaming">"Joc sostingut"</string>
-    <string name="thermal_no_limits">"Limitació mínima"</string>
+    <string name="thermal_sustained_gaming">"Jocs"</string>
+    <string name="thermal_no_limits">"Sense límits"</string>
     <string name="thermal_info_title">"Referència dels perfils"</string>
     <string name="refresh_rate_tile_title">"Freqüència d’actualització"</string>
     <string name="touch_game_mode_title">"Utilitza els controls tàctils per a jocs"</string>

@@ -4,8 +4,8 @@
     <string name="thermal_about_normal">ದೈನಂದಿನ ಬಳಕೆಯ ಪ್ರೊಫೈಲ್. ಫೋನ್ ತಂಪಾಗಿದ್ದಾಗಲೂ ಗರಿಷ್ಠ ವೇಗವನ್ನು ಸ್ವಲ್ಪ ಕಡಿಮೆ ಇರಿಸಲಾಗುತ್ತದೆ.</string>
     <string name="thermal_about_calls">ಕಿವಿಯ ಬಳಿ ಫೋನ್ ತಂಪಾಗಿರಲು ಯಾವಾಗಲೂ ಕಡಿಮೆ ವೇಗ ಮತ್ತು ನಿಧಾನ ಚಾರ್ಜಿಂಗ್.</string>
     <string name="thermal_about_camera">ಫೋನ್ ತಂಪಾಗಿದ್ದಾಗ ಪೂರ್ಣ ವೇಗ, ನಂತರ ಬೇಗನೆ ವೇಗ ಕಡಿಮೆಯಾಗುತ್ತದೆ. ಕ್ಯಾಮೆರಾಗಾಗಿ ರೂಪಿಸಲಾಗಿದೆ.</string>
-    <string name="thermal_about_sustained_gaming">ಫೋನ್ ತಂಪಾಗಿರುವಾಗ ವೇಗ, ನಂತರ ಹಂತ ಹಂತವಾಗಿ ನಿಧಾನ. ದೀರ್ಘ ಆಟಗಳಿಗಾಗಿ.</string>
-    <string name="thermal_about_no_limits">ಅತಿ ಹೆಚ್ಚು ಸಮಯ ಪೂರ್ಣ ವೇಗ. ಬಿಸಿಯಿಂದಾಗಿ ಸ್ಕ್ರೀನ್ ಎಂದಿಗೂ ಮಂದವಾಗುವುದಿಲ್ಲ ಅಥವಾ ಮೊಬೈಲ್ ಡೇಟಾ ನಿಧಾನವಾಗುವುದಿಲ್ಲ. ಈ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಫೋನ್ ಅತಿ ಹೆಚ್ಚು ಬಿಸಿಯಾಗುತ್ತದೆ.</string>
+    <string name="thermal_about_sustained_gaming">ಫೋನ್ ಬೆಚ್ಚಗಾಗುವವರೆಗೆ ಪೂರ್ಣ ವೇಗ, ನಂತರ ಹಂತ ಹಂತವಾಗಿ ನಿಧಾನ. ಗೇಮ್‌ಗಳು ಇದನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬಳಸುತ್ತವೆ.</string>
+    <string name="thermal_about_no_limits">ಅತಿ ಹೆಚ್ಚು ಸಮಯ ಪೂರ್ಣ ವೇಗ, ಕೂಲರ್ ಜೊತೆಗೂ ಸಹ. ಬಿಸಿಯಿಂದಾಗಿ ಸ್ಕ್ರೀನ್ ಎಂದಿಗೂ ಮಂದವಾಗುವುದಿಲ್ಲ ಅಥವಾ ಮೊಬೈಲ್ ಡೇಟಾ ನಿಧಾನವಾಗುವುದಿಲ್ಲ. ಫೋನ್ ತುಂಬಾ ಬಿಸಿಯಾಗುತ್ತದೆ.</string>
     <string name="thermal_about_per_normal">“ಸಮತೋಲನ” ಪ್ರೊಫೈಲ್‌ನಂತೆಯೇ, ಆದರೆ ಫೋನ್ ತಂಪಾಗಿರುವವರೆಗೆ ಪೂರ್ಣ ವೇಗ.</string>
     <string name="thermal_headline">%1$s ವರೆಗೆ, %2$s ನಿಂದ ವೇಗ ಕಡಿಮೆಯಾಗುತ್ತದೆ</string>
     <string name="thermal_automatic_title">ಸ್ವಯಂಚಾಲಿತ ಪ್ರೊಫೈಲ್‌ಗಳು</string>

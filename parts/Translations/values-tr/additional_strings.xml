@@ -14,8 +14,8 @@
     <string name="thermal_normal">"Dengeli"</string>
     <string name="thermal_calls">"Aramalar"</string>
     <string name="thermal_camera">"Kamera"</string>
-    <string name="thermal_sustained_gaming">"Uzun süreli oyun"</string>
-    <string name="thermal_no_limits">"En az kısıtlama"</string>
+    <string name="thermal_sustained_gaming">"Oyun"</string>
+    <string name="thermal_no_limits">"Sınırsız"</string>
     <string name="thermal_info_title">"Profil bilgileri"</string>
     <string name="refresh_rate_tile_title">"Yenileme hızı"</string>
     <string name="touch_game_mode_title">"Oyun dokunmatik denetimlerini kullan"</string>
