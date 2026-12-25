@@ -21,7 +21,6 @@
     <!-- MiSound core strings kept local to XiaomiParts -->
     <string name="misound_title" translatable="false">MiSound</string>
     <string name="misound_summary">Enhance audio quality</string>
-    <string name="misound_enable">Enable</string>
     <string name="misound_headset_title">Headset type</string>
     <string name="misound_preset_title">Preset</string>
     <string name="misound_hifi_title" translatable="false">Hi-Fi</string>
@@ -44,7 +43,6 @@
     <string name="thermal_summary">System and per-app Xiaomi thermal policies</string>
     <string name="thermal_system_profile_title">System profile</string>
     <string name="thermal_system_default">System profile</string>
-    <string name="thermal_system_default_summary">Use the profile selected above</string>
 
     <string name="thermal_normal">Balanced</string>
     <string name="thermal_calls">Calls</string>
@@ -60,14 +58,10 @@
     <string name="refresh_rate_tile_title">Refresh rate</string>
 
     <!-- Touch Control Settings -->
-    <string name="touch_control_title">Game touch controls</string>
     <string name="touch_game_mode_title">Use game touch controls</string>
     <string name="touch_response_title">Touch response</string>
-    <string name="touch_response_summary">Adjust tap response for the selected app</string>
     <string name="touch_sensitivity_title">Touch sensitivity</string>
-    <string name="touch_sensitivity_summary">Adjust sensitivity for repeated taps</string>
     <string name="touch_resistant_title">Edge resistance</string>
-    <string name="touch_resistant_summary">Reduce edge sensitivity to prevent accidental touches</string>
 
     <!-- Per-app refresh rate -->
     <string name="refresh_title">Per-app refresh rate</string>
@@ -151,8 +145,6 @@
 
     <string name="misound_unavailable">MiSound is temporarily unavailable</string>
     <string name="misound_apply_failed">Could not apply MiSound settings. Please try again.</string>
-    <string name="misound_speaker_title">Speaker output</string>
-    <string name="misound_speaker_summary">Speaker processing follows the active audio route and vendor support. The headphone profile below applies to headphones; it does not select a speaker mode.</string>
     <string name="parts_apply_failed">Could not apply this setting. Please try again.</string>
     <!-- Live value at the top of the display page -->
     <string name="display_brightness_title">Screen brightness</string>

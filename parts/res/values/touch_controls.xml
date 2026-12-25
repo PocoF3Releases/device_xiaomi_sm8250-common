@@ -14,7 +14,6 @@
     <string name="touch_controls_preset_one">Firmware preset 1</string>
     <string name="touch_controls_preset_two">Firmware preset 2</string>
     <string name="touch_controls_preset_three">Firmware preset 3</string>
-    <string name="touch_controls_mode_help_title">Choose one tuning method</string>
     <string name="touch_controls_mode_help">A preset replaces response, sensitivity, aim and tap stability together. Manual settings stay saved for later. Edge protection works separately in either mode.</string>
     <string name="touch_controls_manual_group">Manual · main adjustments</string>
     <string name="touch_controls_advanced_group">Manual · fine adjustments</string>
