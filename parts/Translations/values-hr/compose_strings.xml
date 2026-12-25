@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Ručni način rada · glavna podešavanja</string>
     <string name="touch_controls_mode_group">Glavna postavka</string>
     <string name="touch_controls_mode_help">Unaprijed postavljena zamjenjuje odziv, osjetljivost, ciljanje i stabilnost dodira zajedno. Ručne postavke ostaju spremljene za kasnije. Zaštita rubova radi zasebno u oba načina.</string>
-    <string name="touch_controls_mode_help_title">Odaberite jedan način ugađanja</string>
     <string name="touch_controls_mode_title">Način podešavanja dodira</string>
     <string name="touch_controls_preset_one">Unaprijed postavljeni firmver 1</string>
     <string name="touch_controls_preset_three">Unaprijed postavljeni firmver 3</string>

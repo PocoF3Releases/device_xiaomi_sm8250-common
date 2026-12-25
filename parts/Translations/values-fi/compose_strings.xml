@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuaalinen tila · pääsäädöt</string>
     <string name="touch_controls_mode_group">Pääasetus</string>
     <string name="touch_controls_mode_help">Esiasetus korvaa vasteen, herkkyyden, tähtäyksen ja napautusvakauden yhdessä. Manuaaliset asetukset tallennetaan myöhempää käyttöä varten. Reunasuojaus toimii erikseen kummassakin tilassa.</string>
-    <string name="touch_controls_mode_help_title">Valitse yksi viritystapa</string>
     <string name="touch_controls_mode_title">Kosketussäätötila</string>
     <string name="touch_controls_preset_one">Laiteohjelmiston esiasetus 1</string>
     <string name="touch_controls_preset_three">Laiteohjelmiston esiasetus 3</string>

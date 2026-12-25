@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Kringgå MiSound tillfälligt under samtal och röstkommunikation och återställ det sedan automatiskt."</string>
     <string name="misound_paused_for_calls">"Pausad för röstkommunikation"</string>
     <string name="misound_summary">"Förbättra ljudkvaliteten"</string>
-    <string name="misound_enable">"Aktivera"</string>
     <string name="misound_hifi_summary">"Aktivera högupplöst ljudläge på enheter som stöds"</string>
     <string name="misound_preset_default">"Standard"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Xiaomis termiska policyer för systemet och per app"</string>
     <string name="thermal_system_profile_title">"Systemprofil"</string>
     <string name="thermal_system_default">"Systemprofil"</string>
-    <string name="thermal_system_default_summary">"Använd profilen som valts ovan"</string>
     <string name="thermal_normal">"Balanserad"</string>
     <string name="thermal_calls">"Samtal"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"Minimal strypning"</string>
     <string name="thermal_info_title">"Profilreferens"</string>
     <string name="refresh_rate_tile_title">"Uppdateringsfrekvens"</string>
-    <string name="touch_control_title">"Pekkontroller för spel"</string>
     <string name="touch_game_mode_title">"Använd pekkontroller för spel"</string>
     <string name="touch_response_title">"Pekrespons"</string>
-    <string name="touch_response_summary">"Justera pekresponsen för den valda appen"</string>
     <string name="touch_sensitivity_title">"Pekkänslighet"</string>
-    <string name="touch_sensitivity_summary">"Justera känsligheten för upprepade tryck"</string>
     <string name="touch_resistant_title">"Kantmotstånd"</string>
-    <string name="touch_resistant_summary">"Minska kantkänsligheten för att förhindra oavsiktliga tryck"</string>
     <string name="refresh_title">"Uppdateringsfrekvens per app"</string>
     <string name="refresh_summary">"Ställ in maximal uppdateringsfrekvens för varje app"</string>
     <string name="refresh_default">"Standard"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"Läge med hög ljusstyrka stöds inte av den aktuella kärnan"</string>
     <string name="misound_unavailable">"MiSound är tillfälligt otillgängligt"</string>
     <string name="misound_apply_failed">"Det gick inte att tillämpa MiSound-inställningarna. Försök igen."</string>
-    <string name="misound_speaker_title">"Högtalarutgång"</string>
-    <string name="misound_speaker_summary">"Högtalarbearbetningen följer den aktiva ljudvägen och leverantörsstödet. Hörlursprofilen nedan gäller hörlurar; den väljer inte högtalarläge."</string>
     <string name="parts_apply_failed">"Det gick inte att tillämpa den här inställningen. Försök igen."</string>
     <string name="alioth_touch_aim">Sikteskänslighet</string>
-    <string name="alioth_touch_aim_summary">0: standardvärde i den fasta programvaran. Nivå 1–5 justerar pekresponsen vid siktning.</string>
     <string name="alioth_touch_stability">Tryckstabilitet</string>
-    <string name="alioth_touch_stability_summary">0: standardvärde i den fasta programvaran. Nivå 1–5 justerar tryckstabiliteten.</string>
-    <string name="alioth_touch_expert">Pekförinställning</string>
-    <string name="alioth_touch_expert_summary">0: individuella inställningar. Förinställningarna 1–3 ersätter respons, känslighet, sikteskänslighet och tryckstabilitet; kantfiltrering förblir separat.</string>
     <string name="misound_preset_custom">Anpassad</string>
     <string name="misound_custom_title">Anpassad equalizer</string>
     <string name="misound_custom_summary">Skapa din egen kurva med sju band. Den behålls när du byter till en annan förinställning.</string>

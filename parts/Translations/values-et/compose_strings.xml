@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Käsirežiim · peamised seadistused</string>
     <string name="touch_controls_mode_group">Peamine seadistus</string>
     <string name="touch_controls_mode_help">Eelseadistus asendab koos reageerimise, tundlikkuse, sihtimise ja puudutuse stabiilsuse. Käsitsi seaded salvestatakse hilisemaks ajaks. Servakaitse töötab mõlemas režiimis eraldi.</string>
-    <string name="touch_controls_mode_help_title">Valige üks häälestusmeetod</string>
     <string name="touch_controls_mode_title">Puudutuse reguleerimise režiim</string>
     <string name="touch_controls_preset_one">Püsivara eelseadistus 1</string>
     <string name="touch_controls_preset_three">Püsivara eelseadistus 3</string>

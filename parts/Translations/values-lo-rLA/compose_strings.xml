@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">ໂໝດຄູ່ມື · ການປັບຕົວຫຼັກ</string>
     <string name="touch_controls_mode_group">ການຕັ້ງຄ່າຕົ້ນຕໍ</string>
     <string name="touch_controls_mode_help">ການຕັ້ງຄ່າລ່ວງໜ້າຈະປ່ຽນແທນການຕອບສະໜອງ, ຄວາມອ່ອນໄຫວ, ຈຸດໝາຍ ແລະ ແຕະຄວາມໝັ້ນຄົງຮ່ວມກັນ. ການຕັ້ງຄ່າຄູ່ມືຈະຖືກບັນທຶກໄວ້ໃນພາຍຫຼັງ. ການປົກປ້ອງຂອບເຮັດວຽກແຍກຕ່າງຫາກໃນທັງສອງໂຫມດ.</string>
-    <string name="touch_controls_mode_help_title">ເລືອກ​ວິ​ທີ​ການ​ປັບ​ຫນຶ່ງ​</string>
     <string name="touch_controls_mode_title">ແຕະຮູບແບບການປັບ</string>
     <string name="touch_controls_preset_one">ເຟີມແວທີ່ຕັ້ງໄວ້ລ່ວງໜ້າ 1</string>
     <string name="touch_controls_preset_three">ເຟີມແວທີ່ຕັ້ງໄວ້ລ່ວງໜ້າ 3</string>

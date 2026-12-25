@@ -7,7 +7,6 @@
     <string name="misound_paused_for_calls">"Ovozli aloqa uchun to‘xtatilgan"</string>
     <string name="device_settings_app_name">Qurilma sozlamalari</string>
     <string name="misound_summary">"Ovoz sifatini yaxshilash"</string>
-    <string name="misound_enable">"Yoqish"</string>
     <string name="misound_hifi_summary">"Qo‘llab-quvvatlanadigan qurilmalarda yuqori aniqlikdagi ovoz rejimini yoqish"</string>
     <string name="misound_preset_default">"Standart"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -16,7 +15,6 @@
     <string name="thermal_summary">"Tizim va har bir ilova uchun Xiaomi issiqlik siyosatlari"</string>
     <string name="thermal_system_profile_title">"Tizim profili"</string>
     <string name="thermal_system_default">"Tizim profili"</string>
-    <string name="thermal_system_default_summary">"Yuqorida tanlangan profildan foydalaning"</string>
     <string name="thermal_normal">"Muvozanatli"</string>
     <string name="thermal_calls">"Qo‘ng‘iroqlar"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -24,14 +22,10 @@
     <string name="thermal_no_limits">"Minimal cheklash"</string>
     <string name="thermal_info_title">"Profil ma’lumoti"</string>
     <string name="refresh_rate_tile_title">"Yangilanish tezligi"</string>
-    <string name="touch_control_title">"O‘yin sensorli boshqaruvlari"</string>
     <string name="touch_game_mode_title">"O‘yin sensorli boshqaruvlaridan foydalanish"</string>
     <string name="touch_response_title">"Tegish javobi"</string>
-    <string name="touch_response_summary">"Tanlangan ilova uchun tegish javobini sozlash"</string>
     <string name="touch_sensitivity_title">"Tegish sezgirligi"</string>
-    <string name="touch_sensitivity_summary">"Takroriy tegishlar uchun sezgirlikni sozlash"</string>
     <string name="touch_resistant_title">"Chet qarshiligi"</string>
-    <string name="touch_resistant_summary">"Tasodifiy tegishlarning oldini olish uchun chet sezgirligini kamaytirish"</string>
     <string name="refresh_title">"Har bir ilova uchun yangilanish tezligi"</string>
     <string name="refresh_summary">"Har bir ilova uchun maksimal yangilanish tezligini belgilang"</string>
     <string name="refresh_default">"Standart"</string>
@@ -61,15 +55,9 @@
     <string name="hbm_enable_summary_not_supported">"Yuqori yorqinlik rejimi joriy yadro tomonidan qo‘llab-quvvatlanmaydi"</string>
     <string name="misound_unavailable">"MiSound vaqtincha mavjud emas"</string>
     <string name="misound_apply_failed">"MiSound sozlamalarini qo‘llab bo‘lmadi. Qayta urinib ko‘ring."</string>
-    <string name="misound_speaker_title">"Karnay chiqishi"</string>
-    <string name="misound_speaker_summary">"Karnayga ishlov berish faol audio yo‘li va ishlab chiqaruvchi qo‘llab-quvvatlashiga mos ishlaydi. Quyidagi quloqchin profili quloqchinlarga qo‘llanadi; u karnay rejimini tanlamaydi."</string>
     <string name="parts_apply_failed">"Bu sozlamani qo‘llab bo‘lmadi. Qayta urinib ko‘ring."</string>
     <string name="alioth_touch_aim">Nishonga olish sezgirligi</string>
-    <string name="alioth_touch_aim_summary">0: proshivkaning standart qiymati. 1–5 darajalar nishonga olishdagi teginish javobini sozlaydi.</string>
     <string name="alioth_touch_stability">Teginish barqarorligi</string>
-    <string name="alioth_touch_stability_summary">0: proshivkaning standart qiymati. 1–5 darajalar teginish barqarorligini sozlaydi.</string>
-    <string name="alioth_touch_expert">Teginish profili</string>
-    <string name="alioth_touch_expert_summary">0: alohida boshqaruvlar. 1–3 profillar javob, sezgirlik, nishonga olish sezgirligi va teginish barqarorligini almashtiradi; chetlarni filtrlash alohida qoladi.</string>
     <string name="misound_preset_custom">Maxsus</string>
     <string name="misound_custom_title">Maxsus ekvalayzer</string>
     <string name="misound_custom_summary">O‘zingizning yetti tasmali egri chizig‘ingizni yarating. Boshqa tayyor sozlamaga o‘tganda u saqlanadi.</string>

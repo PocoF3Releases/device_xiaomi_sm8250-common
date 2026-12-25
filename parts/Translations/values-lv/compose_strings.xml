@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuālais režīms · galvenie regulējumi</string>
     <string name="touch_controls_mode_group">Galvenais iestatījums</string>
     <string name="touch_controls_mode_help">Sākotnējais iestatījums aizstāj reakciju, jutīgumu, mērķēšanu un pieskārienu stabilitāti. Manuālie iestatījumi tiek saglabāti vēlākam laikam. Malu aizsardzība darbojas atsevišķi jebkurā režīmā.</string>
-    <string name="touch_controls_mode_help_title">Izvēlieties vienu regulēšanas metodi</string>
     <string name="touch_controls_mode_title">Pieskāriena regulēšanas režīms</string>
     <string name="touch_controls_preset_one">Programmaparatūras priekšiestatījums 1</string>
     <string name="touch_controls_preset_three">Programmaparatūras priekšiestatījums 3</string>

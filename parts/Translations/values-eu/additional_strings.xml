@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Aldi baterako saihestu MiSound deietan eta ahots-komunikazioan, eta gero automatikoki leheneratu."</string>
     <string name="misound_paused_for_calls">"Ahots-komunikaziorako pausatuta"</string>
     <string name="misound_summary">"Hobetu audioaren kalitatea"</string>
-    <string name="misound_enable">"Gaitu"</string>
     <string name="misound_hifi_summary">"Gaitu fideltasun handiko modua bateragarriak diren gailuetan"</string>
     <string name="misound_preset_default">"Lehenetsia"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Xiaomiren sistemako eta aplikazio bakoitzeko politika termikoak"</string>
     <string name="thermal_system_profile_title">"Sistemaren profila"</string>
     <string name="thermal_system_default">"Sistemaren profila"</string>
-    <string name="thermal_system_default_summary">"Erabili goian hautatutako profila"</string>
     <string name="thermal_normal">"Orekatua"</string>
     <string name="thermal_calls">"Deiak"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"Murrizketa minimoa"</string>
     <string name="thermal_info_title">"Profilen erreferentzia"</string>
     <string name="refresh_rate_tile_title">"Freskatze-maiztasuna"</string>
-    <string name="touch_control_title">"Jokoetarako ukipen-kontrolak"</string>
     <string name="touch_game_mode_title">"Erabili jokoetarako ukipen-kontrolak"</string>
     <string name="touch_response_title">"Ukipen-erantzuna"</string>
-    <string name="touch_response_summary">"Doitu sakatze-erantzuna hautatutako aplikaziorako"</string>
     <string name="touch_sensitivity_title">"Ukipen-sentikortasuna"</string>
-    <string name="touch_sensitivity_summary">"Doitu sentikortasuna sakatze errepikatuetarako"</string>
     <string name="touch_resistant_title">"Ertzen erresistentzia"</string>
-    <string name="touch_resistant_summary">"Murriztu ertzen sentikortasuna ustekabeko ukituak saihesteko"</string>
     <string name="refresh_title">"Aplikazio bakoitzeko freskatze-maiztasuna"</string>
     <string name="refresh_summary">"Ezarri aplikazio bakoitzaren gehieneko freskatze-maiztasuna"</string>
     <string name="refresh_default">"Lehenetsia"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"Uneko kernelak ez du distira handiko modua onartzen"</string>
     <string name="misound_unavailable">"MiSound aldi baterako ez dago erabilgarri"</string>
     <string name="misound_apply_failed">"Ezin izan dira MiSound ezarpenak aplikatu. Saiatu berriro."</string>
-    <string name="misound_speaker_title">"Bozgorailuaren irteera"</string>
-    <string name="misound_speaker_summary">"Bozgorailuaren prozesamenduak audio-ibilbide aktiboa eta hornitzailearen euskarria jarraitzen ditu. Beheko entzungailu-profila entzungailuei aplikatzen zaie; ez du bozgorailu modurik hautatzen."</string>
     <string name="parts_apply_failed">"Ezin izan da ezarpen hau aplikatu. Saiatu berriro."</string>
     <string name="alioth_touch_aim">Apuntatzeko sentikortasuna</string>
-    <string name="alioth_touch_aim_summary">0: firmwarearen balio lehenetsia. 1–5 mailek apuntatzean ukipen-erantzuna doitzen dute.</string>
     <string name="alioth_touch_stability">Ukitzeen egonkortasuna</string>
-    <string name="alioth_touch_stability_summary">0: firmwarearen balio lehenetsia. 1–5 mailek ukitzeen egonkortasuna doitzen dute.</string>
-    <string name="alioth_touch_expert">Ukipen-aurrezarpena</string>
-    <string name="alioth_touch_expert_summary">0: banakako kontrolak. 1–3 aurrezarpenek erantzuna, sentikortasuna, apuntatzeko sentikortasuna eta ukitzeen egonkortasuna ordezten dituzte; ertzen iragazketa bereiz mantentzen da.</string>
     <string name="misound_preset_custom">Pertsonalizatua</string>
     <string name="misound_custom_title">Ekualizadore pertsonalizatua</string>
     <string name="misound_custom_summary">Sortu zeure zazpi bandako kurba. Beste aurrezarpen batera aldatzean gordeta mantentzen da.</string>

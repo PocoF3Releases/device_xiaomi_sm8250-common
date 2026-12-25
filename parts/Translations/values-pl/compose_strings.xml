@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Tryb ręczny · główne regulacje</string>
     <string name="touch_controls_mode_group">Główne ustawienie</string>
     <string name="touch_controls_mode_help">Ustawienie wstępne zastępuje razem reakcję, czułość, celowanie i stabilność dotknięcia. Ustawienia ręczne pozostają zapisane na później. Ochrona krawędzi działa oddzielnie w każdym trybie.</string>
-    <string name="touch_controls_mode_help_title">Wybierz jedną metodę strojenia</string>
     <string name="touch_controls_mode_title">Tryb regulacji dotykowej</string>
     <string name="touch_controls_preset_one">Wstępne oprogramowanie sprzętowe 1</string>
     <string name="touch_controls_preset_three">Wstępne oprogramowanie sprzętowe 3</string>

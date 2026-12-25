@@ -2,11 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="alioth_touch_aim">"Unyeti wa kulenga"</string>
-    <string name="alioth_touch_aim_summary">"0: chaguo-msingi la programu dhibiti. Viwango vya 1–5 hubadilisha mwitikio wa mguso wa kulenga."</string>
-    <string name="alioth_touch_expert">"Mpangilio wa mguso"</string>
-    <string name="alioth_touch_expert_summary">"0: vidhibiti binafsi. Mipangilio ya 1–3 hubadilisha mwitikio, unyeti, unyeti wa kulenga na uthabiti wa kugusa; uchujaji wa kingo unabaki tofauti."</string>
     <string name="alioth_touch_stability">"Uthabiti wa kugusa"</string>
-    <string name="alioth_touch_stability_summary">"0: chaguo-msingi la programu dhibiti. Viwango vya 1–5 hubadilisha uthabiti wa kugusa."</string>
     <string name="clear_speaker_description">"Cheza sauti ya kusafisha huku spika ikielekea chini. Kwa vumbi sugu, rudia mara chache huku ukisogeza simu taratibu.\n\nOndoa vipokea sauti kabla ya kuanza."</string>
     <string name="clear_speaker_summary">"Cheza sauti ya kusafisha spika kwa sekunde 30"</string>
     <string name="clear_speaker_title">"Safisha spika"</string>
@@ -20,7 +16,6 @@
     <string name="hbm_mode_summary">"Ruhusu mwangaza wa juu wa skrini ili kuonekana vizuri kwenye jua kali. Hutumia nishati zaidi."</string>
     <string name="hbm_mode_title">"Hali ya mwangaza wa juu"</string>
     <string name="misound_apply_failed">"Imeshindwa kutumia mipangilio ya MiSound. Tafadhali jaribu tena."</string>
-    <string name="misound_enable">"Washa"</string>
     <string name="misound_eq_enabled_summary">"Tumia mpangilio uliochaguliwa. Kuzima huhifadhi mpangilio na kutumia mwitikio tambarare wa EQ."</string>
     <string name="misound_eq_enabled_title">"Kisawazisha"</string>
     <string name="misound_headset_title">"Aina ya vipokea sauti"</string>
@@ -47,8 +42,6 @@
     <string name="misound_preset_soft_treble">"Sauti za juu laini"</string>
     <string name="misound_preset_title">"Mpangilio"</string>
     <string name="misound_preset_treble_reduction">"Kupunguza sauti za juu"</string>
-    <string name="misound_speaker_summary">"Uchakataji wa spika hufuata njia ya sauti inayotumika na uwezo wa mtengenezaji. Wasifu wa vipokea sauti ulio chini unatumika kwa vipokea sauti; hauchagui hali ya spika."</string>
-    <string name="misound_speaker_title">"Toleo la sauti la spika"</string>
     <string name="misound_summary">"Boresha ubora wa sauti"</string>
     <string name="misound_unavailable">"MiSound haipatikani kwa muda"</string>
     <string name="music_headset_scenario_intelligent">"Mahiri"</string>
@@ -73,10 +66,8 @@
     <string name="thermal_summary">"Sera za joto za Xiaomi za mfumo na za kila programu"</string>
     <string name="thermal_sustained_gaming">"Michezo ya muda mrefu"</string>
     <string name="thermal_system_default">"Wasifu wa mfumo"</string>
-    <string name="thermal_system_default_summary">"Tumia wasifu uliochaguliwa hapo juu"</string>
     <string name="thermal_system_profile_title">"Wasifu wa mfumo"</string>
     <string name="thermal_title">"Wasifu wa joto"</string>
-    <string name="touch_control_title">"Vidhibiti vya mguso vya michezo"</string>
     <string name="touch_controls_active_summary">"Hutumika wakati programu hii iko mbele. Kuondoka kwenye programu au kuzima skrini hurejesha tabia ya kawaida ya mguso."</string>
     <string name="touch_controls_active_title">"Urekebishaji kwa kila programu umewashwa"</string>
     <string name="touch_controls_advanced_group">"Kwa mkono · marekebisho madogo"</string>
@@ -89,7 +80,6 @@
     <string name="touch_controls_manual_group">"Kwa mkono · marekebisho makuu"</string>
     <string name="touch_controls_mode_group">"Mpangilio mkuu"</string>
     <string name="touch_controls_mode_help">"Mpangilio uliotayarishwa hubadilisha mwitikio, unyeti, kulenga na uthabiti wa kugusa pamoja. Mipangilio ya kuweka mwenyewe hubaki imehifadhiwa kwa baadaye. Ulinzi wa kingo hufanya kazi kando katika hali zote mbili."</string>
-    <string name="touch_controls_mode_help_title">"Chagua njia moja ya urekebishaji"</string>
     <string name="touch_controls_mode_title">"Hali ya urekebishaji"</string>
     <string name="touch_controls_preset_one">"Mpangilio wa programu dhibiti 1"</string>
     <string name="touch_controls_preset_three">"Mpangilio wa programu dhibiti 3"</string>
@@ -105,10 +95,7 @@
     <string name="touch_controls_unavailable_summary">"Huduma ya mguso haikutoa masafa halali ya vidhibiti. Fungua ukurasa huu tena ili kujaribu."</string>
     <string name="touch_controls_unavailable_title">"Vidhibiti vya mguso havipatikani"</string>
     <string name="touch_game_mode_title">"Tumia vidhibiti vya mguso vya michezo"</string>
-    <string name="touch_resistant_summary">"Punguza unyeti wa kingo ili kuzuia miguso ya bahati mbaya"</string>
     <string name="touch_resistant_title">"Ukinzani wa kingo"</string>
-    <string name="touch_response_summary">"Rekebisha mwitikio wa kugusa kwa programu iliyochaguliwa"</string>
     <string name="touch_response_title">"Mwitikio wa mguso"</string>
-    <string name="touch_sensitivity_summary">"Rekebisha unyeti wa miguso ya kurudiwa"</string>
     <string name="touch_sensitivity_title">"Unyeti wa mguso"</string>
 </resources>

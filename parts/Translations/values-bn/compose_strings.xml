@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">ম্যানুয়াল মোড · প্রধান সমন্বয়</string>
     <string name="touch_controls_mode_group">প্রধান সেটিং</string>
     <string name="touch_controls_mode_help">একটি প্রিসেট প্রতিক্রিয়া, সংবেদনশীলতা, লক্ষ্য এবং ট্যাপ স্থায়িত্ব একসাথে প্রতিস্থাপন করে। ম্যানুয়াল সেটিংস পরবর্তী সময়ের জন্য সংরক্ষিত থাকে। প্রান্ত সুরক্ষা উভয় মোডে আলাদাভাবে কাজ করে।</string>
-    <string name="touch_controls_mode_help_title">একটি টিউনিং পদ্ধতি বেছে নিন</string>
     <string name="touch_controls_mode_title">টাচ অ্যাডজাস্টমেন্ট মোড</string>
     <string name="touch_controls_preset_one">ফার্মওয়্যার প্রিসেট 1</string>
     <string name="touch_controls_preset_three">ফার্মওয়্যার প্রিসেট 3</string>

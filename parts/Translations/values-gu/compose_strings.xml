@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">મેન્યુઅલ મોડ · મુખ્ય ગોઠવણો</string>
     <string name="touch_controls_mode_group">મુખ્ય સેટિંગ</string>
     <string name="touch_controls_mode_help">પ્રીસેટ પ્રતિભાવ, સંવેદનશીલતા, લક્ષ્ય અને ટેપ સ્થિરતાને એકસાથે બદલે છે. મેન્યુઅલ સેટિંગ્સ પછીથી સાચવવામાં આવે છે. એજ પ્રોટેક્શન બંને મોડમાં અલગથી કામ કરે છે.</string>
-    <string name="touch_controls_mode_help_title">એક ટ્યુનિંગ પદ્ધતિ પસંદ કરો</string>
     <string name="touch_controls_mode_title">ટચ એડજસ્ટમેન્ટ મોડ</string>
     <string name="touch_controls_preset_one">ફર્મવેર પ્રીસેટ 1</string>
     <string name="touch_controls_preset_three">ફર્મવેર પ્રીસેટ 3</string>

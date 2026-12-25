@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Omgå MiSound midlertidig under samtaler og talekommunikasjon, og gjenopprett det deretter automatisk."</string>
     <string name="misound_paused_for_calls">"Pauset for talekommunikasjon"</string>
     <string name="misound_summary">"Forbedre lydkvaliteten"</string>
-    <string name="misound_enable">"Aktiver"</string>
     <string name="misound_headset_title">Type hovudtelefonar</string>
     <string name="misound_preset_title">"Førehandsinnstilling"</string>
     <string name="misound_hifi_summary">"Aktiver høyoppløst lydmodus på støtta enheter"</string>
@@ -26,7 +25,6 @@
     <string name="thermal_summary">"Xiaomi-termiske regler for systemet og per app"</string>
     <string name="thermal_system_profile_title">"Systemprofil"</string>
     <string name="thermal_system_default">"Systemprofil"</string>
-    <string name="thermal_system_default_summary">"Bruk profilen som er valt ovanfor"</string>
     <string name="thermal_normal">"Balansert"</string>
     <string name="thermal_calls">"Samtaler"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -34,14 +32,10 @@
     <string name="thermal_no_limits">"Minimal begrensning"</string>
     <string name="thermal_info_title">"Profilreferanse"</string>
     <string name="refresh_rate_tile_title">"Oppdateringsfrekvens"</string>
-    <string name="touch_control_title">"Berøringskontroller for spel"</string>
     <string name="touch_game_mode_title">"Bruk berøringskontroller for spel"</string>
     <string name="touch_response_title">"Berøringsrespons"</string>
-    <string name="touch_response_summary">"Juster trykkresponsen for den valde appen"</string>
     <string name="touch_sensitivity_title">"Berøringsfølsomhet"</string>
-    <string name="touch_sensitivity_summary">"Juster følsomheten for gjentekne trykk"</string>
     <string name="touch_resistant_title">"Kantmotstand"</string>
-    <string name="touch_resistant_summary">"Reduser kantfølsomheten for å hindra utilsiktede berøringer"</string>
     <string name="refresh_title">"Oppdateringsfrekvens per app"</string>
     <string name="refresh_summary">"Set maksimal oppdateringsfrekvens for hver app"</string>
     <string name="refresh_default">"Standard"</string>
@@ -71,15 +65,9 @@
     <string name="hbm_enable_summary_not_supported">"Modus for høy lysstyrke blir støtta ikkje av gjeldande kjerne"</string>
     <string name="misound_unavailable">"MiSound er midlertidig utilgjengelig"</string>
     <string name="misound_apply_failed">"Kunne ikkje bruke MiSound-innstillingane. Prøv på nytt."</string>
-    <string name="misound_speaker_title">"Høgtalarutgang"</string>
-    <string name="misound_speaker_summary">"Høgtalarbehandlingen følger den aktive lydruten og leverandørstøtten. Hovudtelefonprofilen nedanfor gjelder hovudtelefoner; den vel ikkje høgtalarmodus."</string>
     <string name="parts_apply_failed">"Kunne ikkje bruke denne innstillinga. Prøv på nytt."</string>
     <string name="alioth_touch_aim">Siktefølsemd</string>
-    <string name="alioth_touch_aim_summary">0: standard frå fastvara. Nivå 1–5 justerer berøringsresponsen ved sikting.</string>
     <string name="alioth_touch_stability">Trykkstabilitet</string>
-    <string name="alioth_touch_stability_summary">0: standard frå fastvara. Nivå 1–5 justerer trykkstabiliteten.</string>
-    <string name="alioth_touch_expert">Berøringsføreval</string>
-    <string name="alioth_touch_expert_summary">0: individuelle innstillingar. Føreval 1–3 erstattar respons, følsemd, siktefølsemd og trykkstabilitet; kantfiltrering er framleis separat.</string>
     <string name="misound_preset_custom">Eigendefinert</string>
     <string name="misound_custom_title">Eigendefinert equalizer</string>
     <string name="misound_custom_summary">Lag di eiga kurve med sju band. Ho vert teken vare på når du vel ei anna førehandsinnstilling.</string>

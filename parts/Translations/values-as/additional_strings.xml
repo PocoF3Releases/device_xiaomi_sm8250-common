@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"কল আৰু কণ্ঠ যোগাযোগৰ সময়ত MiSound সাময়িকভাৱে বাইপাছ কৰক, তাৰ পিছত স্বয়ংক্ৰিয়ভাৱে পুনৰুদ্ধাৰ কৰক।"</string>
     <string name="misound_paused_for_calls">"কণ্ঠ যোগাযোগৰ বাবে বিৰতিত আছে"</string>
     <string name="misound_summary">"অডিঅ’ৰ গুণমান উন্নত কৰক"</string>
-    <string name="misound_enable">"সক্ৰিয় কৰক"</string>
     <string name="misound_hifi_summary">"সমৰ্থিত ডিভাইচত উচ্চ-নিষ্ঠাৰ অডিঅ’ মোড সক্ৰিয় কৰক"</string>
     <string name="misound_preset_default">"ডিফল্ট"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"চিষ্টেম আৰু প্ৰতিটো এপৰ বাবে Xiaomi তাপীয় নীতি"</string>
     <string name="thermal_system_profile_title">"চিষ্টেম প্ৰ’ফাইল"</string>
     <string name="thermal_system_default">"চিষ্টেম প্ৰ’ফাইল"</string>
-    <string name="thermal_system_default_summary">"ওপৰত বাছি লোৱা প্ৰ’ফাইল ব্যৱহাৰ কৰক"</string>
     <string name="thermal_normal">"সামঞ্জস্যপূৰ্ণ"</string>
     <string name="thermal_calls">"কল"</string>
     <string name="thermal_camera">"কেমেৰা"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"সৰ্বনিম্ন থ্ৰটলিং"</string>
     <string name="thermal_info_title">"প্ৰ’ফাইল তথ্য"</string>
     <string name="refresh_rate_tile_title">"ৰিফ্ৰেছ ৰেট"</string>
-    <string name="touch_control_title">"গেম টাচ নিয়ন্ত্ৰণ"</string>
     <string name="touch_game_mode_title">"গেম টাচ নিয়ন্ত্ৰণ ব্যৱহাৰ কৰক"</string>
     <string name="touch_response_title">"টাচ প্ৰতিক্ৰিয়া"</string>
-    <string name="touch_response_summary">"নিৰ্বাচিত এপৰ বাবে টেপ প্ৰতিক্ৰিয়া সামঞ্জস্য কৰক"</string>
     <string name="touch_sensitivity_title">"টাচ সংবেদনশীলতা"</string>
-    <string name="touch_sensitivity_summary">"পুনৰাবৃত্তি টেপৰ সংবেদনশীলতা সামঞ্জস্য কৰক"</string>
     <string name="touch_resistant_title">"কাষ প্ৰতিৰোধ"</string>
-    <string name="touch_resistant_summary">"অনিচ্ছাকৃত টাচ ৰোধ কৰিবলৈ কাষৰ সংবেদনশীলতা কমাওক"</string>
     <string name="refresh_title">"প্ৰতি-এপ ৰিফ্ৰেছ ৰেট"</string>
     <string name="refresh_summary">"প্ৰতিটো এপৰ বাবে সৰ্বাধিক ৰিফ্ৰেছ ৰেট নিৰ্ধাৰণ কৰক"</string>
     <string name="refresh_default">"ডিফল্ট"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"বৰ্তমানৰ kernel-এ উচ্চ উজ্জ্বলতা মোড সমৰ্থন নকৰে"</string>
     <string name="misound_unavailable">"MiSound সাময়িকভাৱে উপলব্ধ নহয়"</string>
     <string name="misound_apply_failed">"MiSound ছেটিংছ প্ৰয়োগ কৰিব পৰা নগ’ল। পুনৰ চেষ্টা কৰক।"</string>
-    <string name="misound_speaker_title">"স্পীকাৰ আউটপুট"</string>
-    <string name="misound_speaker_summary">"স্পীকাৰ প্ৰচেছিং সক্ৰিয় অডিঅ’ ৰুট আৰু বিক্ৰেতাৰ সমৰ্থন অনুসৰণ কৰে। তলৰ হেডফোন প্ৰ’ফাইলটো হেডফোনত প্ৰযোজ্য; ই স্পীকাৰ মোড বাছি নলয়।"</string>
     <string name="parts_apply_failed">"এই ছেটিং প্ৰয়োগ কৰিব পৰা নগ’ল। পুনৰ চেষ্টা কৰক।"</string>
     <string name="alioth_touch_aim">নিশানা কৰাৰ সংবেদনশীলতা</string>
-    <string name="alioth_touch_aim_summary">0: ফাৰ্মৱেৰৰ অবিকল্পিত মান। 1–5 স্তৰে নিশানা কৰাৰ সময়ত স্পৰ্শৰ সঁহাৰি নিয়ন্ত্ৰণ কৰে।</string>
     <string name="alioth_touch_stability">টেপৰ স্থিৰতা</string>
-    <string name="alioth_touch_stability_summary">0: ফাৰ্মৱেৰৰ অবিকল্পিত মান। 1–5 স্তৰে টেপৰ স্থিৰতা নিয়ন্ত্ৰণ কৰে।</string>
-    <string name="alioth_touch_expert">স্পৰ্শৰ পূৰ্বনিৰ্ধাৰিত ছেটিং</string>
-    <string name="alioth_touch_expert_summary">0: পৃথক নিয়ন্ত্ৰণ। 1–3 পূৰ্বনিৰ্ধাৰিত ছেটিঙে সঁহাৰি, সংবেদনশীলতা, নিশানাৰ সংবেদনশীলতা আৰু টেপৰ স্থিৰতা সলনি কৰে; প্ৰান্তৰ ফিল্টাৰ পৃথক থাকে।</string>
     <string name="misound_preset_custom">নিজৰ মতে</string>
     <string name="misound_custom_title">নিজৰ মতে ইকুৱেলাইজাৰ</string>
     <string name="misound_custom_summary">নিজৰ সাত-বেণ্ডৰ বক্ৰৰেখা তৈয়াৰ কৰক। অন্য প্ৰিছেটলৈ সলনি কৰিলেও ই সংৰক্ষিত থাকে।</string>

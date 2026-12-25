@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Eskuzko modua · doikuntza nagusiak</string>
     <string name="touch_controls_mode_group">Ezarpen nagusia</string>
     <string name="touch_controls_mode_help">Aurrez ezarritako batek erantzuna, sentikortasuna, helburua eta kolpearen egonkortasuna batera ordezkatzen ditu. Eskuzko ezarpenak gerorako gordetzen dira. Ertz babesak modu batean zein bestean funtzionatzen du.</string>
-    <string name="touch_controls_mode_help_title">Aukeratu sintonizazio metodo bat</string>
     <string name="touch_controls_mode_title">Ukitu doikuntza modua</string>
     <string name="touch_controls_preset_one">Firmwarearen aurrezarpena 1</string>
     <string name="touch_controls_preset_three">Firmwarearen aurrezarpena 3</string>

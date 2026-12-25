@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Zənglər və səsli rabitə zamanı MiSound-u müvəqqəti keçin, sonra avtomatik bərpa edin."</string>
     <string name="misound_paused_for_calls">"Səsli rabitə üçün dayandırılıb"</string>
     <string name="misound_summary">"Səs keyfiyyətini yaxşılaşdır"</string>
-    <string name="misound_enable">"Aktiv et"</string>
     <string name="misound_hifi_summary">"Dəstəklənən cihazlarda yüksək dəqiqlik rejimini aktiv edin"</string>
     <string name="misound_preset_default">"Standart"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Xiaomi sistem və tətbiq üzrə termal siyasətləri"</string>
     <string name="thermal_system_profile_title">"Sistem profili"</string>
     <string name="thermal_system_default">"Sistem profili"</string>
-    <string name="thermal_system_default_summary">"Yuxarıda seçilmiş profildən istifadə edin"</string>
     <string name="thermal_normal">"Balanslı"</string>
     <string name="thermal_calls">"Zənglər"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"Minimal məhdudlaşdırma"</string>
     <string name="thermal_info_title">"Profil arayışı"</string>
     <string name="refresh_rate_tile_title">"Yeniləmə tezliyi"</string>
-    <string name="touch_control_title">"Oyun toxunma idarəetmələri"</string>
     <string name="touch_game_mode_title">"Oyun toxunma idarəetmələrindən istifadə et"</string>
     <string name="touch_response_title">"Toxunma reaksiyası"</string>
-    <string name="touch_response_summary">"Seçilmiş tətbiq üçün toxunma reaksiyasını tənzimlə"</string>
     <string name="touch_sensitivity_title">"Toxunma həssaslığı"</string>
-    <string name="touch_sensitivity_summary">"Təkrar toxunuşlar üçün həssaslığı tənzimlə"</string>
     <string name="touch_resistant_title">"Kənar müqaviməti"</string>
-    <string name="touch_resistant_summary">"Təsadüfi toxunuşların qarşısını almaq üçün kənar həssaslığını azalt"</string>
     <string name="refresh_title">"Tətbiq üzrə yeniləmə tezliyi"</string>
     <string name="refresh_summary">"Hər tətbiq üçün maksimum yeniləmə tezliyini təyin et"</string>
     <string name="refresh_default">"Standart"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"Yüksək parlaqlıq rejimi cari kernel tərəfindən dəstəklənmir"</string>
     <string name="misound_unavailable">"MiSound müvəqqəti olaraq əlçatan deyil"</string>
     <string name="misound_apply_failed">"MiSound parametrlərini tətbiq etmək mümkün olmadı. Yenidən cəhd edin."</string>
-    <string name="misound_speaker_title">"Dinamik çıxışı"</string>
-    <string name="misound_speaker_summary">"Dinamik emalı aktiv audio marşrutunu və istehsalçı dəstəyini izləyir. Aşağıdakı qulaqlıq profili qulaqlıqlara tətbiq olunur; dinamik rejimini seçmir."</string>
     <string name="parts_apply_failed">"Bu parametri tətbiq etmək mümkün olmadı. Yenidən cəhd edin."</string>
     <string name="alioth_touch_aim">Nişanalma həssaslığı</string>
-    <string name="alioth_touch_aim_summary">0: proqram təminatının standart dəyəri. 1–5 səviyyələri nişanalma zamanı toxunma reaksiyasını tənzimləyir.</string>
     <string name="alioth_touch_stability">Toxunuş sabitliyi</string>
-    <string name="alioth_touch_stability_summary">0: proqram təminatının standart dəyəri. 1–5 səviyyələri toxunuş sabitliyini tənzimləyir.</string>
-    <string name="alioth_touch_expert">Toxunma profili</string>
-    <string name="alioth_touch_expert_summary">0: ayrı idarəetmələr. 1–3 profilləri reaksiyanı, həssaslığı, nişanalma həssaslığını və toxunuş sabitliyini əvəz edir; kənar filtrləmə ayrı qalır.</string>
     <string name="misound_preset_custom">Fərdi</string>
     <string name="misound_custom_title">Fərdi ekvalayzer</string>
     <string name="misound_custom_summary">Öz yeddi zolaqlı əyrinizi yaradın. Başqa hazır ayara keçəndə saxlanılır.</string>

@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Med klici in glasovno komunikacijo začasno obide MiSound, nato pa ga samodejno obnovi."</string>
     <string name="misound_paused_for_calls">"Začasno ustavljeno zaradi glasovne komunikacije"</string>
     <string name="misound_summary">"Izboljšaj kakovost zvoka"</string>
-    <string name="misound_enable">"Omogoči"</string>
     <string name="misound_hifi_summary">"Omogoči način visoke zvestobe na podprtih napravah"</string>
     <string name="misound_preset_default">"Privzeto"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Sistemska in aplikacijska toplotna pravila Xiaomi"</string>
     <string name="thermal_system_profile_title">"Sistemski profil"</string>
     <string name="thermal_system_default">"Sistemski profil"</string>
-    <string name="thermal_system_default_summary">"Uporabi zgoraj izbrani profil"</string>
     <string name="thermal_normal">"Uravnoteženo"</string>
     <string name="thermal_calls">"Klici"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"Minimalno omejevanje"</string>
     <string name="thermal_info_title">"Referenca profilov"</string>
     <string name="refresh_rate_tile_title">"Hitrost osveževanja"</string>
-    <string name="touch_control_title">"Kontrolniki dotika za igre"</string>
     <string name="touch_game_mode_title">"Uporabi kontrolnike dotika za igre"</string>
     <string name="touch_response_title">"Odziv na dotik"</string>
-    <string name="touch_response_summary">"Prilagodi odziv na tap za izbrano aplikacijo"</string>
     <string name="touch_sensitivity_title">"Občutljivost na dotik"</string>
-    <string name="touch_sensitivity_summary">"Prilagodi občutljivost za ponavljajoče se dotike"</string>
     <string name="touch_resistant_title">"Odpornost robov"</string>
-    <string name="touch_resistant_summary">"Zmanjšaj občutljivost robov, da preprečiš nenamerne dotike"</string>
     <string name="refresh_title">"Hitrost osveževanja po aplikaciji"</string>
     <string name="refresh_summary">"Nastavi največjo hitrost osveževanja za vsako aplikacijo"</string>
     <string name="refresh_default">"Privzeto"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"Način visoke svetlosti ni podprt v trenutnem jedru"</string>
     <string name="misound_unavailable">"MiSound začasno ni na voljo"</string>
     <string name="misound_apply_failed">"Nastavitev MiSound ni bilo mogoče uporabiti. Poskusite znova."</string>
-    <string name="misound_speaker_title">"Izhod zvočnika"</string>
-    <string name="misound_speaker_summary">"Obdelava zvočnika sledi aktivni zvočni poti in podpori ponudnika. Spodnji profil slušalk velja za slušalke; ne izbere načina zvočnika."</string>
     <string name="parts_apply_failed">"Te nastavitve ni bilo mogoče uporabiti. Poskusite znova."</string>
     <string name="alioth_touch_aim">Občutljivost merjenja</string>
-    <string name="alioth_touch_aim_summary">0: privzeta vrednost vdelane programske opreme. Ravni 1–5 prilagodijo odziv na dotik pri merjenju.</string>
     <string name="alioth_touch_stability">Stabilnost dotikov</string>
-    <string name="alioth_touch_stability_summary">0: privzeta vrednost vdelane programske opreme. Ravni 1–5 prilagodijo stabilnost dotikov.</string>
-    <string name="alioth_touch_expert">Prednastavitev dotika</string>
-    <string name="alioth_touch_expert_summary">0: posamezne nastavitve. Prednastavitve 1–3 nadomestijo odziv, občutljivost, občutljivost merjenja in stabilnost dotikov; filtriranje robov ostane ločeno.</string>
     <string name="misound_preset_custom">Po meri</string>
     <string name="misound_custom_title">Izenačevalnik po meri</string>
     <string name="misound_custom_summary">Oblikujte lastno sedempasovno krivuljo. Ohrani se ob preklopu na drugo prednastavitev.</string>

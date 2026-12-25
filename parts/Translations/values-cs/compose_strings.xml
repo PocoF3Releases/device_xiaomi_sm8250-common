@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuální režim · hlavní nastavení</string>
     <string name="touch_controls_mode_group">Hlavní nastavení</string>
     <string name="touch_controls_mode_help">Předvolba nahrazuje odezvu, citlivost, míření a stabilitu klepnutí dohromady. Ruční nastavení zůstanou uložena na později. Ochrana hran funguje samostatně v obou režimech.</string>
-    <string name="touch_controls_mode_help_title">Vyberte jeden způsob ladění</string>
     <string name="touch_controls_mode_title">Režim dotykového nastavení</string>
     <string name="touch_controls_preset_one">Přednastavený firmware 1</string>
     <string name="touch_controls_preset_three">Přednastavený firmware 3</string>

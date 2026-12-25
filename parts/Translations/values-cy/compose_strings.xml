@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Modd llaw · prif addasiadau</string>
     <string name="touch_controls_mode_group">Prif leoliad</string>
     <string name="touch_controls_mode_help">Mae rhagosodiad yn disodli ymateb, sensitifrwydd, nod a sefydlogrwydd tap gyda\'i gilydd. Mae gosodiadau llaw yn cael eu cadw yn ddiweddarach. Mae amddiffyn ymyl yn gweithio ar wahân yn y naill fodd neu\'r llall.</string>
-    <string name="touch_controls_mode_help_title">Dewiswch un dull tiwnio</string>
     <string name="touch_controls_mode_title">Modd addasu cyffwrdd</string>
     <string name="touch_controls_preset_one">Rhagosodiad cadarnwedd 1</string>
     <string name="touch_controls_preset_three">Rhagosodiad cadarnwedd 3</string>

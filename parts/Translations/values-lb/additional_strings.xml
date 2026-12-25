@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"MiSound wärend Uriff a Sproochkommunikatioun temporär ëmgoen an duerno automatesch restauréieren."</string>
     <string name="misound_paused_for_calls">"Fir Sproochkommunikatioun pauséiert"</string>
     <string name="misound_summary">"Audioqualitéit verbesseren"</string>
-    <string name="misound_enable">"Aktivéieren"</string>
     <string name="misound_headset_title">Headset Typ</string>
     <string name="misound_preset_title">"Virastellung"</string>
     <string name="misound_hifi_summary">"Héichfidelitéitsmodus op ënnerstëtzten Apparater aktivéieren"</string>
@@ -26,7 +25,6 @@
     <string name="thermal_summary">"Xiaomi seng thermesch Richtlinne fir de System a pro App"</string>
     <string name="thermal_system_profile_title">"Systemprofil"</string>
     <string name="thermal_system_default">"Systemprofil"</string>
-    <string name="thermal_system_default_summary">"De Profil benotzen, deen uewen ausgewielt gouf"</string>
     <string name="thermal_normal">"Ausgeglach"</string>
     <string name="thermal_calls">"Uriff"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -34,14 +32,10 @@
     <string name="thermal_no_limits">"Minimal Drosselung"</string>
     <string name="thermal_info_title">"Profilreferenz"</string>
     <string name="refresh_rate_tile_title">"Erfrëschungsrate"</string>
-    <string name="touch_control_title">"Touch-Steierung fir Spiller"</string>
     <string name="touch_game_mode_title">"Touch-Steierung fir Spiller benotzen"</string>
     <string name="touch_response_title">"Touch-Reaktioun"</string>
-    <string name="touch_response_summary">"D'Tipp-Reaktioun fir déi gewielten App upassen"</string>
     <string name="touch_sensitivity_title">"Touch-Empfindlechkeet"</string>
-    <string name="touch_sensitivity_summary">"Empfindlechkeet fir widderholl Tippen upassen"</string>
     <string name="touch_resistant_title">"Randwidderstand"</string>
-    <string name="touch_resistant_summary">"Randempfindlechkeet reduzéieren, fir zoufälleg Beréierungen ze vermeiden"</string>
     <string name="refresh_title">"Erfrëschungsrate pro App"</string>
     <string name="refresh_summary">"Maximal Erfrëschungsrate fir all App astellen"</string>
     <string name="refresh_default">"Standard"</string>
@@ -71,15 +65,9 @@
     <string name="hbm_enable_summary_not_supported">"Den Héichhellegkeetsmodus gëtt vum aktuelle Kernel net ënnerstëtzt"</string>
     <string name="misound_unavailable">"MiSound ass temporär net verfügbar"</string>
     <string name="misound_apply_failed">"MiSound-Astellunge konnten net ugewannt ginn. Probéiert nach eng Kéier."</string>
-    <string name="misound_speaker_title">"Lautspriecherausgab"</string>
-    <string name="misound_speaker_summary">"D'Lautspriecherveraarbechtung follegt dem aktive Audiowee an der Hierstellerënnerstëtzung. De Kopfhörerprofil hei ënne gëllt fir Kopfhörer; e wielt kee Lautspriechermodus."</string>
     <string name="parts_apply_failed">"Dës Astellung konnt net ugewannt ginn. Probéiert nach eng Kéier."</string>
     <string name="alioth_touch_aim">Zilempfindlechkeet</string>
-    <string name="alioth_touch_aim_summary">0: Standardwäert vun der Firmware. Stufen 1–5 passen d’Touchreaktioun beim Zilen un.</string>
     <string name="alioth_touch_stability">Tippstabilitéit</string>
-    <string name="alioth_touch_stability_summary">0: Standardwäert vun der Firmware. Stufen 1–5 passen d’Tippstabilitéit un.</string>
-    <string name="alioth_touch_expert">Touchvirastellung</string>
-    <string name="alioth_touch_expert_summary">0: eenzel Astellungen. Virastellungen 1–3 ersetzen d’Reaktioun, d’Empfindlechkeet, d’Zilempfindlechkeet an d’Tippstabilitéit; d’Randfilterung bleift separat.</string>
     <string name="misound_preset_custom">Benotzerdefinéiert</string>
     <string name="misound_custom_title">Benotzerdefinéierten Equalizer</string>
     <string name="misound_custom_summary">Gestalt deng eege Kéier mat siwe Bänner. Si bleift gespäichert wann s du eng aner Virastellung auswiels.</string>

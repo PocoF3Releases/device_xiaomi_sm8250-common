@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">دستی موڈ · اہم ایڈجسٹمنٹ</string>
     <string name="touch_controls_mode_group">مرکزی ترتیب</string>
     <string name="touch_controls_mode_help">ایک پیش سیٹ ردعمل، حساسیت، مقصد اور ٹیپ استحکام کو ایک ساتھ بدل دیتا ہے۔ دستی ترتیبات بعد کے لیے محفوظ رہیں۔ کنارے کا تحفظ دونوں موڈ میں الگ سے کام کرتا ہے۔</string>
-    <string name="touch_controls_mode_help_title">ٹیوننگ کا ایک طریقہ منتخب کریں۔</string>
     <string name="touch_controls_mode_title">ٹچ ایڈجسٹمنٹ موڈ</string>
     <string name="touch_controls_preset_one">فرم ویئر پیش سیٹ 1</string>
     <string name="touch_controls_preset_three">فرم ویئر پری سیٹ 3</string>

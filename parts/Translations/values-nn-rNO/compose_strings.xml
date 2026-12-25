@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuelt · hovudjusteringar</string>
     <string name="touch_controls_mode_group">Hovudinnstilling</string>
     <string name="touch_controls_mode_help">Ei førehandsinnstilling erstattar respons, følsemd, sikting og trykkstabilitet samla. Dei manuelle innstillingane blir lagra til seinare. Kantvernet fungerer separat i begge modusane.</string>
-    <string name="touch_controls_mode_help_title">Vel éin justeringsmåte</string>
     <string name="touch_controls_mode_title">Justeringsmodus</string>
     <string name="touch_controls_preset_one">Fastvareprofil 1</string>
     <string name="touch_controls_preset_three">Fastvareprofil 3</string>

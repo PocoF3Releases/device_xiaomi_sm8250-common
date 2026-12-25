@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manueller Modus · Haupteinstellungen</string>
     <string name="touch_controls_mode_group">Haupteinstellung</string>
     <string name="touch_controls_mode_help">Eine Voreinstellung ersetzt Reaktion, Empfindlichkeit, Ziel und Tippstabilität zusammen. Manuelle Einstellungen bleiben für später gespeichert. Der Kantenschutz funktioniert in beiden Modi separat.</string>
-    <string name="touch_controls_mode_help_title">Wählen Sie eine Tuning-Methode</string>
     <string name="touch_controls_mode_title">Modus der Touch-Anpassung</string>
     <string name="touch_controls_preset_one">Firmware-Voreinstellung 1</string>
     <string name="touch_controls_preset_three">Firmware-Voreinstellung 3</string>

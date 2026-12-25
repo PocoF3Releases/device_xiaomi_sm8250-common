@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">მექანიკური რეჟიმი · ძირითადი კორექტირება</string>
     <string name="touch_controls_mode_group">მთავარი პარამეტრი</string>
     <string name="touch_controls_mode_help">წინასწარ დაყენებული ცვლის პასუხს, მგრძნობელობას, მიზანს და შეხების სტაბილურობას ერთად. მექანიკური პარამეტრები შენახული რჩება მოგვიანებით. კიდეების დაცვა მუშაობს ცალ-ცალკე ორივე რეჟიმში.</string>
-    <string name="touch_controls_mode_help_title">აირჩიეთ ერთი დაკონფიგურაციის მეთოდი</string>
     <string name="touch_controls_mode_title">შეხების რეგულირების რეჟიმი</string>
     <string name="touch_controls_preset_one">Firmware წინასწარ დაყენებული 1</string>
     <string name="touch_controls_preset_three">Firmware წინასწარ დაყენებული 3</string>

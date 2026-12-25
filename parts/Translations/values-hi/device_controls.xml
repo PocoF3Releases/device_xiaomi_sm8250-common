@@ -2,11 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="alioth_touch_aim">"निशाना लगाने की संवेदनशीलता"</string>
-    <string name="alioth_touch_aim_summary">"0: फ़र्मवेयर का डिफ़ॉल्ट. स्तर 1–5 निशाना लगाते समय टच प्रतिक्रिया बदलते हैं."</string>
-    <string name="alioth_touch_expert">"टच प्रीसेट"</string>
-    <string name="alioth_touch_expert_summary">"0: अलग-अलग नियंत्रण. प्रीसेट 1–3 प्रतिक्रिया, संवेदनशीलता, निशाने की संवेदनशीलता और टैप स्थिरता को बदलते हैं; किनारों की फ़िल्टरिंग अलग रहती है."</string>
     <string name="alioth_touch_stability">"टैप की स्थिरता"</string>
-    <string name="alioth_touch_stability_summary">"0: फ़र्मवेयर का डिफ़ॉल्ट. स्तर 1–5 टैप की स्थिरता बदलते हैं."</string>
     <string name="clear_speaker_description">"स्पीकर को नीचे की ओर रखकर सफ़ाई की ध्वनि चलाएँ. जमी हुई धूल के लिए फ़ोन को धीरे से हिलाते हुए कुछ बार दोहराएँ.\n\nशुरू करने से पहले हेडफ़ोन निकालें."</string>
     <string name="clear_speaker_summary">"स्पीकर साफ़ करने के लिए 30 सेकंड की ध्वनि चलाएँ"</string>
     <string name="clear_speaker_title">"स्पीकर साफ़ करें"</string>
@@ -20,7 +16,6 @@
     <string name="hbm_mode_summary">"सीधी धूप में बेहतर दृश्यता के लिए डिसप्ले की चमक बढ़ाने दें. इससे अधिक बिजली खर्च होती है."</string>
     <string name="hbm_mode_title">"अधिक चमक वाला मोड"</string>
     <string name="misound_apply_failed">"MiSound सेटिंग लागू नहीं की जा सकीं. फिर से कोशिश करें."</string>
-    <string name="misound_enable">"चालू करें"</string>
     <string name="misound_eq_enabled_summary">"चुना गया प्रीसेट लागू करें. इसे बंद करने पर सेव किया गया प्रीसेट बना रहता है और सपाट EQ कर्व इस्तेमाल होता है."</string>
     <string name="misound_eq_enabled_title">"इक्वलाइज़र"</string>
     <string name="misound_headset_title">"हेडसेट का प्रकार"</string>
@@ -47,8 +42,6 @@
     <string name="misound_preset_soft_treble">"हल्का ट्रेबल"</string>
     <string name="misound_preset_title">"प्रीसेट"</string>
     <string name="misound_preset_treble_reduction">"ट्रेबल घटाएँ"</string>
-    <string name="misound_speaker_summary">"स्पीकर की प्रोसेसिंग सक्रिय ऑडियो रूट और वेंडर के समर्थन पर निर्भर है. नीचे दिया हेडफ़ोन प्रोफ़ाइल हेडफ़ोन पर लागू होता है; यह स्पीकर मोड नहीं चुनता."</string>
-    <string name="misound_speaker_title">"स्पीकर आउटपुट"</string>
     <string name="misound_summary">"ऑडियो की गुणवत्ता बढ़ाएँ"</string>
     <string name="misound_unavailable">"MiSound कुछ समय के लिए उपलब्ध नहीं है"</string>
     <string name="music_headset_scenario_intelligent">"स्मार्ट"</string>
@@ -73,10 +66,8 @@
     <string name="thermal_summary">"सिस्टम और हर ऐप्लिकेशन के लिए Xiaomi की तापीय नीतियाँ"</string>
     <string name="thermal_sustained_gaming">"लंबे समय तक गेमिंग"</string>
     <string name="thermal_system_default">"सिस्टम प्रोफ़ाइल"</string>
-    <string name="thermal_system_default_summary">"ऊपर चुना गया प्रोफ़ाइल इस्तेमाल करें"</string>
     <string name="thermal_system_profile_title">"सिस्टम प्रोफ़ाइल"</string>
     <string name="thermal_title">"तापीय प्रोफ़ाइल"</string>
-    <string name="touch_control_title">"गेम के टच नियंत्रण"</string>
     <string name="touch_controls_active_summary">"इस ऐप्लिकेशन के फ़ोरग्राउंड में रहने तक लागू होते हैं. ऐप्लिकेशन छोड़ने या स्क्रीन बंद करने पर सामान्य टच व्यवहार बहाल होता है."</string>
     <string name="touch_controls_active_title">"हर ऐप्लिकेशन की ट्यूनिंग चालू है"</string>
     <string name="touch_controls_advanced_group">"मैन्युअल · बारीक समायोजन"</string>
@@ -89,7 +80,6 @@
     <string name="touch_controls_manual_group">"मैन्युअल · मुख्य समायोजन"</string>
     <string name="touch_controls_mode_group">"मुख्य सेटिंग"</string>
     <string name="touch_controls_mode_help">"प्रीसेट प्रतिक्रिया, संवेदनशीलता, निशाना और टैप स्थिरता को एक साथ बदलता है. मैन्युअल सेटिंग बाद के लिए सेव रहती हैं. दोनों मोड में किनारों की सुरक्षा अलग से काम करती है."</string>
-    <string name="touch_controls_mode_help_title">"ट्यूनिंग का एक तरीका चुनें"</string>
     <string name="touch_controls_mode_title">"ट्यूनिंग मोड"</string>
     <string name="touch_controls_preset_one">"फ़र्मवेयर प्रीसेट 1"</string>
     <string name="touch_controls_preset_three">"फ़र्मवेयर प्रीसेट 3"</string>
@@ -105,10 +95,7 @@
     <string name="touch_controls_unavailable_summary">"टच सेवा ने नियंत्रणों की मान्य रेंज नहीं दी. फिर कोशिश करने के लिए यह पेज दोबारा खोलें."</string>
     <string name="touch_controls_unavailable_title">"टच नियंत्रण उपलब्ध नहीं हैं"</string>
     <string name="touch_game_mode_title">"गेम के टच नियंत्रण इस्तेमाल करें"</string>
-    <string name="touch_resistant_summary">"अनचाहे टच रोकने के लिए किनारों की संवेदनशीलता घटाएँ"</string>
     <string name="touch_resistant_title">"किनारों का प्रतिरोध"</string>
-    <string name="touch_response_summary">"चुने गए ऐप्लिकेशन के लिए टैप की प्रतिक्रिया बदलें"</string>
     <string name="touch_response_title">"टच की प्रतिक्रिया"</string>
-    <string name="touch_sensitivity_summary">"बार-बार टैप की संवेदनशीलता बदलें"</string>
     <string name="touch_sensitivity_title">"टच संवेदनशीलता"</string>
 </resources>

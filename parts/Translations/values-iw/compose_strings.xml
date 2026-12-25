@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">מצב ידני · התאמות עיקריות</string>
     <string name="touch_controls_mode_group">הגדרה ראשית</string>
     <string name="touch_controls_mode_help">הגדרה מראש מחליפה את התגובה, הרגישות, הכוונה והיציבות יחד. הגדרות ידניות נשארות נשמרות למועד מאוחר יותר. הגנת קצה פועלת בנפרד בכל אחד מהמצבים.</string>
-    <string name="touch_controls_mode_help_title">בחר שיטת כוונון אחת</string>
     <string name="touch_controls_mode_title">מצב כוונון מגע</string>
     <string name="touch_controls_preset_one">קביעת קושחה מראש 1</string>
     <string name="touch_controls_preset_three">קביעת קושחה מראש 3</string>

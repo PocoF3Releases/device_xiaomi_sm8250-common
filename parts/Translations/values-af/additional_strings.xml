@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Omseil MiSound tydelik tydens oproepe en stemkommunikasie, en herstel dit daarna outomaties."</string>
     <string name="misound_paused_for_calls">"Gepouseer vir stemkommunikasie"</string>
     <string name="misound_summary">"Verbeter klankgehalte"</string>
-    <string name="misound_enable">"Aktiveer"</string>
     <string name="misound_headset_title">Tipe koptelefoon</string>
     <string name="misound_preset_title">"Voorafinstelling"</string>
     <string name="misound_hifi_summary">"Aktiveer hoëgetrouheidsmodus op ondersteunde toestelle"</string>
@@ -26,7 +25,6 @@
     <string name="thermal_summary">"Xiaomi se termiese beleide vir die stelsel en per toepassing"</string>
     <string name="thermal_system_profile_title">"Stelselprofiel"</string>
     <string name="thermal_system_default">"Stelselprofiel"</string>
-    <string name="thermal_system_default_summary">"Gebruik die profiel wat hierbo gekies is"</string>
     <string name="thermal_normal">"Gebalanseerd"</string>
     <string name="thermal_calls">"Oproepe"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -34,14 +32,10 @@
     <string name="thermal_no_limits">"Minimale versmoring"</string>
     <string name="thermal_info_title">"Profielverwysing"</string>
     <string name="refresh_rate_tile_title">"Verfristempo"</string>
-    <string name="touch_control_title">"Spel-aanraakbeheer"</string>
     <string name="touch_game_mode_title">"Gebruik spel-aanraakbeheer"</string>
     <string name="touch_response_title">"Aanraakreaksie"</string>
-    <string name="touch_response_summary">"Pas die tikreaksie vir die gekose toepassing aan"</string>
     <string name="touch_sensitivity_title">"Aanraaksensitiwiteit"</string>
-    <string name="touch_sensitivity_summary">"Pas sensitiwiteit vir herhaalde tikke aan"</string>
     <string name="touch_resistant_title">"Randweerstand"</string>
-    <string name="touch_resistant_summary">"Verminder randsensitiwiteit om toevallige aanrakinge te voorkom"</string>
     <string name="refresh_title">"Verfristempo per toepassing"</string>
     <string name="refresh_summary">"Stel die maksimum verfristempo vir elke toepassing"</string>
     <string name="refresh_default">"Verstek"</string>
@@ -71,15 +65,9 @@
     <string name="hbm_enable_summary_not_supported">"Hoëhelderheidsmodus word nie deur die huidige kern ondersteun nie"</string>
     <string name="misound_unavailable">"MiSound is tydelik nie beskikbaar nie"</string>
     <string name="misound_apply_failed">"Kon nie MiSound-instellings toepas nie. Probeer weer."</string>
-    <string name="misound_speaker_title">"Luidsprekeruitset"</string>
-    <string name="misound_speaker_summary">"Luidsprekerverwerking volg die aktiewe oudioroete en verkoperondersteuning. Die oorfoneprofiel hieronder geld vir oorfone; dit kies nie ’n luidsprekermodus nie."</string>
     <string name="parts_apply_failed">"Kon nie hierdie instelling toepas nie. Probeer weer."</string>
     <string name="alioth_touch_aim">Miksensitiwiteit</string>
-    <string name="alioth_touch_aim_summary">0: fermwareverstek. Vlakke 1–5 pas die raakreaksie tydens mik aan.</string>
     <string name="alioth_touch_stability">Tikstabiliteit</string>
-    <string name="alioth_touch_stability_summary">0: fermwareverstek. Vlakke 1–5 pas tikstabiliteit aan.</string>
-    <string name="alioth_touch_expert">Raakvoorinstelling</string>
-    <string name="alioth_touch_expert_summary">0: afsonderlike kontroles. Voorinstellings 1–3 vervang reaksie, sensitiwiteit, miksensitiwiteit en tikstabiliteit; randfiltrering bly afsonderlik.</string>
     <string name="misound_preset_custom">Pasgemaak</string>
     <string name="misound_custom_title">Pasgemaakte gelykmaker</string>
     <string name="misound_custom_summary">Skep jou eie seweband-kurwe. Dit bly behoue wanneer jy na ’n ander voorafinstelling oorskakel.</string>

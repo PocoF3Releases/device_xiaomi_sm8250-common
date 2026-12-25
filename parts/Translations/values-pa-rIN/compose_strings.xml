@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">ਮੈਨੁਅਲ ਮੋਡ · ਮੁੱਖ ਵਿਵਸਥਾਵਾਂ</string>
     <string name="touch_controls_mode_group">ਮੁੱਖ ਸੈਟਿੰਗ</string>
     <string name="touch_controls_mode_help">ਇੱਕ ਪ੍ਰੀਸੈੱਟ ਜਵਾਬ, ਸੰਵੇਦਨਸ਼ੀਲਤਾ, ਉਦੇਸ਼ ਅਤੇ ਟੈਪ ਸਥਿਰਤਾ ਨੂੰ ਇਕੱਠੇ ਬਦਲਦਾ ਹੈ। ਮੈਨੁਅਲ ਸੈਟਿੰਗਾਂ ਬਾਅਦ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਰਹਿੰਦੀਆਂ ਹਨ। ਕਿਨਾਰੇ ਦੀ ਸੁਰੱਖਿਆ ਕਿਸੇ ਵੀ ਮੋਡ ਵਿੱਚ ਵੱਖਰੇ ਤੌਰ \'ਤੇ ਕੰਮ ਕਰਦੀ ਹੈ।</string>
-    <string name="touch_controls_mode_help_title">ਇੱਕ ਟਿਊਨਿੰਗ ਢੰਗ ਚੁਣੋ</string>
     <string name="touch_controls_mode_title">ਐਡਜਸਟਮੈਂਟ ਮੋਡ ਨੂੰ ਛੋਹਵੋ</string>
     <string name="touch_controls_preset_one">ਫਰਮਵੇਅਰ ਪ੍ਰੀਸੈਟ 1</string>
     <string name="touch_controls_preset_three">ਫਰਮਵੇਅਰ ਪ੍ਰੀਸੈਟ 3</string>

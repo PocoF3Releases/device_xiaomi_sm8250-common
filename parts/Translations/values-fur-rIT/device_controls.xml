@@ -2,11 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="alioth_touch_aim">"Sensibilitât de mire"</string>
-    <string name="alioth_touch_aim_summary">"0: valôr predefinît dal firmware. I nivei 1–5 a regolin la rispueste al toc pe mire."</string>
-    <string name="alioth_touch_expert">"Preimpostazion dal toc"</string>
-    <string name="alioth_touch_expert_summary">"0: controi singui. Lis preimpostazions 1–3 a sostituissin rispueste, sensibilitât, sensibilitât de mire e stabilitât dai tocs; il filtri dai ôrs al reste separât."</string>
     <string name="alioth_touch_stability">"Stabilitât dai tocs"</string>
-    <string name="alioth_touch_stability_summary">"0: valôr predefinît dal firmware. I nivei 1–5 a regolin la stabilitât dai tocs."</string>
     <string name="clear_speaker_description">"Riprodûs il ton di netisie cul altoparlant voltât in jù. Pe polvar persistente, torne a provâ cualchi volte movint il telefon cun delicatece.\n\nDisconet lis scufis prime di scomençâ."</string>
     <string name="clear_speaker_summary">"Riprodûs un ton di 30 seconts par netâ l’altoparlant"</string>
     <string name="clear_speaker_title">"Nete altoparlant"</string>
@@ -20,7 +16,6 @@
     <string name="hbm_mode_summary">"Permet une luminositât plui alte par viodi miôr sot de lûs direte dal soreli. Al consume plui energjie."</string>
     <string name="hbm_mode_title">"Modalitât di alte luminositât"</string>
     <string name="misound_apply_failed">"Impussibil aplicâ lis impostazions MiSound. Torne a provâ."</string>
-    <string name="misound_enable">"Ative"</string>
     <string name="misound_eq_enabled_summary">"Apliche la preimpostazion selezionade. Disativantle si conserve la preimpostazion salvade e si dopre une curve EQ plate."</string>
     <string name="misound_eq_enabled_title">"Ecualizadôr"</string>
     <string name="misound_headset_title">"Gjenar di scufis"</string>
@@ -47,8 +42,6 @@
     <string name="misound_preset_soft_treble">"Agûts morbids"</string>
     <string name="misound_preset_title">"Preimpostazion"</string>
     <string name="misound_preset_treble_reduction">"Riduzion dai agûts"</string>
-    <string name="misound_speaker_summary">"La elaborazion dal altoparlant e seguìs il percors audio atîf e il supuart dal produtôr. Il profîl des scufis chi sot al val pes scufis; nol selezione une modalitât dal altoparlant."</string>
-    <string name="misound_speaker_title">"Jessude dal altoparlant"</string>
     <string name="misound_summary">"Miore la cualitât audio"</string>
     <string name="misound_unavailable">"MiSound nol è disponibil par un moment"</string>
     <string name="music_headset_scenario_intelligent">"Inteligjent"</string>
@@ -73,10 +66,8 @@
     <string name="thermal_summary">"Politichis termichis Xiaomi di sisteme e par aplicazion"</string>
     <string name="thermal_sustained_gaming">"Zûc prolungjât"</string>
     <string name="thermal_system_default">"Profîl di sisteme"</string>
-    <string name="thermal_system_default_summary">"Dopre il profîl selezionât parsore"</string>
     <string name="thermal_system_profile_title">"Profîl di sisteme"</string>
     <string name="thermal_title">"Profîi termics"</string>
-    <string name="touch_control_title">"Controi dal toc pai zûcs"</string>
     <string name="touch_controls_active_summary">"Aplicât intant che cheste aplicazion e je in prin plan. Lassant la aplicazion o distudant il schermi si torne al compuartament normâl dal toc."</string>
     <string name="touch_controls_active_title">"Regolazion par aplicazion ative"</string>
     <string name="touch_controls_advanced_group">"Manuâl · regolazions di precision"</string>
@@ -89,7 +80,6 @@
     <string name="touch_controls_manual_group">"Manuâl · regolazions principâls"</string>
     <string name="touch_controls_mode_group">"Impostazion principâl"</string>
     <string name="touch_controls_mode_help">"Une preimpostazion e sostituìs adun rispueste, sensibilitât, mire e stabilitât dai tocs. Lis impostazions manuâls a restin salvadis par dopo. La protezion dai ôrs e lavore separade in dutis dôs lis modalitâts."</string>
-    <string name="touch_controls_mode_help_title">"Sielç un metodi di regolazion"</string>
     <string name="touch_controls_mode_title">"Modalitât di regolazion"</string>
     <string name="touch_controls_preset_one">"Preimpostazion firmware 1"</string>
     <string name="touch_controls_preset_three">"Preimpostazion firmware 3"</string>
@@ -105,10 +95,7 @@
     <string name="touch_controls_unavailable_summary">"Il servizi dal toc nol à dât intervals valits pai controi. Torne a vierzi cheste pagjine par riprovâ."</string>
     <string name="touch_controls_unavailable_title">"I controi dal toc no son disponibii"</string>
     <string name="touch_game_mode_title">"Dopre i controi dal toc pai zûcs"</string>
-    <string name="touch_resistant_summary">"Ridûs la sensibilitât dai ôrs par evitâ tocs acidentâi"</string>
     <string name="touch_resistant_title">"Resistence dai ôrs"</string>
-    <string name="touch_response_summary">"Regole la rispueste ai tocs pe aplicazion selezionade"</string>
     <string name="touch_response_title">"Rispueste al toc"</string>
-    <string name="touch_sensitivity_summary">"Regole la sensibilitât pai tocs ripetûts"</string>
     <string name="touch_sensitivity_title">"Sensibilitât dal toc"</string>
 </resources>

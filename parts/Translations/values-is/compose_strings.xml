@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Handvirk stilling · aðalstillingar</string>
     <string name="touch_controls_mode_group">Aðalstilling</string>
     <string name="touch_controls_mode_help">Forstilling kemur í staðinn fyrir svörun, næmni, miða og slá stöðugleika saman. Handvirkar stillingar eru vistaðar síðar. Kantvörn virkar sérstaklega í báðum stillingum.</string>
-    <string name="touch_controls_mode_help_title">Veldu eina stillingaraðferð</string>
     <string name="touch_controls_mode_title">Snertistillingarstilling</string>
     <string name="touch_controls_preset_one">Fastbúnaðarforstilling 1</string>
     <string name="touch_controls_preset_three">Fastbúnaðarforstilling 3</string>

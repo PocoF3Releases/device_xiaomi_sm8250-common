@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Вручную · основные настройки</string>
     <string name="touch_controls_mode_group">Основная настройка</string>
     <string name="touch_controls_mode_help">Пресет одновременно заменяет отклик, чувствительность, прицеливание и стабильность касаний. Ручные настройки сохраняются для дальнейшего использования. Защита краёв работает отдельно в обоих режимах.</string>
-    <string name="touch_controls_mode_help_title">Выберите один способ настройки</string>
     <string name="touch_controls_mode_title">Режим настройки</string>
     <string name="touch_controls_preset_one">Пресет прошивки 1</string>
     <string name="touch_controls_preset_three">Пресет прошивки 3</string>

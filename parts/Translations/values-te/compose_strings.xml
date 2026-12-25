@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">మాన్యువల్ మోడ్ · ప్రధాన సర్దుబాట్లు</string>
     <string name="touch_controls_mode_group">ప్రధాన సెట్టింగ్</string>
     <string name="touch_controls_mode_help">ప్రీసెట్ ప్రతిస్పందన, సున్నితత్వం, లక్ష్యం మరియు ట్యాప్ స్థిరత్వాన్ని కలిపి భర్తీ చేస్తుంది. మాన్యువల్ సెట్టింగ్‌లు తర్వాత కోసం సేవ్ చేయబడతాయి. ఎడ్జ్ రక్షణ రెండు మోడ్‌లలో విడిగా పనిచేస్తుంది.</string>
-    <string name="touch_controls_mode_help_title">ఒక ట్యూనింగ్ పద్ధతిని ఎంచుకోండి</string>
     <string name="touch_controls_mode_title">టచ్ సర్దుబాటు మోడ్</string>
     <string name="touch_controls_preset_one">ఫర్మ్‌వేర్ ప్రీసెట్ 1</string>
     <string name="touch_controls_preset_three">ఫర్మ్‌వేర్ ప్రీసెట్ 3</string>

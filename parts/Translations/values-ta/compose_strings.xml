@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">கையேடு முறை · முக்கிய மாற்றங்கள்</string>
     <string name="touch_controls_mode_group">முக்கிய அமைப்பு</string>
     <string name="touch_controls_mode_help">முன்னமைவு பதில், உணர்திறன், நோக்கம் மற்றும் தட்டு நிலைத்தன்மை ஆகியவற்றை ஒன்றாக மாற்றுகிறது. கைமுறை அமைப்புகள் பின்னர் சேமிக்கப்படும். எட்ஜ் பாதுகாப்பு இரண்டு முறையிலும் தனித்தனியாக செயல்படுகிறது.</string>
-    <string name="touch_controls_mode_help_title">ஒரு டியூனிங் முறையைத் தேர்ந்தெடுக்கவும்</string>
     <string name="touch_controls_mode_title">தொடு சரிசெய்தல் முறை</string>
     <string name="touch_controls_preset_one">நிலைபொருள் முன்னமைவு 1</string>
     <string name="touch_controls_preset_three">நிலைபொருள் முன்னமைவு 3</string>

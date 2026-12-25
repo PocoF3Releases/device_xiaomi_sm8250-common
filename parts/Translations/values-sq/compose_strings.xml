@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Modaliteti manual · rregullimet kryesore</string>
     <string name="touch_controls_mode_group">Cilësimi kryesor</string>
     <string name="touch_controls_mode_help">Një paracaktim zëvendëson përgjigjen, ndjeshmërinë, synimin dhe stabilitetin e prekjes së bashku. Cilësimet manuale mbeten të ruajtura për më vonë. Mbrojtja e skajeve funksionon veçmas në secilin modalitet.</string>
-    <string name="touch_controls_mode_help_title">Zgjidhni një metodë akordimi</string>
     <string name="touch_controls_mode_title">Modaliteti i rregullimit me prekje</string>
     <string name="touch_controls_preset_one">Paracaktimi i firmuerit 1</string>
     <string name="touch_controls_preset_three">Paracaktimi i firmuerit 3</string>

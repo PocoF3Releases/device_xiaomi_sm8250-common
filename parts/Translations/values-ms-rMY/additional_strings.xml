@@ -7,7 +7,6 @@
     <string name="misound_paused_for_calls">"Dijeda untuk komunikasi suara"</string>
     <string name="device_settings_app_name">Tetapan peranti</string>
     <string name="misound_summary">"Tingkatkan kualiti audio"</string>
-    <string name="misound_enable">"Dayakan"</string>
     <string name="misound_hifi_summary">"Dayakan mod fideliti tinggi pada peranti yang disokong"</string>
     <string name="misound_preset_default">"Lalai"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -16,7 +15,6 @@
     <string name="thermal_summary">"Dasar terma Xiaomi untuk sistem dan setiap aplikasi"</string>
     <string name="thermal_system_profile_title">"Profil sistem"</string>
     <string name="thermal_system_default">"Profil sistem"</string>
-    <string name="thermal_system_default_summary">"Gunakan profil yang dipilih di atas"</string>
     <string name="thermal_normal">"Seimbang"</string>
     <string name="thermal_calls">"Panggilan"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -24,14 +22,10 @@
     <string name="thermal_no_limits">"Pendikitan minimum"</string>
     <string name="thermal_info_title">"Rujukan profil"</string>
     <string name="refresh_rate_tile_title">"Kadar segar semula"</string>
-    <string name="touch_control_title">"Kawalan sentuh permainan"</string>
     <string name="touch_game_mode_title">"Gunakan kawalan sentuh permainan"</string>
     <string name="touch_response_title">"Respons sentuhan"</string>
-    <string name="touch_response_summary">"Laraskan respons ketikan untuk aplikasi yang dipilih"</string>
     <string name="touch_sensitivity_title">"Kepekaan sentuhan"</string>
-    <string name="touch_sensitivity_summary">"Laraskan kepekaan untuk ketikan berulang"</string>
     <string name="touch_resistant_title">"Rintangan tepi"</string>
-    <string name="touch_resistant_summary">"Kurangkan kepekaan tepi untuk mengelakkan sentuhan tidak sengaja"</string>
     <string name="refresh_title">"Kadar segar semula setiap aplikasi"</string>
     <string name="refresh_summary">"Tetapkan kadar segar semula maksimum untuk setiap aplikasi"</string>
     <string name="refresh_default">"Lalai"</string>
@@ -61,15 +55,9 @@
     <string name="hbm_enable_summary_not_supported">"Mod kecerahan tinggi tidak disokong oleh kernel semasa"</string>
     <string name="misound_unavailable">"MiSound tidak tersedia buat sementara waktu"</string>
     <string name="misound_apply_failed">"Tetapan MiSound tidak dapat digunakan. Sila cuba lagi."</string>
-    <string name="misound_speaker_title">"Output pembesar suara"</string>
-    <string name="misound_speaker_summary">"Pemprosesan pembesar suara mengikut laluan audio aktif dan sokongan vendor. Profil fon kepala di bawah digunakan pada fon kepala; ia tidak memilih mod pembesar suara."</string>
     <string name="parts_apply_failed">"Tetapan ini tidak dapat digunakan. Sila cuba lagi."</string>
     <string name="alioth_touch_aim">Kepekaan membidik</string>
-    <string name="alioth_touch_aim_summary">0: lalai perisian tegar. Tahap 1–5 melaraskan respons sentuhan semasa membidik.</string>
     <string name="alioth_touch_stability">Kestabilan ketikan</string>
-    <string name="alioth_touch_stability_summary">0: lalai perisian tegar. Tahap 1–5 melaraskan kestabilan ketikan.</string>
-    <string name="alioth_touch_expert">Pratetap sentuhan</string>
-    <string name="alioth_touch_expert_summary">0: kawalan berasingan. Pratetap 1–3 menggantikan respons, kepekaan, kepekaan membidik dan kestabilan ketikan; penapisan tepi kekal berasingan.</string>
     <string name="misound_preset_custom">Tersuai</string>
     <string name="misound_custom_title">Penyama tersuai</string>
     <string name="misound_custom_summary">Bentuk lengkung tujuh jalur anda sendiri. Lengkung dikekalkan apabila anda beralih kepada pratetap lain.</string>

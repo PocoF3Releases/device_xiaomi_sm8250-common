@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuálny režim · hlavné nastavenia</string>
     <string name="touch_controls_mode_group">Hlavné nastavenie</string>
     <string name="touch_controls_mode_help">Predvoľba nahrádza odozvu, citlivosť, mierenie a stabilitu klepnutia. Manuálne nastavenia zostanú uložené na neskôr. Ochrana hrán funguje samostatne v oboch režimoch.</string>
-    <string name="touch_controls_mode_help_title">Vyberte jeden spôsob ladenia</string>
     <string name="touch_controls_mode_title">Dotykový režim nastavenia</string>
     <string name="touch_controls_preset_one">Prednastavený firmvér 1</string>
     <string name="touch_controls_preset_three">Prednastavený firmvér 3</string>

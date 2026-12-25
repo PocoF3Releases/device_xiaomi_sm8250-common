@@ -2,11 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="alioth_touch_aim">"ඉලක්ක කිරීමේ සංවේදීතාව"</string>
-    <string name="alioth_touch_aim_summary">"0: ෆර්ම්වෙයාර් පෙරනිමිය. මට්ටම් 1–5 ඉලක්ක කිරීමේ ස්පර්ශ ප්‍රතිචාරය වෙනස් කරයි."</string>
-    <string name="alioth_touch_expert">"ස්පර්ශ පෙරසැකසුම"</string>
-    <string name="alioth_touch_expert_summary">"0: තනි පාලන. පෙරසැකසුම් 1–3 ප්‍රතිචාරය, සංවේදීතාව, ඉලක්ක සංවේදීතාව සහ තට්ටු ස්ථායිතාව ප්‍රතිස්ථාපනය කරයි; දාර පෙරීම වෙනම පවතී."</string>
     <string name="alioth_touch_stability">"තට්ටු ස්ථායිතාව"</string>
-    <string name="alioth_touch_stability_summary">"0: ෆර්ම්වෙයාර් පෙරනිමිය. මට්ටම් 1–5 තට්ටු ස්ථායිතාව වෙනස් කරයි."</string>
     <string name="clear_speaker_description">"ස්පීකරය පහළට හරවා පිරිසිදු කිරීමේ නාදය වාදනය කරන්න. නොයන දූවිලි සඳහා දුරකථනය මෘදුව චලනය කරමින් කිහිප වරක් නැවත කරන්න.\n\nආරම්භ කිරීමට පෙර හෙඩ්ෆෝන් විසන්ධි කරන්න."</string>
     <string name="clear_speaker_summary">"තත්පර 30ක ස්පීකර් පිරිසිදු කිරීමේ නාදයක් වාදනය කරන්න"</string>
     <string name="clear_speaker_title">"ස්පීකරය පිරිසිදු කරන්න"</string>
@@ -20,7 +16,6 @@
     <string name="hbm_mode_summary">"සෘජු හිරු එළියේ හොඳින් දැකීමට සංදර්ශකයේ වැඩි දීප්තියට ඉඩ දෙන්න. වැඩි බලයක් වැය වේ."</string>
     <string name="hbm_mode_title">"ඉහළ දීප්ති ප්‍රකාරය"</string>
     <string name="misound_apply_failed">"MiSound සැකසුම් යෙදිය නොහැකි විය. නැවත උත්සාහ කරන්න."</string>
-    <string name="misound_enable">"සබල කරන්න"</string>
     <string name="misound_eq_enabled_summary">"තෝරාගත් පෙරසැකසුම යොදන්න. මෙය අක්‍රිය කළ විට සුරැකි පෙරසැකසුම තබා පැතලි EQ වක්‍රයක් භාවිත කරයි."</string>
     <string name="misound_eq_enabled_title">"සමකරනය"</string>
     <string name="misound_headset_title">"හෙඩ්සෙට් වර්ගය"</string>
@@ -47,8 +42,6 @@
     <string name="misound_preset_soft_treble">"මෘදු ඉහළ ස්වර"</string>
     <string name="misound_preset_title">"පෙරසැකසුම"</string>
     <string name="misound_preset_treble_reduction">"ඉහළ ස්වර අඩු කිරීම"</string>
-    <string name="misound_speaker_summary">"ස්පීකර් සැකසුම ක්‍රියාකාරී ශ්‍රව්‍ය මාර්ගය සහ නිෂ්පාදක සහාය අනුව ක්‍රියා කරයි. පහත හෙඩ්ෆෝන් පැතිකඩ හෙඩ්ෆෝන් සඳහා පමණි; එය ස්පීකර් ප්‍රකාරයක් තෝරන්නේ නැත."</string>
-    <string name="misound_speaker_title">"ස්පීකර් ප්‍රතිදානය"</string>
     <string name="misound_summary">"ශ්‍රව්‍ය තත්ත්වය වැඩිදියුණු කරන්න"</string>
     <string name="misound_unavailable">"MiSound තාවකාලිකව නොමැත"</string>
     <string name="music_headset_scenario_intelligent">"ස්මාර්ට්"</string>
@@ -73,10 +66,8 @@
     <string name="thermal_summary">"පද්ධතිය සහ එක් එක් යෙදුම සඳහා Xiaomi තාප ප්‍රතිපත්ති"</string>
     <string name="thermal_sustained_gaming">"දිගුකාලීන ක්‍රීඩා"</string>
     <string name="thermal_system_default">"පද්ධති පැතිකඩ"</string>
-    <string name="thermal_system_default_summary">"ඉහත තෝරාගත් පැතිකඩ භාවිත කරන්න"</string>
     <string name="thermal_system_profile_title">"පද්ධති පැතිකඩ"</string>
     <string name="thermal_title">"තාප පැතිකඩ"</string>
-    <string name="touch_control_title">"ක්‍රීඩා ස්පර්ශ පාලන"</string>
     <string name="touch_controls_active_summary">"මෙම යෙදුම පෙරබිමේ ඇති විට යෙදේ. යෙදුමෙන් ඉවත් වීම හෝ තිරය නිවා දැමීම සාමාන්‍ය ස්පර්ශ හැසිරීම නැවත ලබා දෙයි."</string>
     <string name="touch_controls_active_title">"එක් එක් යෙදුමට සුසර කිරීම සබලයි"</string>
     <string name="touch_controls_advanced_group">"අතින් · සියුම් ගැළපීම්"</string>
@@ -89,7 +80,6 @@
     <string name="touch_controls_manual_group">"අතින් · ප්‍රධාන ගැළපීම්"</string>
     <string name="touch_controls_mode_group">"ප්‍රධාන සැකසුම"</string>
     <string name="touch_controls_mode_help">"පෙරසැකසුමක් ප්‍රතිචාරය, සංවේදීතාව, ඉලක්ක කිරීම සහ තට්ටු ස්ථායිතාව එකට ප්‍රතිස්ථාපනය කරයි. අතින් සැකසුම් පසුව සඳහා සුරැකේ. දාර ආරක්ෂාව දෙකේම වෙනම ක්‍රියා කරයි."</string>
-    <string name="touch_controls_mode_help_title">"එක් සුසර කිරීමේ ක්‍රමයක් තෝරන්න"</string>
     <string name="touch_controls_mode_title">"සුසර කිරීමේ ප්‍රකාරය"</string>
     <string name="touch_controls_preset_one">"ෆර්ම්වෙයාර් පෙරසැකසුම 1"</string>
     <string name="touch_controls_preset_three">"ෆර්ම්වෙයාර් පෙරසැකසුම 3"</string>
@@ -105,10 +95,7 @@
     <string name="touch_controls_unavailable_summary">"ස්පර්ශ සේවාව වලංගු පාලන පරාස ලබා දුන්නේ නැත. නැවත උත්සාහ කිරීමට මෙම පිටුව නැවත විවෘත කරන්න."</string>
     <string name="touch_controls_unavailable_title">"ස්පර්ශ පාලන නොමැත"</string>
     <string name="touch_game_mode_title">"ක්‍රීඩා ස්පර්ශ පාලන භාවිත කරන්න"</string>
-    <string name="touch_resistant_summary">"අහඹු ස්පර්ශ වැළැක්වීමට දාර සංවේදීතාව අඩු කරන්න"</string>
     <string name="touch_resistant_title">"දාර ප්‍රතිරෝධය"</string>
-    <string name="touch_response_summary">"තෝරාගත් යෙදුමට තට්ටු ප්‍රතිචාරය ගළපන්න"</string>
     <string name="touch_response_title">"ස්පර්ශ ප්‍රතිචාරය"</string>
-    <string name="touch_sensitivity_summary">"නැවත තට්ටු කිරීමේ සංවේදීතාව ගළපන්න"</string>
     <string name="touch_sensitivity_title">"ස්පර්ශ සංවේදීතාව"</string>
 </resources>

@@ -2,11 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="alioth_touch_aim">"Ukuzwela kokukhomba"</string>
-    <string name="alioth_touch_aim_summary">"0: okuzenzakalelayo kwe-firmware. Amazinga 1–5 alungisa ukusabela kokuthinta lapho ukhomba."</string>
-    <string name="alioth_touch_expert">"Isethingi yokuthinta esethiwe"</string>
-    <string name="alioth_touch_expert_summary">"0: izilawuli ngazinye. Amasethingi 1–3 ashintsha ukusabela, ukuzwela, ukuzwela kokukhomba nokuzinza kokuthepha; ukuhlunga emaphethelweni kuhlala kuhlukile."</string>
     <string name="alioth_touch_stability">"Ukuzinza kokuthepha"</string>
-    <string name="alioth_touch_stability_summary">"0: okuzenzakalelayo kwe-firmware. Amazinga 1–5 alungisa ukuzinza kokuthepha."</string>
     <string name="clear_speaker_description">"Dlala ithoni yokuhlanza isipikha sibheke phansi. Ngothuli olunenkani, phinda izikhathi ezimbalwa ngenkathi unyakazisa ifoni ngobumnene.\n\nNqamula ama-headphone ngaphambi kokuqala."</string>
     <string name="clear_speaker_summary">"Dlala ithoni yokuhlanza isipikha yemizuzwana engu-30"</string>
     <string name="clear_speaker_title">"Hlanza isipikha"</string>
@@ -20,7 +16,6 @@
     <string name="hbm_mode_summary">"Vumela ukukhanya kwesibonisi okuphezulu ukuze sibonakale kangcono elangeni eliqondile. Kusebenzisa amandla engeziwe."</string>
     <string name="hbm_mode_title">"Imodi yokukhanya okuphezulu"</string>
     <string name="misound_apply_failed">"Ayikwazanga ukusebenzisa amasethingi e-MiSound. Sicela uzame futhi."</string>
-    <string name="misound_enable">"Vumela"</string>
     <string name="misound_eq_enabled_summary">"Sebenzisa isethingi ekhethiwe. Ukuyivala kugcina isethingi elondoloziwe bese kusebenzisa ijika le-EQ eliyisicaba."</string>
     <string name="misound_eq_enabled_title">"Isilinganisi somsindo"</string>
     <string name="misound_headset_title">"Uhlobo lwe-headset"</string>
@@ -47,8 +42,6 @@
     <string name="misound_preset_soft_treble">"Ama-treble athambile"</string>
     <string name="misound_preset_title">"Isethingi esethiwe"</string>
     <string name="misound_preset_treble_reduction">"Nciphisa ama-treble"</string>
-    <string name="misound_speaker_summary">"Ukucubungula kwesipikha kulandela umzila womsindo osebenzayo nokusekelwa komkhiqizi. Iphrofayela yama-headphone engezansi isebenza kuma-headphone; ayikhethi imodi yesipikha."</string>
-    <string name="misound_speaker_title">"Okukhipha isipikha"</string>
     <string name="misound_summary">"Thuthukisa ikhwalithi yomsindo"</string>
     <string name="misound_unavailable">"I-MiSound ayitholakali okwesikhashana"</string>
     <string name="music_headset_scenario_intelligent">"Okuhlakaniphile"</string>
@@ -73,10 +66,8 @@
     <string name="thermal_summary">"Izinqubomgomo zokushisa ze-Xiaomi zesistimu nezohlelo ngalunye"</string>
     <string name="thermal_sustained_gaming">"Ukudlala okuqhubekayo"</string>
     <string name="thermal_system_default">"Iphrofayela yesistimu"</string>
-    <string name="thermal_system_default_summary">"Sebenzisa iphrofayela ekhethwe ngenhla"</string>
     <string name="thermal_system_profile_title">"Iphrofayela yesistimu"</string>
     <string name="thermal_title">"Amaphrofayela okushisa"</string>
-    <string name="touch_control_title">"Izilawuli zokuthinta zemidlalo"</string>
     <string name="touch_controls_active_summary">"Zisebenza lapho lolu hlelo luphambili. Ukushiya uhlelo noma ukuvala isikrini kubuyisela ukuziphatha okuvamile kokuthinta."</string>
     <string name="touch_controls_active_title">"Ukulungisa uhlelo ngalunye kuvuliwe"</string>
     <string name="touch_controls_advanced_group">"Ngokwenza ngesandla · ukulungisa okuncane"</string>
@@ -89,7 +80,6 @@
     <string name="touch_controls_manual_group">"Ngokwenza ngesandla · ukulungisa okuyinhloko"</string>
     <string name="touch_controls_mode_group">"Isethingi eyinhloko"</string>
     <string name="touch_controls_mode_help">"Isethingi esethiwe ishintsha ukusabela, ukuzwela, ukukhomba nokuzinza kokuthepha ndawonye. Amasethingi enziwa ngesandla agcinelwa kamuva. Ukuvikelwa kwamaphethelo kusebenza ngokuhlukile kuzo zombili izindlela."</string>
-    <string name="touch_controls_mode_help_title">"Khetha indlela eyodwa yokulungisa"</string>
     <string name="touch_controls_mode_title">"Imodi yokulungisa"</string>
     <string name="touch_controls_preset_one">"Isethingi ye-firmware 1"</string>
     <string name="touch_controls_preset_three">"Isethingi ye-firmware 3"</string>
@@ -105,10 +95,7 @@
     <string name="touch_controls_unavailable_summary">"Isevisi yokuthinta ayinikezanga ububanzi obuvumelekile bezilawuli. Vula leli khasi futhi ukuze uzame kabusha."</string>
     <string name="touch_controls_unavailable_title">"Izilawuli zokuthinta azitholakali"</string>
     <string name="touch_game_mode_title">"Sebenzisa izilawuli zokuthinta zemidlalo"</string>
-    <string name="touch_resistant_summary">"Nciphisa ukuzwela emaphethelweni ukuze uvimbele ukuthinta ngephutha"</string>
     <string name="touch_resistant_title">"Ukumelana kwamaphethelo"</string>
-    <string name="touch_response_summary">"Lungisa ukusabela kokuthepha kohlelo olukhethiwe"</string>
     <string name="touch_response_title">"Ukusabela kokuthepha"</string>
-    <string name="touch_sensitivity_summary">"Lungisa ukuzwela kokuthepha okuphindwayo"</string>
     <string name="touch_sensitivity_title">"Ukuzwela kokuthinta"</string>
 </resources>

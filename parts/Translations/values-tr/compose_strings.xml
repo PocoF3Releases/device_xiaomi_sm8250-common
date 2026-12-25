@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuel mod · ana ayarlar</string>
     <string name="touch_controls_mode_group">Ana ayar</string>
     <string name="touch_controls_mode_help">Bir ön ayar, tepkinin, hassasiyetin, nişan almanın ve dokunma kararlılığının yerine geçer. Manuel ayarlar daha sonra kullanılmak üzere kayıtlı kalır. Kenar koruması her modda bağımsız çalışır.</string>
-    <string name="touch_controls_mode_help_title">Bir ayarlama yöntemi seçin</string>
     <string name="touch_controls_mode_title">Dokunmatik ayar modu</string>
     <string name="touch_controls_preset_one">Firmware ön ayarı 1</string>
     <string name="touch_controls_preset_three">Firmware ön ayarı 3</string>

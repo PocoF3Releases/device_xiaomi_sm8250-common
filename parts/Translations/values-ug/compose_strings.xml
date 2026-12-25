@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">قول ھالىتى · ئاساسلىق تەڭشەش</string>
     <string name="touch_controls_mode_group">ئاساسلىق تەڭشەك</string>
     <string name="touch_controls_mode_help">ئالدىنئالا ئىنكاس ، سەزگۈرلۈك ، نىشان ۋە چېكىشنىڭ مۇقىملىقىنى ئالماشتۇرىدۇ. قولدا تەڭشەش كېيىن ساقلىنىدۇ. قىرغاقنى قوغداش ھەر ئىككى ھالەتتە ئايرىم ئىشلەيدۇ.</string>
-    <string name="touch_controls_mode_help_title">بىر تەڭشەش ئۇسۇلىنى تاللاڭ</string>
     <string name="touch_controls_mode_title">چەكمە تەڭشەش ھالىتى</string>
     <string name="touch_controls_preset_one">Firmware preset 1</string>
     <string name="touch_controls_preset_three">Firmware preset 3</string>

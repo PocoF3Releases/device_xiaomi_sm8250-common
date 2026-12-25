@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">حالت دستی · تنظیمات اصلی</string>
     <string name="touch_controls_mode_group">تنظیم اصلی</string>
     <string name="touch_controls_mode_help">یک پیش تنظیم جایگزین پاسخ، حساسیت، هدف و ثبات ضربه زدن با هم می شود. تنظیمات دستی برای بعد ذخیره می شود. حفاظت لبه در هر دو حالت به طور جداگانه کار می کند.</string>
-    <string name="touch_controls_mode_help_title">یک روش تنظیم را انتخاب کنید</string>
     <string name="touch_controls_mode_title">حالت تنظیم را لمس کنید</string>
     <string name="touch_controls_preset_one">از پیش تعیین شده سیستم عامل 1</string>
     <string name="touch_controls_preset_three">از پیش تعیین شده سیستم عامل 3</string>

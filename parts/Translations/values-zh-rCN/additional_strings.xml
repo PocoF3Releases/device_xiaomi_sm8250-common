@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"在通话和语音通信期间临时绕过 MiSound，并在结束后自动恢复。"</string>
     <string name="misound_paused_for_calls">"已为语音通信暂停"</string>
     <string name="misound_summary">"提升音质"</string>
-    <string name="misound_enable">"启用"</string>
     <string name="misound_hifi_summary">"在受支持的设备上启用高保真模式"</string>
     <string name="misound_preset_default">"默认"</string>
     <string name="misound_preset_hiphop">"嘻哈"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"系统及每个应用的 Xiaomi 温控策略"</string>
     <string name="thermal_system_profile_title">"系统配置"</string>
     <string name="thermal_system_default">"系统配置"</string>
-    <string name="thermal_system_default_summary">"使用上方选择的配置"</string>
     <string name="thermal_normal">"均衡"</string>
     <string name="thermal_calls">"通话"</string>
     <string name="thermal_camera">"相机"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"最少限制"</string>
     <string name="thermal_info_title">"配置参考"</string>
     <string name="refresh_rate_tile_title">"刷新率"</string>
-    <string name="touch_control_title">"游戏触控"</string>
     <string name="touch_game_mode_title">"使用游戏触控"</string>
     <string name="touch_response_title">"触控响应"</string>
-    <string name="touch_response_summary">"调整所选应用的点击响应"</string>
     <string name="touch_sensitivity_title">"触控灵敏度"</string>
-    <string name="touch_sensitivity_summary">"调整连续点击的灵敏度"</string>
     <string name="touch_resistant_title">"边缘防误触"</string>
-    <string name="touch_resistant_summary">"降低边缘灵敏度以防止误触"</string>
     <string name="refresh_title">"每个应用的刷新率"</string>
     <string name="refresh_summary">"设置每个应用的最大刷新率"</string>
     <string name="refresh_default">"默认"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"当前内核不支持高亮度模式"</string>
     <string name="misound_unavailable">"MiSound 暂时不可用"</string>
     <string name="misound_apply_failed">"无法应用 MiSound 设置。请重试。"</string>
-    <string name="misound_speaker_title">"扬声器输出"</string>
-    <string name="misound_speaker_summary">"扬声器处理遵循当前音频路由和厂商支持情况。下方的耳机配置适用于耳机；它不会选择扬声器模式。"</string>
     <string name="parts_apply_failed">"无法应用此设置。请重试。"</string>
     <string name="alioth_touch_aim">瞄准灵敏度</string>
-    <string name="alioth_touch_aim_summary">0：固件默认值。1–5 级可调整瞄准时的触控响应。</string>
     <string name="alioth_touch_stability">点击稳定性</string>
-    <string name="alioth_touch_stability_summary">0：固件默认值。1–5 级可调整点击稳定性。</string>
-    <string name="alioth_touch_expert">触控预设</string>
-    <string name="alioth_touch_expert_summary">0：单独调整。预设 1–3 会替代响应、灵敏度、瞄准灵敏度和点击稳定性设置；边缘过滤仍独立设置。</string>
     <string name="misound_preset_custom">自定义</string>
     <string name="misound_custom_title">自定义均衡器</string>
     <string name="misound_custom_summary">调整自己的七段曲线。切换到其他预设时，此曲线仍会保留。</string>

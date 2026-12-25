@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Ročni način · glavne nastavitve</string>
     <string name="touch_controls_mode_group">Glavna nastavitev</string>
     <string name="touch_controls_mode_help">Prednastavitev nadomešča odziv, občutljivost, ciljanje in stabilnost dotika skupaj. Ročne nastavitve ostanejo shranjene za pozneje. Zaščita robov deluje ločeno v obeh načinih.</string>
-    <string name="touch_controls_mode_help_title">Izberite eno metodo uglaševanja</string>
     <string name="touch_controls_mode_title">Način prilagajanja na dotik</string>
     <string name="touch_controls_preset_one">Prednastavitev vdelane programske opreme 1</string>
     <string name="touch_controls_preset_three">Prednastavitev vdelane programske opreme 3</string>

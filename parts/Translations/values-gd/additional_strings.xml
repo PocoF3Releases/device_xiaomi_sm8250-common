@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Seachain MiSound gu sealach rè ghairmean agus conaltradh gutha, agus aisig e gu fèin-obrachail an dèidh sin."</string>
     <string name="misound_paused_for_calls">"Air a chur na stad airson conaltradh gutha"</string>
     <string name="misound_summary">"Leasaich càileachd na fuaime"</string>
-    <string name="misound_enable">"Cuir an comas"</string>
     <string name="misound_headset_title">Seòrsa headset</string>
     <string name="misound_preset_title">"Ro-shuidheachadh"</string>
     <string name="misound_hifi_summary">"Cuir modh fuaime àrd-dhìlseachd an comas air uidheaman ris a bheil taic"</string>
@@ -26,7 +25,6 @@
     <string name="thermal_summary">"Poileasaidhean teirmeach Xiaomi airson an t-siostaim agus gach aplacaid"</string>
     <string name="thermal_system_profile_title">"Pròifil an t-siostaim"</string>
     <string name="thermal_system_default">"Pròifil an t-siostaim"</string>
-    <string name="thermal_system_default_summary">"Cleachd a' phròifil a chaidh a thaghadh gu h-àrd"</string>
     <string name="thermal_normal">"Cothromach"</string>
     <string name="thermal_calls">"Gairmean"</string>
     <string name="thermal_camera">"Camara"</string>
@@ -34,14 +32,10 @@
     <string name="thermal_no_limits">"Cuingealachadh as lugha"</string>
     <string name="thermal_info_title">"Iomradh pròifil"</string>
     <string name="refresh_rate_tile_title">"Reat ùrachaidh"</string>
-    <string name="touch_control_title">"Smachdan suathaidh gheamannan"</string>
     <string name="touch_game_mode_title">"Cleachd smachdan suathaidh gheamannan"</string>
     <string name="touch_response_title">"Freagairt suathaidh"</string>
-    <string name="touch_response_summary">"Atharraich freagairt tap airson na h-aplacaid taghte"</string>
     <string name="touch_sensitivity_title">"Mothalachd suathaidh"</string>
-    <string name="touch_sensitivity_summary">"Atharraich mothalachd airson tapaichean a-rithist"</string>
     <string name="touch_resistant_title">"Seasmhachd oir"</string>
-    <string name="touch_resistant_summary">"Lùghdaich mothalachd an oir gus suathadh gun fhiosta a sheachnadh"</string>
     <string name="refresh_title">"Reat ùrachaidh gach aplacaid"</string>
     <string name="refresh_summary">"Suidhich an reat ùrachaidh as àirde airson gach aplacaid"</string>
     <string name="refresh_default">"Bun-roghainn"</string>
@@ -71,15 +65,9 @@
     <string name="hbm_enable_summary_not_supported">"Chan eil an kernel làithreach a' cur taic ris a' mhodh soilleireachd àrd"</string>
     <string name="misound_unavailable">"Chan eil MiSound ri fhaighinn an-dràsta"</string>
     <string name="misound_apply_failed">"Cha b' urrainn roghainnean MiSound a chur an sàs. Feuch ris a-rithist."</string>
-    <string name="misound_speaker_title">"Toradh glaodhaire"</string>
-    <string name="misound_speaker_summary">"Bidh giullachd a' ghlaodhaire a' leantainn na slighe fuaime gnìomhaiche agus taic an neach-reic. Tha pròifil nam fònaichean-cluaise gu h-ìosal a' buntainn ri fònaichean-cluaise; cha tagh e modh glaodhaire."</string>
     <string name="parts_apply_failed">"Cha b' urrainn an roghainn seo a chur an sàs. Feuch ris a-rithist."</string>
     <string name="alioth_touch_aim">Mothalachd amas</string>
-    <string name="alioth_touch_aim_summary">0: bun-roghainn an firmware. Atharraichidh ìrean 1–5 freagairt suathaidh nuair a tha thu ag amas.</string>
     <string name="alioth_touch_stability">Seasmhachd tapadh</string>
-    <string name="alioth_touch_stability_summary">0: bun-roghainn an firmware. Atharraichidh ìrean 1–5 seasmhachd tapadh.</string>
-    <string name="alioth_touch_expert">Ro-shuidheachadh suathaidh</string>
-    <string name="alioth_touch_expert_summary">0: smachdan fa leth. Cuiridh ro-shuidheachaidhean 1–3 freagairt, mothalachd, mothalachd amas agus seasmhachd tapadh nan àite; bidh sìoladh nan oirean air leth.</string>
     <string name="misound_preset_custom">Gnàthaichte</string>
     <string name="misound_custom_title">Cothromaiche gnàthaichte</string>
     <string name="misound_custom_summary">Cruthaich an lùb seachd bann agad fhèin. Thèid a cumail nuair a thaghas tu ro-shuidheachadh eile.</string>

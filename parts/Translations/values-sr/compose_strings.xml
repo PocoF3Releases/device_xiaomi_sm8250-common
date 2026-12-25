@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Ручни режим · главна подешавања</string>
     <string name="touch_controls_mode_group">Главна поставка</string>
     <string name="touch_controls_mode_help">Унапред подешена вредност замењује одзив, осетљивост, нишан и стабилност додира заједно. Ручна подешавања остају сачувана за касније. Заштита ивица ради одвојено у оба режима.</string>
-    <string name="touch_controls_mode_help_title">Изаберите један метод подешавања</string>
     <string name="touch_controls_mode_title">Режим подешавања додиром</string>
     <string name="touch_controls_preset_one">Пресет фирмвера 1</string>
     <string name="touch_controls_preset_three">Пресет фирмвера 3</string>

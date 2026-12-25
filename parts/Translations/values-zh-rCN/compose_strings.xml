@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">手动模式·主要调整</string>
     <string name="touch_controls_mode_group">主要设定</string>
     <string name="touch_controls_mode_help">预设取代了响应、灵敏度、瞄准和点击稳定性。保存手动设置供以后使用。边缘保护在任一模式下均单独工作。</string>
-    <string name="touch_controls_mode_help_title">选择一种调整方法</string>
     <string name="touch_controls_mode_title">触摸调节方式</string>
     <string name="touch_controls_preset_one">固件预设1</string>
     <string name="touch_controls_preset_three">固件预设3</string>

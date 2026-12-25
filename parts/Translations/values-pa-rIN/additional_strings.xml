@@ -7,7 +7,6 @@
     <string name="misound_paused_for_calls">"ਆਵਾਜ਼ ਸੰਚਾਰ ਲਈ ਰੋਕਿਆ ਗਿਆ"</string>
     <string name="device_settings_app_name">ਡਿਵਾਈਸ ਸੈਟਿੰਗਾਂ</string>
     <string name="misound_summary">"ਆਡੀਓ ਗੁਣਵੱਤਾ ਸੁਧਾਰੋ"</string>
-    <string name="misound_enable">"ਚਾਲੂ ਕਰੋ"</string>
     <string name="misound_hifi_summary">"ਸਮਰਥਿਤ ਡਿਵਾਈਸਾਂ ’ਤੇ ਉੱਚ-ਨਿਸ਼ਠਾ ਆਡੀਓ ਮੋਡ ਚਾਲੂ ਕਰੋ"</string>
     <string name="misound_preset_default">"ਡਿਫੌਲਟ"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -16,7 +15,6 @@
     <string name="thermal_summary">"ਸਿਸਟਮ ਅਤੇ ਹਰ ਐਪ ਲਈ Xiaomi ਥਰਮਲ ਨੀਤੀਆਂ"</string>
     <string name="thermal_system_profile_title">"ਸਿਸਟਮ ਪ੍ਰੋਫਾਈਲ"</string>
     <string name="thermal_system_default">"ਸਿਸਟਮ ਪ੍ਰੋਫਾਈਲ"</string>
-    <string name="thermal_system_default_summary">"ਉੱਪਰ ਚੁਣਿਆ ਪ੍ਰੋਫਾਈਲ ਵਰਤੋ"</string>
     <string name="thermal_normal">"ਸੰਤੁਲਿਤ"</string>
     <string name="thermal_calls">"ਕਾਲਾਂ"</string>
     <string name="thermal_camera">"ਕੈਮਰਾ"</string>
@@ -24,14 +22,10 @@
     <string name="thermal_no_limits">"ਘੱਟੋ-ਘੱਟ ਥਰੌਟਲਿੰਗ"</string>
     <string name="thermal_info_title">"ਪ੍ਰੋਫਾਈਲ ਹਵਾਲਾ"</string>
     <string name="refresh_rate_tile_title">"ਰਿਫ੍ਰੈਸ਼ ਰੇਟ"</string>
-    <string name="touch_control_title">"ਗੇਮ ਟਚ ਕੰਟਰੋਲ"</string>
     <string name="touch_game_mode_title">"ਗੇਮ ਟਚ ਕੰਟਰੋਲ ਵਰਤੋ"</string>
     <string name="touch_response_title">"ਟਚ ਪ੍ਰਤੀਕਿਰਿਆ"</string>
-    <string name="touch_response_summary">"ਚੁਣੀ ਐਪ ਲਈ ਟੈਪ ਪ੍ਰਤੀਕਿਰਿਆ ਅਨੁਕੂਲ ਕਰੋ"</string>
     <string name="touch_sensitivity_title">"ਟਚ ਸੰਵੇਦਨਸ਼ੀਲਤਾ"</string>
-    <string name="touch_sensitivity_summary">"ਵਾਰ-ਵਾਰ ਟੈਪ ਲਈ ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਅਨੁਕੂਲ ਕਰੋ"</string>
     <string name="touch_resistant_title">"ਕਿਨਾਰੇ ਦੀ ਰੋਕ"</string>
-    <string name="touch_resistant_summary">"ਅਣਚਾਹੇ ਟਚ ਰੋਕਣ ਲਈ ਕਿਨਾਰੇ ਦੀ ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਘਟਾਓ"</string>
     <string name="refresh_title">"ਹਰ ਐਪ ਲਈ ਰਿਫ੍ਰੈਸ਼ ਰੇਟ"</string>
     <string name="refresh_summary">"ਹਰ ਐਪ ਲਈ ਵੱਧ ਤੋਂ ਵੱਧ ਰਿਫ੍ਰੈਸ਼ ਰੇਟ ਸੈੱਟ ਕਰੋ"</string>
     <string name="refresh_default">"ਡਿਫੌਲਟ"</string>
@@ -61,15 +55,9 @@
     <string name="hbm_enable_summary_not_supported">"ਮੌਜੂਦਾ kernel ਉੱਚ ਚਮਕ ਮੋਡ ਨੂੰ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ"</string>
     <string name="misound_unavailable">"MiSound ਅਸਥਾਈ ਤੌਰ ’ਤੇ ਉਪਲਬਧ ਨਹੀਂ"</string>
     <string name="misound_apply_failed">"MiSound ਸੈਟਿੰਗਾਂ ਲਾਗੂ ਨਹੀਂ ਹੋ ਸਕੀਆਂ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"</string>
-    <string name="misound_speaker_title">"ਸਪੀਕਰ ਆਉਟਪੁੱਟ"</string>
-    <string name="misound_speaker_summary">"ਸਪੀਕਰ ਪ੍ਰੋਸੈਸਿੰਗ ਸਰਗਰਮ ਆਡੀਓ ਰੂਟ ਅਤੇ vendor ਸਮਰਥਨ ਦੀ ਪਾਲਣਾ ਕਰਦੀ ਹੈ। ਹੇਠਾਂ ਦਿੱਤਾ ਹੈੱਡਫੋਨ ਪ੍ਰੋਫਾਈਲ ਹੈੱਡਫੋਨ ’ਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ; ਇਹ ਸਪੀਕਰ ਮੋਡ ਨਹੀਂ ਚੁਣਦਾ।"</string>
     <string name="parts_apply_failed">"ਇਹ ਸੈਟਿੰਗ ਲਾਗੂ ਨਹੀਂ ਹੋ ਸਕੀ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"</string>
     <string name="alioth_touch_aim">ਨਿਸ਼ਾਨੇ ਦੀ ਸੰਵੇਦਨਸ਼ੀਲਤਾ</string>
-    <string name="alioth_touch_aim_summary">0: ਫਰਮਵੇਅਰ ਦਾ ਪੂਰਵ-ਨਿਰਧਾਰਤ ਮੁੱਲ। ਪੱਧਰ 1–5 ਨਿਸ਼ਾਨਾ ਲਾਉਂਦੇ ਸਮੇਂ ਛੋਹ ਦਾ ਪ੍ਰਤੀਕਰਮ ਬਦਲਦੇ ਹਨ।</string>
     <string name="alioth_touch_stability">ਟੈਪ ਦੀ ਸਥਿਰਤਾ</string>
-    <string name="alioth_touch_stability_summary">0: ਫਰਮਵੇਅਰ ਦਾ ਪੂਰਵ-ਨਿਰਧਾਰਤ ਮੁੱਲ। ਪੱਧਰ 1–5 ਟੈਪ ਦੀ ਸਥਿਰਤਾ ਬਦਲਦੇ ਹਨ।</string>
-    <string name="alioth_touch_expert">ਛੋਹ ਪ੍ਰੀਸੈੱਟ</string>
-    <string name="alioth_touch_expert_summary">0: ਵੱਖਰੇ ਕੰਟਰੋਲ। ਪ੍ਰੀਸੈੱਟ 1–3 ਪ੍ਰਤੀਕਰਮ, ਸੰਵੇਦਨਸ਼ੀਲਤਾ, ਨਿਸ਼ਾਨੇ ਦੀ ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਅਤੇ ਟੈਪ ਦੀ ਸਥਿਰਤਾ ਬਦਲਦੇ ਹਨ; ਕਿਨਾਰਿਆਂ ਦੀ ਫਿਲਟਰਿੰਗ ਵੱਖਰੀ ਰਹਿੰਦੀ ਹੈ।</string>
     <string name="misound_preset_custom">ਕਸਟਮ</string>
     <string name="misound_custom_title">ਕਸਟਮ ਇਕੁਅਲਾਈਜ਼ਰ</string>
     <string name="misound_custom_summary">ਆਪਣਾ ਸੱਤ-ਬੈਂਡ ਵਾਲਾ ਵਕਰ ਬਣਾਓ। ਕਿਸੇ ਹੋਰ ਪ੍ਰੀਸੈੱਟ ਉੱਤੇ ਜਾਣ ਤੋਂ ਬਾਅਦ ਵੀ ਇਹ ਸੰਭਾਲਿਆ ਰਹਿੰਦਾ ਹੈ।</string>

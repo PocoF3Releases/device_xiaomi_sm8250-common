@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Χειροκίνητη λειτουργία · κύριες ρυθμίσεις</string>
     <string name="touch_controls_mode_group">Κύρια ρύθμιση</string>
     <string name="touch_controls_mode_help">Μια προεπιλογή αντικαθιστά την απόκριση, την ευαισθησία, τη σταθερότητα του στόχου και το άγγιγμα μαζί. Οι μη αυτόματες ρυθμίσεις παραμένουν αποθηκευμένες για αργότερα. Η προστασία άκρων λειτουργεί ξεχωριστά σε οποιαδήποτε λειτουργία.</string>
-    <string name="touch_controls_mode_help_title">Επιλέξτε μία μέθοδο συντονισμού</string>
     <string name="touch_controls_mode_title">Λειτουργία ρύθμισης αφής</string>
     <string name="touch_controls_preset_one">Προκαθορισμένο υλικολογισμικό 1</string>
     <string name="touch_controls_preset_three">Προκαθορισμένο υλικολογισμικό 3</string>

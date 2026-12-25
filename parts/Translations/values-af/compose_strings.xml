@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Handmatige modus · hoofaanpassings</string>
     <string name="touch_controls_mode_group">Hoofinstelling</string>
     <string name="touch_controls_mode_help">\'n Voorinstelling vervang reaksie, sensitiwiteit, mik- en tikstabiliteit saam. Handmatige instellings bly gestoor vir later. Randbeskerming werk afsonderlik in enige modus.</string>
-    <string name="touch_controls_mode_help_title">Kies een stemmetode</string>
     <string name="touch_controls_mode_title">Raak aanpassingsmodus</string>
     <string name="touch_controls_preset_one">Firmware voorafinstelling 1</string>
     <string name="touch_controls_preset_three">Firmware voorafinstelling 3</string>

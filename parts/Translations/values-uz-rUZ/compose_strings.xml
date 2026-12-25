@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuel rejim · asosiy sozlashlar</string>
     <string name="touch_controls_mode_group">Asosiy sozlash</string>
     <string name="touch_controls_mode_help">Oldindan o\'rnatilgan javob, sezgirlik, nishon va tegish barqarorligini birgalikda almashtiradi. Qo\'lda sozlamalar keyinroq uchun saqlanadi. Chetlarni himoya qilish har ikkala rejimda ham alohida ishlaydi.</string>
-    <string name="touch_controls_mode_help_title">Bir sozlash usulini tanlang</string>
     <string name="touch_controls_mode_title">Sensorni sozlash rejimi</string>
     <string name="touch_controls_preset_one">Mikrodastur oldindan o\'rnatilgan 1</string>
     <string name="touch_controls_preset_three">Mikrodastur oldindan o\'rnatilgan 3</string>

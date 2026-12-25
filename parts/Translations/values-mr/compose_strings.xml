@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">मॅन्युअल मोड · मुख्य समायोजन</string>
     <string name="touch_controls_mode_group">मुख्य सेटिंग</string>
     <string name="touch_controls_mode_help">प्रीसेट प्रतिसाद, संवेदनशीलता, लक्ष्य आणि टॅप स्थिरता एकत्र बदलतो. मॅन्युअल सेटिंग्ज नंतरसाठी सेव्ह राहतील. काठ संरक्षण दोन्ही मोडमध्ये स्वतंत्रपणे कार्य करते.</string>
-    <string name="touch_controls_mode_help_title">एक ट्यूनिंग पद्धत निवडा</string>
     <string name="touch_controls_mode_title">समायोजन मोडला स्पर्श करा</string>
     <string name="touch_controls_preset_one">फर्मवेअर प्रीसेट 1</string>
     <string name="touch_controls_preset_three">फर्मवेअर प्रीसेट 3</string>

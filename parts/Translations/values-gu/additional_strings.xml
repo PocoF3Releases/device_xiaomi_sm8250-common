@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"કૉલ અને વૉઇસ સંચાર દરમિયાન MiSound ને તાત્કાલિક બાયપાસ કરો અને પછી આપમેળે પુનઃસ્થાપિત કરો."</string>
     <string name="misound_paused_for_calls">"વૉઇસ સંચાર માટે થોભાવેલું"</string>
     <string name="misound_summary">"ઑડિયો ગુણવત્તા વધારો"</string>
-    <string name="misound_enable">"સક્ષમ કરો"</string>
     <string name="misound_hifi_summary">"સપોર્ટેડ ડિવાઇસ પર ઉચ્ચ-નિષ્ઠા ઑડિયો મોડ સક્ષમ કરો"</string>
     <string name="misound_preset_default">"ડિફૉલ્ટ"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"સિસ્ટમ અને દરેક ઍપ માટે Xiaomi થર્મલ નીતિઓ"</string>
     <string name="thermal_system_profile_title">"સિસ્ટમ પ્રોફાઇલ"</string>
     <string name="thermal_system_default">"સિસ્ટમ પ્રોફાઇલ"</string>
-    <string name="thermal_system_default_summary">"ઉપર પસંદ કરેલી પ્રોફાઇલ વાપરો"</string>
     <string name="thermal_normal">"સંતુલિત"</string>
     <string name="thermal_calls">"કૉલ"</string>
     <string name="thermal_camera">"કૅમેરા"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"ન્યૂનતમ થ્રોટલિંગ"</string>
     <string name="thermal_info_title">"પ્રોફાઇલ સંદર્ભ"</string>
     <string name="refresh_rate_tile_title">"રિફ્રેશ રેટ"</string>
-    <string name="touch_control_title">"ગેમ ટચ નિયંત્રણો"</string>
     <string name="touch_game_mode_title">"ગેમ ટચ નિયંત્રણો વાપરો"</string>
     <string name="touch_response_title">"ટચ પ્રતિભાવ"</string>
-    <string name="touch_response_summary">"પસંદ કરેલી ઍપ માટે ટૅપ પ્રતિભાવ ગોઠવો"</string>
     <string name="touch_sensitivity_title">"ટચ સંવેદનશીલતા"</string>
-    <string name="touch_sensitivity_summary">"વારંવાર ટૅપ માટે સંવેદનશીલતા ગોઠવો"</string>
     <string name="touch_resistant_title">"કિનારી પ્રતિરોધ"</string>
-    <string name="touch_resistant_summary">"આકસ્મિક ટચ અટકાવવા કિનારી સંવેદનશીલતા ઘટાડો"</string>
     <string name="refresh_title">"દર ઍપ માટે રિફ્રેશ રેટ"</string>
     <string name="refresh_summary">"દરેક ઍપ માટે મહત્તમ રિફ્રેશ રેટ સેટ કરો"</string>
     <string name="refresh_default">"ડિફૉલ્ટ"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"વર્તમાન kernel ઊંચી બ્રાઇટનેસ મોડને સપોર્ટ કરતું નથી"</string>
     <string name="misound_unavailable">"MiSound અસ્થાયી રૂપે ઉપલબ્ધ નથી"</string>
     <string name="misound_apply_failed">"MiSound સેટિંગ્સ લાગુ કરી શકાઈ નહીં. ફરી પ્રયાસ કરો."</string>
-    <string name="misound_speaker_title">"સ્પીકર આઉટપુટ"</string>
-    <string name="misound_speaker_summary">"સ્પીકર પ્રોસેસિંગ સક્રિય ઑડિયો રૂટ અને વેન્ડર સપોર્ટને અનુસરે છે. નીચેની હેડફોન પ્રોફાઇલ હેડફોન પર લાગુ પડે છે; તે સ્પીકર મોડ પસંદ કરતી નથી."</string>
     <string name="parts_apply_failed">"આ સેટિંગ લાગુ કરી શકાયું નહીં. ફરી પ્રયાસ કરો."</string>
     <string name="alioth_touch_aim">નિશાન સાધવાની સંવેદનશીલતા</string>
-    <string name="alioth_touch_aim_summary">0: ફર્મવેરનું ડિફૉલ્ટ મૂલ્ય. સ્તર 1–5 નિશાન સાધતી વખતે સ્પર્શનો પ્રતિસાદ ગોઠવે છે.</string>
     <string name="alioth_touch_stability">ટૅપની સ્થિરતા</string>
-    <string name="alioth_touch_stability_summary">0: ફર્મવેરનું ડિફૉલ્ટ મૂલ્ય. સ્તર 1–5 ટૅપની સ્થિરતા ગોઠવે છે.</string>
-    <string name="alioth_touch_expert">સ્પર્શ પ્રીસેટ</string>
-    <string name="alioth_touch_expert_summary">0: અલગ નિયંત્રણો. પ્રીસેટ 1–3 પ્રતિસાદ, સંવેદનશીલતા, નિશાન સાધવાની સંવેદનશીલતા અને ટૅપની સ્થિરતાને બદલે છે; કિનારીનું ફિલ્ટરિંગ અલગ રહે છે.</string>
     <string name="misound_preset_custom">કસ્ટમ</string>
     <string name="misound_custom_title">કસ્ટમ ઇક્વલાઇઝર</string>
     <string name="misound_custom_summary">તમારો પોતાનો સાત-બૅન્ડ વક્ર બનાવો. બીજા પ્રીસેટ પર સ્વિચ કરો ત્યારે પણ તે જળવાઈ રહે છે.</string>

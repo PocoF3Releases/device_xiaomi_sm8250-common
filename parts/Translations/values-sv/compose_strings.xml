@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuellt läge · huvudjusteringar</string>
     <string name="touch_controls_mode_group">Huvudinställning</string>
     <string name="touch_controls_mode_help">En förinställning ersätter respons, känslighet, sikte och tryckstabilitet tillsammans. Manuella inställningar sparas för senare. Kantskydd fungerar separat i båda lägena.</string>
-    <string name="touch_controls_mode_help_title">Välj en inställningsmetod</string>
     <string name="touch_controls_mode_title">Pekjusteringsläge</string>
     <string name="touch_controls_preset_one">Firmware förinställning 1</string>
     <string name="touch_controls_preset_three">Firmware förinställning 3</string>

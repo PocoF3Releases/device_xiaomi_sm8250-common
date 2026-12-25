@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">수동 모드 · 주요 조정</string>
     <string name="touch_controls_mode_group">주요 설정</string>
     <string name="touch_controls_mode_help">프리셋은 반응성, 감도, 조준 및 탭 안정성을 함께 대체합니다. 수동 설정은 나중을 위해 저장되어 있습니다. Edge Protection은 두 모드 모두에서 별도로 작동합니다.</string>
-    <string name="touch_controls_mode_help_title">하나의 튜닝 방법을 선택하세요</string>
     <string name="touch_controls_mode_title">터치 조정 모드</string>
     <string name="touch_controls_preset_one">펌웨어 사전 설정 1</string>
     <string name="touch_controls_preset_three">펌웨어 사전 설정 3</string>

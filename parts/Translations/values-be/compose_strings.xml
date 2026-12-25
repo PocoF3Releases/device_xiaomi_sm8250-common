@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Ручной рэжым · асноўныя налады</string>
     <string name="touch_controls_mode_group">Асноўная налада</string>
     <string name="touch_controls_mode_help">Прадустаноўка замяняе рэакцыю, адчувальнасць, прыцэльванне і стабільнасць націскання разам. Ручныя налады захоўваюцца на потым. Абарона краёў працуе асобна ў любым рэжыме.</string>
-    <string name="touch_controls_mode_help_title">Выберыце адзін спосаб налады</string>
     <string name="touch_controls_mode_title">Сэнсарны рэжым рэгулявання</string>
     <string name="touch_controls_preset_one">Прашыўка 1</string>
     <string name="touch_controls_preset_three">Прашыўка 3</string>

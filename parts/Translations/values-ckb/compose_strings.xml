@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">دۆخی دەستی · ڕێکخستنی سەرەکی</string>
     <string name="touch_controls_mode_group">ڕێکخستنی سەرەکی</string>
     <string name="touch_controls_mode_help">پێشبڕکێیەک جێگەی وەڵامدانەوە، هەستیاری، ئامانج و سەقامگیری لێدان پێکەوە دەگرێتەوە. ڕێکخستنە دەستییەکان بۆ دواتر هەڵگیراو دەمێننەوە. پاراستنی لێوارەکان لە هەریەک لەم دوو دۆخەدا بە جیا کاردەکات.</string>
-    <string name="touch_controls_mode_help_title">یەک شێوازی کۆکردنەوە هەڵبژێرە</string>
     <string name="touch_controls_mode_title">دۆخی ڕێکخستنی دەست لێدان</string>
     <string name="touch_controls_preset_one">پێشوەختەی فیرموێری 1</string>
     <string name="touch_controls_preset_three">پێشوەختەی فیرموێری 3</string>

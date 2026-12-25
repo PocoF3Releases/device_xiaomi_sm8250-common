@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"עקוף זמנית את MiSound בזמן שיחות ותקשורת קולית, ולאחר מכן שחזר אותו אוטומטית."</string>
     <string name="misound_paused_for_calls">"מושהה לצורך תקשורת קולית"</string>
     <string name="misound_summary">"שיפור איכות השמע"</string>
-    <string name="misound_enable">"הפעלה"</string>
     <string name="misound_hifi_summary">"הפעל מצב נאמנות גבוהה במכשירים נתמכים"</string>
     <string name="misound_preset_default">"ברירת מחדל"</string>
     <string name="misound_preset_hiphop">"היפ הופ"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"מדיניות תרמית של Xiaomi למערכת ולכל אפליקציה"</string>
     <string name="thermal_system_profile_title">"פרופיל מערכת"</string>
     <string name="thermal_system_default">"פרופיל מערכת"</string>
-    <string name="thermal_system_default_summary">"השתמש בפרופיל שנבחר למעלה"</string>
     <string name="thermal_normal">"מאוזן"</string>
     <string name="thermal_calls">"שיחות"</string>
     <string name="thermal_camera">"מצלמה"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"האטה מזערית"</string>
     <string name="thermal_info_title">"מידע על פרופילים"</string>
     <string name="refresh_rate_tile_title">"קצב רענון"</string>
-    <string name="touch_control_title">"פקדי מגע למשחקים"</string>
     <string name="touch_game_mode_title">"השתמש בפקדי מגע למשחקים"</string>
     <string name="touch_response_title">"תגובת מגע"</string>
-    <string name="touch_response_summary">"כוונן את תגובת ההקשה עבור האפליקציה שנבחרה"</string>
     <string name="touch_sensitivity_title">"רגישות מגע"</string>
-    <string name="touch_sensitivity_summary">"כוונן את הרגישות להקשות חוזרות"</string>
     <string name="touch_resistant_title">"עמידות קצוות"</string>
-    <string name="touch_resistant_summary">"הפחת את רגישות הקצוות כדי למנוע נגיעות מקריות"</string>
     <string name="refresh_title">"קצב רענון לכל אפליקציה"</string>
     <string name="refresh_summary">"הגדר את קצב הרענון המרבי לכל אפליקציה"</string>
     <string name="refresh_default">"ברירת מחדל"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"מצב בהירות גבוהה אינו נתמך על ידי הליבה הנוכחית"</string>
     <string name="misound_unavailable">"MiSound אינו זמין באופן זמני"</string>
     <string name="misound_apply_failed">"לא ניתן להחיל את הגדרות MiSound. נסה שוב."</string>
-    <string name="misound_speaker_title">"פלט רמקול"</string>
-    <string name="misound_speaker_summary">"עיבוד הרמקול עוקב אחר נתיב השמע הפעיל ותמיכת היצרן. פרופיל האוזניות למטה חל על אוזניות; הוא אינו בוחר מצב רמקול."</string>
     <string name="parts_apply_failed">"לא ניתן להחיל הגדרה זו. נסה שוב."</string>
     <string name="alioth_touch_aim">רגישות הכוונת</string>
-    <string name="alioth_touch_aim_summary">0: ברירת המחדל של הקושחה. רמות 1–5 מתאימות את תגובת המגע בעת הכוונת.</string>
     <string name="alioth_touch_stability">יציבות הקשות</string>
-    <string name="alioth_touch_stability_summary">0: ברירת המחדל של הקושחה. רמות 1–5 מתאימות את יציבות ההקשות.</string>
-    <string name="alioth_touch_expert">הגדרת מגע קבועה מראש</string>
-    <string name="alioth_touch_expert_summary">0: פקדים נפרדים. הגדרות 1–3 מחליפות את התגובה, הרגישות, רגישות הכוונת ויציבות ההקשות; סינון הקצוות נשאר נפרד.</string>
     <string name="misound_preset_custom">מותאם אישית</string>
     <string name="misound_custom_title">אקולייזר מותאם אישית</string>
     <string name="misound_custom_summary">עצבו עקומה משלכם בת שבע רצועות. היא נשמרת כשעוברים להגדרה מוכנה אחרת.</string>

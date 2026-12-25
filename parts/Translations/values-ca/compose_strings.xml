@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Mode manual · ajustos principals</string>
     <string name="touch_controls_mode_group">Configuració principal</string>
     <string name="touch_controls_mode_help">Un preajust substitueix la resposta, la sensibilitat, l\'objectiu i l\'estabilitat del toc. La configuració manual es desa per a més endavant. La protecció de vora funciona per separat en qualsevol dels dos modes.</string>
-    <string name="touch_controls_mode_help_title">Trieu un mètode d\'afinació</string>
     <string name="touch_controls_mode_title">Mode d\'ajust tàctil</string>
     <string name="touch_controls_preset_one">Preestablert de firmware 1</string>
     <string name="touch_controls_preset_three">Preestablert de firmware 3</string>

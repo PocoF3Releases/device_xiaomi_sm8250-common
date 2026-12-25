@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Osgoi MiSound dros dro yn ystod galwadau a chyfathrebu llais, yna ei adfer yn awtomatig."</string>
     <string name="misound_paused_for_calls">"Wedi'i oedi ar gyfer cyfathrebu llais"</string>
     <string name="misound_summary">"Gwella ansawdd sain"</string>
-    <string name="misound_enable">"Galluogi"</string>
     <string name="misound_headset_title">Math clustffon</string>
     <string name="misound_preset_title">"Rhagosodiad"</string>
     <string name="misound_hifi_summary">"Galluogi modd sain ffyddlondeb uchel ar ddyfeisiau a gefnogir"</string>
@@ -26,7 +25,6 @@
     <string name="thermal_summary">"Polisïau thermol Xiaomi ar gyfer y system ac ar gyfer pob ap"</string>
     <string name="thermal_system_profile_title">"Proffil system"</string>
     <string name="thermal_system_default">"Proffil system"</string>
-    <string name="thermal_system_default_summary">"Defnyddiwch y proffil a ddewiswyd uchod"</string>
     <string name="thermal_normal">"Cytbwys"</string>
     <string name="thermal_calls">"Galwadau"</string>
     <string name="thermal_camera">"Camera"</string>
@@ -34,14 +32,10 @@
     <string name="thermal_no_limits">"Cyfyngu lleiaf"</string>
     <string name="thermal_info_title">"Cyfeirnod proffil"</string>
     <string name="refresh_rate_tile_title">"Cyfradd adnewyddu"</string>
-    <string name="touch_control_title">"Rheolyddion cyffwrdd gemau"</string>
     <string name="touch_game_mode_title">"Defnyddio rheolyddion cyffwrdd gemau"</string>
     <string name="touch_response_title">"Ymateb cyffwrdd"</string>
-    <string name="touch_response_summary">"Addasu ymateb tapio ar gyfer yr ap a ddewiswyd"</string>
     <string name="touch_sensitivity_title">"Sensitifrwydd cyffwrdd"</string>
-    <string name="touch_sensitivity_summary">"Addasu sensitifrwydd ar gyfer tapiau ailadroddus"</string>
     <string name="touch_resistant_title">"Gwrthiant ymyl"</string>
-    <string name="touch_resistant_summary">"Lleihau sensitifrwydd yr ymyl i atal cyffyrddiadau damweiniol"</string>
     <string name="refresh_title">"Cyfradd adnewyddu fesul ap"</string>
     <string name="refresh_summary">"Gosod y gyfradd adnewyddu uchaf ar gyfer pob ap"</string>
     <string name="refresh_default">"Diofyn"</string>
@@ -71,15 +65,9 @@
     <string name="hbm_enable_summary_not_supported">"Nid yw'r cnewyllyn presennol yn cefnogi modd disgleirdeb uchel"</string>
     <string name="misound_unavailable">"Nid yw MiSound ar gael dros dro"</string>
     <string name="misound_apply_failed">"Methwyd cymhwyso gosodiadau MiSound. Rhowch gynnig arall arni."</string>
-    <string name="misound_speaker_title">"Allbwn siaradwr"</string>
-    <string name="misound_speaker_summary">"Mae prosesu'r siaradwr yn dilyn y llwybr sain gweithredol a chefnogaeth y gwerthwr. Mae'r proffil clustffonau isod yn berthnasol i glustffonau; nid yw'n dewis modd siaradwr."</string>
     <string name="parts_apply_failed">"Methwyd cymhwyso'r gosodiad hwn. Rhowch gynnig arall arni."</string>
     <string name="alioth_touch_aim">Sensitifrwydd anelu</string>
-    <string name="alioth_touch_aim_summary">0: rhagosodiad y cadarnwedd. Mae lefelau 1–5 yn addasu’r ymateb cyffwrdd wrth anelu.</string>
     <string name="alioth_touch_stability">Sefydlogrwydd tapiau</string>
-    <string name="alioth_touch_stability_summary">0: rhagosodiad y cadarnwedd. Mae lefelau 1–5 yn addasu sefydlogrwydd tapiau.</string>
-    <string name="alioth_touch_expert">Rhagosodiad cyffwrdd</string>
-    <string name="alioth_touch_expert_summary">0: rheolyddion unigol. Mae rhagosodiadau 1–3 yn disodli ymateb, sensitifrwydd, sensitifrwydd anelu a sefydlogrwydd tapiau; mae hidlo’r ymylon yn aros ar wahân.</string>
     <string name="misound_preset_custom">Personol</string>
     <string name="misound_custom_title">Cyfartalydd personol</string>
     <string name="misound_custom_summary">Lluniwch eich cromlin saith band eich hun. Fe’i cedwir wrth newid i ragosodiad arall.</string>

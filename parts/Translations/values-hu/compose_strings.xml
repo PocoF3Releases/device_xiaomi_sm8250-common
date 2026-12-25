@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Kézi üzemmód · fő beállítások</string>
     <string name="touch_controls_mode_group">Fő beállítás</string>
     <string name="touch_controls_mode_help">Egy előre beállított beállítás helyettesíti a reakciót, az érzékenységet, a célzást és a koppintás stabilitását. A kézi beállítások későbbre mentve maradnak. Az élvédelem mindkét módban külön működik.</string>
-    <string name="touch_controls_mode_help_title">Válasszon egy hangolási módot</string>
     <string name="touch_controls_mode_title">Érintés beállítási mód</string>
     <string name="touch_controls_preset_one">Firmware előre beállított 1</string>
     <string name="touch_controls_preset_three">Firmware előre beállított 3</string>

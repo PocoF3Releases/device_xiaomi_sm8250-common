@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Mod manual · ajustări principale</string>
     <string name="touch_controls_mode_group">Setarea principală</string>
     <string name="touch_controls_mode_help">O presetare înlocuiește răspunsul, sensibilitatea, țintirea și stabilitatea atingerii împreună. Setările manuale rămân salvate pentru mai târziu. Protecția marginilor funcționează separat în ambele moduri.</string>
-    <string name="touch_controls_mode_help_title">Alegeți o metodă de reglare</string>
     <string name="touch_controls_mode_title">Modul de ajustare la atingere</string>
     <string name="touch_controls_preset_one">Firmware presetat 1</string>
     <string name="touch_controls_preset_three">Firmware presetat 3</string>

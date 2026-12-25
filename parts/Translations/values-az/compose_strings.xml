@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manual rejim · əsas düzəlişlər</string>
     <string name="touch_controls_mode_group">Əsas parametr</string>
     <string name="touch_controls_mode_help">Əvvəlcədən ayar cavabı, həssaslığı, hədəfi və toxunma sabitliyini birlikdə əvəz edir. Manual parametrlər daha sonra saxlanılır. Kənar qorunması hər iki rejimdə ayrıca işləyir.</string>
-    <string name="touch_controls_mode_help_title">Bir tənzimləmə üsulunu seçin</string>
     <string name="touch_controls_mode_title">Tənzimləmə rejiminə toxunun</string>
     <string name="touch_controls_preset_one">Firmware əvvəlcədən təyini 1</string>
     <string name="touch_controls_preset_three">Firmware əvvəlcədən təyini 3</string>

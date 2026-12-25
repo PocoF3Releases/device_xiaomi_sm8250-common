@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Mode manual · penyesuaian utama</string>
     <string name="touch_controls_mode_group">Pengaturan utama</string>
     <string name="touch_controls_mode_help">Prasetel menggantikan respons, sensitivitas, bidikan, dan stabilitas ketukan secara bersamaan. Pengaturan manual tetap disimpan untuk nanti. Perlindungan tepi berfungsi secara terpisah di salah satu mode.</string>
-    <string name="touch_controls_mode_help_title">Pilih satu metode penyetelan</string>
     <string name="touch_controls_mode_title">Mode penyesuaian sentuh</string>
     <string name="touch_controls_preset_one">Prasetel firmware 1</string>
     <string name="touch_controls_preset_three">Prasetel firmware 3</string>

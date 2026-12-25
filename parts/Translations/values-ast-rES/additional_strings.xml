@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Evita temporalmente MiSound nes llamaes y na comunicación de voz, y restaúralu automáticamente dempués."</string>
     <string name="misound_paused_for_calls">"Pausáu pola comunicación de voz"</string>
     <string name="misound_summary">"Meyorar la calidá del audio"</string>
-    <string name="misound_enable">"Activar"</string>
     <string name="misound_headset_title">Tipu d’auriculares</string>
     <string name="misound_preset_title">"Preaxuste"</string>
     <string name="misound_hifi_summary">"Activa'l mou d'alta fidelidá nos preseos compatibles"</string>
@@ -26,7 +25,6 @@
     <string name="thermal_summary">"Polítiques térmiques de Xiaomi pal sistema y pa cada aplicación"</string>
     <string name="thermal_system_profile_title">"Perfil del sistema"</string>
     <string name="thermal_system_default">"Perfil del sistema"</string>
-    <string name="thermal_system_default_summary">"Usa'l perfil escoyíu enriba"</string>
     <string name="thermal_normal">"Equilibráu"</string>
     <string name="thermal_calls">"Llamaes"</string>
     <string name="thermal_camera">"Cámara"</string>
@@ -34,14 +32,10 @@
     <string name="thermal_no_limits">"Llendáu mínimu"</string>
     <string name="thermal_info_title">"Referencia de perfiles"</string>
     <string name="refresh_rate_tile_title">"Tasa de refrescu"</string>
-    <string name="touch_control_title">"Controles táctiles de xuegu"</string>
     <string name="touch_game_mode_title">"Usar controles táctiles de xuegu"</string>
     <string name="touch_response_title">"Respuesta táctil"</string>
-    <string name="touch_response_summary">"Axusta la respuesta al tocar pa la aplicación escoyida"</string>
     <string name="touch_sensitivity_title">"Sensibilidá táctil"</string>
-    <string name="touch_sensitivity_summary">"Axusta la sensibilidá pa toques repetíos"</string>
     <string name="touch_resistant_title">"Resistencia nos bordes"</string>
-    <string name="touch_resistant_summary">"Reduz la sensibilidá de los bordes pa evitar toques accidentales"</string>
     <string name="refresh_title">"Tasa de refrescu por aplicación"</string>
     <string name="refresh_summary">"Afita la tasa de refrescu máxima pa cada aplicación"</string>
     <string name="refresh_default">"Predetermináu"</string>
@@ -71,15 +65,9 @@
     <string name="hbm_enable_summary_not_supported">"El mou de brillu altu nun ye compatible col kernel actual"</string>
     <string name="misound_unavailable">"MiSound nun ta disponible temporalmente"</string>
     <string name="misound_apply_failed">"Nun se pudieron aplicar los axustes de MiSound. Volvi tentalo."</string>
-    <string name="misound_speaker_title">"Salida del altavoz"</string>
-    <string name="misound_speaker_summary">"El procesamientu del altavoz sigue la ruta d'audio activa y la compatibilidá del fabricante. El perfil d'auriculares d'abaxo aplícase a los auriculares; nun escueye un mou d'altavoz."</string>
     <string name="parts_apply_failed">"Nun se pudo aplicar esti axuste. Volvi tentalo."</string>
     <string name="alioth_touch_aim">Sensibilidá al apuntar</string>
-    <string name="alioth_touch_aim_summary">0: valor predetermináu del firmware. Los niveles 1–5 axusten la respuesta táctil al apuntar.</string>
     <string name="alioth_touch_stability">Estabilidá de los toques</string>
-    <string name="alioth_touch_stability_summary">0: valor predetermináu del firmware. Los niveles 1–5 axusten la estabilidá de los toques.</string>
-    <string name="alioth_touch_expert">Preaxuste táctil</string>
-    <string name="alioth_touch_expert_summary">0: controles individuales. Los preaxustes 1–3 sustitúin la respuesta, la sensibilidá, la sensibilidá al apuntar y la estabilidá de los toques; el filtráu de los bordes sigue separtáu.</string>
     <string name="misound_preset_custom">Personalizáu</string>
     <string name="misound_custom_title">Ecualizador personalizáu</string>
     <string name="misound_custom_summary">Crea la to curva de siete bandes. Consérvase al cambiar a otru preaxuste.</string>

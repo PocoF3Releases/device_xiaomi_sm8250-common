@@ -7,7 +7,6 @@
     <string name="misound_paused_for_calls">"Паузирано поради гласовна комуникација"</string>
     <string name="device_settings_app_name">Поставки на уредот</string>
     <string name="misound_summary">"Подобри го квалитетот на звукот"</string>
-    <string name="misound_enable">"Овозможи"</string>
     <string name="misound_hifi_summary">"Овозможи режим со висока верност на поддржаните уреди"</string>
     <string name="misound_preset_default">"Стандардно"</string>
     <string name="misound_preset_hiphop">"Хип хоп"</string>
@@ -16,7 +15,6 @@
     <string name="thermal_summary">"Xiaomi термални политики за системот и по апликации"</string>
     <string name="thermal_system_profile_title">"Системски профил"</string>
     <string name="thermal_system_default">"Системски профил"</string>
-    <string name="thermal_system_default_summary">"Користи го профилот избран погоре"</string>
     <string name="thermal_normal">"Балансирано"</string>
     <string name="thermal_calls">"Повици"</string>
     <string name="thermal_camera">"Камера"</string>
@@ -24,14 +22,10 @@
     <string name="thermal_no_limits">"Минимално ограничување"</string>
     <string name="thermal_info_title">"Референца за профили"</string>
     <string name="refresh_rate_tile_title">"Стапка на освежување"</string>
-    <string name="touch_control_title">"Контроли на допир за игри"</string>
     <string name="touch_game_mode_title">"Користи контроли на допир за игри"</string>
     <string name="touch_response_title">"Одзив на допир"</string>
-    <string name="touch_response_summary">"Приспособи го одзивот на допир за избраната апликација"</string>
     <string name="touch_sensitivity_title">"Чувствителност на допир"</string>
-    <string name="touch_sensitivity_summary">"Приспособи ја чувствителноста за повторени допири"</string>
     <string name="touch_resistant_title">"Отпорност на рабовите"</string>
-    <string name="touch_resistant_summary">"Намали ја чувствителноста на рабовите за да се спречат случајни допири"</string>
     <string name="refresh_title">"Стапка на освежување по апликација"</string>
     <string name="refresh_summary">"Постави максимална стапка на освежување за секоја апликација"</string>
     <string name="refresh_default">"Стандардно"</string>
@@ -61,15 +55,9 @@
     <string name="hbm_enable_summary_not_supported">"Режимот на висока осветленост не е поддржан од тековниот kernel"</string>
     <string name="misound_unavailable">"MiSound е привремено недостапен"</string>
     <string name="misound_apply_failed">"Не може да се применат поставките на MiSound. Обидете се повторно."</string>
-    <string name="misound_speaker_title">"Излез на звучник"</string>
-    <string name="misound_speaker_summary">"Обработката на звучникот ја следи активната аудио рута и поддршката од производителот. Профилот за слушалки подолу се применува на слушалки; не избира режим на звучник."</string>
     <string name="parts_apply_failed">"Не може да се примени оваа поставка. Обидете се повторно."</string>
     <string name="alioth_touch_aim">Чувствителност при нишанење</string>
-    <string name="alioth_touch_aim_summary">0: стандардна вредност на фирмверот. Нивоата 1–5 го приспособуваат одѕивот на допир при нишанење.</string>
     <string name="alioth_touch_stability">Стабилност на допирот</string>
-    <string name="alioth_touch_stability_summary">0: стандардна вредност на фирмверот. Нивоата 1–5 ја приспособуваат стабилноста на допирот.</string>
-    <string name="alioth_touch_expert">Профил за допир</string>
-    <string name="alioth_touch_expert_summary">0: поединечни контроли. Профилите 1–3 ги заменуваат одѕивот, чувствителноста, чувствителноста при нишанење и стабилноста на допирот; филтрирањето на рабовите останува одделно.</string>
     <string name="misound_preset_custom">Приспособено</string>
     <string name="misound_custom_title">Приспособен еквилајзер</string>
     <string name="misound_custom_summary">Создајте своја крива со седум појаси. Се зачувува кога ќе изберете друга претходна поставка.</string>

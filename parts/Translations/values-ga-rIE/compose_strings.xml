@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Modh láimhe · príomhchoigeartuithe</string>
     <string name="touch_controls_mode_group">Príomhshuíomh</string>
     <string name="touch_controls_mode_help">Cuirtear réamhshocrú in ionad freagra, íogaireacht, aidhm agus cobhsaíocht sconna le chéile. Fanann socruithe láimhe sábháilte go ceann níos déanaí. Oibríonn cosaint imeall ar leithligh i gceachtar mhodh.</string>
-    <string name="touch_controls_mode_help_title">Roghnaigh modh tiúnta amháin</string>
     <string name="touch_controls_mode_title">Modh coigeartaithe tadhaill</string>
     <string name="touch_controls_preset_one">Firmware réamhshocraithe 1</string>
     <string name="touch_controls_preset_three">Firmware réamhshocraithe 3</string>

@@ -2,7 +2,6 @@
 <resources>
     <string name="device_settings_app_name">Налаштування пристрою</string>
     <string name="misound_summary">Покращення якості звуку</string>
-    <string name="misound_enable">Увімкнути</string>
     <string name="misound_headset_title">Тип навушників</string>
     <string name="misound_preset_title">Пресет</string>
     <string name="misound_hifi_summary">Режим високої якості для підтримуваних пристроїв</string>
@@ -22,7 +21,6 @@
     <string name="thermal_summary">Системні та окремі для програм теплові політики Xiaomi</string>
     <string name="thermal_system_profile_title">Системний профіль</string>
     <string name="thermal_system_default">Системний профіль</string>
-    <string name="thermal_system_default_summary">Використовувати профіль, вибраний вище</string>
     <string name="thermal_normal">Збалансований</string>
     <string name="thermal_calls">Дзвінки</string>
     <string name="thermal_camera">Камера</string>
@@ -30,14 +28,10 @@
     <string name="thermal_no_limits">Мінімальний тротлінг</string>
     <string name="thermal_info_title">Довідник профілів</string>
     <string name="refresh_rate_tile_title">Частота оновлення</string>
-    <string name="touch_control_title">Ігрове керування дотиком</string>
     <string name="touch_game_mode_title">Використовувати ігрове керування дотиком</string>
     <string name="touch_response_title">Відгук дотику</string>
-    <string name="touch_response_summary">Налаштування відгуку дотику для вибраної програми</string>
     <string name="touch_sensitivity_title">Чутливість дотику</string>
-    <string name="touch_sensitivity_summary">Налаштування чутливості для повторних дотиків</string>
     <string name="touch_resistant_title">Захист країв</string>
-    <string name="touch_resistant_summary">Зменшує чутливість біля країв, щоб уникнути випадкових дотиків</string>
     <string name="refresh_title">Частота оновлення для програм</string>
     <string name="refresh_summary">Максимальна частота оновлення для кожної програми</string>
     <string name="refresh_default">За замовчуванням</string>
@@ -67,8 +61,6 @@
     <string name="hbm_enable_summary_not_supported">Поточне ядро не підтримує режим високої яскравості</string>
     <string name="misound_unavailable">MiSound тимчасово недоступний</string>
     <string name="misound_apply_failed">Не вдалося застосувати налаштування MiSound. Спробуйте ще раз.</string>
-    <string name="misound_speaker_title">Вивід на динамік</string>
-    <string name="misound_speaker_summary">Обробка динаміка залежить від активного аудіомаршруту та підтримки виробника. Профіль навушників нижче застосовується лише до навушників і не вибирає режим динаміка.</string>
     <string name="parts_apply_failed">Не вдалося застосувати налаштування. Спробуйте ще раз.</string>
     <string name="misound_eq_enabled_title">Еквалайзер</string>
     <string name="misound_eq_enabled_summary">Застосовувати вибраний профіль. Після вимкнення він зберігається, а еквалайзер використовує пласку криву.</string>

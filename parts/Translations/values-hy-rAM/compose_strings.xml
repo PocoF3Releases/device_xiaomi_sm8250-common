@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Ձեռքով ռեժիմ · հիմնական ճշգրտումներ</string>
     <string name="touch_controls_mode_group">Հիմնական կարգավորում</string>
     <string name="touch_controls_mode_help">Նախադրվածը փոխարինում է արձագանքը, զգայունությունը, նպատակը և հպման կայունությունը միասին: Ձեռքով կարգավորումները պահվում են ավելի ուշ: Եզրերի պաշտպանությունն աշխատում է առանձին՝ ցանկացած ռեժիմում:</string>
-    <string name="touch_controls_mode_help_title">Ընտրեք թյունինգի մեկ մեթոդ</string>
     <string name="touch_controls_mode_title">Հպման ճշգրտման ռեժիմ</string>
     <string name="touch_controls_preset_one">Որոնվածը նախադրված 1</string>
     <string name="touch_controls_preset_three">Որոնվածը նախադրված է 3</string>

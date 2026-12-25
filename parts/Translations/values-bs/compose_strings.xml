@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Ručni način rada · glavna podešavanja</string>
     <string name="touch_controls_mode_group">Glavna postavka</string>
     <string name="touch_controls_mode_help">Unaprijed postavljeno zamjenjuje odziv, osjetljivost, nišan i stabilnost tapkanja zajedno. Ručne postavke ostaju sačuvane za kasnije. Zaštita ivica radi odvojeno u oba režima.</string>
-    <string name="touch_controls_mode_help_title">Odaberite jedan način podešavanja</string>
     <string name="touch_controls_mode_title">Način podešavanja dodirom</string>
     <string name="touch_controls_preset_one">Unaprijed postavljeni firmver 1</string>
     <string name="touch_controls_preset_three">Unaprijed podešen firmver 3</string>

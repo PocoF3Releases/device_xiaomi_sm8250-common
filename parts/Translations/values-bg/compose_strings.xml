@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Ръчен режим · основни настройки</string>
     <string name="touch_controls_mode_group">Основна настройка</string>
     <string name="touch_controls_mode_help">Предварителна настройка замества реакцията, чувствителността, прицелването и стабилността на докосване заедно. Ръчните настройки остават запазени за по-късно. Защитата на ръбовете работи отделно в двата режима.</string>
-    <string name="touch_controls_mode_help_title">Изберете един метод за настройка</string>
     <string name="touch_controls_mode_title">Режим на настройка на докосване</string>
     <string name="touch_controls_preset_one">Предварителна настройка на фърмуера 1</string>
     <string name="touch_controls_preset_three">Предварителна настройка на фърмуера 3</string>

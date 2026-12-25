@@ -7,7 +7,6 @@
     <string name="misound_paused_for_calls">"បានផ្អាកសម្រាប់ទំនាក់ទំនងជាសំឡេង"</string>
     <string name="device_settings_app_name">ការកំណត់ឧបករណ៍</string>
     <string name="misound_summary">"បង្កើនគុណភាពសំឡេង"</string>
-    <string name="misound_enable">"បើក"</string>
     <string name="misound_hifi_summary">"បើករបៀបសំឡេងភាពស្មោះត្រង់ខ្ពស់លើឧបករណ៍ដែលគាំទ្រ"</string>
     <string name="misound_preset_default">"លំនាំដើម"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -16,7 +15,6 @@
     <string name="thermal_summary">"គោលការណ៍កម្ដៅ Xiaomi សម្រាប់ប្រព័ន្ធ និងកម្មវិធីនីមួយៗ"</string>
     <string name="thermal_system_profile_title">"ប្រវត្តិរូបប្រព័ន្ធ"</string>
     <string name="thermal_system_default">"ប្រវត្តិរូបប្រព័ន្ធ"</string>
-    <string name="thermal_system_default_summary">"ប្រើប្រវត្តិរូបដែលបានជ្រើសខាងលើ"</string>
     <string name="thermal_normal">"មានតុល្យភាព"</string>
     <string name="thermal_calls">"ការហៅទូរសព្ទ"</string>
     <string name="thermal_camera">"កាមេរ៉ា"</string>
@@ -24,14 +22,10 @@
     <string name="thermal_no_limits">"កាត់បន្ថយការរឹតបន្តឹង"</string>
     <string name="thermal_info_title">"សេចក្ដីយោងប្រវត្តិរូប"</string>
     <string name="refresh_rate_tile_title">"អត្រាធ្វើឱ្យស្រស់"</string>
-    <string name="touch_control_title">"ការគ្រប់គ្រងប៉ះសម្រាប់ហ្គេម"</string>
     <string name="touch_game_mode_title">"ប្រើការគ្រប់គ្រងប៉ះសម្រាប់ហ្គេម"</string>
     <string name="touch_response_title">"ការឆ្លើយតបប៉ះ"</string>
-    <string name="touch_response_summary">"កែការឆ្លើយតបពេលប៉ះសម្រាប់កម្មវិធីដែលបានជ្រើស"</string>
     <string name="touch_sensitivity_title">"ភាពរសើបនៃការប៉ះ"</string>
-    <string name="touch_sensitivity_summary">"កែភាពរសើបសម្រាប់ការប៉ះម្ដងហើយម្ដងទៀត"</string>
     <string name="touch_resistant_title">"ភាពធន់គែម"</string>
-    <string name="touch_resistant_summary">"បន្ថយភាពរសើបនៅគែមដើម្បីបង្ការការប៉ះដោយចៃដន្យ"</string>
     <string name="refresh_title">"អត្រាធ្វើឱ្យស្រស់តាមកម្មវិធី"</string>
     <string name="refresh_summary">"កំណត់អត្រាធ្វើឱ្យស្រស់អតិបរមាសម្រាប់កម្មវិធីនីមួយៗ"</string>
     <string name="refresh_default">"លំនាំដើម"</string>
@@ -61,15 +55,9 @@
     <string name="hbm_enable_summary_not_supported">"របៀបពន្លឺខ្ពស់មិនត្រូវបានគាំទ្រដោយ kernel បច្ចុប្បន្នទេ"</string>
     <string name="misound_unavailable">"MiSound មិនអាចប្រើបានជាបណ្ដោះអាសន្ន"</string>
     <string name="misound_apply_failed">"មិនអាចអនុវត្តការកំណត់ MiSound បានទេ។ សូមព្យាយាមម្ដងទៀត។"</string>
-    <string name="misound_speaker_title">"លទ្ធផលឧបករណ៍បំពងសំឡេង"</string>
-    <string name="misound_speaker_summary">"ការដំណើរការឧបករណ៍បំពងសំឡេងអាស្រ័យតាមផ្លូវអូឌីយ៉ូសកម្ម និងការគាំទ្ររបស់អ្នកផលិត។ ប្រវត្តិរូបកាសខាងក្រោមអនុវត្តចំពោះកាស; វាមិនជ្រើសរបៀបឧបករណ៍បំពងទេ។"</string>
     <string name="parts_apply_failed">"មិនអាចអនុវត្តការកំណត់នេះបានទេ។ សូមព្យាយាមម្ដងទៀត។"</string>
     <string name="alioth_touch_aim">ភាពរសើបពេលតម្រង់</string>
-    <string name="alioth_touch_aim_summary">0៖ តម្លៃលំនាំដើមរបស់កម្មវិធីបង្កប់។ កម្រិត 1–5 កែសម្រួលការឆ្លើយតបនៃការប៉ះពេលតម្រង់។</string>
     <string name="alioth_touch_stability">ស្ថិរភាពនៃការចុច</string>
-    <string name="alioth_touch_stability_summary">0៖ តម្លៃលំនាំដើមរបស់កម្មវិធីបង្កប់។ កម្រិត 1–5 កែសម្រួលស្ថិរភាពនៃការចុច។</string>
-    <string name="alioth_touch_expert">ការកំណត់ប៉ះជាមុន</string>
-    <string name="alioth_touch_expert_summary">0៖ ការគ្រប់គ្រងដាច់ដោយឡែក។ ការកំណត់ជាមុន 1–3 ជំនួសការឆ្លើយតប ភាពរសើប ភាពរសើបពេលតម្រង់ និងស្ថិរភាពនៃការចុច។ ការត្រងគែមនៅតែដាច់ដោយឡែក។</string>
     <string name="misound_preset_custom">ផ្ទាល់ខ្លួន</string>
     <string name="misound_custom_title">អេគ្វាល័រផ្ទាល់ខ្លួន</string>
     <string name="misound_custom_summary">បង្កើតខ្សែកោងប្រាំពីរប្រេកង់ផ្ទាល់ខ្លួន។ វាត្រូវបានរក្សាទុកពេលប្តូរទៅការកំណត់ជាមុនផ្សេងទៀត។</string>

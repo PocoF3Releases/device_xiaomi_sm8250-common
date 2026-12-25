@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Modo manual · ajustes principales</string>
     <string name="touch_controls_mode_group">Configuración principal</string>
     <string name="touch_controls_mode_help">Un ajuste preestablecido reemplaza la respuesta, la sensibilidad, la puntería y la estabilidad del toque juntos. La configuración manual permanece guardada para más adelante. La protección de bordes funciona por separado en cualquier modo.</string>
-    <string name="touch_controls_mode_help_title">Elija un método de ajuste</string>
     <string name="touch_controls_mode_title">Modo de ajuste táctil</string>
     <string name="touch_controls_preset_one">Preajuste de firmware 1</string>
     <string name="touch_controls_preset_three">Preajuste de firmware 3</string>

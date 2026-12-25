@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Uz laiku apiet MiSound zvanu un balss saziņas laikā, pēc tam to automātiski atjaunot."</string>
     <string name="misound_paused_for_calls">"Apturēts balss saziņas dēļ"</string>
     <string name="misound_summary">"Uzlabot audio kvalitāti"</string>
-    <string name="misound_enable">"Iespējot"</string>
     <string name="misound_hifi_summary">"Iespējot augstas precizitātes režīmu atbalstītās ierīcēs"</string>
     <string name="misound_preset_default">"Noklusējums"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Xiaomi sistēmas un katras lietotnes termiskās politikas"</string>
     <string name="thermal_system_profile_title">"Sistēmas profils"</string>
     <string name="thermal_system_default">"Sistēmas profils"</string>
-    <string name="thermal_system_default_summary">"Lietot iepriekš atlasīto profilu"</string>
     <string name="thermal_normal">"Līdzsvarots"</string>
     <string name="thermal_calls">"Zvani"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"Minimāla ierobežošana"</string>
     <string name="thermal_info_title">"Profilu atsauce"</string>
     <string name="refresh_rate_tile_title">"Atsvaidzes intensitāte"</string>
-    <string name="touch_control_title">"Spēļu skārienvadīklas"</string>
     <string name="touch_game_mode_title">"Lietot spēļu skārienvadīklas"</string>
     <string name="touch_response_title">"Skāriena reakcija"</string>
-    <string name="touch_response_summary">"Pielāgot pieskāriena reakciju atlasītajai lietotnei"</string>
     <string name="touch_sensitivity_title">"Skāriena jutība"</string>
-    <string name="touch_sensitivity_summary">"Pielāgot jutību atkārtotiem pieskārieniem"</string>
     <string name="touch_resistant_title">"Malu pretestība"</string>
-    <string name="touch_resistant_summary">"Samazināt malu jutību, lai novērstu nejaušus pieskārienus"</string>
     <string name="refresh_title">"Lietotnes atsvaidzes intensitāte"</string>
     <string name="refresh_summary">"Iestatīt maksimālo atsvaidzes intensitāti katrai lietotnei"</string>
     <string name="refresh_default">"Noklusējums"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"Pašreizējais kodols neatbalsta augsta spilgtuma režīmu"</string>
     <string name="misound_unavailable">"MiSound īslaicīgi nav pieejams"</string>
     <string name="misound_apply_failed">"Neizdevās lietot MiSound iestatījumus. Lūdzu, mēģiniet vēlreiz."</string>
-    <string name="misound_speaker_title">"Skaļruņa izeja"</string>
-    <string name="misound_speaker_summary">"Skaļruņa apstrāde seko aktīvajam audio maršrutam un ražotāja atbalstam. Zemāk esošais austiņu profils attiecas uz austiņām; tas neizvēlas skaļruņa režīmu."</string>
     <string name="parts_apply_failed">"Neizdevās lietot šo iestatījumu. Lūdzu, mēģiniet vēlreiz."</string>
     <string name="alioth_touch_aim">Tēmēšanas jutība</string>
-    <string name="alioth_touch_aim_summary">0: aparātprogrammatūras noklusējums. Līmeņi 1–5 pielāgo pieskāriena reakciju tēmējot.</string>
     <string name="alioth_touch_stability">Pieskārienu stabilitāte</string>
-    <string name="alioth_touch_stability_summary">0: aparātprogrammatūras noklusējums. Līmeņi 1–5 pielāgo pieskārienu stabilitāti.</string>
-    <string name="alioth_touch_expert">Pieskārienu priekšiestatījums</string>
-    <string name="alioth_touch_expert_summary">0: atsevišķi iestatījumi. Priekšiestatījumi 1–3 aizstāj reakciju, jutību, tēmēšanas jutību un pieskārienu stabilitāti; malu filtrēšana paliek atsevišķa.</string>
     <string name="misound_preset_custom">Pielāgots</string>
     <string name="misound_custom_title">Pielāgots ekvalaizers</string>
     <string name="misound_custom_summary">Izveido savu septiņu joslu līkni. Tā tiek saglabāta, pārslēdzoties uz citu sākotnējo iestatījumu.</string>

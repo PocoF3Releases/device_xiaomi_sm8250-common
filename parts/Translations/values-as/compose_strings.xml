@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">মেনুৱেল মোড · মূল সামঞ্জস্যসমূহ</string>
     <string name="touch_controls_mode_group">মূল ছেটিং</string>
     <string name="touch_controls_mode_help">এটা প্ৰিছেটে সঁহাৰি, সংবেদনশীলতা, লক্ষ্য আৰু টেপ স্থিৰতাক একেলগে সলনি কৰে। হস্তচালিত সংহতিসমূহ পিছৰ বাবে সংৰক্ষিত হৈ থাকে। প্ৰান্ত সুৰক্ষাই যিকোনো এটা ধৰণতে পৃথকে কাম কৰে।</string>
-    <string name="touch_controls_mode_help_title">এটা টিউনিং পদ্ধতি বাছক</string>
     <string name="touch_controls_mode_title">টাচ এডজাষ্টমেণ্ট মোড</string>
     <string name="touch_controls_preset_one">ফাৰ্মৱেৰ প্ৰিছেট 1</string>
     <string name="touch_controls_preset_three">ফাৰ্মৱেৰ প্ৰিছেট 3</string>

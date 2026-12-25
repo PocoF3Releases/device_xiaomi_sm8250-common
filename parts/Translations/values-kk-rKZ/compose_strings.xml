@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Қол режимі · негізгі реттеулер</string>
     <string name="touch_controls_mode_group">Негізгі параметр</string>
     <string name="touch_controls_mode_help">Алдын ала орнату жауап, сезімталдық, мақсат және түрту тұрақтылығын бірге ауыстырады. Қолмен параметрлер кейінірек үшін сақталады. Жиектерді қорғау кез келген режимде бөлек жұмыс істейді.</string>
-    <string name="touch_controls_mode_help_title">Бір баптау әдісін таңдаңыз</string>
     <string name="touch_controls_mode_title">Түртуді реттеу режимі</string>
     <string name="touch_controls_preset_one">Микробағдарламаны алдын ала орнату 1</string>
     <string name="touch_controls_preset_three">Микробағдарламаны алдын ала орнату 3</string>

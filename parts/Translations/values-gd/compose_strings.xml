@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Modh làimhe · prìomh atharrachaidhean</string>
     <string name="touch_controls_mode_group">Prìomh shuidheachadh</string>
     <string name="touch_controls_mode_help">Bidh ro-aithris a’ dol an àite freagairt, cugallachd, amas agus seasmhachd tap còmhla. Bidh roghainnean làimhe air an sàbhaladh airson nas fhaide air adhart. Bidh dìon iomall ag obair air leth anns gach modh.</string>
-    <string name="touch_controls_mode_help_title">Tagh aon dòigh tuning</string>
     <string name="touch_controls_mode_title">Modh rèiteachaidh suathaidh</string>
     <string name="touch_controls_preset_one">Firmware ro-shuidhichte 1</string>
     <string name="touch_controls_preset_three">Firmware ro-shuidhichte 3</string>

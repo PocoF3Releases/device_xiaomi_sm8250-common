@@ -7,7 +7,6 @@
     <string name="misound_paused_for_calls">"Дауыстық байланыс үшін кідіртілді"</string>
     <string name="device_settings_app_name">Құрылғы параметрлері</string>
     <string name="misound_summary">"Дыбыс сапасын жақсарту"</string>
-    <string name="misound_enable">"Қосу"</string>
     <string name="misound_hifi_summary">"Қолдау көрсетілетін құрылғыларда жоғары дәлдіктегі дыбыс режимін қосу"</string>
     <string name="misound_preset_default">"Әдепкі"</string>
     <string name="misound_preset_hiphop">"Хип-хоп"</string>
@@ -16,7 +15,6 @@
     <string name="thermal_summary">"Жүйе мен әр қолданбаға арналған Xiaomi жылу саясаттары"</string>
     <string name="thermal_system_profile_title">"Жүйе профилі"</string>
     <string name="thermal_system_default">"Жүйе профилі"</string>
-    <string name="thermal_system_default_summary">"Жоғарыда таңдалған профильді пайдалану"</string>
     <string name="thermal_normal">"Теңгерімді"</string>
     <string name="thermal_calls">"Қоңыраулар"</string>
     <string name="thermal_camera">"Камера"</string>
@@ -24,14 +22,10 @@
     <string name="thermal_no_limits">"Ең аз шектеу"</string>
     <string name="thermal_info_title">"Профиль анықтамасы"</string>
     <string name="refresh_rate_tile_title">"Жаңарту жиілігі"</string>
-    <string name="touch_control_title">"Ойынға арналған сенсорлық басқару"</string>
     <string name="touch_game_mode_title">"Ойынға арналған сенсорлық басқаруды пайдалану"</string>
     <string name="touch_response_title">"Сенсорлық жауап"</string>
-    <string name="touch_response_summary">"Таңдалған қолданба үшін түрту жауабын реттеу"</string>
     <string name="touch_sensitivity_title">"Сенсор сезімталдығы"</string>
-    <string name="touch_sensitivity_summary">"Қайталанатын түртулер сезімталдығын реттеу"</string>
     <string name="touch_resistant_title">"Жиекке төзімділік"</string>
-    <string name="touch_resistant_summary">"Кездейсоқ түртулерді болдырмау үшін жиек сезімталдығын азайту"</string>
     <string name="refresh_title">"Әр қолданбаға арналған жаңарту жиілігі"</string>
     <string name="refresh_summary">"Әр қолданба үшін ең жоғары жаңарту жиілігін орнату"</string>
     <string name="refresh_default">"Әдепкі"</string>
@@ -61,15 +55,9 @@
     <string name="hbm_enable_summary_not_supported">"Жоғары жарықтық режимін ағымдағы ядро қолдамайды"</string>
     <string name="misound_unavailable">"MiSound уақытша қолжетімсіз"</string>
     <string name="misound_apply_failed">"MiSound баптауларын қолдану мүмкін болмады. Қайталап көріңіз."</string>
-    <string name="misound_speaker_title">"Динамик шығысы"</string>
-    <string name="misound_speaker_summary">"Динамик өңдеуі белсенді аудио бағытына және өндіруші қолдауына сәйкес жұмыс істейді. Төмендегі құлаққап профилі құлаққаптарға қолданылады; ол динамик режимін таңдамайды."</string>
     <string name="parts_apply_failed">"Бұл баптауды қолдану мүмкін болмады. Қайталап көріңіз."</string>
     <string name="alioth_touch_aim">Көздеу сезімталдығы</string>
-    <string name="alioth_touch_aim_summary">0: микробағдарламаның әдепкі мәні. 1–5 деңгейлері көздеу кезіндегі түрту жауабын реттейді.</string>
     <string name="alioth_touch_stability">Түрту тұрақтылығы</string>
-    <string name="alioth_touch_stability_summary">0: микробағдарламаның әдепкі мәні. 1–5 деңгейлері түрту тұрақтылығын реттейді.</string>
-    <string name="alioth_touch_expert">Түрту профилі</string>
-    <string name="alioth_touch_expert_summary">0: жеке басқару. 1–3 профильдері жауапты, сезімталдықты, көздеу сезімталдығын және түрту тұрақтылығын ауыстырады; жиектерді сүзу бөлек қалады.</string>
     <string name="misound_preset_custom">Реттелетін</string>
     <string name="misound_custom_title">Реттелетін эквалайзер</string>
     <string name="misound_custom_summary">Өзіңіздің жеті жолақты қисығыңызды жасаңыз. Басқа алдын ала баптауға ауысқанда ол сақталады.</string>

@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manual · ajustes principais</string>
     <string name="touch_controls_mode_group">Definição principal</string>
     <string name="touch_controls_mode_help">Uma predefinição substitui a resposta, a sensibilidade, a mira e a estabilidade dos toques em conjunto. As definições manuais ficam guardadas para mais tarde. A proteção das margens funciona separadamente em ambos os modos.</string>
-    <string name="touch_controls_mode_help_title">Escolha um método de ajuste</string>
     <string name="touch_controls_mode_title">Modo de ajuste</string>
     <string name="touch_controls_preset_one">Predefinição do firmware 1</string>
     <string name="touch_controls_preset_three">Predefinição do firmware 3</string>

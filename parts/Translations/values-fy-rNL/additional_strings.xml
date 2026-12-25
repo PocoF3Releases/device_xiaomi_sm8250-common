@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Gean MiSound tydlik foarby by oproppen en stimkommunikaasje, en herstel it dêrnei automatysk."</string>
     <string name="misound_paused_for_calls">"Pauzearre foar stimkommunikaasje"</string>
     <string name="misound_summary">"Ferbetterje lûdskwaliteit"</string>
-    <string name="misound_enable">"Ynskeakelje"</string>
     <string name="misound_headset_title">Headset type</string>
     <string name="misound_preset_title">"Foarynstelling"</string>
     <string name="misound_hifi_summary">"Skeakelje hege-fideliteitsmodus yn op stipe apparaten"</string>
@@ -26,7 +25,6 @@
     <string name="thermal_summary">"Termysk belied fan Xiaomi foar it systeem en per app"</string>
     <string name="thermal_system_profile_title">"Systeemprofyl"</string>
     <string name="thermal_system_default">"Systeemprofyl"</string>
-    <string name="thermal_system_default_summary">"Brûk it hjirboppe keazen profyl"</string>
     <string name="thermal_normal">"Lykwichtich"</string>
     <string name="thermal_calls">"Oproppen"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -34,14 +32,10 @@
     <string name="thermal_no_limits">"Minimale beheining"</string>
     <string name="thermal_info_title">"Profylreferinsje"</string>
     <string name="refresh_rate_tile_title">"Ferfarskingsfrekwinsje"</string>
-    <string name="touch_control_title">"Touchkontrôles foar games"</string>
     <string name="touch_game_mode_title">"Brûk touchkontrôles foar games"</string>
     <string name="touch_response_title">"Touchreaksje"</string>
-    <string name="touch_response_summary">"Pas de tikreaksje oan foar de keazen app"</string>
     <string name="touch_sensitivity_title">"Touchgefoelichheid"</string>
-    <string name="touch_sensitivity_summary">"Pas gefoelichheid oan foar werhelle tikken"</string>
     <string name="touch_resistant_title">"Râneresistinsje"</string>
-    <string name="touch_resistant_summary">"Ferminderje gefoelichheid oan 'e râne om tafallige oanrekkingen te foarkommen"</string>
     <string name="refresh_title">"Ferfarskingsfrekwinsje per app"</string>
     <string name="refresh_summary">"Stel de maksimale ferfarskingsfrekwinsje foar elke app yn"</string>
     <string name="refresh_default">"Standert"</string>
@@ -71,15 +65,9 @@
     <string name="hbm_enable_summary_not_supported">"Hege-helderheidsmodus wurdt net stipe troch de hjoeddeiske kernel"</string>
     <string name="misound_unavailable">"MiSound is tydlik net beskikber"</string>
     <string name="misound_apply_failed">"MiSound-ynstellingen koene net tapast wurde. Besykje it nochris."</string>
-    <string name="misound_speaker_title">"Sprekkerútfier"</string>
-    <string name="misound_speaker_summary">"Sprekkerferwurking folget de aktive audiorûte en stipe fan de fabrikant. It koptelefoanprofyl hjirûnder jildt foar koptelefoanen; it kiest gjin sprekkermodus."</string>
     <string name="parts_apply_failed">"Dizze ynstelling koe net tapast wurde. Besykje it nochris."</string>
     <string name="alioth_touch_aim">Rjochtsensitiviteit</string>
-    <string name="alioth_touch_aim_summary">0: standert fan de firmware. Nivo’s 1–5 passe de oanraakreaksje by it rjochtsjen oan.</string>
     <string name="alioth_touch_stability">Tikstabiliteit</string>
-    <string name="alioth_touch_stability_summary">0: standert fan de firmware. Nivo’s 1–5 passe de tikstabiliteit oan.</string>
-    <string name="alioth_touch_expert">Oanraakfoarynstelling</string>
-    <string name="alioth_touch_expert_summary">0: aparte ynstellingen. Foarynstellingen 1–3 ferfange reaksje, sensitiviteit, rjochtsensitiviteit en tikstabiliteit; rânefiltering bliuwt apart.</string>
     <string name="misound_preset_custom">Oanpast</string>
     <string name="misound_custom_title">Oanpaste equalizer</string>
     <string name="misound_custom_summary">Meitsje dyn eigen kromme mei sân bannen. Dy bliuwt bewarre as jo in oare foarynstelling kieze.</string>

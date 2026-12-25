@@ -2,11 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="alioth_touch_aim">"Osetljivost nišanjenja"</string>
-    <string name="alioth_touch_aim_summary">"0: podrazumevana vrednost firmvera. Nivoi 1–5 podešavaju odziv dodira pri nišanjenju."</string>
-    <string name="alioth_touch_expert">"Profil dodira"</string>
-    <string name="alioth_touch_expert_summary">"0: pojedinačne kontrole. Profili 1–3 zamenjuju odziv, osetljivost, osetljivost nišanjenja i stabilnost dodira; filtriranje ivica ostaje zasebno."</string>
     <string name="alioth_touch_stability">"Stabilnost dodira"</string>
-    <string name="alioth_touch_stability_summary">"0: podrazumevana vrednost firmvera. Nivoi 1–5 podešavaju stabilnost dodira."</string>
     <string name="clear_speaker_description">"Pustite ton za čišćenje sa zvučnikom okrenutim nadole. Za tvrdokornu prašinu ponovite nekoliko puta uz lagano pomeranje telefona.\n\nPre pokretanja isključite slušalice."</string>
     <string name="clear_speaker_summary">"Pusti 30-sekundni ton za čišćenje zvučnika"</string>
     <string name="clear_speaker_title">"Očisti zvučnik"</string>
@@ -20,7 +16,6 @@
     <string name="hbm_mode_summary">"Omogućava veću osvetljenost ekrana radi bolje vidljivosti na direktnom suncu. Troši više energije."</string>
     <string name="hbm_mode_title">"Režim visoke osvetljenosti"</string>
     <string name="misound_apply_failed">"Nije moguće primeniti MiSound podešavanja. Pokušajte ponovo."</string>
-    <string name="misound_enable">"Omogući"</string>
     <string name="misound_eq_enabled_summary">"Primenjuje izabranu postavku. Isključivanjem se čuva sačuvana postavka i koristi ravna EQ kriva."</string>
     <string name="misound_eq_enabled_title">"Ekvilajzer"</string>
     <string name="misound_headset_title">"Tip slušalica"</string>
@@ -47,8 +42,6 @@
     <string name="misound_preset_soft_treble">"Meki visoki tonovi"</string>
     <string name="misound_preset_title">"Postavke"</string>
     <string name="misound_preset_treble_reduction">"Smanjenje visokih tonova"</string>
-    <string name="misound_speaker_summary">"Obrada zvučnika prati aktivnu audio putanju i podršku dobavljača. Profil slušalica ispod primenjuje se na slušalice; ne bira režim zvučnika."</string>
-    <string name="misound_speaker_title">"Izlaz zvučnika"</string>
     <string name="misound_summary">"Poboljšaj kvalitet zvuka"</string>
     <string name="misound_unavailable">"MiSound je privremeno nedostupan"</string>
     <string name="music_headset_scenario_intelligent">"Pametno"</string>
@@ -73,10 +66,8 @@
     <string name="thermal_summary">"Xiaomi termalna pravila sistema i po aplikacijama"</string>
     <string name="thermal_sustained_gaming">"Produženo igranje"</string>
     <string name="thermal_system_default">"Sistemski profil"</string>
-    <string name="thermal_system_default_summary">"Koristi gore izabrani profil"</string>
     <string name="thermal_system_profile_title">"Sistemski profil"</string>
     <string name="thermal_title">"Termalni profili"</string>
-    <string name="touch_control_title">"Kontrole dodira za igre"</string>
     <string name="touch_controls_active_summary">"Primenjeno dok je ova aplikacija u prvom planu. Ako napustite aplikaciju ili isključite ekran, vraća se normalno ponašanje dodira."</string>
     <string name="touch_controls_active_title">"Podešavanje po aplikaciji je omogućeno"</string>
     <string name="touch_controls_advanced_group">"Ručni režim · fina podešavanja"</string>
@@ -89,7 +80,6 @@
     <string name="touch_controls_manual_group">"Ručni režim · glavna podešavanja"</string>
     <string name="touch_controls_mode_group">"Glavna postavka"</string>
     <string name="touch_controls_mode_help">"Unapred podešena vrednost zamenjuje odziv, osetljivost, nišan i stabilnost dodira zajedno. Ručna podešavanja ostaju sačuvana za kasnije. Zaštita ivica radi odvojeno u oba režima."</string>
-    <string name="touch_controls_mode_help_title">"Izaberite jedan metod podešavanja"</string>
     <string name="touch_controls_mode_title">"Režim podešavanja dodira"</string>
     <string name="touch_controls_preset_one">"Preset firmvera 1"</string>
     <string name="touch_controls_preset_three">"Preset firmvera 3"</string>
@@ -105,10 +95,7 @@
     <string name="touch_controls_unavailable_summary">"Usluga dodira nije pružila važeće kontrolne opsege. Ponovo otvorite ovu stranicu da biste pokušali ponovo."</string>
     <string name="touch_controls_unavailable_title">"Kontrole na dodir su nedostupne"</string>
     <string name="touch_game_mode_title">"Koristi kontrole dodira za igre"</string>
-    <string name="touch_resistant_summary">"Smanji osetljivost ivica radi sprečavanja slučajnih dodira"</string>
     <string name="touch_resistant_title">"Otpor ivica"</string>
-    <string name="touch_response_summary">"Podesi odziv dodira za izabranu aplikaciju"</string>
     <string name="touch_response_title">"Odziv dodira"</string>
-    <string name="touch_sensitivity_summary">"Podesi osetljivost za ponovljene dodire"</string>
     <string name="touch_sensitivity_title">"Osetljivost dodira"</string>
 </resources>

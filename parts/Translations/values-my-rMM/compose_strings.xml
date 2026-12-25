@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">လူကိုယ်တိုင်မုဒ် · အဓိက ချိန်ညှိချက်များ</string>
     <string name="touch_controls_mode_group">အဓိက ဆက်တင်</string>
     <string name="touch_controls_mode_help">ကြိုတင်သတ်မှတ်မှုသည် တုံ့ပြန်မှု၊ အာရုံခံနိုင်စွမ်း၊ ဦးတည်ချက်နှင့် တည်ငြိမ်မှုကို အတူတကွ အစားထိုးသည်။ လူကိုယ်တိုင် ဆက်တင်များကို နောင်တွင် သိမ်းဆည်းထားပါ။ Edge ကာကွယ်ရေးသည် မုဒ်နှစ်ခုစလုံးတွင် သီးခြားအလုပ်လုပ်သည်။</string>
-    <string name="touch_controls_mode_help_title">ချိန်ညှိနည်းတစ်ခုကို ရွေးပါ။</string>
     <string name="touch_controls_mode_title">ထိပြီး ချိန်ညှိမှုမုဒ်</string>
     <string name="touch_controls_preset_one">Firmware ကြိုတင်သတ်မှတ်ခြင်း ၁</string>
     <string name="touch_controls_preset_three">Firmware ကြိုတင်သတ်မှတ်ခြင်း ၃</string>

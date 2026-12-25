@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">โหมดแมนนวล · การปรับเปลี่ยนหลัก</string>
     <string name="touch_controls_mode_group">การตั้งค่าหลัก</string>
     <string name="touch_controls_mode_help">ค่าที่ตั้งล่วงหน้าจะเข้ามาแทนที่การตอบสนอง ความไว การเล็ง และความเสถียรของการแตะพร้อมกัน การตั้งค่าด้วยตนเองจะถูกบันทึกไว้เพื่อใช้ในภายหลัง การป้องกันขอบทำงานแยกกันในแต่ละโหมด</string>
-    <string name="touch_controls_mode_help_title">เลือกวิธีการปรับแต่งหนึ่งวิธี</string>
     <string name="touch_controls_mode_title">โหมดการปรับแบบสัมผัส</string>
     <string name="touch_controls_preset_one">เฟิร์มแวร์ที่ตั้งไว้ล่วงหน้า 1</string>
     <string name="touch_controls_preset_three">เฟิร์มแวร์ที่ตั้งไว้ล่วงหน้า 3</string>

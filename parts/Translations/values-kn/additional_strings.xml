@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"ಕರೆಗಳು ಮತ್ತು ಧ್ವನಿ ಸಂವಹನದ ಸಮಯದಲ್ಲಿ MiSound ಅನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ಬೈಪಾಸ್ ಮಾಡಿ, ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರುಸ್ಥಾಪಿಸಿ."</string>
     <string name="misound_paused_for_calls">"ಧ್ವನಿ ಸಂವಹನಕ್ಕಾಗಿ ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ"</string>
     <string name="misound_summary">"ಆಡಿಯೊ ಗುಣಮಟ್ಟವನ್ನು ಹೆಚ್ಚಿಸಿ"</string>
-    <string name="misound_enable">"ಸಕ್ರಿಯಗೊಳಿಸಿ"</string>
     <string name="misound_hifi_summary">"ಬೆಂಬಲಿತ ಸಾಧನಗಳಲ್ಲಿ ಉನ್ನತ ನಿಷ್ಠೆಯ ಆಡಿಯೊ ಮೋಡ್ ಸಕ್ರಿಯಗೊಳಿಸಿ"</string>
     <string name="misound_preset_default">"ಡೀಫಾಲ್ಟ್"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"ಸಿಸ್ಟಮ್ ಮತ್ತು ಪ್ರತಿ ಆ್ಯಪ್‌ಗಾಗಿ Xiaomi ತಾಪಮಾನ ನೀತಿಗಳು"</string>
     <string name="thermal_system_profile_title">"ಸಿಸ್ಟಮ್ ಪ್ರೊಫೈಲ್"</string>
     <string name="thermal_system_default">"ಸಿಸ್ಟಮ್ ಪ್ರೊಫೈಲ್"</string>
-    <string name="thermal_system_default_summary">"ಮೇಲೆ ಆಯ್ಕೆ ಮಾಡಿದ ಪ್ರೊಫೈಲ್ ಬಳಸಿ"</string>
     <string name="thermal_normal">"ಸಮತೋಲನ"</string>
     <string name="thermal_calls">"ಕರೆಗಳು"</string>
     <string name="thermal_camera">"ಕ್ಯಾಮೆರಾ"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"ಕನಿಷ್ಠ ಥ್ರಾಟ್ಲಿಂಗ್"</string>
     <string name="thermal_info_title">"ಪ್ರೊಫೈಲ್ ಉಲ್ಲೇಖ"</string>
     <string name="refresh_rate_tile_title">"ರಿಫ್ರೆಶ್ ದರ"</string>
-    <string name="touch_control_title">"ಗೇಮ್ ಟಚ್ ನಿಯಂತ್ರಣಗಳು"</string>
     <string name="touch_game_mode_title">"ಗೇಮ್ ಟಚ್ ನಿಯಂತ್ರಣಗಳನ್ನು ಬಳಸಿ"</string>
     <string name="touch_response_title">"ಟಚ್ ಪ್ರತಿಕ್ರಿಯೆ"</string>
-    <string name="touch_response_summary">"ಆಯ್ಕೆ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಾಗಿ ಟ್ಯಾಪ್ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಹೊಂದಿಸಿ"</string>
     <string name="touch_sensitivity_title">"ಟಚ್ ಸಂವೇದನೆ"</string>
-    <string name="touch_sensitivity_summary">"ಪುನರಾವರ್ತಿತ ಟ್ಯಾಪ್‌ಗಳಿಗೆ ಸಂವೇದನೆಯನ್ನು ಹೊಂದಿಸಿ"</string>
     <string name="touch_resistant_title">"ಅಂಚಿನ ಪ್ರತಿರೋಧ"</string>
-    <string name="touch_resistant_summary">"ಅನಿರೀಕ್ಷಿತ ಸ್ಪರ್ಶಗಳನ್ನು ತಡೆಯಲು ಅಂಚಿನ ಸಂವೇದನೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿ"</string>
     <string name="refresh_title">"ಪ್ರತಿ ಆ್ಯಪ್ ರಿಫ್ರೆಶ್ ದರ"</string>
     <string name="refresh_summary">"ಪ್ರತಿ ಆ್ಯಪ್‌ಗೆ ಗರಿಷ್ಠ ರಿಫ್ರೆಶ್ ದರವನ್ನು ಹೊಂದಿಸಿ"</string>
     <string name="refresh_default">"ಡೀಫಾಲ್ಟ್"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"ಪ್ರಸ್ತುತ kernel ಹೆಚ್ಚಿನ ಪ್ರಕಾಶಮಾನತೆ ಮೋಡ್ ಅನ್ನು ಬೆಂಬಲಿಸುವುದಿಲ್ಲ"</string>
     <string name="misound_unavailable">"MiSound ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ"</string>
     <string name="misound_apply_failed">"MiSound ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅನ್ವಯಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."</string>
-    <string name="misound_speaker_title">"ಸ್ಪೀಕರ್ ಔಟ್‌ಪುಟ್"</string>
-    <string name="misound_speaker_summary">"ಸ್ಪೀಕರ್ ಪ್ರೊಸೆಸಿಂಗ್ ಸಕ್ರಿಯ ಆಡಿಯೊ ಮಾರ್ಗ ಮತ್ತು vendor ಬೆಂಬಲವನ್ನು ಅನುಸರಿಸುತ್ತದೆ. ಕೆಳಗಿನ ಹೆಡ್‌ಫೋನ್ ಪ್ರೊಫೈಲ್ ಹೆಡ್‌ಫೋನ್‌ಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ; ಅದು ಸ್ಪೀಕರ್ ಮೋಡ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡುವುದಿಲ್ಲ."</string>
     <string name="parts_apply_failed">"ಈ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ಅನ್ವಯಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."</string>
     <string name="alioth_touch_aim">ಗುರಿಯಿಡುವ ಸೂಕ್ಷ್ಮತೆ</string>
-    <string name="alioth_touch_aim_summary">0: ಫರ್ಮ್‌ವೇರ್‌ನ ಡೀಫಾಲ್ಟ್ ಮೌಲ್ಯ. 1–5 ಹಂತಗಳು ಗುರಿಯಿಡುವಾಗ ಸ್ಪರ್ಶ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಹೊಂದಿಸುತ್ತವೆ.</string>
     <string name="alioth_touch_stability">ಟ್ಯಾಪ್ ಸ್ಥಿರತೆ</string>
-    <string name="alioth_touch_stability_summary">0: ಫರ್ಮ್‌ವೇರ್‌ನ ಡೀಫಾಲ್ಟ್ ಮೌಲ್ಯ. 1–5 ಹಂತಗಳು ಟ್ಯಾಪ್ ಸ್ಥಿರತೆಯನ್ನು ಹೊಂದಿಸುತ್ತವೆ.</string>
-    <string name="alioth_touch_expert">ಸ್ಪರ್ಶ ಪೂರ್ವನಿಗದಿ</string>
-    <string name="alioth_touch_expert_summary">0: ಪ್ರತ್ಯೇಕ ನಿಯಂತ್ರಣಗಳು. ಪೂರ್ವನಿಗದಿಗಳು 1–3 ಪ್ರತಿಕ್ರಿಯೆ, ಸೂಕ್ಷ್ಮತೆ, ಗುರಿಯಿಡುವ ಸೂಕ್ಷ್ಮತೆ ಮತ್ತು ಟ್ಯಾಪ್ ಸ್ಥಿರತೆಯನ್ನು ಬದಲಿಸುತ್ತವೆ; ಅಂಚಿನ ಫಿಲ್ಟರಿಂಗ್ ಪ್ರತ್ಯೇಕವಾಗಿರುತ್ತದೆ.</string>
     <string name="misound_preset_custom">ಕಸ್ಟಮ್</string>
     <string name="misound_custom_title">ಕಸ್ಟಮ್ ಈಕ್ವಲೈಜರ್</string>
     <string name="misound_custom_summary">ನಿಮ್ಮದೇ ಏಳು-ಬ್ಯಾಂಡ್ ವಕ್ರ ರಚಿಸಿ. ಬೇರೆ ಪೂರ್ವನಿಗದಿಗೆ ಬದಲಿಸಿದರೂ ಇದು ಉಳಿಯುತ್ತದೆ.</string>

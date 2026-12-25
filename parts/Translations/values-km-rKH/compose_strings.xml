@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">របៀបដោយដៃ · ការកែតម្រូវសំខាន់ៗ</string>
     <string name="touch_controls_mode_group">ការកំណត់សំខាន់</string>
     <string name="touch_controls_mode_help">ការកំណត់ជាមុនជំនួសការឆ្លើយតប ភាពរសើប គោលបំណង និងស្ថេរភាពប៉ះជាមួយគ្នា។ ការកំណត់ដោយដៃត្រូវបានរក្សាទុកសម្រាប់ពេលក្រោយ។ ការការពារគែមដំណើរការដោយឡែកពីគ្នានៅក្នុងរបៀបទាំងពីរ។</string>
-    <string name="touch_controls_mode_help_title">ជ្រើសរើសវិធីសាស្រ្តលៃតម្រូវមួយ។</string>
     <string name="touch_controls_mode_title">ប៉ះរបៀបលៃតម្រូវ</string>
     <string name="touch_controls_preset_one">ការកំណត់កម្មវិធីបង្កប់ជាមុន 1</string>
     <string name="touch_controls_preset_three">ការកំណត់កម្មវិធីបង្កប់ជាមុន 3</string>

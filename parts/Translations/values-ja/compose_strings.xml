@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">マニュアルモード・主な調整</string>
     <string name="touch_controls_mode_group">主な設定</string>
     <string name="touch_controls_mode_help">プリセットは、応答、感度、照準、タップの安定性をまとめて置き換えます。手動設定は後で使用できるように保存されます。エッジ保護はどちらのモードでも個別に機能します。</string>
-    <string name="touch_controls_mode_help_title">チューニング方法を 1 つ選択してください</string>
     <string name="touch_controls_mode_title">タッチ調整モード</string>
     <string name="touch_controls_preset_one">ファームウェアプリセット1</string>
     <string name="touch_controls_preset_three">ファームウェアプリセット3</string>

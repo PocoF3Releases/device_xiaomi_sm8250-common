@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Mou manual · axustes principales</string>
     <string name="touch_controls_mode_group">Axuste principal</string>
     <string name="touch_controls_mode_help">Un preaxuste reemplaza la respuesta, la sensibilidá, l\'axuste d\'apuntar y l\'estabilidá de los toques a la vez. Los axustes manuales queden guardaos pa más tarde. La proteición de los cantos funciona por separao en dambos moos.</string>
-    <string name="touch_controls_mode_help_title">Escueyi un métodu d\'axuste</string>
     <string name="touch_controls_mode_title">Mou d\'axuste</string>
     <string name="touch_controls_preset_one">Preaxuste del firmware 1</string>
     <string name="touch_controls_preset_three">Preaxuste del firmware 3</string>

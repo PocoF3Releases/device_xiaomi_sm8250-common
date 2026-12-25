@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Вручну · основні налаштування</string>
     <string name="touch_controls_mode_group">Основне налаштування</string>
     <string name="touch_controls_mode_help">Пресет одночасно замінює відгук, чутливість, прицілювання та стабільність дотиків. Ручні налаштування зберігаються для подальшого використання. Захист країв працює окремо в обох режимах.</string>
-    <string name="touch_controls_mode_help_title">Виберіть один спосіб налаштування</string>
     <string name="touch_controls_mode_title">Режим налаштування</string>
     <string name="touch_controls_preset_one">Пресет прошивки 1</string>
     <string name="touch_controls_preset_three">Пресет прошивки 3</string>

@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuell modus · hovedjusteringer</string>
     <string name="touch_controls_mode_group">Hovedinnstilling</string>
     <string name="touch_controls_mode_help">En forhåndsinnstilling erstatter respons, følsomhet, sikte- og trykkstabilitet sammen. Manuelle innstillinger lagres til senere. Kantbeskyttelse fungerer separat i begge modusene.</string>
-    <string name="touch_controls_mode_help_title">Velg én innstillingsmetode</string>
     <string name="touch_controls_mode_title">Berøringsjusteringsmodus</string>
     <string name="touch_controls_preset_one">Fastvareforhåndsinnstilling 1</string>
     <string name="touch_controls_preset_three">Fastvareforhåndsinnstilling 3</string>

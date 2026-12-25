@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"அழைப்புகள் மற்றும் குரல் தொடர்பின் போது MiSound ஐ தற்காலிகமாக புறக்கணித்து, பின்னர் தானாக மீட்டமைக்கவும்."</string>
     <string name="misound_paused_for_calls">"குரல் தொடர்புக்காக இடைநிறுத்தப்பட்டது"</string>
     <string name="misound_summary">"ஒலி தரத்தை மேம்படுத்து"</string>
-    <string name="misound_enable">"இயக்கு"</string>
     <string name="misound_hifi_summary">"ஆதரிக்கப்படும் சாதனங்களில் உயர் நம்பகத்தன்மை ஒலி பயன்முறையை இயக்கு"</string>
     <string name="misound_preset_default">"இயல்புநிலை"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"கணினி மற்றும் ஒவ்வொரு பயன்பாட்டிற்குமான Xiaomi வெப்ப கொள்கைகள்"</string>
     <string name="thermal_system_profile_title">"கணினி சுயவிவரம்"</string>
     <string name="thermal_system_default">"கணினி சுயவிவரம்"</string>
-    <string name="thermal_system_default_summary">"மேலே தேர்ந்தெடுத்த சுயவிவரத்தைப் பயன்படுத்தவும்"</string>
     <string name="thermal_normal">"சமநிலை"</string>
     <string name="thermal_calls">"அழைப்புகள்"</string>
     <string name="thermal_camera">"கேமரா"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"குறைந்தபட்ச த்ராட்டிலிங்"</string>
     <string name="thermal_info_title">"சுயவிவர குறிப்பு"</string>
     <string name="refresh_rate_tile_title">"புதுப்பிப்பு வீதம்"</string>
-    <string name="touch_control_title">"கேம் தொடு கட்டுப்பாடுகள்"</string>
     <string name="touch_game_mode_title">"கேம் தொடு கட்டுப்பாடுகளைப் பயன்படுத்தவும்"</string>
     <string name="touch_response_title">"தொடு பதில்"</string>
-    <string name="touch_response_summary">"தேர்ந்தெடுத்த பயன்பாட்டிற்கான தட்டல் பதிலைச் சரிசெய்யவும்"</string>
     <string name="touch_sensitivity_title">"தொடு உணர்திறன்"</string>
-    <string name="touch_sensitivity_summary">"மீண்டும் மீண்டும் தட்டுவதற்கான உணர்திறனைச் சரிசெய்யவும்"</string>
     <string name="touch_resistant_title">"விளிம்பு எதிர்ப்பு"</string>
-    <string name="touch_resistant_summary">"தற்செயலான தொடுதல்களைத் தடுக்க விளிம்பு உணர்திறனை குறைக்கவும்"</string>
     <string name="refresh_title">"ஒவ்வொரு பயன்பாட்டிற்குமான புதுப்பிப்பு வீதம்"</string>
     <string name="refresh_summary">"ஒவ்வொரு பயன்பாட்டிற்கும் அதிகபட்ச புதுப்பிப்பு வீதத்தை அமைக்கவும்"</string>
     <string name="refresh_default">"இயல்புநிலை"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"தற்போதைய kernel அதிக பிரகாச பயன்முறையை ஆதரிக்கவில்லை"</string>
     <string name="misound_unavailable">"MiSound தற்காலிகமாக கிடைக்கவில்லை"</string>
     <string name="misound_apply_failed">"MiSound அமைப்புகளைப் பயன்படுத்த முடியவில்லை. மீண்டும் முயற்சிக்கவும்."</string>
-    <string name="misound_speaker_title">"ஸ்பீக்கர் வெளியீடு"</string>
-    <string name="misound_speaker_summary">"ஸ்பீக்கர் செயலாக்கம் செயலில் உள்ள ஆடியோ பாதை மற்றும் vendor ஆதரவைப் பின்பற்றுகிறது. கீழே உள்ள ஹெட்ஃபோன் சுயவிவரம் ஹெட்ஃபோன்களுக்கு பொருந்தும்; அது ஸ்பீக்கர் பயன்முறையைத் தேர்ந்தெடுக்காது."</string>
     <string name="parts_apply_failed">"இந்த அமைப்பைப் பயன்படுத்த முடியவில்லை. மீண்டும் முயற்சிக்கவும்."</string>
     <string name="alioth_touch_aim">குறிவைக்கும் உணர்திறன்</string>
-    <string name="alioth_touch_aim_summary">0: நிலைபொருளின் இயல்புநிலை. நிலைகள் 1–5 குறிவைக்கும்போது தொடு எதிர்வினையைச் சரிசெய்கின்றன.</string>
     <string name="alioth_touch_stability">தட்டுதல் நிலைத்தன்மை</string>
-    <string name="alioth_touch_stability_summary">0: நிலைபொருளின் இயல்புநிலை. நிலைகள் 1–5 தட்டுதல் நிலைத்தன்மையைச் சரிசெய்கின்றன.</string>
-    <string name="alioth_touch_expert">தொடு முன்னமைவு</string>
-    <string name="alioth_touch_expert_summary">0: தனித்தனி கட்டுப்பாடுகள். முன்னமைவுகள் 1–3 எதிர்வினை, உணர்திறன், குறிவைக்கும் உணர்திறன் மற்றும் தட்டுதல் நிலைத்தன்மையை மாற்றுகின்றன; விளிம்பு வடிகட்டுதல் தனியாக இருக்கும்.</string>
     <string name="misound_preset_custom">தனிப்பயன்</string>
     <string name="misound_custom_title">தனிப்பயன் சமனி</string>
     <string name="misound_custom_summary">உங்கள் சொந்த ஏழு அலைவரிசை வளைவை உருவாக்கவும். வேறு முன்னமைவுக்கு மாறினாலும் இது சேமிக்கப்பட்டிருக்கும்.</string>

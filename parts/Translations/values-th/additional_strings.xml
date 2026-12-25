@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"ข้ามการประมวลผล MiSound ชั่วคราวระหว่างการโทรและการสื่อสารด้วยเสียง แล้วคืนค่าโดยอัตโนมัติ"</string>
     <string name="misound_paused_for_calls">"หยุดชั่วคราวเพื่อการสื่อสารด้วยเสียง"</string>
     <string name="misound_summary">"เพิ่มคุณภาพเสียง"</string>
-    <string name="misound_enable">"เปิดใช้"</string>
     <string name="misound_hifi_summary">"เปิดโหมดเสียงความเที่ยงตรงสูงบนอุปกรณ์ที่รองรับ"</string>
     <string name="misound_preset_default">"ค่าเริ่มต้น"</string>
     <string name="misound_preset_hiphop">"ฮิปฮอป"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"นโยบายความร้อน Xiaomi ของระบบและรายแอป"</string>
     <string name="thermal_system_profile_title">"โปรไฟล์ระบบ"</string>
     <string name="thermal_system_default">"โปรไฟล์ระบบ"</string>
-    <string name="thermal_system_default_summary">"ใช้โปรไฟล์ที่เลือกด้านบน"</string>
     <string name="thermal_normal">"สมดุล"</string>
     <string name="thermal_calls">"การโทร"</string>
     <string name="thermal_camera">"กล้อง"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"ลดการจำกัดความเร็วให้น้อยที่สุด"</string>
     <string name="thermal_info_title">"ข้อมูลอ้างอิงโปรไฟล์"</string>
     <string name="refresh_rate_tile_title">"อัตรารีเฟรช"</string>
-    <string name="touch_control_title">"การควบคุมการสัมผัสสำหรับเกม"</string>
     <string name="touch_game_mode_title">"ใช้การควบคุมการสัมผัสสำหรับเกม"</string>
     <string name="touch_response_title">"การตอบสนองการสัมผัส"</string>
-    <string name="touch_response_summary">"ปรับการตอบสนองการแตะสำหรับแอปที่เลือก"</string>
     <string name="touch_sensitivity_title">"ความไวการสัมผัส"</string>
-    <string name="touch_sensitivity_summary">"ปรับความไวสำหรับการแตะซ้ำ"</string>
     <string name="touch_resistant_title">"การต้านทานขอบ"</string>
-    <string name="touch_resistant_summary">"ลดความไวบริเวณขอบเพื่อป้องกันการสัมผัสโดยไม่ตั้งใจ"</string>
     <string name="refresh_title">"อัตรารีเฟรชรายแอป"</string>
     <string name="refresh_summary">"ตั้งอัตรารีเฟรชสูงสุดสำหรับแต่ละแอป"</string>
     <string name="refresh_default">"ค่าเริ่มต้น"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"เคอร์เนลปัจจุบันไม่รองรับโหมดความสว่างสูง"</string>
     <string name="misound_unavailable">"MiSound ไม่พร้อมใช้งานชั่วคราว"</string>
     <string name="misound_apply_failed">"ไม่สามารถใช้การตั้งค่า MiSound ได้ โปรดลองอีกครั้ง"</string>
-    <string name="misound_speaker_title">"เอาต์พุตลำโพง"</string>
-    <string name="misound_speaker_summary">"การประมวลผลลำโพงจะเป็นไปตามเส้นทางเสียงที่ใช้งานและการรองรับของผู้ผลิต โปรไฟล์หูฟังด้านล่างใช้กับหูฟัง และไม่ได้เลือกโหมดลำโพง"</string>
     <string name="parts_apply_failed">"ไม่สามารถใช้การตั้งค่านี้ได้ โปรดลองอีกครั้ง"</string>
     <string name="alioth_touch_aim">ความไวในการเล็ง</string>
-    <string name="alioth_touch_aim_summary">0: ค่าเริ่มต้นของเฟิร์มแวร์ ระดับ 1–5 ปรับการตอบสนองการสัมผัสขณะเล็ง</string>
     <string name="alioth_touch_stability">ความเสถียรของการแตะ</string>
-    <string name="alioth_touch_stability_summary">0: ค่าเริ่มต้นของเฟิร์มแวร์ ระดับ 1–5 ปรับความเสถียรของการแตะ</string>
-    <string name="alioth_touch_expert">ค่าการสัมผัสที่ตั้งไว้ล่วงหน้า</string>
-    <string name="alioth_touch_expert_summary">0: ปรับแยกกัน ค่าที่ตั้งไว้ 1–3 จะแทนที่การตอบสนอง ความไว ความไวในการเล็ง และความเสถียรของการแตะ โดยการกรองขอบยังคงแยกต่างหาก</string>
     <string name="misound_preset_custom">กำหนดเอง</string>
     <string name="misound_custom_title">อีควอไลเซอร์กำหนดเอง</string>
     <string name="misound_custom_summary">ปรับเส้นโค้งเจ็ดย่านความถี่ของคุณเอง เส้นโค้งจะยังถูกเก็บไว้เมื่อเปลี่ยนไปใช้ค่าล่วงหน้าอื่น</string>

@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"ზარებისა და ხმოვანი კომუნიკაციის დროს დროებით გვერდი აუარეთ MiSound-ს, შემდეგ კი ავტომატურად აღადგინეთ."</string>
     <string name="misound_paused_for_calls">"შეჩერებულია ხმოვანი კომუნიკაციისთვის"</string>
     <string name="misound_summary">"აუდიოს ხარისხის გაუმჯობესება"</string>
-    <string name="misound_enable">"ჩართვა"</string>
     <string name="misound_hifi_summary">"მაღალი სიზუსტის რეჟიმის ჩართვა მხარდაჭერილ მოწყობილობებზე"</string>
     <string name="misound_preset_default">"ნაგულისხმევი"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Xiaomi-ის სისტემური და თითოეული აპის თერმული პოლიტიკები"</string>
     <string name="thermal_system_profile_title">"სისტემის პროფილი"</string>
     <string name="thermal_system_default">"სისტემის პროფილი"</string>
-    <string name="thermal_system_default_summary">"გამოიყენეთ ზემოთ არჩეული პროფილი"</string>
     <string name="thermal_normal">"დაბალანსებული"</string>
     <string name="thermal_calls">"ზარები"</string>
     <string name="thermal_camera">"კამერა"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"მინიმალური შეზღუდვა"</string>
     <string name="thermal_info_title">"პროფილების ცნობარი"</string>
     <string name="refresh_rate_tile_title">"განახლების სიხშირე"</string>
-    <string name="touch_control_title">"თამაშის სენსორული კონტროლები"</string>
     <string name="touch_game_mode_title">"თამაშის სენსორული კონტროლების გამოყენება"</string>
     <string name="touch_response_title">"შეხების რეაქცია"</string>
-    <string name="touch_response_summary">"შეხებაზე რეაქციის მორგება არჩეული აპისთვის"</string>
     <string name="touch_sensitivity_title">"შეხების მგრძნობელობა"</string>
-    <string name="touch_sensitivity_summary">"მგრძნობელობის მორგება განმეორებითი შეხებებისთვის"</string>
     <string name="touch_resistant_title">"კიდის წინააღმდეგობა"</string>
-    <string name="touch_resistant_summary">"კიდეების მგრძნობელობის შემცირება შემთხვევითი შეხებების თავიდან ასაცილებლად"</string>
     <string name="refresh_title">"განახლების სიხშირე თითოეული აპისთვის"</string>
     <string name="refresh_summary">"თითოეული აპის მაქსიმალური განახლების სიხშირის დაყენება"</string>
     <string name="refresh_default">"ნაგულისხმევი"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"მაღალი სიკაშკაშის რეჟიმს მიმდინარე kernel არ უჭერს მხარს"</string>
     <string name="misound_unavailable">"MiSound დროებით მიუწვდომელია"</string>
     <string name="misound_apply_failed">"MiSound-ის პარამეტრების გამოყენება ვერ მოხერხდა. სცადეთ ხელახლა."</string>
-    <string name="misound_speaker_title">"დინამიკის გამომავალი"</string>
-    <string name="misound_speaker_summary">"დინამიკის დამუშავება მიჰყვება აქტიურ აუდიო მარშრუტს და მწარმოებლის მხარდაჭერას. ქვემოთ მოცემული ყურსასმენის პროფილი ვრცელდება ყურსასმენებზე; ის არ ირჩევს დინამიკის რეჟიმს."</string>
     <string name="parts_apply_failed">"ამ პარამეტრის გამოყენება ვერ მოხერხდა. სცადეთ ხელახლა."</string>
     <string name="alioth_touch_aim">დამიზნების მგრძნობელობა</string>
-    <string name="alioth_touch_aim_summary">0: მიკროპროგრამის ნაგულისხმევი მნიშვნელობა. დონეები 1–5 არეგულირებს შეხების რეაქციას დამიზნებისას.</string>
     <string name="alioth_touch_stability">შეხების სტაბილურობა</string>
-    <string name="alioth_touch_stability_summary">0: მიკროპროგრამის ნაგულისხმევი მნიშვნელობა. დონეები 1–5 არეგულირებს შეხების სტაბილურობას.</string>
-    <string name="alioth_touch_expert">შეხების წინასწარი პარამეტრები</string>
-    <string name="alioth_touch_expert_summary">0: ცალკეული მართვა. ნაკრებები 1–3 ცვლის რეაქციას, მგრძნობელობას, დამიზნების მგრძნობელობასა და შეხების სტაბილურობას; კიდეების გაფილტვრა ცალკე რჩება.</string>
     <string name="misound_preset_custom">მორგებული</string>
     <string name="misound_custom_title">მორგებული ეკვალაიზერი</string>
     <string name="misound_custom_summary">შექმენით საკუთარი შვიდზოლიანი მრუდი. ის ინახება სხვა წინასწარ პარამეტრზე გადართვისას.</string>

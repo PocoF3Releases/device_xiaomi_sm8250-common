@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Handmatige modus · belangrijkste aanpassingen</string>
     <string name="touch_controls_mode_group">Hoofdinstelling</string>
     <string name="touch_controls_mode_help">Een preset vervangt respons, gevoeligheid, richt- en tikstabiliteit samen. Handmatige instellingen blijven bewaard voor later. Randbeveiliging werkt in beide modi afzonderlijk.</string>
-    <string name="touch_controls_mode_help_title">Kies één afstemmingsmethode</string>
     <string name="touch_controls_mode_title">Aanraakaanpassingsmodus</string>
     <string name="touch_controls_preset_one">Firmware-voorinstelling 1</string>
     <string name="touch_controls_preset_three">Firmware-voorinstelling 3</string>

@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Modalità manuale · principali regolazioni</string>
     <string name="touch_controls_mode_group">Impostazione principale</string>
     <string name="touch_controls_mode_help">Un preset sostituisce insieme risposta, sensibilità, mira e stabilità del tocco. Le impostazioni manuali rimangono salvate per dopo. La protezione dei bordi funziona separatamente in entrambe le modalità.</string>
-    <string name="touch_controls_mode_help_title">Scegli un metodo di accordatura</string>
     <string name="touch_controls_mode_title">Modalità di regolazione del tocco</string>
     <string name="touch_controls_preset_one">Preimpostazione del firmware 1</string>
     <string name="touch_controls_preset_three">Preimpostazione del firmware 3</string>

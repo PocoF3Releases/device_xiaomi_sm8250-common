@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Manuell Modus · Haaptrei Upassungen</string>
     <string name="touch_controls_mode_group">Haaptastellung</string>
     <string name="touch_controls_mode_help">E Preset ersetzt d\'Äntwert, d\'Sensibilitéit, d\'Ziel an d\'Tapstabilitéit zesummen. Manuell Astellunge bleiwen fir spéider gespäichert. Randschutz funktionnéiert separat an all Modus.</string>
-    <string name="touch_controls_mode_help_title">Wielt eng Tuningmethod</string>
     <string name="touch_controls_mode_title">Touch Upassung Modus</string>
     <string name="touch_controls_preset_one">Firmware Preset 1</string>
     <string name="touch_controls_preset_three">Firmware Preset 3</string>

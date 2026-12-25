@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Рачен режим · главни прилагодувања</string>
     <string name="touch_controls_mode_group">Главна поставка</string>
     <string name="touch_controls_mode_help">Претходно поставеното ги заменува одговорот, чувствителноста, стабилноста на целта и допирот заедно. Рачните поставки остануваат зачувани за подоцна. Заштитата на рабовите работи посебно во секој режим.</string>
-    <string name="touch_controls_mode_help_title">Изберете еден метод за подесување</string>
     <string name="touch_controls_mode_title">Режим за прилагодување на допир</string>
     <string name="touch_controls_preset_one">Мемориран фирмвер 1</string>
     <string name="touch_controls_preset_three">Мемориран фирмвер 3</string>

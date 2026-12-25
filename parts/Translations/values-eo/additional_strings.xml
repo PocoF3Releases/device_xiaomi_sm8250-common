@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Provizore preteriru MiSound dum vokoj kaj voĉa komunikado, poste aŭtomate restarigu ĝin."</string>
     <string name="misound_paused_for_calls">"Paŭzita por voĉa komunikado"</string>
     <string name="misound_summary">"Plibonigi sonkvaliton"</string>
-    <string name="misound_enable">"Ŝalti"</string>
     <string name="misound_headset_title">Tipo de aŭdilo</string>
     <string name="misound_preset_title">"Antaŭagordo"</string>
     <string name="misound_hifi_summary">"Ŝalti altfidelecan reĝimon ĉe subtenataj aparatoj"</string>
@@ -26,7 +25,6 @@
     <string name="thermal_summary">"Termikaj politikoj de Xiaomi por la sistemo kaj por ĉiu aplikaĵo"</string>
     <string name="thermal_system_profile_title">"Sistema profilo"</string>
     <string name="thermal_system_default">"Sistema profilo"</string>
-    <string name="thermal_system_default_summary">"Uzu la profilon elektitan supre"</string>
     <string name="thermal_normal">"Ekvilibra"</string>
     <string name="thermal_calls">"Vokoj"</string>
     <string name="thermal_camera">"Kamerao"</string>
@@ -34,14 +32,10 @@
     <string name="thermal_no_limits">"Minimuma limigado"</string>
     <string name="thermal_info_title">"Profila referenco"</string>
     <string name="refresh_rate_tile_title">"Refreŝiga ofteco"</string>
-    <string name="touch_control_title">"Ludaj tuŝregiloj"</string>
     <string name="touch_game_mode_title">"Uzi ludajn tuŝregilojn"</string>
     <string name="touch_response_title">"Tuŝrespondo"</string>
-    <string name="touch_response_summary">"Agordu la fraprespondon por la elektita aplikaĵo"</string>
     <string name="touch_sensitivity_title">"Tuŝsentemo"</string>
-    <string name="touch_sensitivity_summary">"Agordu sentemon por ripetaj frapoj"</string>
     <string name="touch_resistant_title">"Randa rezisto"</string>
-    <string name="touch_resistant_summary">"Reduktu randan sentemon por eviti hazardajn tuŝojn"</string>
     <string name="refresh_title">"Refreŝiga ofteco laŭ aplikaĵo"</string>
     <string name="refresh_summary">"Agordu la maksimuman refreŝigan oftecon por ĉiu aplikaĵo"</string>
     <string name="refresh_default">"Defaŭlta"</string>
@@ -71,15 +65,9 @@
     <string name="hbm_enable_summary_not_supported">"Altbrila reĝimo ne estas subtenata de la nuna kerno"</string>
     <string name="misound_unavailable">"MiSound provizore ne disponeblas"</string>
     <string name="misound_apply_failed">"Ne eblis apliki la agordojn de MiSound. Bonvolu reprovi."</string>
-    <string name="misound_speaker_title">"Laŭtparolila eligo"</string>
-    <string name="misound_speaker_summary">"La laŭtparolila prilaborado sekvas la aktivan sonvojon kaj la subtenon de la vendisto. La aŭdila profilo sube validas por aŭdiloj; ĝi ne elektas laŭtparolilan reĝimon."</string>
     <string name="parts_apply_failed">"Ne eblis apliki ĉi tiun agordon. Bonvolu reprovi."</string>
     <string name="alioth_touch_aim">Celsentemo</string>
-    <string name="alioth_touch_aim_summary">0: firmvara defaŭlto. Niveloj 1–5 ĝustigas la tuŝrespondon dum celado.</string>
     <string name="alioth_touch_stability">Frapstabileco</string>
-    <string name="alioth_touch_stability_summary">0: firmvara defaŭlto. Niveloj 1–5 ĝustigas frapstabilecon.</string>
-    <string name="alioth_touch_expert">Tuŝantaŭagordo</string>
-    <string name="alioth_touch_expert_summary">0: apartaj regiloj. Antaŭagordoj 1–3 anstataŭigas respondon, sentemon, celsentemon kaj frapstabilecon; randfiltrado restas aparta.</string>
     <string name="misound_preset_custom">Propra</string>
     <string name="misound_custom_title">Propra egaligilo</string>
     <string name="misound_custom_summary">Formu vian propran sep-bendan kurbon. Ĝi restas konservita kiam vi elektas alian antaŭagordon.</string>

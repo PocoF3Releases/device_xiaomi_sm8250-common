@@ -2,11 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="alioth_touch_aim">"Мээлөө сезгичтиги"</string>
-    <string name="alioth_touch_aim_summary">"0: камтылган программанын демейки мааниси. 1–5-деңгээлдер мээлөөдөгү тийүү жообун өзгөртөт."</string>
-    <string name="alioth_touch_expert">"Тийүү даяр жөндөөсү"</string>
-    <string name="alioth_touch_expert_summary">"0: өзүнчө башкаруу. 1–3 даяр жөндөөлөр жоопту, сезгичтикти, мээлөө сезгичтигин жана таптоо туруктуулугун алмаштырат; четтерди чыпкалоо өзүнчө калат."</string>
     <string name="alioth_touch_stability">"Таптоо туруктуулугу"</string>
-    <string name="alioth_touch_stability_summary">"0: камтылган программанын демейки мааниси. 1–5-деңгээлдер таптоо туруктуулугун өзгөртөт."</string>
     <string name="clear_speaker_description">"Динамикти ылдый каратып, тазалоочу үндү ойнотуңуз. Кетпеген чаң үчүн телефонду акырын кыймылдатып, бир нече жолу кайталаңыз.\n\nБаштоодон мурун кулакчындарды ажыратыңыз."</string>
     <string name="clear_speaker_summary">"Динамикти тазалоочу үндү 30 секунд ойнотуу"</string>
     <string name="clear_speaker_title">"Динамикти тазалоо"</string>
@@ -20,7 +16,6 @@
     <string name="hbm_mode_summary">"Түз күн нурунда жакшыраак көрүнүш үчүн экрандын жарыктыгын жогорулатууга уруксат берүү. Көбүрөөк кубат керектейт."</string>
     <string name="hbm_mode_title">"Жогорку жарыктык режими"</string>
     <string name="misound_apply_failed">"MiSound жөндөөлөрүн колдонуу мүмкүн болгон жок. Кайра аракет кылыңыз."</string>
-    <string name="misound_enable">"Иштетүү"</string>
     <string name="misound_eq_enabled_summary">"Тандалган даяр жөндөөнү колдонуу. Өчүргөндө сакталган жөндөө калат жана түз EQ ийри сызыгы колдонулат."</string>
     <string name="misound_eq_enabled_title">"Эквалайзер"</string>
     <string name="misound_headset_title">"Кулакчындын түрү"</string>
@@ -47,8 +42,6 @@
     <string name="misound_preset_soft_treble">"Жумшак жогорку үн"</string>
     <string name="misound_preset_title">"Даяр жөндөө"</string>
     <string name="misound_preset_treble_reduction">"Жогорку үндөрдү азайтуу"</string>
-    <string name="misound_speaker_summary">"Динамиктеги иштетүү активдүү үн багытына жана өндүрүүчүнүн колдоосуна жараша болот. Төмөндөгү кулакчын профили кулакчындарга колдонулат; ал динамик режимин тандабайт."</string>
-    <string name="misound_speaker_title">"Динамиктин чыгышы"</string>
     <string name="misound_summary">"Үндүн сапатын жакшыртуу"</string>
     <string name="misound_unavailable">"MiSound убактылуу жеткиликсиз"</string>
     <string name="music_headset_scenario_intelligent">"Акылдуу"</string>
@@ -73,10 +66,8 @@
     <string name="thermal_summary">"Система жана ар бир колдонмо үчүн Xiaomi жылуулук саясаттары"</string>
     <string name="thermal_sustained_gaming">"Узакка оюн ойноо"</string>
     <string name="thermal_system_default">"Система профили"</string>
-    <string name="thermal_system_default_summary">"Жогоруда тандалган профилди колдонуу"</string>
     <string name="thermal_system_profile_title">"Система профили"</string>
     <string name="thermal_title">"Жылуулук профилдери"</string>
-    <string name="touch_control_title">"Оюндагы тийүүнү башкаруу"</string>
     <string name="touch_controls_active_summary">"Бул колдонмо алдыңкы планда турганда колдонулат. Колдонмодон чыгуу же экранды өчүрүү кадимки тийүү аракетин калыбына келтирет."</string>
     <string name="touch_controls_active_title">"Ар бир колдонмо үчүн жөндөө иштетилген"</string>
     <string name="touch_controls_advanced_group">"Кол менен · так жөндөө"</string>
@@ -89,7 +80,6 @@
     <string name="touch_controls_manual_group">"Кол менен · негизги жөндөөлөр"</string>
     <string name="touch_controls_mode_group">"Негизги жөндөө"</string>
     <string name="touch_controls_mode_help">"Даяр жөндөө жоопту, сезгичтикти, мээлөөнү жана таптоо туруктуулугун бирге алмаштырат. Кол жөндөөлөрү кийин үчүн сакталат. Четтерди коргоо эки режимде тең өзүнчө иштейт."</string>
-    <string name="touch_controls_mode_help_title">"Бир жөндөө ыкмасын тандаңыз"</string>
     <string name="touch_controls_mode_title">"Жөндөө режими"</string>
     <string name="touch_controls_preset_one">"Камтылган программанын даяр жөндөөсү 1"</string>
     <string name="touch_controls_preset_three">"Камтылган программанын даяр жөндөөсү 3"</string>
@@ -105,10 +95,7 @@
     <string name="touch_controls_unavailable_summary">"Тийүү кызматы туура башкаруу аралыктарын берген жок. Кайра аракет кылуу үчүн бул баракты кайра ачыңыз."</string>
     <string name="touch_controls_unavailable_title">"Тийүүнү башкаруу жеткиликсиз"</string>
     <string name="touch_game_mode_title">"Оюндагы тийүүнү башкарууну колдонуу"</string>
-    <string name="touch_resistant_summary">"Кокустан тийүүнү болтурбоо үчүн четтердин сезгичтигин азайтуу"</string>
     <string name="touch_resistant_title">"Чет каршылыгы"</string>
-    <string name="touch_response_summary">"Тандалган колдонмо үчүн таптоо жообун жөндөө"</string>
     <string name="touch_response_title">"Тийүү жообу"</string>
-    <string name="touch_sensitivity_summary">"Кайталанган таптоолордун сезгичтигин жөндөө"</string>
     <string name="touch_sensitivity_title">"Тийүү сезгичтиги"</string>
 </resources>

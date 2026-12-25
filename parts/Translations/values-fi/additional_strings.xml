@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Ohita MiSound tilapäisesti puheluiden ja ääniviestinnän aikana ja palauta se sitten automaattisesti."</string>
     <string name="misound_paused_for_calls">"Keskeytetty ääniviestinnän ajaksi"</string>
     <string name="misound_summary">"Paranna äänenlaatua"</string>
-    <string name="misound_enable">"Ota käyttöön"</string>
     <string name="misound_hifi_summary">"Ota korkealaatuinen äänitila käyttöön tuetuissa laitteissa"</string>
     <string name="misound_preset_default">"Oletus"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Xiaomin järjestelmä- ja sovelluskohtaiset lämpökäytännöt"</string>
     <string name="thermal_system_profile_title">"Järjestelmäprofiili"</string>
     <string name="thermal_system_default">"Järjestelmäprofiili"</string>
-    <string name="thermal_system_default_summary">"Käytä yllä valittua profiilia"</string>
     <string name="thermal_normal">"Tasapainotettu"</string>
     <string name="thermal_calls">"Puhelut"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"Vähäinen rajoitus"</string>
     <string name="thermal_info_title">"Profiilien viite"</string>
     <string name="refresh_rate_tile_title">"Virkistystaajuus"</string>
-    <string name="touch_control_title">"Pelien kosketusohjaimet"</string>
     <string name="touch_game_mode_title">"Käytä pelien kosketusohjaimia"</string>
     <string name="touch_response_title">"Kosketusvaste"</string>
-    <string name="touch_response_summary">"Säädä napautusvastetta valitulle sovellukselle"</string>
     <string name="touch_sensitivity_title">"Kosketusherkkyys"</string>
-    <string name="touch_sensitivity_summary">"Säädä herkkyyttä toistuviin napautuksiin"</string>
     <string name="touch_resistant_title">"Reunavastus"</string>
-    <string name="touch_resistant_summary">"Vähennä reunojen herkkyyttä tahattomien kosketusten estämiseksi"</string>
     <string name="refresh_title">"Sovelluskohtainen virkistystaajuus"</string>
     <string name="refresh_summary">"Aseta enimmäisvirkistystaajuus kullekin sovellukselle"</string>
     <string name="refresh_default">"Oletus"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"Nykyinen ydin ei tue korkean kirkkauden tilaa"</string>
     <string name="misound_unavailable">"MiSound ei ole tilapäisesti käytettävissä"</string>
     <string name="misound_apply_failed">"MiSound-asetuksia ei voitu ottaa käyttöön. Yritä uudelleen."</string>
-    <string name="misound_speaker_title">"Kaiutinlähtö"</string>
-    <string name="misound_speaker_summary">"Kaiuttimen käsittely seuraa aktiivista äänireittiä ja valmistajan tukea. Alla oleva kuulokeprofiili koskee kuulokkeita; se ei valitse kaiutintilaa."</string>
     <string name="parts_apply_failed">"Tätä asetusta ei voitu ottaa käyttöön. Yritä uudelleen."</string>
     <string name="alioth_touch_aim">Tähtäysherkkyys</string>
-    <string name="alioth_touch_aim_summary">0: laiteohjelmiston oletus. Tasot 1–5 säätävät kosketusvastetta tähdättäessä.</string>
     <string name="alioth_touch_stability">Napautusten vakaus</string>
-    <string name="alioth_touch_stability_summary">0: laiteohjelmiston oletus. Tasot 1–5 säätävät napautusten vakautta.</string>
-    <string name="alioth_touch_expert">Kosketuksen esiasetus</string>
-    <string name="alioth_touch_expert_summary">0: erilliset säädöt. Esiasetukset 1–3 korvaavat vasteen, herkkyyden, tähtäysherkkyyden ja napautusten vakauden; reunasuodatus pysyy erillisenä.</string>
     <string name="misound_preset_custom">Mukautettu</string>
     <string name="misound_custom_title">Mukautettu taajuuskorjain</string>
     <string name="misound_custom_summary">Luo oma seitsemänkaistainen käyrä. Se säilyy, kun vaihdat toiseen esiasetukseen.</string>

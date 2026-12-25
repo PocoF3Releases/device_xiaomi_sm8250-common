@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">الوضع اليدوي · التعديلات الرئيسية</string>
     <string name="touch_controls_mode_group">الإعداد الرئيسي</string>
     <string name="touch_controls_mode_help">يحل الإعداد المسبق محل الاستجابة والحساسية والهدف والاستفادة من الاستقرار معًا. تبقى الإعدادات اليدوية محفوظة لوقت لاحق. تعمل حماية الحافة بشكل منفصل في أي من الوضعين.</string>
-    <string name="touch_controls_mode_help_title">اختر طريقة ضبط واحدة</string>
     <string name="touch_controls_mode_title">وضع التعديل باللمس</string>
     <string name="touch_controls_preset_one">البرامج الثابتة المسبقة 1</string>
     <string name="touch_controls_preset_three">البرامج الثابتة المسبقة 3</string>

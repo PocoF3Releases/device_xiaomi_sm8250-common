@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Chế độ thủ công · điều chỉnh chính</string>
     <string name="touch_controls_mode_group">Cài đặt chính</string>
     <string name="touch_controls_mode_help">Một cài đặt trước thay thế phản hồi, độ nhạy, mục tiêu và độ ổn định khi nhấn cùng nhau. Cài đặt thủ công được lưu lại để sử dụng sau này. Bảo vệ cạnh hoạt động riêng biệt ở cả hai chế độ.</string>
-    <string name="touch_controls_mode_help_title">Chọn một phương pháp điều chỉnh</string>
     <string name="touch_controls_mode_title">Chế độ điều chỉnh cảm ứng</string>
     <string name="touch_controls_preset_one">Firmware cài sẵn 1</string>
     <string name="touch_controls_preset_three">Firmware cài sẵn 3</string>

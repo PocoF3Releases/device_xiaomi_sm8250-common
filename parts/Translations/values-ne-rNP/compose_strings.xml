@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">म्यानुअल मोड · मुख्य समायोजन</string>
     <string name="touch_controls_mode_group">मुख्य सेटिङ</string>
     <string name="touch_controls_mode_help">एक प्रिसेट प्रतिक्रिया, संवेदनशीलता, लक्ष्य र ट्याप स्थिरता सँगै प्रतिस्थापन गर्दछ। म्यानुअल सेटिङहरू पछिको लागि सुरक्षित रहन्छन्। किनारा सुरक्षा दुवै मोडमा अलग काम गर्दछ।</string>
-    <string name="touch_controls_mode_help_title">एउटा ट्युनिङ विधि छान्नुहोस्</string>
     <string name="touch_controls_mode_title">समायोजन मोड छुनुहोस्</string>
     <string name="touch_controls_preset_one">फर्मवेयर प्रिसेट १</string>
     <string name="touch_controls_preset_three">फर्मवेयर प्रिसेट 3</string>

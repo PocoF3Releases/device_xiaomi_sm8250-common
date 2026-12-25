@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Ocolește temporar MiSound în timpul apelurilor și comunicațiilor vocale, apoi îl restaurează automat."</string>
     <string name="misound_paused_for_calls">"În pauză pentru comunicare vocală"</string>
     <string name="misound_summary">"Îmbunătățește calitatea audio"</string>
-    <string name="misound_enable">"Activează"</string>
     <string name="misound_hifi_summary">"Activează modul de înaltă fidelitate pe dispozitivele compatibile"</string>
     <string name="misound_preset_default">"Implicit"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Politici termice Xiaomi pentru sistem și pentru fiecare aplicație"</string>
     <string name="thermal_system_profile_title">"Profil de sistem"</string>
     <string name="thermal_system_default">"Profil de sistem"</string>
-    <string name="thermal_system_default_summary">"Folosește profilul selectat mai sus"</string>
     <string name="thermal_normal">"Echilibrat"</string>
     <string name="thermal_calls">"Apeluri"</string>
     <string name="thermal_camera">"Cameră"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"Limitare minimă"</string>
     <string name="thermal_info_title">"Referință profiluri"</string>
     <string name="refresh_rate_tile_title">"Rată de reîmprospătare"</string>
-    <string name="touch_control_title">"Controale tactile pentru jocuri"</string>
     <string name="touch_game_mode_title">"Folosește controalele tactile pentru jocuri"</string>
     <string name="touch_response_title">"Răspuns tactil"</string>
-    <string name="touch_response_summary">"Ajustează răspunsul la atingere pentru aplicația selectată"</string>
     <string name="touch_sensitivity_title">"Sensibilitate tactilă"</string>
-    <string name="touch_sensitivity_summary">"Ajustează sensibilitatea la atingeri repetate"</string>
     <string name="touch_resistant_title">"Rezistență la margini"</string>
-    <string name="touch_resistant_summary">"Reduce sensibilitatea marginilor pentru a preveni atingerile accidentale"</string>
     <string name="refresh_title">"Rată de reîmprospătare per aplicație"</string>
     <string name="refresh_summary">"Setează rata maximă de reîmprospătare pentru fiecare aplicație"</string>
     <string name="refresh_default">"Implicit"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"Modul de luminozitate ridicată nu este acceptat de kernelul curent"</string>
     <string name="misound_unavailable">"MiSound este temporar indisponibil"</string>
     <string name="misound_apply_failed">"Nu s-au putut aplica setările MiSound. Încearcă din nou."</string>
-    <string name="misound_speaker_title">"Ieșire difuzor"</string>
-    <string name="misound_speaker_summary">"Procesarea difuzorului urmează ruta audio activă și suportul furnizorului. Profilul de căști de mai jos se aplică căștilor; nu selectează un mod pentru difuzor."</string>
     <string name="parts_apply_failed">"Nu s-a putut aplica această setare. Încearcă din nou."</string>
     <string name="alioth_touch_aim">Sensibilitatea țintirii</string>
-    <string name="alioth_touch_aim_summary">0: valoarea implicită a firmware-ului. Nivelurile 1–5 ajustează răspunsul tactil la țintire.</string>
     <string name="alioth_touch_stability">Stabilitatea atingerilor</string>
-    <string name="alioth_touch_stability_summary">0: valoarea implicită a firmware-ului. Nivelurile 1–5 ajustează stabilitatea atingerilor.</string>
-    <string name="alioth_touch_expert">Presetare tactilă</string>
-    <string name="alioth_touch_expert_summary">0: comenzi individuale. Presetările 1–3 înlocuiesc răspunsul, sensibilitatea, sensibilitatea țintirii și stabilitatea atingerilor; filtrarea marginilor rămâne separată.</string>
     <string name="misound_preset_custom">Personalizat</string>
     <string name="misound_custom_title">Egalizator personalizat</string>
     <string name="misound_custom_summary">Creează propria curbă cu șapte benzi. Este păstrată când alegi altă presetare.</string>

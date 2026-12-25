@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"Laikinai apeiti MiSound skambučių ir balso ryšio metu, tada automatiškai jį atkurti."</string>
     <string name="misound_paused_for_calls">"Pristabdyta dėl balso ryšio"</string>
     <string name="misound_summary">"Pagerinti garso kokybę"</string>
-    <string name="misound_enable">"Įjungti"</string>
     <string name="misound_hifi_summary">"Įjungti aukštos kokybės režimą palaikomuose įrenginiuose"</string>
     <string name="misound_preset_default">"Numatytasis"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Xiaomi sistemos ir atskirų programų šiluminės taisyklės"</string>
     <string name="thermal_system_profile_title">"Sistemos profilis"</string>
     <string name="thermal_system_default">"Sistemos profilis"</string>
-    <string name="thermal_system_default_summary">"Naudoti aukščiau pasirinktą profilį"</string>
     <string name="thermal_normal">"Subalansuotas"</string>
     <string name="thermal_calls">"Skambučiai"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"Minimalus ribojimas"</string>
     <string name="thermal_info_title">"Profilių nuoroda"</string>
     <string name="refresh_rate_tile_title">"Atnaujinimo dažnis"</string>
-    <string name="touch_control_title">"Žaidimų lietimo valdikliai"</string>
     <string name="touch_game_mode_title">"Naudoti žaidimų lietimo valdiklius"</string>
     <string name="touch_response_title">"Lietimo reakcija"</string>
-    <string name="touch_response_summary">"Reguliuoti pasirinktos programos bakstelėjimo reakciją"</string>
     <string name="touch_sensitivity_title">"Lietimo jautrumas"</string>
-    <string name="touch_sensitivity_summary">"Reguliuoti jautrumą pakartotiniams bakstelėjimams"</string>
     <string name="touch_resistant_title">"Kraštų atsparumas"</string>
-    <string name="touch_resistant_summary">"Sumažinti kraštų jautrumą, kad būtų išvengta atsitiktinių prisilietimų"</string>
     <string name="refresh_title">"Programų atnaujinimo dažnis"</string>
     <string name="refresh_summary">"Nustatyti didžiausią kiekvienos programos atnaujinimo dažnį"</string>
     <string name="refresh_default">"Numatytasis"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"Dabartinis branduolys nepalaiko didelio ryškumo režimo"</string>
     <string name="misound_unavailable">"MiSound laikinai nepasiekiamas"</string>
     <string name="misound_apply_failed">"Nepavyko pritaikyti MiSound nustatymų. Bandykite dar kartą."</string>
-    <string name="misound_speaker_title">"Garsiakalbio išvestis"</string>
-    <string name="misound_speaker_summary">"Garsiakalbio apdorojimas seka aktyvų garso maršrutą ir gamintojo palaikymą. Žemiau pateiktas ausinių profilis taikomas ausinėms; jis nepasirenka garsiakalbio režimo."</string>
     <string name="parts_apply_failed">"Nepavyko pritaikyti šio nustatymo. Bandykite dar kartą."</string>
     <string name="alioth_touch_aim">Taikymosi jautrumas</string>
-    <string name="alioth_touch_aim_summary">0: programinės aparatinės įrangos numatytoji vertė. Lygiai 1–5 reguliuoja lietimo atsaką taikantis.</string>
     <string name="alioth_touch_stability">Bakstelėjimų stabilumas</string>
-    <string name="alioth_touch_stability_summary">0: programinės aparatinės įrangos numatytoji vertė. Lygiai 1–5 reguliuoja bakstelėjimų stabilumą.</string>
-    <string name="alioth_touch_expert">Lietimo išankstinė nuostata</string>
-    <string name="alioth_touch_expert_summary">0: atskiri valdikliai. Nuostatos 1–3 pakeičia atsaką, jautrumą, taikymosi jautrumą ir bakstelėjimų stabilumą; kraštų filtravimas lieka atskiras.</string>
     <string name="misound_preset_custom">Pasirinktinis</string>
     <string name="misound_custom_title">Pasirinktinis glodintuvas</string>
     <string name="misound_custom_summary">Sukurkite savo septynių juostų kreivę. Ji išsaugoma perjungus kitą išankstinį nustatymą.</string>

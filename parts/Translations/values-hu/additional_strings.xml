@@ -6,7 +6,6 @@
     <string name="misound_pause_calls_summary">"A MiSound ideiglenes megkerülése hívások és hangkommunikáció közben, majd automatikus visszaállítása."</string>
     <string name="misound_paused_for_calls">"Szüneteltetve hangkommunikáció miatt"</string>
     <string name="misound_summary">"Hangminőség javítása"</string>
-    <string name="misound_enable">"Engedélyezés"</string>
     <string name="misound_hifi_summary">"Nagy hanghűségű mód engedélyezése a támogatott eszközökön"</string>
     <string name="misound_preset_default">"Alapértelmezett"</string>
     <string name="misound_preset_hiphop">"Hip Hop"</string>
@@ -15,7 +14,6 @@
     <string name="thermal_summary">"Xiaomi rendszer- és alkalmazásonkénti hőszabályzási házirendek"</string>
     <string name="thermal_system_profile_title">"Rendszerprofil"</string>
     <string name="thermal_system_default">"Rendszerprofil"</string>
-    <string name="thermal_system_default_summary">"A fent kiválasztott profil használata"</string>
     <string name="thermal_normal">"Kiegyensúlyozott"</string>
     <string name="thermal_calls">"Hívások"</string>
     <string name="thermal_camera">"Kamera"</string>
@@ -23,14 +21,10 @@
     <string name="thermal_no_limits">"Minimális korlátozás"</string>
     <string name="thermal_info_title">"Profilreferencia"</string>
     <string name="refresh_rate_tile_title">"Frissítési gyakoriság"</string>
-    <string name="touch_control_title">"Játékérintés-vezérlők"</string>
     <string name="touch_game_mode_title">"Játékérintés-vezérlők használata"</string>
     <string name="touch_response_title">"Érintési válasz"</string>
-    <string name="touch_response_summary">"A koppintási válasz beállítása a kiválasztott alkalmazáshoz"</string>
     <string name="touch_sensitivity_title">"Érintésérzékenység"</string>
-    <string name="touch_sensitivity_summary">"Érzékenység beállítása ismételt koppintásokhoz"</string>
     <string name="touch_resistant_title">"Szélérzékenység"</string>
-    <string name="touch_resistant_summary">"A szélek érzékenységének csökkentése a véletlen érintések elkerüléséhez"</string>
     <string name="refresh_title">"Alkalmazásonkénti frissítési gyakoriság"</string>
     <string name="refresh_summary">"Az egyes alkalmazások maximális frissítési gyakoriságának beállítása"</string>
     <string name="refresh_default">"Alapértelmezett"</string>
@@ -60,15 +54,9 @@
     <string name="hbm_enable_summary_not_supported">"A nagy fényerejű módot a jelenlegi kernel nem támogatja"</string>
     <string name="misound_unavailable">"A MiSound átmenetileg nem érhető el"</string>
     <string name="misound_apply_failed">"A MiSound beállításai nem alkalmazhatók. Próbálja újra."</string>
-    <string name="misound_speaker_title">"Hangszórókimenet"</string>
-    <string name="misound_speaker_summary">"A hangszóró feldolgozása az aktív hangútvonalat és a gyártói támogatást követi. Az alábbi fejhallgatóprofil a fejhallgatókra vonatkozik; nem választ hangszórómódot."</string>
     <string name="parts_apply_failed">"Ez a beállítás nem alkalmazható. Próbálja újra."</string>
     <string name="alioth_touch_aim">Célzási érzékenység</string>
-    <string name="alioth_touch_aim_summary">0: firmware-alapérték. Az 1–5. szint a célzás közbeni érintési reakciót állítja.</string>
     <string name="alioth_touch_stability">Koppintás stabilitása</string>
-    <string name="alioth_touch_stability_summary">0: firmware-alapérték. Az 1–5. szint a koppintás stabilitását állítja.</string>
-    <string name="alioth_touch_expert">Érintési előbeállítás</string>
-    <string name="alioth_touch_expert_summary">0: egyéni beállítások. Az 1–3. előbeállítás felülírja a reakciót, az érzékenységet, a célzási érzékenységet és a koppintás stabilitását; a szélszűrés külön marad.</string>
     <string name="misound_preset_custom">Egyéni</string>
     <string name="misound_custom_title">Egyéni hangszínszabályzó</string>
     <string name="misound_custom_summary">Állíts be saját hétsávos görbét. Másik előbeállításra váltva is megmarad.</string>

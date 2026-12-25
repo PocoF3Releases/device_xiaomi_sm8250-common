@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">മാനുവൽ മോഡ് · പ്രധാന ക്രമീകരണങ്ങൾ</string>
     <string name="touch_controls_mode_group">പ്രധാന ക്രമീകരണം</string>
     <string name="touch_controls_mode_help">ഒരു പ്രീസെറ്റ് പ്രതികരണം, സംവേദനക്ഷമത, ലക്ഷ്യം, സ്ഥിരത എന്നിവ ഒരുമിച്ച് മാറ്റിസ്ഥാപിക്കുന്നു. സ്വമേധയാലുള്ള ക്രമീകരണങ്ങൾ പിന്നീട് സംരക്ഷിക്കപ്പെടും. എഡ്ജ് സംരക്ഷണം രണ്ട് മോഡിലും വെവ്വേറെ പ്രവർത്തിക്കുന്നു.</string>
-    <string name="touch_controls_mode_help_title">ഒരു ട്യൂണിംഗ് രീതി തിരഞ്ഞെടുക്കുക</string>
     <string name="touch_controls_mode_title">ടച്ച് അഡ്ജസ്റ്റ്മെൻ്റ് മോഡ്</string>
     <string name="touch_controls_preset_one">ഫേംവെയർ പ്രീസെറ്റ് 1</string>
     <string name="touch_controls_preset_three">ഫേംവെയർ പ്രീസെറ്റ് 3</string>

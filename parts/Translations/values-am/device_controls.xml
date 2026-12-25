@@ -2,11 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="alioth_touch_aim">"የማነጣጠር ስሜት"</string>
-    <string name="alioth_touch_aim_summary">"0፦ የፈርምዌር ነባሪ። ደረጃዎች 1–5 በማነጣጠር ጊዜ የንክኪ ምላሽን ያስተካክላሉ።"</string>
-    <string name="alioth_touch_expert">"የንክኪ ቅድመ ቅንብር"</string>
-    <string name="alioth_touch_expert_summary">"0፦ የተለያዩ መቆጣጠሪያዎች። ቅድመ ቅንብሮች 1–3 ምላሽን፣ ስሜትን፣ የማነጣጠር ስሜትን እና የመታ መረጋጋትን ይተካሉ፤ የጠርዝ ማጣሪያ ግን ተለይቶ ይቆያል።"</string>
     <string name="alioth_touch_stability">"የመታ መረጋጋት"</string>
-    <string name="alioth_touch_stability_summary">"0፦ የፈርምዌር ነባሪ። ደረጃዎች 1–5 የመታ መረጋጋትን ያስተካክላሉ።"</string>
     <string name="clear_speaker_description">"ድምፅ ማጉያውን ወደ ታች በማዞር የማጽጃ ቃናውን ያጫውቱ። የተጣበቀ አቧራ ካለ፣ ስልኩን በቀስታ እያንቀሳቀሱ ጥቂት ጊዜ ይድገሙ።\n\nከመጀመርዎ በፊት የጆሮ ማዳመጫዎችን ያላቅቁ።"</string>
     <string name="clear_speaker_summary">"ለ30 ሰከንድ የድምፅ ማጉያ ማጽጃ ቃና ያጫውቱ"</string>
     <string name="clear_speaker_title">"ድምፅ ማጉያ አጽዳ"</string>
@@ -20,7 +16,6 @@
     <string name="hbm_mode_summary">"በቀጥታ የፀሐይ ብርሃን ውስጥ የተሻለ ታይነት ለማግኘት ከፍተኛ የማሳያ ብሩህነትን ይፍቀዱ። ተጨማሪ ኃይል ይጠቀማል።"</string>
     <string name="hbm_mode_title">"የከፍተኛ ብሩህነት ሁነታ"</string>
     <string name="misound_apply_failed">"የMiSound ቅንብሮችን መተግበር አልተቻለም። እንደገና ይሞክሩ።"</string>
-    <string name="misound_enable">"አንቃ"</string>
     <string name="misound_eq_enabled_summary">"የተመረጠውን ቅድመ ቅንብር ይተግብሩ። ማጥፋት የተቀመጠውን ቅንብር ያስቀምጣል እና ጠፍጣፋ የEQ መስመር ይጠቀማል።"</string>
     <string name="misound_eq_enabled_title">"ኢኳላይዘር"</string>
     <string name="misound_headset_title">"የጆሮ ማዳመጫ ዓይነት"</string>
@@ -47,8 +42,6 @@
     <string name="misound_preset_soft_treble">"ለስላሳ ትሬብል"</string>
     <string name="misound_preset_title">"ቅድመ ቅንብር"</string>
     <string name="misound_preset_treble_reduction">"ትሬብል መቀነስ"</string>
-    <string name="misound_speaker_summary">"የድምፅ ማጉያ ሂደት ንቁ የድምፅ መንገድን እና የአምራቹን ድጋፍ ይከተላል። ከታች ያለው የጆሮ ማዳመጫ መገለጫ ለጆሮ ማዳመጫ ብቻ ነው፤ የድምፅ ማጉያ ሁነታን አይመርጥም።"</string>
-    <string name="misound_speaker_title">"የድምፅ ማጉያ ውጤት"</string>
     <string name="misound_summary">"የድምፅ ጥራትን አሻሽል"</string>
     <string name="misound_unavailable">"MiSound ለጊዜው አይገኝም"</string>
     <string name="music_headset_scenario_intelligent">"ብልህ"</string>
@@ -73,10 +66,8 @@
     <string name="thermal_summary">"የስርዓት እና የእያንዳንዱ መተግበሪያ የXiaomi ሙቀት ፖሊሲዎች"</string>
     <string name="thermal_sustained_gaming">"የረጅም ጊዜ ጨዋታ"</string>
     <string name="thermal_system_default">"የስርዓት መገለጫ"</string>
-    <string name="thermal_system_default_summary">"ከላይ የተመረጠውን መገለጫ ይጠቀሙ"</string>
     <string name="thermal_system_profile_title">"የስርዓት መገለጫ"</string>
     <string name="thermal_title">"የሙቀት መገለጫዎች"</string>
-    <string name="touch_control_title">"የጨዋታ ንክኪ መቆጣጠሪያዎች"</string>
     <string name="touch_controls_active_summary">"ይህ መተግበሪያ በፊት ሲሰራ ይተገበራል። ከመተግበሪያው መውጣት ወይም ማያ ገጹን ማጥፋት መደበኛ የንክኪ ባህሪን ይመልሳል።"</string>
     <string name="touch_controls_active_title">"የእያንዳንዱ መተግበሪያ ማስተካከያ ነቅቷል"</string>
     <string name="touch_controls_advanced_group">"በእጅ · ዝርዝር ማስተካከያዎች"</string>
@@ -89,7 +80,6 @@
     <string name="touch_controls_manual_group">"በእጅ · ዋና ማስተካከያዎች"</string>
     <string name="touch_controls_mode_group">"ዋና ቅንብር"</string>
     <string name="touch_controls_mode_help">"ቅድመ ቅንብር ምላሽን፣ ስሜትን፣ ማነጣጠርን እና የመታ መረጋጋትን በአንድ ጊዜ ይተካል። የእጅ ቅንብሮች ለበኋላ ይቀመጣሉ። የጠርዝ ጥበቃ በሁለቱም ሁነታዎች ተለይቶ ይሰራል።"</string>
-    <string name="touch_controls_mode_help_title">"አንድ የማስተካከያ ዘዴ ይምረጡ"</string>
     <string name="touch_controls_mode_title">"የማስተካከያ ሁነታ"</string>
     <string name="touch_controls_preset_one">"የፈርምዌር ቅድመ ቅንብር 1"</string>
     <string name="touch_controls_preset_three">"የፈርምዌር ቅድመ ቅንብር 3"</string>
@@ -105,10 +95,7 @@
     <string name="touch_controls_unavailable_summary">"የንክኪ አገልግሎቱ ትክክለኛ የመቆጣጠሪያ ክልሎችን አልሰጠም። እንደገና ለመሞከር ይህን ገጽ ዳግም ይክፈቱ።"</string>
     <string name="touch_controls_unavailable_title">"የንክኪ መቆጣጠሪያዎች አይገኙም"</string>
     <string name="touch_game_mode_title">"የጨዋታ ንክኪ መቆጣጠሪያዎችን ተጠቀም"</string>
-    <string name="touch_resistant_summary">"ድንገተኛ ንክኪዎችን ለመከላከል የጠርዝ ስሜትን ይቀንሱ"</string>
     <string name="touch_resistant_title">"የጠርዝ መቋቋም"</string>
-    <string name="touch_response_summary">"ለተመረጠው መተግበሪያ የመታ ምላሽን ያስተካክሉ"</string>
     <string name="touch_response_title">"የንክኪ ምላሽ"</string>
-    <string name="touch_sensitivity_summary">"ለተደጋጋሚ መታዎች ስሜትን ያስተካክሉ"</string>
     <string name="touch_sensitivity_title">"የንክኪ ስሜት"</string>
 </resources>

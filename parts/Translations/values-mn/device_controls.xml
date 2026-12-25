@@ -2,11 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="alioth_touch_aim">"Онилох мэдрэмж"</string>
-    <string name="alioth_touch_aim_summary">"0: төхөөрөмжийн программын анхдагч утга. 1–5 түвшин нь онилох үеийн хүрэлтийн хариуг тохируулна."</string>
-    <string name="alioth_touch_expert">"Хүрэлтийн бэлэн тохиргоо"</string>
-    <string name="alioth_touch_expert_summary">"0: тус тусын удирдлага. 1–3 бэлэн тохиргоо нь хариу, мэдрэмж, онилох мэдрэмж болон товшилтын тогтвортой байдлыг сольдог; захын шүүлт тусдаа хэвээр үлдэнэ."</string>
     <string name="alioth_touch_stability">"Товшилтын тогтвортой байдал"</string>
-    <string name="alioth_touch_stability_summary">"0: төхөөрөмжийн программын анхдагч утга. 1–5 түвшин нь товшилтын тогтвортой байдлыг тохируулна."</string>
     <string name="clear_speaker_description">"Чанга яригчийг доош харуулж цэвэрлэх аяыг тоглуулна уу. Арилдаггүй тоосыг цэвэрлэхийн тулд утсаа зөөлөн хөдөлгөж хэд хэд давтана уу.\n\nЭхлэхээс өмнө чихэвчээ салгана уу."</string>
     <string name="clear_speaker_summary">"Чанга яригч цэвэрлэх 30 секундын ая тоглуулах"</string>
     <string name="clear_speaker_title">"Чанга яригч цэвэрлэх"</string>
@@ -20,7 +16,6 @@
     <string name="hbm_mode_summary">"Нарны шууд гэрэлд сайн харагдуулахын тулд дэлгэцийн гэрэлтүүлгийг нэмэгдүүлнэ. Илүү их эрчим хүч хэрэглэнэ."</string>
     <string name="hbm_mode_title">"Өндөр гэрэлтүүлгийн горим"</string>
     <string name="misound_apply_failed">"MiSound тохиргоог хэрэглэж чадсангүй. Дахин оролдоно уу."</string>
-    <string name="misound_enable">"Идэвхжүүлэх"</string>
     <string name="misound_eq_enabled_summary">"Сонгосон бэлэн тохиргоог хэрэглэнэ. Унтраахад хадгалсан тохиргоо үлдэж, тэгш EQ муруй ашиглана."</string>
     <string name="misound_eq_enabled_title">"Эквалайзер"</string>
     <string name="misound_headset_title">"Чихэвчний төрөл"</string>
@@ -47,8 +42,6 @@
     <string name="misound_preset_soft_treble">"Зөөлөн өндөр өнгө"</string>
     <string name="misound_preset_title">"Бэлэн тохиргоо"</string>
     <string name="misound_preset_treble_reduction">"Өндөр өнгийг бууруулах"</string>
-    <string name="misound_speaker_summary">"Чанга яригчийн боловсруулалт нь идэвхтэй дууны зам болон үйлдвэрлэгчийн дэмжлэгээс хамаарна. Доорх чихэвчний профайл зөвхөн чихэвчинд үйлчилнэ; чанга яригчийн горимыг сонгохгүй."</string>
-    <string name="misound_speaker_title">"Чанга яригчийн гаралт"</string>
     <string name="misound_summary">"Дууны чанарыг сайжруулах"</string>
     <string name="misound_unavailable">"MiSound түр боломжгүй байна"</string>
     <string name="music_headset_scenario_intelligent">"Ухаалаг"</string>
@@ -73,10 +66,8 @@
     <string name="thermal_summary">"Систем болон апп тус бүрийн Xiaomi дулааны бодлого"</string>
     <string name="thermal_sustained_gaming">"Удаан хугацааны тоглоом"</string>
     <string name="thermal_system_default">"Системийн профайл"</string>
-    <string name="thermal_system_default_summary">"Дээр сонгосон профайлыг ашиглана"</string>
     <string name="thermal_system_profile_title">"Системийн профайл"</string>
     <string name="thermal_title">"Дулааны профайлууд"</string>
-    <string name="touch_control_title">"Тоглоомын хүрэлтийн удирдлага"</string>
     <string name="touch_controls_active_summary">"Энэ апп урд талд байх үед хэрэглэнэ. Аппаас гарах эсвэл дэлгэцийг унтраахад хүрэлтийн хэвийн үйлдлийг сэргээнэ."</string>
     <string name="touch_controls_active_title">"Апп тус бүрийн тохируулга идэвхтэй"</string>
     <string name="touch_controls_advanced_group">"Гар аргаар · нарийн тохируулга"</string>
@@ -89,7 +80,6 @@
     <string name="touch_controls_manual_group">"Гар аргаар · үндсэн тохируулга"</string>
     <string name="touch_controls_mode_group">"Үндсэн тохиргоо"</string>
     <string name="touch_controls_mode_help">"Бэлэн тохиргоо нь хариу, мэдрэмж, онилолт болон товшилтын тогтвортой байдлыг хамт өөрчилнө. Гар аргын тохиргоо дараа ашиглахаар хадгалагдана. Захын хамгаалалт хоёр горимд тусдаа ажиллана."</string>
-    <string name="touch_controls_mode_help_title">"Тохируулах нэг аргыг сонгоно уу"</string>
     <string name="touch_controls_mode_title">"Тохируулгын горим"</string>
     <string name="touch_controls_preset_one">"Төхөөрөмжийн программын бэлэн тохиргоо 1"</string>
     <string name="touch_controls_preset_three">"Төхөөрөмжийн программын бэлэн тохиргоо 3"</string>
@@ -105,10 +95,7 @@
     <string name="touch_controls_unavailable_summary">"Хүрэлтийн үйлчилгээ удирдлагын хүчинтэй мужийг өгөөгүй. Дахин оролдохын тулд энэ хуудсыг дахин нээнэ үү."</string>
     <string name="touch_controls_unavailable_title">"Хүрэлтийн удирдлага боломжгүй"</string>
     <string name="touch_game_mode_title">"Тоглоомын хүрэлтийн удирдлагыг ашиглах"</string>
-    <string name="touch_resistant_summary">"Санамсаргүй хүрэлтээс сэргийлж захын мэдрэмжийг багасгана"</string>
     <string name="touch_resistant_title">"Захын эсэргүүцэл"</string>
-    <string name="touch_response_summary">"Сонгосон аппын товшилтын хариуг тохируулна"</string>
     <string name="touch_response_title">"Хүрэлтийн хариу"</string>
-    <string name="touch_sensitivity_summary">"Давтан товшилтын мэдрэмжийг тохируулна"</string>
     <string name="touch_sensitivity_title">"Хүрэлтийн мэдрэмж"</string>
 </resources>

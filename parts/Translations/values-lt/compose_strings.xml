@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Rankinis režimas · pagrindiniai reguliavimai</string>
     <string name="touch_controls_mode_group">Pagrindinis nustatymas</string>
     <string name="touch_controls_mode_help">Išankstinis nustatymas kartu pakeičia atsaką, jautrumą, taikymą ir smūgio stabilumą. Rankiniai nustatymai išsaugomi vėliau. Kraštų apsauga veikia atskirai bet kuriuo režimu.</string>
-    <string name="touch_controls_mode_help_title">Pasirinkite vieną derinimo būdą</string>
     <string name="touch_controls_mode_title">Palietimo reguliavimo režimas</string>
     <string name="touch_controls_preset_one">Iš anksto nustatyta programinė įranga 1</string>
     <string name="touch_controls_preset_three">Iš anksto nustatyta programinė įranga 3</string>

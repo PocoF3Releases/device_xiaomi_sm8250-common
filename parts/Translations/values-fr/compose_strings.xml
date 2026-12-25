@@ -15,7 +15,6 @@
     <string name="touch_controls_manual_group">Mode manuel · principaux réglages</string>
     <string name="touch_controls_mode_group">Paramètre principal</string>
     <string name="touch_controls_mode_help">Un préréglage remplace ensemble la réponse, la sensibilité, la visée et la stabilité du toucher. Les paramètres manuels restent enregistrés pour plus tard. La protection des bords fonctionne séparément dans les deux modes.</string>
-    <string name="touch_controls_mode_help_title">Choisissez une méthode de réglage</string>
     <string name="touch_controls_mode_title">Mode de réglage tactile</string>
     <string name="touch_controls_preset_one">Préréglage du micrologiciel 1</string>
     <string name="touch_controls_preset_three">Préréglage du micrologiciel 3</string>
