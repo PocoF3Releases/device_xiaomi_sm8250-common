@@ -17,6 +17,7 @@
 #include <log/log.h>
 
 #include <algorithm>
+#include <chrono>
 #include <memory>
 #include <mutex>
 #include <string>
@@ -48,15 +49,20 @@ bool isBurst(const int* list, int numArgs) {
 void boost(int durationMs) {
     static std::mutex lock;
     static std::shared_ptr<IPower> power;
+    static std::chrono::steady_clock::time_point retryAfter;
 
     std::shared_ptr<IPower> service;
     {
         std::lock_guard<std::mutex> guard(lock);
         if (power == nullptr) {
+            // Apps may load this library but not reach the service. Do not ask on every boost.
+            const auto now = std::chrono::steady_clock::now();
+            if (now < retryAfter) return;
             // Never wait for the service here, this runs on camera threads.
             const std::string name = std::string(IPower::descriptor) + "/default";
             power = IPower::fromBinder(
                     ndk::SpAIBinder(AServiceManager_checkService(name.c_str())));
+            if (power == nullptr) retryAfter = now + std::chrono::seconds(5);
         }
         service = power;
     }
