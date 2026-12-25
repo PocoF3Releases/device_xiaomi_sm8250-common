@@ -89,7 +89,8 @@ class ThermalUtils(context: Context) {
     private val display =
         app.getSystemService(DisplayManager::class.java)?.getDisplay(Display.DEFAULT_DISPLAY)
     private val automatic = AutomaticProfiles(app)
-    private var hal = touchFeature()
+    // Looked up when a profile is applied. Asking whether an app has one must stay cheap.
+    private var hal: ITouchFeature? = null
     private var touchChanged = false
     private var lastPick: AutomaticSelection.Pick? = null
     // A recreated service cannot assume the kernel is at defaults.
