@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">Rok</string>
     <string name="misound_headset_title">Tip slušalica</string>
     <string name="misound_preset_title">Postavke</string>
+    <string name="display_heat_dimming_summary">Postepeno smanjuje najveće osvjetljenje kako se telefon zagrijava. Ako je isključeno, telefon se može više zagrijati.</string>
+    <string name="display_heat_dimming_title">Zatamni ekran kad se zagrije</string>
+    <string name="display_heat_hbm_summary">Isključuje način visoke svjetline od oko 40°C. Ako je isključeno, ekran se može jako zagrijati i brže stariti.</string>
+    <string name="display_heat_hbm_title">Ograniči visoku svjetlinu pri zagrijavanju</string>
+    <string name="display_sunlight_summary">Automatsko osvjetljenje i HDR video mogu preći uobičajeni maksimum. Troši više energije.</string>
+    <string name="display_sunlight_title">Dodatno osvjetljenje na suncu</string>
+    <string name="power_off_alarm_summary">Ako je telefon isključen, pokreće se 2 minute prije sljedećeg alarma</string>
+    <string name="power_off_alarm_title">Uključi za alarme</string>
+    <string name="thermal_cool">Hladno</string>
+    <string name="thermal_performance">Performanse</string>
 </resources>

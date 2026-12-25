@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Cridheachan luatha nan stad</string>
     <string name="thermal_hot_confirm_title">A bheil thu airson “%1$s” a chleachdadh?</string>
     <string name="thermal_hot_confirm_summary">Leigidh a’ phròifil seo leis an fhòn fàs fada nas teotha mus dèan e maille. Thèid a cleachdadh fhad ’s a tha an aplacaid seo fosgailte:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Nì e maille gu tràth agus teàirrdsidh e nas slaodaiche fhad ’s a tha e blàth, gus fuireach fionnar.</string>
+    <string name="thermal_temperature_note">Is e teòthachd an fhòn a chithear gu h-àrd a tha anns gach teòthachd: tuairmse air cho blàth ’s a tha an uachdar, o sheachd mothaichearan air a’ bhòrd is air a’ bhataraidh. Tha a’ chip am broinn an fhòn fada nas teotha.</string>
+    <string name="thermal_app_own_profile">A’ cleachdadh a pròifil fhèin: %1$s</string>
+    <string name="thermal_app_recognized">Air aithneachadh gu fèin-obrachail</string>
+    <string name="thermal_app_your_choice">Do roghainn</string>
+    <string name="thermal_apps_calls">Gheibh na h-aplacaidean seo pròifil nan gairmean rè nan gairmean aca fhèin. Cleachd na suidsichean gus aplacaidean a chur ris no a thoirt air falbh.</string>
+    <string name="thermal_apps_camera">Gheibh na h-aplacaidean seo pròifil a’ chamara fhad ’s a chleachdas iad an camara. Cleachd na suidsichean gus aplacaidean a chur ris no a thoirt air falbh.</string>
+    <string name="thermal_apps_games">Gheibh na h-aplacaidean seo pròifil nan geamannan fhad ’s a chì thu iad. Thèid geamannan ùra a chur ris gu fèin-obrachail.</string>
+    <string name="thermal_apps_home">Gheibh na lòinsearan seo pròifil na sgrìn-dhachaigh.</string>
+    <string name="thermal_apps_title">Aplacaidean</string>
+    <string name="thermal_automatic_paused">Na stad, a chionn ’s gu bheil pròifil an t-siostaim gu h-ìosal an sàs air a h-uile aplacaid. Tagh Cothromach gus pròifilean fèin-obrachail a chleachdadh.</string>
+    <string name="thermal_recent_title">Air an cur an sàs o chionn ghoirid</string>
+    <string name="thermal_situation_calls">Gairmean</string>
+    <string name="thermal_situation_camera">Camara is gairmean video</string>
+    <string name="thermal_situation_games">Geamannan</string>
+    <string name="thermal_situation_home">Sgrìn-dhachaigh</string>
 </resources>

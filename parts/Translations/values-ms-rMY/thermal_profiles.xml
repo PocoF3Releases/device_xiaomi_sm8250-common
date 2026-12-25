@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Teras pantas dijeda</string>
     <string name="thermal_hot_confirm_title">Gunakan “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Profil ini membiarkan telefon menjadi jauh lebih panas sebelum menjadi perlahan. Profil ini digunakan semasa apl ini dibuka:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Menjadi perlahan lebih awal dan mengecas dengan lebih perlahan semasa suam, supaya kekal sejuk.</string>
+    <string name="thermal_temperature_note">Semua suhu ialah suhu telefon yang ditunjukkan di atas: anggaran tahap kepanasan permukaan, daripada tujuh penderia pada papan litar dan bateri. Cip di dalam jauh lebih panas.</string>
+    <string name="thermal_app_own_profile">Menggunakan profilnya sendiri: %1$s</string>
+    <string name="thermal_app_recognized">Dikenali secara automatik</string>
+    <string name="thermal_app_your_choice">Pilihan anda</string>
+    <string name="thermal_apps_calls">Apl ini mendapat profil panggilan semasa panggilannya sendiri. Gunakan suis untuk menambah atau mengalih keluar apl.</string>
+    <string name="thermal_apps_camera">Apl ini mendapat profil kamera semasa menggunakan kamera. Gunakan suis untuk menambah atau mengalih keluar apl.</string>
+    <string name="thermal_apps_games">Apl ini mendapat profil untuk permainan selagi anda dapat melihatnya. Permainan baharu ditambahkan secara automatik.</string>
+    <string name="thermal_apps_home">Pelancar ini mendapat profil untuk skrin utama.</string>
+    <string name="thermal_apps_title">Apl</string>
+    <string name="thermal_automatic_paused">Dijeda kerana profil sistem di bawah digunakan pada semua apl. Pilih “Seimbang” untuk menggunakan profil automatik.</string>
+    <string name="thermal_recent_title">Digunakan baru-baru ini</string>
+    <string name="thermal_situation_calls">Panggilan</string>
+    <string name="thermal_situation_camera">Kamera dan panggilan video</string>
+    <string name="thermal_situation_games">Permainan</string>
+    <string name="thermal_situation_home">Skrin utama</string>
 </resources>

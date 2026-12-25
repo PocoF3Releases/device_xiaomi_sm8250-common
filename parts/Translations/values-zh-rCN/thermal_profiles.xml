@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">高速核心暂停工作</string>
     <string name="thermal_hot_confirm_title">要使用“%1$s”吗？</string>
     <string name="thermal_hot_confirm_summary">使用此配置时，手机会在温度高得多时才降速。打开以下应用时会使用此配置：\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">提早降速，并在发热时放慢充电，以保持凉爽。</string>
+    <string name="thermal_temperature_note">所有温度均指上方显示的手机温度：根据主板和电池上的七个传感器估算的表面温度。内部芯片的温度要高得多。</string>
 </resources>

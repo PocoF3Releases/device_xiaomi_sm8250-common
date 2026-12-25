@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">רוק</string>
     <string name="misound_headset_title">סוג אוזניות</string>
     <string name="misound_preset_title">קבוע מראש</string>
+    <string name="display_heat_dimming_summary">מוריד בהדרגה את הבהירות המרבית ככל שהטלפון מתחמם. כשכבוי, הטלפון עלול להתחמם יותר.</string>
+    <string name="display_heat_dimming_title">עמעום המסך כשחם</string>
+    <string name="display_heat_hbm_summary">מכבה את מצב הבהירות הגבוהה החל מ-40°C בערך. כשכבוי, המסך עלול להתחמם מאוד ולהתבלות מהר יותר.</string>
+    <string name="display_heat_hbm_title">הגבלת בהירות גבוהה כשחם</string>
+    <string name="display_sunlight_summary">בהירות אוטומטית וסרטוני HDR יכולים לעבור את המקסימום הרגיל. צורך יותר חשמל.</string>
+    <string name="display_sunlight_title">בהירות נוספת באור שמש</string>
+    <string name="power_off_alarm_summary">אם הטלפון כבוי, הוא נדלק 2 דקות לפני ההתראה הבאה</string>
+    <string name="power_off_alarm_title">הדלקה עבור שעון מעורר</string>
+    <string name="thermal_cool">קריר</string>
+    <string name="thermal_performance">ביצועים</string>
 </resources>

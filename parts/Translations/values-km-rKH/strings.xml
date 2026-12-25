@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">ចង្វាក់​រ៉ុក</string>
     <string name="misound_headset_title">ប្រភេទកាស</string>
     <string name="misound_preset_title">កំណត់ជាមុន</string>
+    <string name="display_heat_dimming_summary">បន្ថយពន្លឺខ្ពស់បំផុតបន្តិចម្ដងៗ នៅពេលទូរសព្ទឡើងកម្ដៅ។ បើបិទ ទូរសព្ទអាចក្ដៅជាងមុន។</string>
+    <string name="display_heat_dimming_title">បន្ថយពន្លឺអេក្រង់ពេលក្ដៅ</string>
+    <string name="display_heat_hbm_summary">បិទមុខងារពន្លឺខ្ពស់ចាប់ពីប្រហែល 40°C។ បើបិទ អេក្រង់អាចក្ដៅខ្លាំង ហើយឆាប់ចាស់។</string>
+    <string name="display_heat_hbm_title">កម្រិតពន្លឺខ្ពស់ពេលក្ដៅ</string>
+    <string name="display_sunlight_summary">ពន្លឺស្វ័យប្រវត្តិ និងវីដេអូ HDR អាចលើសកម្រិតអតិបរមាធម្មតា។ ប្រើថាមពលច្រើនជាង។</string>
+    <string name="display_sunlight_title">ពន្លឺបន្ថែមក្រោមពន្លឺថ្ងៃ</string>
+    <string name="power_off_alarm_summary">ប្រសិនបើទូរសព្ទបិទ វានឹងបើក 2 នាទីមុនម៉ោងរោទ៍បន្ទាប់របស់អ្នក</string>
+    <string name="power_off_alarm_title">បើកសម្រាប់ម៉ោងរោទ៍</string>
+    <string name="thermal_cool">ត្រជាក់</string>
+    <string name="thermal_performance">ប្រសិទ្ធភាព</string>
 </resources>

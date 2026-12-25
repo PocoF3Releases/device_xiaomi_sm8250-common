@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_hbm_summary">Ino-off ang high brightness mode mula sa humigit-kumulang 40°C. Kung naka-off ito, puwedeng uminit nang sobra ang screen at mas mabilis tumanda.</string>
+    <string name="display_sunlight_summary">Puwedeng lumampas sa karaniwang maximum ang awtomatikong liwanag at HDR video. Mas malakas kumonsumo ng baterya.</string>
+    <string name="display_heat_dimming_summary">Unti-unting binababaan ang pinakamataas na liwanag habang umiinit ang telepono. Kung naka-off ito, puwedeng mas uminit ang telepono.</string>
+    <string name="power_off_alarm_summary">Kung naka-off ang telepono, magbubukas ito 2 minuto bago ang susunod mong alarm</string>
+    <string name="display_heat_hbm_title">Limitahan ang high brightness kapag mainit</string>
+    <string name="thermal_cool">Malamig</string>
+    <string name="thermal_performance">Performance</string>
+    <string name="power_off_alarm_title">Mag-on para sa mga alarm</string>
+    <string name="display_heat_dimming_title">Padilimin ang screen kapag mainit</string>
+    <string name="display_sunlight_title">Dagdag na liwanag sa sikat ng araw</string>
+</resources>

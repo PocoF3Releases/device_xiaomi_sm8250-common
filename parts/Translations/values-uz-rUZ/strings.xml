@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">Rok</string>
     <string name="misound_headset_title">Eshitish vositasi turi</string>
     <string name="misound_preset_title">Tayyorlash</string>
+    <string name="display_heat_dimming_summary">Telefon qizigani sari eng yuqori yorqinlikni bosqichma-bosqich pasaytiradi. O‘chiq bo‘lsa, telefon ko‘proq qizishi mumkin.</string>
+    <string name="display_heat_dimming_title">Qiziganda ekranni xiralashtirish</string>
+    <string name="display_heat_hbm_summary">Taxminan 40°C dan boshlab yuqori yorqinlik rejimini o‘chiradi. O‘chiq bo‘lsa, ekran juda qizib, tezroq eskirishi mumkin.</string>
+    <string name="display_heat_hbm_title">Qiziganda yuqori yorqinlikni cheklash</string>
+    <string name="display_sunlight_summary">Avtomatik yorqinlik va HDR video odatiy maksimumdan oshishi mumkin. Ko‘proq quvvat sarflaydi.</string>
+    <string name="display_sunlight_title">Quyosh nurida qo‘shimcha yorqinlik</string>
+    <string name="power_off_alarm_summary">Telefon o‘chiq bo‘lsa, keyingi signaldan 2 daqiqa oldin yonadi</string>
+    <string name="power_off_alarm_title">Signallar uchun yonish</string>
+    <string name="thermal_cool">Salqin</string>
+    <string name="thermal_performance">Unumdorlik</string>
 </resources>

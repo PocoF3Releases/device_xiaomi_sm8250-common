@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">ৰক</string>
     <string name="misound_headset_title">হেডছেটৰ ধৰণ</string>
     <string name="misound_preset_title">পুৰ্বছেট</string>
+    <string name="display_heat_hbm_summary">প্ৰায় 40°C ৰ পৰা উচ্চ উজ্জ্বলতা মোড অফ কৰে। অফ থাকিলে স্ক্ৰীন বহুত গৰম হ’ব পাৰে আৰু সোনকালে পুৰণি হ’ব পাৰে।</string>
+    <string name="display_sunlight_summary">স্বয়ংক্ৰিয় উজ্জ্বলতা আৰু HDR ভিডিঅ’ সাধাৰণ সৰ্বাধিক সীমাতকৈ বেছি হ’ব পাৰে। অধিক পাৱাৰ ব্যৱহাৰ কৰে।</string>
+    <string name="display_heat_dimming_summary">ফ’নটো গৰম হোৱাৰ লগে লগে সৰ্বোচ্চ উজ্জ্বলতা লাহে লাহে কমায়। অফ থাকিলে ফ’নটো অধিক গৰম হ’ব পাৰে।</string>
+    <string name="power_off_alarm_summary">ফ’নটো অফ থাকিলে, আপোনাৰ পৰৱৰ্তী এলাৰ্মৰ 2 মিনিট আগতে ই অন হয়</string>
+    <string name="display_heat_hbm_title">গৰম হ’লে উচ্চ উজ্জ্বলতা সীমিত কৰক</string>
+    <string name="thermal_cool">শীতল</string>
+    <string name="thermal_performance">কাৰ্যক্ষমতা</string>
+    <string name="power_off_alarm_title">এলাৰ্মৰ বাবে অন হওক</string>
+    <string name="display_heat_dimming_title">গৰম হ’লে স্ক্ৰীনৰ উজ্জ্বলতা কমাওক</string>
+    <string name="display_sunlight_title">ৰ’দত অতিৰিক্ত উজ্জ্বলতা</string>
 </resources>

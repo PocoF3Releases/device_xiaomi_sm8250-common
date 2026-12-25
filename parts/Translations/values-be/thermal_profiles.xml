@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Хуткія ядры прыпыняюцца</string>
     <string name="thermal_hot_confirm_title">Выкарыстоўваць профіль «%1$s»?</string>
     <string name="thermal_hot_confirm_summary">З гэтым профілем тэлефон награваецца значна мацней, перш чым знізіць хуткасць. Ён дзейнічае, пакуль адкрыта гэта праграма:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Ваш выбар</string>
+    <string name="thermal_apps_calls">Гэтыя праграмы атрымліваюць профіль выклікаў падчас уласных выклікаў. Дадавайце або выдаляйце праграмы пераключальнікамі.</string>
+    <string name="thermal_app_recognized">Распазнана аўтаматычна</string>
+    <string name="thermal_situation_home">Галоўны экран</string>
+    <string name="thermal_situation_camera">Камера і відэавыклікі</string>
+    <string name="thermal_about_cool">Рана запавольваецца і павольней зараджаецца, калі цёплы, каб не грэцца.</string>
+    <string name="thermal_apps_games">Гэтыя праграмы атрымліваюць профіль для гульняў, пакуль вы іх бачыце. Новыя гульні дадаюцца аўтаматычна.</string>
+    <string name="thermal_recent_title">Нядаўна ўжытыя</string>
+    <string name="thermal_app_own_profile">Выкарыстоўвае ўласны профіль: %1$s</string>
+    <string name="thermal_apps_title">Праграмы</string>
+    <string name="thermal_temperature_note">Усе тэмпературы — гэта тэмпература тэлефона, паказаная вышэй: ацэнка таго, наколькі цёплая паверхня, паводле сямі датчыкаў на плаце і акумулятары. Чып унутры значна гарачэйшы.</string>
+    <string name="thermal_automatic_paused">Прыпынена, бо сістэмны профіль ніжэй дзейнічае для ўсіх праграм. Выберыце «Збалансаваны», каб выкарыстоўваць аўтаматычныя профілі.</string>
+    <string name="thermal_apps_camera">Гэтыя праграмы атрымліваюць профіль камеры, пакуль выкарыстоўваюць камеру. Дадавайце або выдаляйце праграмы пераключальнікамі.</string>
+    <string name="thermal_situation_calls">Выклікі</string>
+    <string name="thermal_situation_games">Гульні</string>
+    <string name="thermal_apps_home">Гэтыя лаўнчары атрымліваюць профіль для галоўнага экрана.</string>
 </resources>

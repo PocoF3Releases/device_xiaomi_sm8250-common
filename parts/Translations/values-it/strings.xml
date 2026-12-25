@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Tipo di cuffia</string>
     <string name="misound_preset_title">Preimpostazione</string>
+    <string name="display_heat_hbm_summary">Disattiva la modalità alta luminosità da circa 40°C. Se l’opzione è disattivata, lo schermo può scaldarsi molto e invecchiare prima.</string>
+    <string name="display_sunlight_summary">La luminosità automatica e i video HDR possono superare il massimo normale. Consuma più batteria.</string>
+    <string name="display_heat_dimming_summary">Riduce gradualmente la luminosità massima man mano che il telefono si scalda. Se l’opzione è disattivata, il telefono può scaldarsi di più.</string>
+    <string name="power_off_alarm_summary">Se il telefono è spento, si accende 2 minuti prima della prossima sveglia</string>
+    <string name="display_heat_hbm_title">Limita l’alta luminosità col caldo</string>
+    <string name="thermal_cool">Fresco</string>
+    <string name="thermal_performance">Prestazioni</string>
+    <string name="power_off_alarm_title">Accendi per le sveglie</string>
+    <string name="display_heat_dimming_title">Oscura lo schermo col caldo</string>
+    <string name="display_sunlight_title">Luminosità extra al sole</string>
 </resources>

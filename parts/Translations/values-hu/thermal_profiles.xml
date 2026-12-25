@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Szünetelnek a gyors magok</string>
     <string name="thermal_hot_confirm_title">Használja a(z) „%1$s” profilt?</string>
     <string name="thermal_hot_confirm_summary">Ezzel a profillal a telefon sokkal jobban felforrósodhat, mielőtt lelassul. A profil akkor aktív, amikor ez az alkalmazás meg van nyitva:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">A te választásod</string>
+    <string name="thermal_apps_calls">Ezek az alkalmazások a saját hívásaik alatt a hívásprofilt kapják. A kapcsolókkal adhatsz hozzá vagy távolíthatsz el alkalmazásokat.</string>
+    <string name="thermal_app_recognized">Automatikusan felismerve</string>
+    <string name="thermal_situation_home">Kezdőképernyő</string>
+    <string name="thermal_situation_camera">Kamera és videohívások</string>
+    <string name="thermal_about_cool">Korán lelassul, és melegen lassabban tölt, hogy hűvös maradjon.</string>
+    <string name="thermal_apps_games">Ezek az alkalmazások a játékprofilt kapják, amíg láthatók. Az új játékok automatikusan hozzáadódnak.</string>
+    <string name="thermal_recent_title">Nemrég alkalmazott</string>
+    <string name="thermal_app_own_profile">Saját profilt használ: %1$s</string>
+    <string name="thermal_apps_title">Alkalmazások</string>
+    <string name="thermal_temperature_note">Minden hőmérséklet a telefon fent látható hőmérséklete: a felület melegségének becslése az alaplapon és az akkumulátoron lévő hét érzékelő alapján. A belül lévő chip sokkal forróbb.</string>
+    <string name="thermal_automatic_paused">Szünetel, mert az alábbi rendszerprofil minden alkalmazásra érvényes. Az automatikus profilokhoz válaszd a „Kiegyensúlyozott” profilt.</string>
+    <string name="thermal_apps_camera">Ezek az alkalmazások a kameraprofilt kapják, amíg a kamerát használják. A kapcsolókkal adhatsz hozzá vagy távolíthatsz el alkalmazásokat.</string>
+    <string name="thermal_situation_calls">Hívások</string>
+    <string name="thermal_situation_games">Játékok</string>
+    <string name="thermal_apps_home">Ezek az indítók a kezdőképernyő profilját kapják.</string>
 </resources>

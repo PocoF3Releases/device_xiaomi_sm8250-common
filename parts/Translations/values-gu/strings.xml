@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">રૉક</string>
     <string name="misound_headset_title">હેડસેટ પ્રકાર</string>
     <string name="misound_preset_title">પ્રીસેટ</string>
+    <string name="display_heat_dimming_summary">ફોન ગરમ થાય તેમ મહત્તમ બ્રાઇટનેસ ધીમે ધીમે ઘટાડે છે. બંધ હોય તો ફોન વધુ ગરમ થઈ શકે છે.</string>
+    <string name="display_heat_dimming_title">ગરમ થાય ત્યારે સ્ક્રીન ઝાંખી કરો</string>
+    <string name="display_heat_hbm_summary">આશરે 40°Cથી ઊંચી બ્રાઇટનેસ મોડ બંધ કરે છે. બંધ હોય તો સ્ક્રીન ખૂબ ગરમ થઈ શકે છે અને જલદી ઘસાઈ શકે છે.</string>
+    <string name="display_heat_hbm_title">ગરમ થાય ત્યારે ઊંચી બ્રાઇટનેસ મર્યાદિત કરો</string>
+    <string name="display_sunlight_summary">ઑટોમૅટિક બ્રાઇટનેસ અને HDR વીડિયો સામાન્ય મહત્તમ કરતાં આગળ જઈ શકે છે. વધુ પાવર વાપરે છે.</string>
+    <string name="display_sunlight_title">તડકામાં વધારાની બ્રાઇટનેસ</string>
+    <string name="power_off_alarm_summary">ફોન બંધ હોય તો, તમારા આગલા અલાર્મની 2 મિનિટ પહેલાં તે ચાલુ થાય છે</string>
+    <string name="power_off_alarm_title">અલાર્મ માટે ચાલુ કરો</string>
+    <string name="thermal_cool">ઠંડી</string>
+    <string name="thermal_performance">પર્ફોર્મન્સ</string>
 </resources>

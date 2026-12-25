@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">ଦ୍ରୁତ କୋର୍‌ଗୁଡ଼ିକ କିଛି ସମୟ ବନ୍ଦ ରହେ</string>
     <string name="thermal_hot_confirm_title">“%1$s” ବ୍ୟବହାର କରିବେ?</string>
     <string name="thermal_hot_confirm_summary">ଏହି ପ୍ରୋଫାଇଲ୍‌ରେ ବେଗ କମିବା ପୂର୍ବରୁ ଫୋନ୍ ବହୁତ ଅଧିକ ଗରମ ହୋଇପାରେ। ଏହି ଆପ୍ ଖୋଲା ଥିବାବେଳେ ଏହା ବ୍ୟବହୃତ ହୁଏ:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">ଥଣ୍ଡା ରହିବା ପାଇଁ ଶୀଘ୍ର ବେଗ କମାଏ ଏବଂ ଗରମ ଥିବାବେଳେ ଧୀରେ ଚାର୍ଜ କରେ।</string>
+    <string name="thermal_temperature_note">ସମସ୍ତ ତାପମାତ୍ରା ଉପରେ ଦେଖାଯାଇଥିବା ଫୋନ୍‌ର ତାପମାତ୍ରା ଅଟେ: ବୋର୍ଡ ଓ ବ୍ୟାଟେରୀରେ ଥିବା ସାତଟି ସେନ୍ସରରୁ ପୃଷ୍ଠଭାଗ କେତେ ଗରମ ତାହାର ଏକ ଆକଳନ। ଭିତରେ ଥିବା ଚିପ୍ ବହୁତ ଅଧିକ ଗରମ ଥାଏ।</string>
+    <string name="thermal_app_own_profile">ନିଜର ପ୍ରୋଫାଇଲ୍ ବ୍ୟବହାର କରେ: %1$s</string>
+    <string name="thermal_app_recognized">ସ୍ୱଚାଳିତ ଭାବେ ଚିହ୍ନଟ ହୋଇଛି</string>
+    <string name="thermal_app_your_choice">ଆପଣଙ୍କ ପସନ୍ଦ</string>
+    <string name="thermal_apps_calls">ଏହି ଆପ୍‌ଗୁଡ଼ିକ ନିଜ କଲ୍ ସମୟରେ କଲ୍ ପ୍ରୋଫାଇଲ୍ ପାଆନ୍ତି। ଆପ୍ ଯୋଡ଼ିବା କିମ୍ବା କାଢ଼ିବା ପାଇଁ ସ୍ୱିଚ୍‌ଗୁଡ଼ିକ ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="thermal_apps_camera">ଏହି ଆପ୍‌ଗୁଡ଼ିକ କ୍ୟାମେରା ବ୍ୟବହାର କରିବା ସମୟରେ କ୍ୟାମେରା ପ୍ରୋଫାଇଲ୍ ପାଆନ୍ତି। ଆପ୍ ଯୋଡ଼ିବା କିମ୍ବା କାଢ଼ିବା ପାଇଁ ସ୍ୱିଚ୍‌ଗୁଡ଼ିକ ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="thermal_apps_games">ଆପଣ ଦେଖିପାରୁଥିବା ପର୍ଯ୍ୟନ୍ତ ଏହି ଆପ୍‌ଗୁଡ଼ିକ ଗେମ୍ ପ୍ରୋଫାଇଲ୍ ପାଆନ୍ତି। ନୂଆ ଗେମ୍ ସ୍ୱଚାଳିତ ଭାବେ ଯୋଡ଼ାଯାଏ।</string>
+    <string name="thermal_apps_home">ଏହି ଲଞ୍ଚରଗୁଡ଼ିକ ହୋମ୍ ସ୍କ୍ରିନ୍‌ର ପ୍ରୋଫାଇଲ୍ ପାଆନ୍ତି।</string>
+    <string name="thermal_apps_title">ଆପ୍‌ସ</string>
+    <string name="thermal_automatic_paused">ବିରତ ଅଛି, କାରଣ ତଳେ ଥିବା ସିଷ୍ଟମ୍ ପ୍ରୋଫାଇଲ୍ ସମସ୍ତ ଆପ୍‌ରେ ଲାଗୁ ହୁଏ। ସ୍ୱଚାଳିତ ପ୍ରୋଫାଇଲ୍ ବ୍ୟବହାର କରିବାକୁ ‘ସନ୍ତୁଳିତ’ ବାଛନ୍ତୁ।</string>
+    <string name="thermal_recent_title">ସମ୍ପ୍ରତି ଲାଗୁ ହୋଇଥିବା</string>
+    <string name="thermal_situation_calls">କଲ୍</string>
+    <string name="thermal_situation_camera">କ୍ୟାମେରା ଏବଂ ଭିଡିଓ କଲ୍</string>
+    <string name="thermal_situation_games">ଗେମ୍</string>
+    <string name="thermal_situation_home">ହୋମ୍ ସ୍କ୍ରିନ୍</string>
 </resources>

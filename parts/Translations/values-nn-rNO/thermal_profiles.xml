@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Raske kjernar blir sette på pause</string>
     <string name="thermal_hot_confirm_title">Vil du bruke «%1$s»?</string>
     <string name="thermal_hot_confirm_summary">Med denne profilen kan telefonen bli mykje varmare før han senkar farten. Profilen blir brukt medan denne appen er open:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Ditt val</string>
+    <string name="thermal_apps_calls">Desse appane får samtaleprofilen under sine eigne samtalar. Bruk brytarane til å leggje til eller fjerne appar.</string>
+    <string name="thermal_app_recognized">Automatisk kjend att</string>
+    <string name="thermal_situation_home">Startskjerm</string>
+    <string name="thermal_situation_camera">Kamera og videosamtalar</string>
+    <string name="thermal_about_cool">Senkar farten tidleg og lader saktare når han er varm, for å halde seg kjøleg.</string>
+    <string name="thermal_apps_games">Desse appane får profilen for spel så lenge du ser dei. Nye spel blir lagde til automatisk.</string>
+    <string name="thermal_recent_title">Nyleg brukte</string>
+    <string name="thermal_app_own_profile">Bruker sin eigen profil: %1$s</string>
+    <string name="thermal_apps_title">Appar</string>
+    <string name="thermal_temperature_note">Alle temperaturar er telefontemperaturen som er vist ovanfor: eit overslag over kor varm overflata er, frå sju sensorar på kretskortet og batteriet. Brikka inni er mykje varmare.</string>
+    <string name="thermal_automatic_paused">Sett på pause fordi systemprofilen nedanfor gjeld for alle appar. Vel Balansert for å bruke automatiske profilar.</string>
+    <string name="thermal_apps_camera">Desse appane får kameraprofilen medan dei bruker kameraet. Bruk brytarane til å leggje til eller fjerne appar.</string>
+    <string name="thermal_situation_calls">Samtalar</string>
+    <string name="thermal_situation_games">Spel</string>
+    <string name="thermal_apps_home">Desse startprogramma får profilen for startskjermen.</string>
 </resources>

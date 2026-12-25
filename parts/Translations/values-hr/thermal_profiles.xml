@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Brze jezgre se pauziraju</string>
     <string name="thermal_hot_confirm_title">Želite li upotrijebiti profil „%1$s”?</string>
     <string name="thermal_hot_confirm_summary">S ovim se profilom telefon mnogo više zagrije prije nego što uspori. Koristi se dok je ova aplikacija otvorena:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Rano usporava i sporije puni dok je topao kako bi ostao hladan.</string>
+    <string name="thermal_temperature_note">Sve temperature odnose se na gore prikazanu temperaturu telefona: procjenu topline površine na temelju sedam senzora na matičnoj ploči i bateriji. Čip u unutrašnjosti mnogo je topliji.</string>
+    <string name="thermal_app_own_profile">Koristi vlastiti profil: %1$s</string>
+    <string name="thermal_app_recognized">Automatski prepoznato</string>
+    <string name="thermal_app_your_choice">Vaš odabir</string>
+    <string name="thermal_apps_calls">Ove aplikacije dobivaju profil za pozive tijekom vlastitih poziva. Prekidačima dodajte ili uklonite aplikacije.</string>
+    <string name="thermal_apps_camera">Ove aplikacije dobivaju profil za kameru dok koriste kameru. Prekidačima dodajte ili uklonite aplikacije.</string>
+    <string name="thermal_apps_games">Ove aplikacije dobivaju profil za igre dok su vam vidljive. Nove igre dodaju se automatski.</string>
+    <string name="thermal_apps_home">Ovi pokretači dobivaju profil za početni zaslon.</string>
+    <string name="thermal_apps_title">Aplikacije</string>
+    <string name="thermal_automatic_paused">Pauzirano jer se profil sustava u nastavku primjenjuje na sve aplikacije. Odaberite „Uravnoteženo“ za korištenje automatskih profila.</string>
+    <string name="thermal_recent_title">Nedavno primijenjeno</string>
+    <string name="thermal_situation_calls">Pozivi</string>
+    <string name="thermal_situation_camera">Kamera i videopozivi</string>
+    <string name="thermal_situation_games">Igre</string>
+    <string name="thermal_situation_home">Početni zaslon</string>
 </resources>

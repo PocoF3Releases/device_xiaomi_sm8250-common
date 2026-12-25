@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Брза језгра се паузирају</string>
     <string name="thermal_hot_confirm_title">Желите да користите профил „%1$s“?</string>
     <string name="thermal_hot_confirm_summary">Са овим профилом телефон се много више загреје пре него што успори. Користи се док је ова апликација отворена:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Ваш избор</string>
+    <string name="thermal_apps_calls">Ове апликације добијају профил за позиве током сопствених позива. Прекидачима додајте или уклоните апликације.</string>
+    <string name="thermal_app_recognized">Аутоматски препознато</string>
+    <string name="thermal_situation_home">Почетни екран</string>
+    <string name="thermal_situation_camera">Камера и видео позиви</string>
+    <string name="thermal_about_cool">Рано успорава и спорије пуни док је топао, да би остао хладан.</string>
+    <string name="thermal_apps_games">Ове апликације добијају профил за игре док су видљиве. Нове игре се додају аутоматски.</string>
+    <string name="thermal_recent_title">Недавно примењено</string>
+    <string name="thermal_app_own_profile">Користи сопствени профил: %1$s</string>
+    <string name="thermal_apps_title">Апликације</string>
+    <string name="thermal_temperature_note">Све температуре су температура телефона приказана изнад: процена колико је површина топла на основу седам сензора на плочи и батерији. Чип унутра је много топлији.</string>
+    <string name="thermal_automatic_paused">Паузирано јер системски профил испод важи за све апликације. Изаберите Уравнотежено да бисте користили аутоматске профиле.</string>
+    <string name="thermal_apps_camera">Ове апликације добијају профил за камеру док користе камеру. Прекидачима додајте или уклоните апликације.</string>
+    <string name="thermal_situation_calls">Позиви</string>
+    <string name="thermal_situation_games">Игре</string>
+    <string name="thermal_apps_home">Ови покретачи добијају профил за почетни екран.</string>
 </resources>

@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">වේගවත් හර ටික වේලාවක් නතර වේ</string>
     <string name="thermal_hot_confirm_title">“%1$s” භාවිත කරන්නද?</string>
     <string name="thermal_hot_confirm_summary">මෙම පැතිකඩෙහි වේගය අඩු වීමට පෙර දුරකථනය බොහෝ සේ රත් විය හැකිය. මෙම යෙදුම විවෘතව ඇති විට එය භාවිත වේ:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">ඔබේ තේරීම</string>
+    <string name="thermal_apps_calls">මෙම යෙදුම්වලට ඒවායේම ඇමතුම් අතරතුර ඇමතුම් පැතිකඩ ලැබේ. යෙදුම් එක් කිරීමට හෝ ඉවත් කිරීමට ස්විච භාවිත කරන්න.</string>
+    <string name="thermal_app_recognized">ස්වයංක්‍රීයව හඳුනා ගන්නා ලදි</string>
+    <string name="thermal_situation_home">මුල් තිරය</string>
+    <string name="thermal_situation_camera">කැමරාව සහ වීඩියෝ ඇමතුම්</string>
+    <string name="thermal_about_cool">සිසිල්ව සිටීමට කල් ඇතිව වේගය අඩු කර, උණුසුම් විට සෙමින් ආරෝපණය කරයි.</string>
+    <string name="thermal_apps_games">මෙම යෙදුම් ඔබට පෙනෙන අතරතුර ඒවාට ක්‍රීඩා පැතිකඩ ලැබේ. නව ක්‍රීඩා ස්වයංක්‍රීයව එක් කෙරේ.</string>
+    <string name="thermal_recent_title">මෑතකදී යෙදූ</string>
+    <string name="thermal_app_own_profile">තමන්ගේම පැතිකඩ භාවිත කරයි: %1$s</string>
+    <string name="thermal_apps_title">යෙදුම්</string>
+    <string name="thermal_temperature_note">සියලු උෂ්ණත්ව යනු ඉහත පෙන්වන දුරකථන උෂ්ණත්වයයි: පුවරුවේ සහ බැටරියේ සංවේදක හතකින් මතුපිට කොතරම් උණුසුම්ද යන්න පිළිබඳ ඇස්තමේන්තුවකි. ඇතුළත චිපය බොහෝ සෙයින් රත්ව පවතී.</string>
+    <string name="thermal_automatic_paused">විරාම කර ඇත, මන්ද පහත පද්ධති පැතිකඩ සියලු යෙදුම්වලට අදාළ වේ. ස්වයංක්‍රීය පැතිකඩ භාවිත කිරීමට සමබර තෝරන්න.</string>
+    <string name="thermal_apps_camera">මෙම යෙදුම් කැමරාව භාවිත කරන අතරතුර ඒවාට කැමරා පැතිකඩ ලැබේ. යෙදුම් එක් කිරීමට හෝ ඉවත් කිරීමට ස්විච භාවිත කරන්න.</string>
+    <string name="thermal_situation_calls">ඇමතුම්</string>
+    <string name="thermal_situation_games">ක්‍රීඩා</string>
+    <string name="thermal_apps_home">මෙම දියත්කිරීම්වලට මුල් තිරයේ පැතිකඩ ලැබේ.</string>
 </resources>

@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Humihinto muna ang mabibilis na core</string>
     <string name="thermal_hot_confirm_title">Gamitin ang “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Hinahayaan ng profile na ito na uminit nang husto ang telepono bago ito bumagal. Ginagamit ito habang nakabukas ang app na ito:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Pinili mo</string>
+    <string name="thermal_apps_calls">Nakukuha ng mga app na ito ang profile para sa tawag habang may sarili silang tawag. Gamitin ang mga switch para magdagdag o mag-alis ng app.</string>
+    <string name="thermal_app_recognized">Awtomatikong nakilala</string>
+    <string name="thermal_situation_home">Home screen</string>
+    <string name="thermal_situation_camera">Camera at mga video call</string>
+    <string name="thermal_about_cool">Maagang bumabagal at mas mabagal mag-charge kapag mainit, para manatiling malamig.</string>
+    <string name="thermal_apps_games">Nakukuha ng mga app na ito ang profile para sa mga laro habang nakikita mo sila. Awtomatikong idinaragdag ang mga bagong laro.</string>
+    <string name="thermal_recent_title">Kamakailang inilapat</string>
+    <string name="thermal_app_own_profile">Gumagamit ng sarili nitong profile: %1$s</string>
+    <string name="thermal_apps_title">Mga app</string>
+    <string name="thermal_temperature_note">Ang lahat ng temperatura ay ang temperatura ng telepono na ipinapakita sa itaas: tantiya kung gaano kainit ang ibabaw, mula sa pitong sensor sa board at baterya. Mas mainit nang husto ang chip sa loob.</string>
+    <string name="thermal_automatic_paused">Naka-pause, dahil nalalapat sa lahat ng app ang system profile sa ibaba. Piliin ang “Balanse” para magamit ang mga awtomatikong profile.</string>
+    <string name="thermal_apps_camera">Nakukuha ng mga app na ito ang profile ng camera habang ginagamit nila ang camera. Gamitin ang mga switch para magdagdag o mag-alis ng app.</string>
+    <string name="thermal_situation_calls">Mga tawag</string>
+    <string name="thermal_situation_games">Mga laro</string>
+    <string name="thermal_apps_home">Nakukuha ng mga launcher na ito ang profile para sa home screen.</string>
 </resources>

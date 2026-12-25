@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">고속 코어 일시중지</string>
     <string name="thermal_hot_confirm_title">‘%1$s’ 프로필을 사용하시겠습니까?</string>
     <string name="thermal_hot_confirm_summary">이 프로필을 사용하면 휴대전화가 훨씬 더 뜨거워진 후에야 속도가 낮아집니다. 다음 앱이 열려 있는 동안 사용됩니다:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">일찍 속도를 낮추고 따뜻할 때는 더 느리게 충전하여 뜨거워지지 않게 합니다.</string>
+    <string name="thermal_temperature_note">모든 온도는 위에 표시된 휴대전화 온도입니다. 기판과 배터리에 있는 센서 7개로 추정한 표면 온도입니다. 내부의 칩은 훨씬 더 뜨겁습니다.</string>
 </resources>

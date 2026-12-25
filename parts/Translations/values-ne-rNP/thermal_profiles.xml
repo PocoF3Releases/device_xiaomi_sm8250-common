@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">छिटो कोरहरू केही समय रोकिन्छन्</string>
     <string name="thermal_hot_confirm_title">“%1$s” प्रयोग गर्ने हो?</string>
     <string name="thermal_hot_confirm_summary">यो प्रोफाइलमा गति घट्नुअघि फोन निकै बढी तात्न सक्छ। यो एप खुला रहँदा यसको प्रयोग हुन्छ:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">तपाईंको छनोट</string>
+    <string name="thermal_apps_calls">यी एपले आफ्नै कलका बेला कल प्रोफाइल पाउँछन्। एप थप्न वा हटाउन स्विचहरू प्रयोग गर्नुहोस्।</string>
+    <string name="thermal_app_recognized">स्वतः पहिचान गरियो</string>
+    <string name="thermal_situation_home">होम स्क्रिन</string>
+    <string name="thermal_situation_camera">क्यामेरा र भिडियो कल</string>
+    <string name="thermal_about_cool">चिसो रहन चाँडै गति घटाउँछ र तातो हुँदा ढिलो चार्ज गर्छ।</string>
+    <string name="thermal_apps_games">यी एप देखिँदासम्म तिनले गेम प्रोफाइल पाउँछन्। नयाँ गेम स्वतः थपिन्छन्।</string>
+    <string name="thermal_recent_title">हालसालै लागू गरिएका</string>
+    <string name="thermal_app_own_profile">आफ्नै प्रोफाइल प्रयोग गर्छ: %1$s</string>
+    <string name="thermal_apps_title">एपहरू</string>
+    <string name="thermal_temperature_note">सबै तापक्रम माथि देखाइएको फोनको तापक्रम हुन्: बोर्ड र ब्याट्रीका सात सेन्सरबाट निकालिएको, सतह कति तातो छ भन्ने अनुमान। भित्रको चिप धेरै बढी तातो हुन्छ।</string>
+    <string name="thermal_automatic_paused">रोकिएको छ, किनकि तलको प्रणाली प्रोफाइल सबै एपमा लागू हुन्छ। स्वचालित प्रोफाइल प्रयोग गर्न “सन्तुलित” छान्नुहोस्।</string>
+    <string name="thermal_apps_camera">यी एपले क्यामेरा प्रयोग गर्दा क्यामेरा प्रोफाइल पाउँछन्। एप थप्न वा हटाउन स्विचहरू प्रयोग गर्नुहोस्।</string>
+    <string name="thermal_situation_calls">कल</string>
+    <string name="thermal_situation_games">गेम</string>
+    <string name="thermal_apps_home">यी लन्चरले होम स्क्रिन प्रोफाइल पाउँछन्।</string>
 </resources>

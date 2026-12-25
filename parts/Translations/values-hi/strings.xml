@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_hbm_summary">करीब 40°C से अधिक चमक वाला मोड बंद कर देता है. अगर यह बंद है, तो स्क्रीन बहुत गर्म हो सकती है और जल्दी पुरानी पड़ सकती है.</string>
+    <string name="display_sunlight_summary">ऑटोमैटिक चमक और HDR वीडियो, चमक की सामान्य सीमा से आगे जा सकते हैं. ज़्यादा बैटरी खर्च होती है.</string>
+    <string name="display_heat_dimming_summary">फ़ोन गर्म होने पर सबसे ज़्यादा चमक को धीरे-धीरे कम करता है. अगर यह बंद है, तो फ़ोन ज़्यादा गर्म हो सकता है.</string>
+    <string name="power_off_alarm_summary">अगर फ़ोन बंद है, तो यह आपके अगले अलार्म से 2 मिनट पहले चालू हो जाता है</string>
+    <string name="display_heat_hbm_title">गर्म होने पर अधिक चमक सीमित करें</string>
+    <string name="thermal_cool">कूल</string>
+    <string name="thermal_performance">परफ़ॉर्मेंस</string>
+    <string name="power_off_alarm_title">अलार्म के लिए चालू हों</string>
+    <string name="display_heat_dimming_title">गर्म होने पर स्क्रीन की चमक घटाएँ</string>
+    <string name="display_sunlight_title">धूप में अतिरिक्त चमक</string>
+</resources>

@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Hitra jedra se začasno ustavijo</string>
     <string name="thermal_hot_confirm_title">Želite uporabiti profil »%1$s«?</string>
     <string name="thermal_hot_confirm_summary">S tem profilom se telefon precej bolj segreje, preden se upočasni. Uporablja se, ko je ta aplikacija odprta:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Vaša izbira</string>
+    <string name="thermal_apps_calls">Te aplikacije med svojimi klici dobijo profil za klice. S stikali dodajte ali odstranite aplikacije.</string>
+    <string name="thermal_app_recognized">Samodejno prepoznano</string>
+    <string name="thermal_situation_home">Začetni zaslon</string>
+    <string name="thermal_situation_camera">Kamera in videoklici</string>
+    <string name="thermal_about_cool">Zgodaj upočasni in topel polni počasneje, da ostane hladen.</string>
+    <string name="thermal_apps_games">Te aplikacije dobijo profil za igre, dokler so vidne. Nove igre se dodajo samodejno.</string>
+    <string name="thermal_recent_title">Nedavno uporabljeni</string>
+    <string name="thermal_app_own_profile">Uporablja svoj profil: %1$s</string>
+    <string name="thermal_apps_title">Aplikacije</string>
+    <string name="thermal_temperature_note">Vse temperature so temperatura telefona, prikazana zgoraj: ocena, kako topla je površina, na podlagi sedmih senzorjev na plošči in bateriji. Čip v notranjosti je veliko bolj vroč.</string>
+    <string name="thermal_automatic_paused">Začasno ustavljeno, ker spodnji sistemski profil velja za vse aplikacije. Za samodejne profile izberite »Uravnoteženo«.</string>
+    <string name="thermal_apps_camera">Te aplikacije dobijo profil za kamero, dokler uporabljajo kamero. S stikali dodajte ali odstranite aplikacije.</string>
+    <string name="thermal_situation_calls">Klici</string>
+    <string name="thermal_situation_games">Igre</string>
+    <string name="thermal_apps_home">Ti zaganjalniki dobijo profil začetnega zaslona.</string>
 </resources>

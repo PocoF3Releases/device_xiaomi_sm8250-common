@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Los nucleos rápidos pónense en posa</string>
     <string name="thermal_hot_confirm_title">¿Usar «%1$s»?</string>
     <string name="thermal_hot_confirm_summary">Esti perfil dexa que\'l teléfonu caleza muncho más enantes d\'amenorgar la velocidá. Úsase mentanto esta aplicación ta abierta:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Baxa la velocidá ceo y carga más despacio mentanto ta caliente, pa caltenese fríu.</string>
+    <string name="thermal_temperature_note">Toles temperatures son la temperatura del teléfonu que s\'amuesa enriba: una estimación de lo caliente que ta la superficie, sacada de siete sensores de la placa y la batería. El chip de dientro ta muncho más caliente.</string>
+    <string name="thermal_app_own_profile">Usa\'l so propiu perfil: %1$s</string>
+    <string name="thermal_app_recognized">Reconocida automáticamente</string>
+    <string name="thermal_app_your_choice">La to eleición</string>
+    <string name="thermal_apps_calls">Estes aplicaciones reciben el perfil de llamaes mentanto faen les sos llamaes. Usa los interruptores p\'amestar o quitar aplicaciones.</string>
+    <string name="thermal_apps_camera">Estes aplicaciones reciben el perfil de la cámara mentanto la usen. Usa los interruptores p\'amestar o quitar aplicaciones.</string>
+    <string name="thermal_apps_games">Estes aplicaciones reciben el perfil de los xuegos mentanto les tienes a la vista. Los xuegos nuevos amiéstense automáticamente.</string>
+    <string name="thermal_apps_home">Estos llanzadores reciben el perfil de la pantalla d\'aniciu.</string>
+    <string name="thermal_apps_title">Aplicaciones</string>
+    <string name="thermal_automatic_paused">En posa porque\'l perfil del sistema d\'abaxo aplícase a toles aplicaciones. Escueyi Equilibráu pa usar los perfiles automáticos.</string>
+    <string name="thermal_recent_title">Aplicaos apocayá</string>
+    <string name="thermal_situation_calls">Llamaes</string>
+    <string name="thermal_situation_camera">Cámara y videollamaes</string>
+    <string name="thermal_situation_games">Xuegos</string>
+    <string name="thermal_situation_home">Pantalla d\'aniciu</string>
 </resources>

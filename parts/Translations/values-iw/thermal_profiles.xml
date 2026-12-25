@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">הליבות המהירות מושהות</string>
     <string name="thermal_hot_confirm_title">להשתמש בפרופיל “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">הפרופיל הזה מאפשר לטלפון להתחמם הרבה יותר לפני שהוא מאט. הוא מופעל כשהאפליקציה הזו פתוחה:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">מאט מוקדם וטוען לאט יותר כשחם, כדי להישאר קריר.</string>
+    <string name="thermal_temperature_note">כל הטמפרטורות הן טמפרטורת הטלפון שמוצגת למעלה: הערכה של חום פני השטח, לפי שבעה חיישנים בלוח ובסוללה. השבב שבפנים חם הרבה יותר.</string>
+    <string name="thermal_app_own_profile">משתמשת בפרופיל משלה: %1$s</string>
+    <string name="thermal_app_recognized">זוהתה אוטומטית</string>
+    <string name="thermal_app_your_choice">הבחירה שלך</string>
+    <string name="thermal_apps_calls">האפליקציות האלה מקבלות את פרופיל השיחות בזמן השיחות שלהן. אפשר להוסיף או להסיר אפליקציות באמצעות המתגים.</string>
+    <string name="thermal_apps_camera">האפליקציות האלה מקבלות את פרופיל המצלמה בזמן שהן משתמשות במצלמה. אפשר להוסיף או להסיר אפליקציות באמצעות המתגים.</string>
+    <string name="thermal_apps_games">האפליקציות האלה מקבלות את פרופיל המשחקים כל עוד הן נראות על המסך. משחקים חדשים מתווספים אוטומטית.</string>
+    <string name="thermal_apps_home">מפעילי היישומים האלה מקבלים את הפרופיל של מסך הבית.</string>
+    <string name="thermal_apps_title">אפליקציות</string>
+    <string name="thermal_automatic_paused">מושהה, כי פרופיל המערכת שלמטה חל על כל האפליקציות. כדי להשתמש בפרופילים אוטומטיים, יש לבחור “מאוזן”.</string>
+    <string name="thermal_recent_title">הוחלו לאחרונה</string>
+    <string name="thermal_situation_calls">שיחות</string>
+    <string name="thermal_situation_camera">מצלמה ושיחות וידאו</string>
+    <string name="thermal_situation_games">משחקים</string>
+    <string name="thermal_situation_home">מסך הבית</string>
 </resources>

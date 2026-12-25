@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">ਰੌਕ</string>
     <string name="misound_headset_title">ਹੈੱਡਸੈੱਟ ਦੀ ਕਿਸਮ</string>
     <string name="misound_preset_title">ਪ੍ਰੀਸੈੱਟ</string>
+    <string name="display_heat_hbm_summary">ਲਗਭਗ 40°C ਤੋਂ ਉੱਚ ਚਮਕ ਮੋਡ ਬੰਦ ਕਰਦਾ ਹੈ। ਜੇ ਇਹ ਬੰਦ ਹੋਵੇ, ਤਾਂ ਸਕ੍ਰੀਨ ਬਹੁਤ ਗਰਮ ਹੋ ਸਕਦੀ ਹੈ ਅਤੇ ਛੇਤੀ ਪੁਰਾਣੀ ਹੋ ਸਕਦੀ ਹੈ।</string>
+    <string name="display_sunlight_summary">ਸਵੈਚਲਿਤ ਚਮਕ ਅਤੇ HDR ਵੀਡੀਓ ਆਮ ਵੱਧ ਤੋਂ ਵੱਧ ਹੱਦ ਤੋਂ ਉੱਪਰ ਜਾ ਸਕਦੇ ਹਨ। ਵੱਧ ਬੈਟਰੀ ਵਰਤਦਾ ਹੈ।</string>
+    <string name="display_heat_dimming_summary">ਫ਼ੋਨ ਗਰਮ ਹੋਣ ਨਾਲ ਸਭ ਤੋਂ ਵੱਧ ਚਮਕ ਨੂੰ ਪੜਾਅ-ਦਰ-ਪੜਾਅ ਘਟਾਉਂਦਾ ਹੈ। ਜੇ ਇਹ ਬੰਦ ਹੋਵੇ, ਤਾਂ ਫ਼ੋਨ ਹੋਰ ਗਰਮ ਹੋ ਸਕਦਾ ਹੈ।</string>
+    <string name="power_off_alarm_summary">ਜੇ ਫ਼ੋਨ ਬੰਦ ਹੋਵੇ, ਤਾਂ ਇਹ ਅਗਲੇ ਅਲਾਰਮ ਤੋਂ 2 ਮਿੰਟ ਪਹਿਲਾਂ ਚਾਲੂ ਹੁੰਦਾ ਹੈ</string>
+    <string name="display_heat_hbm_title">ਗਰਮ ਹੋਣ \'ਤੇ ਉੱਚ ਚਮਕ ਸੀਮਤ ਕਰੋ</string>
+    <string name="thermal_cool">ਠੰਢੀ</string>
+    <string name="thermal_performance">ਕਾਰਗੁਜ਼ਾਰੀ</string>
+    <string name="power_off_alarm_title">ਅਲਾਰਮ ਲਈ ਚਾਲੂ ਕਰੋ</string>
+    <string name="display_heat_dimming_title">ਗਰਮ ਹੋਣ \'ਤੇ ਸਕ੍ਰੀਨ ਮੱਧਮ ਕਰੋ</string>
+    <string name="display_sunlight_title">ਧੁੱਪ ਵਿੱਚ ਵਾਧੂ ਚਮਕ</string>
 </resources>

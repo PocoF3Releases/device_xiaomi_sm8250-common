@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Cuirtear croíleacáin thapa ar sos</string>
     <string name="thermal_hot_confirm_title">Úsáid “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Ligeann an phróifíl seo don fhón éirí i bhfad níos teo sula moillíonn sé. Úsáidtear í fad is atá an aip seo oscailte:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Do rogha</string>
+    <string name="thermal_apps_calls">Faigheann na haipeanna seo próifíl na nglaonna le linn a nglaonna féin. Úsáid na lasca chun aipeanna a chur leis nó a bhaint.</string>
+    <string name="thermal_app_recognized">Aitheanta go huathoibríoch</string>
+    <string name="thermal_situation_home">Scáileán baile</string>
+    <string name="thermal_situation_camera">Ceamara agus físghlaonna</string>
+    <string name="thermal_about_cool">Moillíonn sé go luath agus luchtaíonn sé níos moille nuair atá sé te, chun fanacht fionnuar.</string>
+    <string name="thermal_apps_games">Faigheann na haipeanna seo próifíl na gcluichí fad is atá siad le feiceáil. Cuirtear cluichí nua leis go huathoibríoch.</string>
+    <string name="thermal_recent_title">Curtha i bhfeidhm le déanaí</string>
+    <string name="thermal_app_own_profile">Úsáideann sí a próifíl féin: %1$s</string>
+    <string name="thermal_apps_title">Aipeanna</string>
+    <string name="thermal_temperature_note">Is é atá i ngach teocht ná teocht an fóin a thaispeántar thuas: meastachán ar cé chomh te is atá an dromchla, ó sheacht mbraiteoir ar an gclár agus ar an gceallra. Tá an tslis istigh i bhfad níos teo.</string>
+    <string name="thermal_automatic_paused">Ar sos, toisc go bhfuil an phróifíl chórais thíos i bhfeidhm ar gach aip. Roghnaigh Cothromaithe chun próifílí uathoibríocha a úsáid.</string>
+    <string name="thermal_apps_camera">Faigheann na haipeanna seo próifíl an cheamara fad is a úsáideann siad an ceamara. Úsáid na lasca chun aipeanna a chur leis nó a bhaint.</string>
+    <string name="thermal_situation_calls">Glaonna</string>
+    <string name="thermal_situation_games">Cluichí</string>
+    <string name="thermal_apps_home">Faigheann na lainseálaithe seo próifíl an scáileáin bhaile.</string>
 </resources>

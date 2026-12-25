@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">ፈጣን ኮሮች ለጊዜው ይቆማሉ</string>
     <string name="thermal_hot_confirm_title">«%1$s» ጥቅም ላይ ይዋል?</string>
     <string name="thermal_hot_confirm_summary">ይህ መገለጫ ስልኩ ፍጥነት ከመቀነሱ በፊት በጣም የበለጠ እንዲሞቅ ያስችላል። ይህ መተግበሪያ ክፍት ሲሆን ጥቅም ላይ ይውላል፦\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">የእርስዎ ምርጫ</string>
+    <string name="thermal_apps_calls">እነዚህ መተግበሪያዎች በራሳቸው ጥሪዎች ወቅት የጥሪዎች መገለጫን ያገኛሉ። መተግበሪያዎችን ለማከል ወይም ለማስወገድ ማብሪያ ማጥፊያዎቹን ይጠቀሙ።</string>
+    <string name="thermal_app_recognized">በራስ-ሰር ታውቋል</string>
+    <string name="thermal_situation_home">መነሻ ማያ ገጽ</string>
+    <string name="thermal_situation_camera">ካሜራ እና የቪዲዮ ጥሪዎች</string>
+    <string name="thermal_about_cool">ቀዝቃዛ ሆኖ ለመቆየት ቀደም ብሎ ፍጥነት ይቀንሳል፣ ሞቅ ሲልም ቀስ ብሎ ኃይል ይሞላል።</string>
+    <string name="thermal_apps_games">እነዚህ መተግበሪያዎች እያዩዋቸው ሳለ የጨዋታዎች መገለጫን ያገኛሉ። አዳዲስ ጨዋታዎች በራስ-ሰር ይታከላሉ።</string>
+    <string name="thermal_recent_title">በቅርቡ የተተገበሩ</string>
+    <string name="thermal_app_own_profile">የራሱን መገለጫ ይጠቀማል፦ %1$s</string>
+    <string name="thermal_apps_title">መተግበሪያዎች</string>
+    <string name="thermal_temperature_note">ሁሉም የሙቀት መጠኖች ከላይ የሚታየው የስልክ ሙቀት ናቸው፦ በሰሌዳው እና በባትሪው ላይ ካሉ ሰባት ዳሳሾች የተገኘ የውጫዊ ገጹ ሙቀት ግምት ነው። በውስጥ ያለው ቺፕ እጅግ የበለጠ ሞቃት ነው።</string>
+    <string name="thermal_automatic_paused">ከታች ያለው የስርዓት መገለጫ በሁሉም መተግበሪያዎች ላይ ስለሚተገበር ባለበት ቆሟል። ራስ-ሰር መገለጫዎችን ለመጠቀም «ሚዛናዊ»ን ይምረጡ።</string>
+    <string name="thermal_apps_camera">እነዚህ መተግበሪያዎች ካሜራውን በሚጠቀሙበት ጊዜ የካሜራ መገለጫን ያገኛሉ። መተግበሪያዎችን ለማከል ወይም ለማስወገድ ማብሪያ ማጥፊያዎቹን ይጠቀሙ።</string>
+    <string name="thermal_situation_calls">ጥሪዎች</string>
+    <string name="thermal_situation_games">ጨዋታዎች</string>
+    <string name="thermal_apps_home">እነዚህ ማስጀመሪያዎች የመነሻ ማያ ገጽ መገለጫን ያገኛሉ።</string>
 </resources>

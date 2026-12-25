@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Loại tai nghe</string>
     <string name="misound_preset_title">Cài đặt sẵn</string>
+    <string name="display_heat_hbm_summary">Tắt chế độ độ sáng cao từ khoảng 40°C. Nếu tắt tùy chọn này, màn hình có thể rất nóng và nhanh lão hóa hơn.</string>
+    <string name="display_sunlight_summary">Độ sáng tự động và video HDR có thể vượt mức tối đa thông thường. Tốn nhiều pin hơn.</string>
+    <string name="display_heat_dimming_summary">Giảm dần độ sáng cao nhất khi điện thoại nóng lên. Nếu tắt, điện thoại có thể nóng hơn.</string>
+    <string name="power_off_alarm_summary">Nếu điện thoại đang tắt, máy sẽ bật 2 phút trước báo thức tiếp theo</string>
+    <string name="display_heat_hbm_title">Giới hạn độ sáng cao khi nóng</string>
+    <string name="thermal_cool">Mát</string>
+    <string name="thermal_performance">Hiệu năng</string>
+    <string name="power_off_alarm_title">Bật máy để báo thức</string>
+    <string name="display_heat_dimming_title">Làm mờ màn hình khi nóng</string>
+    <string name="display_sunlight_title">Tăng sáng khi trời nắng</string>
 </resources>

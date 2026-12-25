@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">वेगवान कोअर काही काळ थांबतात</string>
     <string name="thermal_hot_confirm_title">“%1$s” वापरायचे का?</string>
     <string name="thermal_hot_confirm_summary">या प्रोफाइलमध्ये वेग कमी होण्यापूर्वी फोन बराच जास्त गरम होऊ शकतो. हे अॅप उघडे असताना ते वापरले जाते:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">तुमची निवड</string>
+    <string name="thermal_apps_calls">या अ‍ॅप्सना त्यांच्या स्वतःच्या कॉलदरम्यान कॉल प्रोफाइल मिळते. अ‍ॅप्स जोडण्यासाठी किंवा काढण्यासाठी स्विच वापरा.</string>
+    <string name="thermal_app_recognized">आपोआप ओळखले</string>
+    <string name="thermal_situation_home">होम स्क्रीन</string>
+    <string name="thermal_situation_camera">कॅमेरा आणि व्हिडिओ कॉल</string>
+    <string name="thermal_about_cool">थंड राहण्यासाठी लवकर वेग कमी करते आणि गरम असताना हळू चार्ज करते.</string>
+    <string name="thermal_apps_games">ही अ‍ॅप्स दिसत असेपर्यंत त्यांना गेम प्रोफाइल मिळते. नवीन गेम आपोआप जोडले जातात.</string>
+    <string name="thermal_recent_title">अलीकडे लागू केलेले</string>
+    <string name="thermal_app_own_profile">स्वतःचे प्रोफाइल वापरते: %1$s</string>
+    <string name="thermal_apps_title">अ‍ॅप्स</string>
+    <string name="thermal_temperature_note">सर्व तापमाने वर दाखवलेले फोनचे तापमान आहेत: बोर्ड आणि बॅटरीवरील सात सेन्सरवरून काढलेला, पृष्ठभाग किती गरम आहे याचा अंदाज. आतील चिप खूप जास्त गरम असते.</string>
+    <string name="thermal_automatic_paused">थांबवले आहे, कारण खालील सिस्टम प्रोफाइल सर्व अ‍ॅप्सना लागू होते. ऑटोमॅटिक प्रोफाइल वापरण्यासाठी “संतुलित” निवडा.</string>
+    <string name="thermal_apps_camera">या अ‍ॅप्स कॅमेरा वापरत असताना त्यांना कॅमेरा प्रोफाइल मिळते. अ‍ॅप्स जोडण्यासाठी किंवा काढण्यासाठी स्विच वापरा.</string>
+    <string name="thermal_situation_calls">कॉल</string>
+    <string name="thermal_situation_games">गेम</string>
+    <string name="thermal_apps_home">या लाँचरना होम स्क्रीन प्रोफाइल मिळते.</string>
 </resources>

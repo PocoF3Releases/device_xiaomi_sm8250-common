@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Axustes del dispositivu</string>
+    <string name="display_heat_dimming_summary">Baxa pasu ente pasu\'l brillu máximu a midida que\'l teléfonu calez. Si ta desactiváu, el teléfonu pue calecer más.</string>
+    <string name="display_heat_dimming_title">Atenuar la pantalla cola calor</string>
+    <string name="display_heat_hbm_summary">Desactiva\'l mou de brillu altu a partir d\'unos 40°C. Si ta desactiváu, la pantalla pue calecer muncho y avieyar más aína.</string>
+    <string name="display_heat_hbm_title">Llendar el brillu altu cola calor</string>
+    <string name="display_sunlight_summary">El brillu automáticu y el videu HDR puen pasar del máximu normal. Gasta más batería.</string>
+    <string name="display_sunlight_title">Brillu estra al sol</string>
+    <string name="power_off_alarm_summary">Si\'l teléfonu ta apagáu, arrinca 2 minutos enantes de la próxima alarma</string>
+    <string name="power_off_alarm_title">Encender pa les alarmes</string>
+    <string name="thermal_cool">Frescu</string>
+    <string name="thermal_performance">Rendimientu</string>
 </resources>

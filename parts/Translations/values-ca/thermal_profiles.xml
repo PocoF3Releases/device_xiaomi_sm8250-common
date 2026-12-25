@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Els nuclis ràpids es posen en pausa</string>
     <string name="thermal_hot_confirm_title">Vols utilitzar «%1$s»?</string>
     <string name="thermal_hot_confirm_summary">Aquest perfil permet que el telèfon s’escalfi molt més abans de reduir la velocitat. S’utilitza mentre aquesta aplicació està oberta:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">La teva elecció</string>
+    <string name="thermal_apps_calls">Aquestes aplicacions reben el perfil de trucades durant les seves trucades. Fes servir els interruptors per afegir o treure aplicacions.</string>
+    <string name="thermal_app_recognized">Reconeguda automàticament</string>
+    <string name="thermal_situation_home">Pantalla d’inici</string>
+    <string name="thermal_situation_camera">Càmera i videotrucades</string>
+    <string name="thermal_about_cool">Alenteix aviat i carrega més a poc a poc quan està calent, per mantenir-se fresc.</string>
+    <string name="thermal_apps_games">Aquestes aplicacions reben el perfil per a jocs mentre les veus. Els jocs nous s’hi afegeixen automàticament.</string>
+    <string name="thermal_recent_title">Aplicats recentment</string>
+    <string name="thermal_app_own_profile">Fa servir el seu propi perfil: %1$s</string>
+    <string name="thermal_apps_title">Aplicacions</string>
+    <string name="thermal_temperature_note">Totes les temperatures són la temperatura del telèfon que es mostra a dalt: una estimació de com és de calenta la superfície, a partir de set sensors de la placa i la bateria. El xip de dins està molt més calent.</string>
+    <string name="thermal_automatic_paused">En pausa, perquè el perfil del sistema de sota s’aplica a totes les aplicacions. Tria Equilibrat per fer servir els perfils automàtics.</string>
+    <string name="thermal_apps_camera">Aquestes aplicacions reben el perfil de càmera mentre fan servir la càmera. Fes servir els interruptors per afegir o treure aplicacions.</string>
+    <string name="thermal_situation_calls">Trucades</string>
+    <string name="thermal_situation_games">Jocs</string>
+    <string name="thermal_apps_home">Aquests llançadors reben el perfil de la pantalla d’inici.</string>
 </resources>

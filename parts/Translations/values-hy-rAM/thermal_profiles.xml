@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Արագ միջուկները ժամանակավորապես կանգ են առնում</string>
     <string name="thermal_hot_confirm_title">Օգտագործե՞լ «%1$s» պրոֆիլը</string>
     <string name="thermal_hot_confirm_summary">Այս պրոֆիլը թույլ է տալիս, որ հեռախոսը շատ ավելի տաքանա, նախքան դանդաղելը։ Այն օգտագործվում է, երբ բաց է այս հավելվածը:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Վաղ է դանդաղում և տաք վիճակում ավելի դանդաղ է լիցքավորում՝ սառը մնալու համար։</string>
+    <string name="thermal_temperature_note">Բոլոր ջերմաստիճանները վերևում ցույց տրված հեռախոսի ջերմաստիճանն են՝ մակերեսի տաքության գնահատական՝ հիմնված հարթակի և մարտկոցի յոթ սենսորների վրա։ Ներսի չիպը շատ ավելի տաք է։</string>
+    <string name="thermal_app_own_profile">Օգտագործում է իր սեփական պրոֆիլը՝ %1$s</string>
+    <string name="thermal_app_recognized">Ճանաչվել է ավտոմատ</string>
+    <string name="thermal_app_your_choice">Ձեր ընտրությունը</string>
+    <string name="thermal_apps_calls">Այս հավելվածները ստանում են զանգերի պրոֆիլն իրենց զանգերի ընթացքում։ Օգտագործեք փոխարկիչները՝ հավելվածներ ավելացնելու կամ հեռացնելու համար։</string>
+    <string name="thermal_apps_camera">Այս հավելվածները ստանում են տեսախցիկի պրոֆիլը, երբ օգտագործում են տեսախցիկը։ Օգտագործեք փոխարկիչները՝ հավելվածներ ավելացնելու կամ հեռացնելու համար։</string>
+    <string name="thermal_apps_games">Այս հավելվածները ստանում են խաղերի պրոֆիլը, քանի դեռ տեսանելի են ձեզ։ Նոր խաղերն ավելացվում են ավտոմատ։</string>
+    <string name="thermal_apps_home">Այս գործարկիչները ստանում են հիմնական էկրանի պրոֆիլը։</string>
+    <string name="thermal_apps_title">Հավելվածներ</string>
+    <string name="thermal_automatic_paused">Դադարեցված է, քանի որ ներքևի համակարգային պրոֆիլը կիրառվում է բոլոր հավելվածների համար։ Ավտոմատ պրոֆիլներ օգտագործելու համար ընտրեք «Հավասարակշռված»։</string>
+    <string name="thermal_recent_title">Վերջերս կիրառված</string>
+    <string name="thermal_situation_calls">Զանգեր</string>
+    <string name="thermal_situation_camera">Տեսախցիկ և տեսազանգեր</string>
+    <string name="thermal_situation_games">Խաղեր</string>
+    <string name="thermal_situation_home">Հիմնական էկրան</string>
 </resources>

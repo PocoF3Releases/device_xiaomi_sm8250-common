@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Хурдан цөмүүд түр зогсоно</string>
     <string name="thermal_hot_confirm_title">«%1$s» профайлыг ашиглах уу?</string>
     <string name="thermal_hot_confirm_summary">Энэ профайл нь удаашрахаасаа өмнө утсыг хамаагүй их халахыг зөвшөөрнө. Үүнийг энэ апп нээлттэй үед ашиглана:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Сэрүүн байхын тулд эрт удааширч, дулаан үедээ удаан цэнэглэнэ.</string>
+    <string name="thermal_temperature_note">Бүх температур нь дээр харуулсан утасны температур юм: хавтан болон батарей дээрх долоон мэдрэгчээр гадаргуу хэр дулаан байгааг тооцоолсон утга. Дотор талын чип нь хамаагүй илүү халуун байдаг.</string>
+    <string name="thermal_app_own_profile">Өөрийн профайлыг ашигладаг: %1$s</string>
+    <string name="thermal_app_recognized">Автоматаар таньсан</string>
+    <string name="thermal_app_your_choice">Таны сонголт</string>
+    <string name="thermal_apps_calls">Эдгээр апп өөрсдийн дуудлагын үеэр дуудлагын профайлыг авна. Апп нэмэх, хасахдаа сэлгүүрийг ашиглана уу.</string>
+    <string name="thermal_apps_camera">Эдгээр апп камер ашиглаж байх үедээ камерын профайлыг авна. Апп нэмэх, хасахдаа сэлгүүрийг ашиглана уу.</string>
+    <string name="thermal_apps_games">Эдгээр апп танд харагдаж байх үедээ тоглоомын профайлыг авна. Шинэ тоглоом автоматаар нэмэгдэнэ.</string>
+    <string name="thermal_apps_home">Эдгээр лаунчер үндсэн дэлгэцийн профайлыг авна.</string>
+    <string name="thermal_apps_title">Апп</string>
+    <string name="thermal_automatic_paused">Доорх системийн профайл бүх апп-д үйлчилж байгаа тул түр зогссон. Автомат профайл ашиглахын тулд “Тэнцвэртэй”-г сонгоно уу.</string>
+    <string name="thermal_recent_title">Саяхан хэрэглэсэн</string>
+    <string name="thermal_situation_calls">Дуудлага</string>
+    <string name="thermal_situation_camera">Камер ба видео дуудлага</string>
+    <string name="thermal_situation_games">Тоглоом</string>
+    <string name="thermal_situation_home">Үндсэн дэлгэц</string>
 </resources>

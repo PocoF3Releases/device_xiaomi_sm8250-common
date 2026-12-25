@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">দ্ৰুত ক’ৰবোৰ কিছু সময় বন্ধ থাকে</string>
     <string name="thermal_hot_confirm_title">“%1$s” ব্যৱহাৰ কৰিবনে?</string>
     <string name="thermal_hot_confirm_summary">এই প্ৰ’ফাইলত গতি কমাৰ আগতে ফ’নটো বহুত বেছি গৰম হ’ব পাৰে। এই এপ্‌টো খোলা থকা সময়ত ইয়াক ব্যৱহাৰ কৰা হয়:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">আপোনাৰ পছন্দ</string>
+    <string name="thermal_apps_calls">এই এপ্‌বোৰে নিজৰ কলৰ সময়ত কলৰ প্ৰ’ফাইল পায়। এপ্‌ যোগ কৰিবলৈ বা আঁতৰাবলৈ ছুইচবোৰ ব্যৱহাৰ কৰক।</string>
+    <string name="thermal_app_recognized">স্বয়ংক্ৰিয়ভাৱে চিনাক্ত কৰা হৈছে</string>
+    <string name="thermal_situation_home">গৃহ স্ক্ৰীন</string>
+    <string name="thermal_situation_camera">কেমেৰা আৰু ভিডিঅ’ কল</string>
+    <string name="thermal_about_cool">ঠাণ্ডা হৈ থাকিবলৈ সোনকালে গতি কমায় আৰু গৰম থকা সময়ত লাহে লাহে চাৰ্জ কৰে।</string>
+    <string name="thermal_apps_games">এই এপ্‌বোৰ দেখা গৈ থকা সময়ত সেইবোৰে গেমৰ প্ৰ’ফাইল পায়। নতুন গেম স্বয়ংক্ৰিয়ভাৱে যোগ হয়।</string>
+    <string name="thermal_recent_title">শেহতীয়াকৈ প্ৰয়োগ কৰা</string>
+    <string name="thermal_app_own_profile">নিজৰ প্ৰ’ফাইল ব্যৱহাৰ কৰে: %1$s</string>
+    <string name="thermal_apps_title">এপ্‌সমূহ</string>
+    <string name="thermal_temperature_note">সকলো উষ্ণতা ওপৰত দেখুওৱা ফ’নৰ উষ্ণতা: বোৰ্ড আৰু বেটাৰীৰ সাতটা চেন্সৰৰ পৰা পৃষ্ঠভাগ কিমান গৰম তাৰ এটা অনুমান। ভিতৰৰ চিপটো বহুত বেছি গৰম।</string>
+    <string name="thermal_automatic_paused">বিৰতি দিয়া হৈছে, কিয়নো তলৰ চিষ্টেম প্ৰ’ফাইলটো সকলো এপত প্ৰযোজ্য। স্বয়ংক্ৰিয় প্ৰ’ফাইল ব্যৱহাৰ কৰিবলৈ সামঞ্জস্যপূৰ্ণ বাছনি কৰক।</string>
+    <string name="thermal_apps_camera">এই এপ্‌বোৰে কেমেৰা ব্যৱহাৰ কৰা সময়ত কেমেৰাৰ প্ৰ’ফাইল পায়। এপ্‌ যোগ কৰিবলৈ বা আঁতৰাবলৈ ছুইচবোৰ ব্যৱহাৰ কৰক।</string>
+    <string name="thermal_situation_calls">কল</string>
+    <string name="thermal_situation_games">গেম</string>
+    <string name="thermal_apps_home">এই লঞ্চাৰবোৰে গৃহ স্ক্ৰীনৰ প্ৰ’ফাইল পায়।</string>
 </resources>

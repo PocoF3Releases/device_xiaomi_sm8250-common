@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Kivi</string>
     <string name="misound_headset_title">Peakomplekti tüüp</string>
     <string name="misound_preset_title">Eelseade</string>
+    <string name="display_heat_dimming_summary">Vähendab telefoni soojenedes samm-sammult suurimat heledust. Kui väljas, võib telefon kuumemaks minna.</string>
+    <string name="display_heat_dimming_title">Kuumenedes hämarda ekraani</string>
+    <string name="display_heat_hbm_summary">Lülitab suure heleduse režiimi välja alates umbes 40°C. Kui väljas, võib ekraan väga kuumaks minna ja kiiremini vananeda.</string>
+    <string name="display_heat_hbm_title">Kuumenedes piira suurt heledust</string>
+    <string name="display_sunlight_summary">Automaatne heledus ja HDR-video võivad ületada tavapärase maksimumi. Kasutab rohkem energiat.</string>
+    <string name="display_sunlight_title">Lisaheledus päikesevalguses</string>
+    <string name="power_off_alarm_summary">Kui telefon on välja lülitatud, käivitub see 2 minutit enne järgmist äratust</string>
+    <string name="power_off_alarm_title">Lülita äratuste jaoks sisse</string>
+    <string name="thermal_cool">Jahe</string>
+    <string name="thermal_performance">Jõudlus</string>
 </resources>

@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Apparaat ynstellings</string>
+    <string name="display_heat_dimming_summary">Ferleget de heechste helderheid stap foar stap as de telefoan waarmer wurdt. As dit út stiet, kin de telefoan hjitter wurde.</string>
+    <string name="display_heat_dimming_title">Skerm dimme as it hjit is</string>
+    <string name="display_heat_hbm_summary">Set hege-helderheidsmodus út fanôf likernôch 40°C. As dit út stiet, kin it skerm hiel hjit wurde en flugger ferâlderje.</string>
+    <string name="display_heat_hbm_title">Hege helderheid beheine as it hjit is</string>
+    <string name="display_sunlight_summary">Automatyske helderheid en HDR-fideo kinne boppe it normale maksimum komme. Brûkt mear stroom.</string>
+    <string name="display_sunlight_title">Ekstra helderheid yn sinneljocht</string>
+    <string name="power_off_alarm_summary">As de telefoan út is, start er 2 minuten foar jo folgjende wekker</string>
+    <string name="power_off_alarm_title">Ynskeakelje foar wekkers</string>
+    <string name="thermal_cool">Koel</string>
+    <string name="thermal_performance">Prestaasjes</string>
 </resources>

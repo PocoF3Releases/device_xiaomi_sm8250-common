@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Les cœurs rapides se mettent en pause</string>
     <string name="thermal_hot_confirm_title">Utiliser « %1$s » ?</string>
     <string name="thermal_hot_confirm_summary">Ce profil laisse le téléphone chauffer beaucoup plus avant de ralentir. Il est utilisé tant que cette application est ouverte :\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Ralentit tôt et recharge plus lentement quand il est chaud, pour rester froid.</string>
+    <string name="thermal_temperature_note">Toutes les températures correspondent à la température du téléphone indiquée ci-dessus : une estimation de la chaleur de la surface, à partir de sept capteurs sur la carte et la batterie. La puce à l’intérieur est bien plus chaude.</string>
 </resources>

@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Os núcleos rápidos são pausados</string>
     <string name="thermal_hot_confirm_title">Usar “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Este perfil deixa o smartphone esquentar muito mais antes de reduzir a velocidade. Ele é usado enquanto este app está aberto:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Fica mais lento cedo e carrega mais devagar quando está quente, para se manter frio.</string>
+    <string name="thermal_temperature_note">Todas as temperaturas são a temperatura do smartphone mostrada acima: uma estimativa de quão quente está a superfície, com base em sete sensores da placa e da bateria. O chip interno está muito mais quente.</string>
 </resources>

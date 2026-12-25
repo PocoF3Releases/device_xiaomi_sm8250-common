@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">როკი</string>
     <string name="misound_headset_title">ყურსასმენის ტიპი</string>
     <string name="misound_preset_title">მიმდინარე</string>
+    <string name="display_heat_dimming_summary">ტელეფონის გათბობისას ეტაპობრივად ამცირებს მაქსიმალურ სიკაშკაშეს. თუ გამორთულია, ტელეფონი შეიძლება მეტად გაცხელდეს.</string>
+    <string name="display_heat_dimming_title">ეკრანის დაბნელება გაცხელებისას</string>
+    <string name="display_heat_hbm_summary">დაახლოებით 40°C-დან თიშავს მაღალი სიკაშკაშის რეჟიმს. თუ გამორთულია, ეკრანი შეიძლება ძალიან გაცხელდეს და უფრო სწრაფად დაძველდეს.</string>
+    <string name="display_heat_hbm_title">მაღალი სიკაშკაშის შეზღუდვა გაცხელებისას</string>
+    <string name="display_sunlight_summary">ავტომატურ სიკაშკაშესა და HDR ვიდეოს შეუძლია ჩვეულებრივ მაქსიმუმს გადააჭარბოს. მეტ ენერგიას ხარჯავს.</string>
+    <string name="display_sunlight_title">დამატებითი სიკაშკაშე მზის შუქზე</string>
+    <string name="power_off_alarm_summary">თუ ტელეფონი გამორთულია, ჩაირთვება შემდეგ მაღვიძარამდე 2 წუთით ადრე</string>
+    <string name="power_off_alarm_title">ჩართვა მაღვიძარისთვის</string>
+    <string name="thermal_cool">გრილი</string>
+    <string name="thermal_performance">წარმადობა</string>
 </resources>

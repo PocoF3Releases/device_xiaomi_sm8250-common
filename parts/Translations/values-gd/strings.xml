@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Suidheachaidhean inneal</string>
+    <string name="display_heat_dimming_summary">Ìslichidh seo an t-soilleireachd as àirde ceum air cheum mar a dh’fhàsas am fòn blàth. Ma tha e dheth, faodaidh am fòn fàs nas teotha.</string>
+    <string name="display_heat_dimming_title">Doilleirich an sgrìn nuair a tha i teth</string>
+    <string name="display_heat_hbm_summary">Cuiridh seo am modh soilleireachd àrd dheth o mu 40°C. Ma tha e dheth, faodaidh an sgrìn fàs glè theth agus fàs aosta nas luaithe.</string>
+    <string name="display_heat_hbm_title">Cuingich soilleireachd àrd nuair a tha e teth</string>
+    <string name="display_sunlight_summary">Faodaidh an t-soilleireachd fhèin-obrachail is bhidio HDR a dhol thairis air an ìre as àirde àbhaisteach. Cleachdaidh e barrachd cumhachd.</string>
+    <string name="display_sunlight_title">Soilleireachd a bharrachd ann an solas na grèine</string>
+    <string name="power_off_alarm_summary">Ma tha am fòn dheth, tòisichidh e 2 mhionaid ron ath chaismeachd agad</string>
+    <string name="power_off_alarm_title">Cuir air airson chaismeachdan</string>
+    <string name="thermal_cool">Fionnar</string>
+    <string name="thermal_performance">Dèanadas</string>
 </resources>

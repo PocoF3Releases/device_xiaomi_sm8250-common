@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Kuulokkeen tyyppi</string>
     <string name="misound_preset_title">Esiaseta</string>
+    <string name="display_heat_hbm_summary">Poistaa korkean kirkkauden tilan käytöstä noin 40°C:n lämpötilasta alkaen. Jos asetus on pois päältä, näyttö voi kuumentua erittäin paljon ja vanhentua nopeammin.</string>
+    <string name="display_sunlight_summary">Automaattinen kirkkaus ja HDR-video voivat ylittää normaalin enimmäiskirkkauden. Kuluttaa enemmän virtaa.</string>
+    <string name="display_heat_dimming_summary">Laskee suurinta kirkkautta vaiheittain puhelimen lämmetessä. Jos asetus on pois päältä, puhelin voi kuumentua enemmän.</string>
+    <string name="power_off_alarm_summary">Jos puhelin on sammutettu, se käynnistyy 2 minuuttia ennen seuraavaa herätystä</string>
+    <string name="display_heat_hbm_title">Rajoita korkeaa kirkkautta kuumana</string>
+    <string name="thermal_cool">Viileä</string>
+    <string name="thermal_performance">Suorituskyky</string>
+    <string name="power_off_alarm_title">Käynnisty herätyksiä varten</string>
+    <string name="display_heat_dimming_title">Himmennä näyttöä kuumana</string>
+    <string name="display_sunlight_title">Lisäkirkkaus auringossa</string>
 </resources>

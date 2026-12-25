@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Kulaklık türü</string>
     <string name="misound_preset_title">Ön ayarlar</string>
+    <string name="display_heat_dimming_summary">Telefon ısındıkça en yüksek parlaklığı kademeli olarak azaltır. Kapalıysa telefon daha fazla ısınabilir.</string>
+    <string name="display_heat_dimming_title">Isınınca ekranı karart</string>
+    <string name="display_heat_hbm_summary">Yüksek parlaklık modunu yaklaşık 40°C\'den itibaren kapatır. Bu ayar kapalıysa ekran çok ısınabilir ve daha hızlı yıpranabilir.</string>
+    <string name="display_heat_hbm_title">Isınınca yüksek parlaklığı sınırla</string>
+    <string name="display_sunlight_summary">Otomatik parlaklık ve HDR video, normal üst sınırı aşabilir. Daha fazla güç kullanır.</string>
+    <string name="display_sunlight_title">Güneş ışığında ekstra parlaklık</string>
+    <string name="power_off_alarm_summary">Telefon kapalıysa bir sonraki alarmınızdan 2 dakika önce açılır</string>
+    <string name="power_off_alarm_title">Alarmlar için açıl</string>
+    <string name="thermal_cool">Serin</string>
+    <string name="thermal_performance">Performans</string>
 </resources>

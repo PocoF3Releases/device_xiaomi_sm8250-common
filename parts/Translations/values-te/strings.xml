@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">రాక్</string>
     <string name="misound_headset_title">హెడ్‌సెట్ రకం</string>
     <string name="misound_preset_title">పూర్వ అమరిక</string>
+    <string name="display_heat_hbm_summary">సుమారు 40°C నుండి అధిక ప్రకాశ మోడ్‌ను ఆఫ్ చేస్తుంది. ఇది ఆఫ్‌లో ఉంటే, స్క్రీన్ చాలా వేడెక్కి త్వరగా పాతబడవచ్చు.</string>
+    <string name="display_sunlight_summary">ఆటోమేటిక్ ప్రకాశం, HDR వీడియో సాధారణ గరిష్ఠ స్థాయిని దాటవచ్చు. ఎక్కువ పవర్ వినియోగిస్తుంది.</string>
+    <string name="display_heat_dimming_summary">ఫోన్ వేడెక్కే కొద్దీ గరిష్ఠ ప్రకాశాన్ని క్రమంగా తగ్గిస్తుంది. ఇది ఆఫ్‌లో ఉంటే, ఫోన్ మరింత వేడెక్కవచ్చు.</string>
+    <string name="power_off_alarm_summary">ఫోన్ ఆఫ్‌లో ఉంటే, మీ తదుపరి అలారానికి 2 నిమిషాల ముందు అది ఆన్ అవుతుంది</string>
+    <string name="display_heat_hbm_title">వేడిగా ఉన్నప్పుడు అధిక ప్రకాశాన్ని పరిమితం చేయండి</string>
+    <string name="thermal_cool">కూల్</string>
+    <string name="thermal_performance">పనితీరు</string>
+    <string name="power_off_alarm_title">అలారాల కోసం ఆన్ అవ్వండి</string>
+    <string name="display_heat_dimming_title">వేడిగా ఉన్నప్పుడు స్క్రీన్ మసక చేయండి</string>
+    <string name="display_sunlight_title">ఎండలో అదనపు ప్రకాశం</string>
 </resources>

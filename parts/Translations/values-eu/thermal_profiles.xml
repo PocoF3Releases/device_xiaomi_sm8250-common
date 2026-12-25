@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Nukleo azkarrak pausatu egiten dira</string>
     <string name="thermal_hot_confirm_title">“%1$s” erabili nahi duzu?</string>
     <string name="thermal_hot_confirm_summary">Profil honekin, telefonoa askoz gehiago berotzen da moteldu aurretik. Aplikazio hau irekita dagoen bitartean erabiltzen da:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Zure aukera</string>
+    <string name="thermal_apps_calls">Aplikazio hauek deien profila jasotzen dute beren deietan. Erabili etengailuak aplikazioak gehitzeko edo kentzeko.</string>
+    <string name="thermal_app_recognized">Automatikoki ezagutua</string>
+    <string name="thermal_situation_home">Hasierako pantaila</string>
+    <string name="thermal_situation_camera">Kamera eta bideo-deiak</string>
+    <string name="thermal_about_cool">Goiz moteltzen da eta bero dagoenean astiroago kargatzen du, hotz mantentzeko.</string>
+    <string name="thermal_apps_games">Aplikazio hauek jokoen profila jasotzen dute ikusgai dauden bitartean. Joko berriak automatikoki gehitzen dira.</string>
+    <string name="thermal_recent_title">Duela gutxi aplikatuak</string>
+    <string name="thermal_app_own_profile">Bere profila erabiltzen du: %1$s</string>
+    <string name="thermal_apps_title">Aplikazioak</string>
+    <string name="thermal_temperature_note">Tenperatura guztiak goian erakusten den telefonoaren tenperatura dira: gainazala zenbat berotu den adierazten duen estimazio bat, plakako eta bateriako zazpi sentsoretatik abiatuta. Barruko txipa askoz beroago dago.</string>
+    <string name="thermal_automatic_paused">Pausatuta, beheko sistemaren profila aplikazio guztiei aplikatzen zaielako. Aukeratu “Orekatua” profil automatikoak erabiltzeko.</string>
+    <string name="thermal_apps_camera">Aplikazio hauek kameraren profila jasotzen dute kamera erabiltzen duten bitartean. Erabili etengailuak aplikazioak gehitzeko edo kentzeko.</string>
+    <string name="thermal_situation_calls">Deiak</string>
+    <string name="thermal_situation_games">Jokoak</string>
+    <string name="thermal_apps_home">Abiarazle hauek hasierako pantailaren profila jasotzen dute.</string>
 </resources>

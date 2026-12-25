@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Vrsta slušalk</string>
     <string name="misound_preset_title">Prednastavitve</string>
+    <string name="display_heat_hbm_summary">Približno od 40°C izklopi način visoke svetlosti. Če je možnost izklopljena, se lahko zaslon močno segreje in hitreje stara.</string>
+    <string name="display_sunlight_summary">Samodejna svetlost in videoposnetki HDR lahko presežejo običajno največjo vrednost. Porabi več energije.</string>
+    <string name="display_heat_dimming_summary">Ko se telefon segreva, postopoma znižuje največjo svetlost. Če je možnost izklopljena, se lahko telefon bolj segreje.</string>
+    <string name="power_off_alarm_summary">Če je telefon izklopljen, se vklopi 2 minuti pred naslednjim alarmom</string>
+    <string name="display_heat_hbm_title">Omeji visoko svetlost pri vročini</string>
+    <string name="thermal_cool">Hladno</string>
+    <string name="thermal_performance">Zmogljivost</string>
+    <string name="power_off_alarm_title">Vklop za alarme</string>
+    <string name="display_heat_dimming_title">Zatemni zaslon pri vročini</string>
+    <string name="display_sunlight_title">Dodatna svetlost na soncu</string>
 </resources>

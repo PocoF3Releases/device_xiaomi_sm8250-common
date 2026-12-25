@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rokas</string>
     <string name="misound_headset_title">Ausinių tipas</string>
     <string name="misound_preset_title">Ruošinys</string>
+    <string name="display_heat_dimming_summary">Telefonui šylant palaipsniui mažina didžiausią ryškumą. Jei išjungta, telefonas gali įkaisti labiau.</string>
+    <string name="display_heat_dimming_title">Pritemdyti ekraną įkaitus</string>
+    <string name="display_heat_hbm_summary">Nuo maždaug 40°C išjungia didelio ryškumo režimą. Jei ši parinktis išjungta, ekranas gali labai įkaisti ir greičiau senti.</string>
+    <string name="display_heat_hbm_title">Riboti didelį ryškumą įkaitus</string>
+    <string name="display_sunlight_summary">Automatinis ryškumas ir HDR vaizdo įrašai gali viršyti įprastą maksimumą. Naudojama daugiau energijos.</string>
+    <string name="display_sunlight_title">Papildomas ryškumas saulės šviesoje</string>
+    <string name="power_off_alarm_summary">Jei telefonas išjungtas, jis įsijungia likus 2 minutėms iki kito žadintuvo</string>
+    <string name="power_off_alarm_title">Įsijungti suskambus žadintuvui</string>
+    <string name="thermal_cool">Vėsus</string>
+    <string name="thermal_performance">Našumas</string>
 </resources>

@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">روك</string>
     <string name="misound_headset_title">تىڭشىغۇچ تىپى</string>
     <string name="misound_preset_title">ئاڭلاش سېزىمى</string>
+    <string name="display_heat_hbm_summary">تەخمىنەن 40°C تىن باشلاپ يۇقىرى يورۇقلۇق ھالىتىنى تاقايدۇ. ئەگەر بۇ تاقاق بولسا، ئېكران بەك قىزىپ، تېز كونىراپ كېتىشى مۇمكىن.</string>
+    <string name="display_sunlight_summary">ئاپتوماتىك يورۇقلۇق ۋە HDR سىن ئادەتتىكى ئەڭ يۇقىرى چەكتىن ئېشىپ كېتەلەيدۇ. توكنى كۆپ سەرپ قىلىدۇ.</string>
+    <string name="display_heat_dimming_summary">تېلېفون قىزىغانسېرى ئەڭ يۇقىرى يورۇقلۇقنى باسقۇچمۇباسقۇچ تۆۋەنلىتىدۇ. ئەگەر تاقاق بولسا، تېلېفون تېخىمۇ قىزىپ كېتىشى مۇمكىن.</string>
+    <string name="power_off_alarm_summary">تېلېفون تاقاق بولسا، كېيىنكى قوڭغۇراقتىن 2 مىنۇت بۇرۇن ئېچىلىدۇ</string>
+    <string name="display_heat_hbm_title">قىزىغاندا يۇقىرى يورۇقلۇقنى چەكلەش</string>
+    <string name="thermal_cool">سالقىن</string>
+    <string name="thermal_performance">ئىقتىدار</string>
+    <string name="power_off_alarm_title">قوڭغۇراق ئۈچۈن ئېچىلسۇن</string>
+    <string name="display_heat_dimming_title">قىزىغاندا ئېكراننى غۇۋالاشتۇرۇش</string>
+    <string name="display_sunlight_title">ئاپتاپتا قوشۇمچە يورۇقلۇق</string>
 </resources>

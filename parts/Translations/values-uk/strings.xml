@@ -67,4 +67,14 @@
     <string name="misound_pause_calls_title">Призупиняти під час дзвінків</string>
     <string name="misound_pause_calls_summary">Тимчасово оминати MiSound під час дзвінків і голосового зв’язку, а потім автоматично відновлювати його.</string>
     <string name="misound_paused_for_calls">Призупинено для голосового зв’язку</string>
+    <string name="display_heat_dimming_summary">Поступово знижує максимальну яскравість, коли телефон нагрівається. Якщо вимкнено, телефон може нагріватися сильніше.</string>
+    <string name="display_heat_dimming_title">Приглушувати екран під час нагрівання</string>
+    <string name="display_heat_hbm_summary">Вимикає режим високої яскравості приблизно від 40°C. Якщо вимкнено, екран може дуже нагріватися й швидше зношуватися.</string>
+    <string name="display_heat_hbm_title">Обмежувати яскравість під час нагрівання</string>
+    <string name="display_sunlight_summary">Автояскравість і HDR-відео можуть перевищувати звичайний максимум. Споживає більше енергії.</string>
+    <string name="display_sunlight_title">Додаткова яскравість на сонці</string>
+    <string name="power_off_alarm_summary">Якщо телефон вимкнено, він увімкнеться за 2 хвилини до наступного будильника</string>
+    <string name="power_off_alarm_title">Вмикати для будильників</string>
+    <string name="thermal_cool">Прохолодний</string>
+    <string name="thermal_performance">Продуктивність</string>
 </resources>

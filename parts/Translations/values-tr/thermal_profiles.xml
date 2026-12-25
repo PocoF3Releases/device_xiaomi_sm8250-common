@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Hızlı çekirdekler duraklatılır</string>
     <string name="thermal_hot_confirm_title">“%1$s” kullanılsın mı?</string>
     <string name="thermal_hot_confirm_summary">Bu profil, telefonun yavaşlamadan önce çok daha fazla ısınmasına izin verir. Bu uygulama açıkken kullanılır:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Serin kalmak için erken yavaşlar ve ısınmışken daha yavaş şarj olur.</string>
+    <string name="thermal_temperature_note">Tüm sıcaklıklar yukarıda gösterilen telefon sıcaklığıdır: kart ve pil üzerindeki yedi sensörden elde edilen, yüzeyin ne kadar sıcak olduğuna dair bir tahmin. İçerideki yonga çok daha sıcaktır.</string>
 </resources>

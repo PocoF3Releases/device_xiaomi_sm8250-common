@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_hbm_summary">E disative la modalità di alte luminositât a partî di cirche 40°C. Se disativât, il visôr al pues scjaldâsi une vore e invecjâ plui in presse.</string>
+    <string name="display_sunlight_summary">La luminositât automatiche e i videos HDR a puedin lâ sore il massim normâl. Al consume plui energjie.</string>
+    <string name="display_heat_dimming_summary">E bassute pôc par volte la luminositât massime intant che il telefon si scjalde. Se disativât, il telefon al pues scjaldâsi di plui.</string>
+    <string name="power_off_alarm_summary">Se il telefon al è studât, si impie 2 minûts prime de prossime svee</string>
+    <string name="display_heat_hbm_title">Limite la alte luminositât cuant che al è cjalt</string>
+    <string name="thermal_cool">Fresc</string>
+    <string name="thermal_performance">Prestazions</string>
+    <string name="power_off_alarm_title">Impie pes sveis</string>
+    <string name="display_heat_dimming_title">Scurìs il visôr cuant che al è cjalt</string>
+    <string name="display_sunlight_title">Luminositât in plui sot dal soreli</string>
+</resources>

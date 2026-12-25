@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">रक</string>
     <string name="misound_headset_title">हेडसेट प्रकार</string>
     <string name="misound_preset_title">प्रिसेट</string>
+    <string name="display_heat_hbm_summary">करिब 40°C देखि उच्च चमक मोड अफ गर्छ। यो अफ भए स्क्रिन धेरै तातेर छिटो पुरानो हुन सक्छ।</string>
+    <string name="display_sunlight_summary">स्वचालित चमक र HDR भिडियो सामान्य अधिकतमभन्दा माथि जान सक्छन्। बढी ब्याट्री खपत हुन्छ।</string>
+    <string name="display_heat_dimming_summary">फोन तात्दै जाँदा अधिकतम चमक क्रमशः घटाउँछ। यो अफ भए फोन अझ बढी तात्न सक्छ।</string>
+    <string name="power_off_alarm_summary">फोन अफ भए अर्को अलार्मभन्दा 2 मिनेटअघि यो अन हुन्छ</string>
+    <string name="display_heat_hbm_title">तातो हुँदा उच्च चमक सीमित गर्नुहोस्</string>
+    <string name="thermal_cool">चिसो</string>
+    <string name="thermal_performance">कार्यसम्पादन</string>
+    <string name="power_off_alarm_title">अलार्मका लागि अन गर्नुहोस्</string>
+    <string name="display_heat_dimming_title">तातो हुँदा स्क्रिन मधुरो पार्नुहोस्</string>
+    <string name="display_sunlight_title">घाममा थप चमक</string>
 </resources>

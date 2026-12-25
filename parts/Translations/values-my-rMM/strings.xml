@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">ရော့ခ်</string>
     <string name="misound_headset_title">နားကြပ်အမျိုးအစား</string>
     <string name="misound_preset_title">ကြိုသတ်မှတ်ခြင်း</string>
+    <string name="display_heat_hbm_summary">40°C ခန့်မှစ၍ အလင်းအားမြင့်မုဒ်ကို ပိတ်သည်။ ဤသည်ကို ပိတ်ထားပါက ဖန်သားပြင် အလွန်ပူလာပြီး ပိုမြန်မြန် ဟောင်းနွမ်းနိုင်သည်။</string>
+    <string name="display_sunlight_summary">အလိုအလျောက် တောက်ပမှုနှင့် HDR ဗီဒီယိုသည် ပုံမှန်အမြင့်ဆုံးကို ကျော်လွန်နိုင်သည်။ ပါဝါ ပိုသုံးသည်။</string>
+    <string name="display_heat_dimming_summary">ဖုန်း ပူလာသည်နှင့်အမျှ အမြင့်ဆုံးတောက်ပမှုကို တဖြည်းဖြည်း လျှော့ချသည်။ ဤသည်ကို ပိတ်ထားပါက ဖုန်း ပိုပူလာနိုင်သည်။</string>
+    <string name="power_off_alarm_summary">ဖုန်းပိတ်ထားပါက သင့်နောက်ထပ် နှိုးစက်မတိုင်မီ 2 မိနစ်အလိုတွင် ပွင့်လာသည်</string>
+    <string name="display_heat_hbm_title">ပူချိန်တွင် အလင်းအားမြင့်ကို ကန့်သတ်ရန်</string>
+    <string name="thermal_cool">အေး</string>
+    <string name="thermal_performance">စွမ်းဆောင်ရည်</string>
+    <string name="power_off_alarm_title">နှိုးစက်အတွက် ဖုန်းဖွင့်ရန်</string>
+    <string name="display_heat_dimming_title">ပူချိန်တွင် ဖန်သားပြင် မှိန်ရန်</string>
+    <string name="display_sunlight_title">နေရောင်တွင် ပိုမိုတောက်ပမှု</string>
 </resources>

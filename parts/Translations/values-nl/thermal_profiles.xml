@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Snelle kernen pauzeren</string>
     <string name="thermal_hot_confirm_title">\'%1$s\' gebruiken?</string>
     <string name="thermal_hot_confirm_summary">Met dit profiel wordt de telefoon veel heter voordat deze vertraagt. Het wordt gebruikt zolang deze app open is:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Vertraagt al vroeg en laadt langzamer als hij warm is, om koel te blijven.</string>
+    <string name="thermal_temperature_note">Alle temperaturen zijn de hierboven getoonde telefoontemperatuur: een schatting van hoe warm het oppervlak is, op basis van zeven sensoren op de printplaat en de batterij. De chip binnenin is veel heter.</string>
 </resources>

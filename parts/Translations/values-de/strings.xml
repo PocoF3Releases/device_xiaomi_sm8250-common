@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Headset-Typ</string>
     <string name="misound_preset_title">Voreinstellung</string>
+    <string name="display_heat_dimming_summary">Senkt die maximale Helligkeit schrittweise, während sich das Smartphone erwärmt. Wenn deaktiviert, kann das Smartphone heißer werden.</string>
+    <string name="display_heat_dimming_title">Display bei Hitze abdunkeln</string>
+    <string name="display_heat_hbm_summary">Deaktiviert den Modus für hohe Helligkeit ab etwa 40°C. Wenn die Option aus ist, kann das Display sehr heiß werden und schneller altern.</string>
+    <string name="display_heat_hbm_title">Hohe Helligkeit bei Hitze begrenzen</string>
+    <string name="display_sunlight_summary">Automatische Helligkeit und HDR-Videos können über das normale Maximum hinausgehen. Verbraucht mehr Strom.</string>
+    <string name="display_sunlight_title">Extra-Helligkeit bei Sonnenlicht</string>
+    <string name="power_off_alarm_summary">Wenn das Smartphone aus ist, startet es 2 Minuten vor dem nächsten Wecker</string>
+    <string name="power_off_alarm_title">Für Wecker einschalten</string>
+    <string name="thermal_cool">Kühl</string>
+    <string name="thermal_performance">Leistung</string>
 </resources>

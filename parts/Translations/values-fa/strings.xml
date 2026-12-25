@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">راک</string>
     <string name="misound_headset_title">نوع هدست</string>
     <string name="misound_preset_title">پیش‌تنظیم</string>
+    <string name="display_heat_dimming_summary">با گرم شدن تلفن، بیشترین روشنایی را مرحله‌به‌مرحله کم می‌کند. اگر خاموش باشد، تلفن ممکن است داغ‌تر شود.</string>
+    <string name="display_heat_dimming_title">کم‌نور کردن صفحه هنگام داغی</string>
+    <string name="display_heat_hbm_summary">حالت روشنایی بالا را از حدود 40°C خاموش می‌کند. اگر خاموش باشد، صفحه‌نمایش ممکن است بسیار داغ شود و زودتر فرسوده شود.</string>
+    <string name="display_heat_hbm_title">محدود کردن روشنایی بالا هنگام داغی</string>
+    <string name="display_sunlight_summary">روشنایی خودکار و ویدیوی HDR می‌توانند از حداکثر معمول فراتر بروند. برق بیشتری مصرف می‌کند.</string>
+    <string name="display_sunlight_title">روشنایی بیشتر زیر آفتاب</string>
+    <string name="power_off_alarm_summary">اگر تلفن خاموش باشد، 2 دقیقه پیش از زنگ هشدار بعدی روشن می‌شود</string>
+    <string name="power_off_alarm_title">روشن شدن برای زنگ هشدار</string>
+    <string name="thermal_cool">خنک</string>
+    <string name="thermal_performance">عملکرد</string>
 </resources>

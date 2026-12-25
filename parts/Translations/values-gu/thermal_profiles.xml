@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">ઝડપી કોર થોડા સમય માટે થોભે છે</string>
     <string name="thermal_hot_confirm_title">“%1$s”નો ઉપયોગ કરીએ?</string>
     <string name="thermal_hot_confirm_summary">આ પ્રોફાઇલમાં ઝડપ ઘટે તે પહેલાં ફોન ઘણો વધારે ગરમ થઈ શકે છે. આ ઍપ ખુલ્લી હોય ત્યારે તેનો ઉપયોગ થાય છે:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">ઠંડો રહેવા માટે વહેલી ઝડપ ઘટાડે છે અને ગરમ હોય ત્યારે ધીમું ચાર્જ કરે છે.</string>
+    <string name="thermal_temperature_note">બધાં તાપમાન ઉપર દર્શાવેલું ફોનનું તાપમાન છે: બોર્ડ અને બૅટરી પરના સાત સેન્સર પરથી સપાટી કેટલી ગરમ છે તેનો અંદાજ. અંદરની ચિપ ઘણી વધારે ગરમ હોય છે.</string>
+    <string name="thermal_app_own_profile">પોતાની પ્રોફાઇલ વાપરે છે: %1$s</string>
+    <string name="thermal_app_recognized">ઑટોમૅટિક રીતે ઓળખાયેલી</string>
+    <string name="thermal_app_your_choice">તમારી પસંદગી</string>
+    <string name="thermal_apps_calls">આ ઍપને તેમના પોતાના કૉલ દરમિયાન કૉલ પ્રોફાઇલ મળે છે. ઍપ ઉમેરવા કે કાઢવા માટે સ્વિચનો ઉપયોગ કરો.</string>
+    <string name="thermal_apps_camera">આ ઍપ કૅમેરા વાપરતી હોય ત્યારે તેમને કૅમેરા પ્રોફાઇલ મળે છે. ઍપ ઉમેરવા કે કાઢવા માટે સ્વિચનો ઉપયોગ કરો.</string>
+    <string name="thermal_apps_games">આ ઍપ તમને દેખાતી હોય ત્યારે તેમને ગેમ માટેની પ્રોફાઇલ મળે છે. નવી ગેમ ઑટોમૅટિક રીતે ઉમેરાય છે.</string>
+    <string name="thermal_apps_home">આ લૉન્ચરને હોમ સ્ક્રીન માટેની પ્રોફાઇલ મળે છે.</string>
+    <string name="thermal_apps_title">ઍપ</string>
+    <string name="thermal_automatic_paused">થોભાવેલું છે, કારણ કે નીચેની સિસ્ટમ પ્રોફાઇલ બધી ઍપ પર લાગુ થાય છે. ઑટોમૅટિક પ્રોફાઇલ વાપરવા માટે “સંતુલિત” પસંદ કરો.</string>
+    <string name="thermal_recent_title">તાજેતરમાં લાગુ કરેલી</string>
+    <string name="thermal_situation_calls">કૉલ</string>
+    <string name="thermal_situation_camera">કૅમેરા અને વીડિયો કૉલ</string>
+    <string name="thermal_situation_games">ગેમ</string>
+    <string name="thermal_situation_home">હોમ સ્ક્રીન</string>
 </resources>

@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Fejhallgató típusa</string>
     <string name="misound_preset_title">Csatorna</string>
+    <string name="display_heat_hbm_summary">Körülbelül 40°C-tól kikapcsolja a nagy fényerejű módot. Ha ki van kapcsolva, a képernyő nagyon felforrósodhat, és gyorsabban öregedhet.</string>
+    <string name="display_sunlight_summary">Az automatikus fényerő és a HDR-videó túllépheti a normál maximumot. Több energiát fogyaszt.</string>
+    <string name="display_heat_dimming_summary">A telefon melegedésével fokozatosan csökkenti a legnagyobb fényerőt. Ha ki van kapcsolva, a telefon jobban felforrósodhat.</string>
+    <string name="power_off_alarm_summary">Ha a telefon ki van kapcsolva, a következő ébresztés előtt 2 perccel bekapcsol</string>
+    <string name="display_heat_hbm_title">Nagy fényerő korlátozása melegben</string>
+    <string name="thermal_cool">Hűvös</string>
+    <string name="thermal_performance">Teljesítmény</string>
+    <string name="power_off_alarm_title">Bekapcsolás ébresztéshez</string>
+    <string name="display_heat_dimming_title">Képernyő halványítása melegben</string>
+    <string name="display_sunlight_title">Extra fényerő napfényben</string>
 </resources>

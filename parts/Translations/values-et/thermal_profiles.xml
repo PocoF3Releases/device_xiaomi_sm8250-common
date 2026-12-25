@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Kiired tuumad peatatakse ajutiselt</string>
     <string name="thermal_hot_confirm_title">Kas kasutada profiili „%1$s“?</string>
     <string name="thermal_hot_confirm_summary">Selle profiiliga võib telefon enne aeglustumist palju kuumemaks minna. Seda kasutatakse siis, kui see rakendus on avatud:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Aeglustub varakult ja laeb soojana aeglasemalt, et püsida jahe.</string>
+    <string name="thermal_temperature_note">Kõik temperatuurid on ülal näidatud telefoni temperatuur: hinnang pinna soojusele, mis põhineb seitsmel anduril plaadil ja akul. Sees olev kiip on palju kuumem.</string>
+    <string name="thermal_app_own_profile">Kasutab oma profiili: %1$s</string>
+    <string name="thermal_app_recognized">Tuvastatud automaatselt</string>
+    <string name="thermal_app_your_choice">Sinu valik</string>
+    <string name="thermal_apps_calls">Need rakendused saavad oma kõnede ajal kõnede profiili. Kasuta lüliteid rakenduste lisamiseks või eemaldamiseks.</string>
+    <string name="thermal_apps_camera">Need rakendused saavad kaamerat kasutades kaamera profiili. Kasuta lüliteid rakenduste lisamiseks või eemaldamiseks.</string>
+    <string name="thermal_apps_games">Need rakendused saavad mängude profiili, kuni need on sulle näha. Uued mängud lisatakse automaatselt.</string>
+    <string name="thermal_apps_home">Need käivitajad saavad avakuva profiili.</string>
+    <string name="thermal_apps_title">Rakendused</string>
+    <string name="thermal_automatic_paused">Peatatud, sest allolev süsteemiprofiil kehtib kõigile rakendustele. Automaatsete profiilide kasutamiseks vali „Tasakaalustatud“.</string>
+    <string name="thermal_recent_title">Hiljuti rakendatud</string>
+    <string name="thermal_situation_calls">Kõned</string>
+    <string name="thermal_situation_camera">Kaamera ja videokõned</string>
+    <string name="thermal_situation_games">Mängud</string>
+    <string name="thermal_situation_home">Avakuva</string>
 </resources>

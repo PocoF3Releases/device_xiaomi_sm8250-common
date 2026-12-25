@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">ร็อค</string>
     <string name="misound_headset_title">ประเภทชุดหูฟัง</string>
     <string name="misound_preset_title">ค่าที่ตั้งไว้</string>
+    <string name="display_heat_dimming_summary">ลดความสว่างสูงสุดลงทีละขั้นเมื่อโทรศัพท์ร้อนขึ้น หากปิดไว้ โทรศัพท์อาจร้อนกว่าเดิม</string>
+    <string name="display_heat_dimming_title">หรี่หน้าจอเมื่อเครื่องร้อน</string>
+    <string name="display_heat_hbm_summary">ปิดโหมดความสว่างสูงตั้งแต่ประมาณ 40°C หากปิดตัวเลือกนี้ หน้าจออาจร้อนมากและเสื่อมเร็วขึ้น</string>
+    <string name="display_heat_hbm_title">จำกัดความสว่างสูงเมื่อเครื่องร้อน</string>
+    <string name="display_sunlight_summary">ความสว่างอัตโนมัติและวิดีโอ HDR สามารถสว่างเกินค่าสูงสุดปกติได้ ใช้พลังงานมากขึ้น</string>
+    <string name="display_sunlight_title">ความสว่างพิเศษเมื่ออยู่กลางแดด</string>
+    <string name="power_off_alarm_summary">หากปิดเครื่องอยู่ โทรศัพท์จะเปิดขึ้น 2 นาทีก่อนการปลุกครั้งถัดไป</string>
+    <string name="power_off_alarm_title">เปิดเครื่องสำหรับการปลุก</string>
+    <string name="thermal_cool">เย็น</string>
+    <string name="thermal_performance">ประสิทธิภาพ</string>
 </resources>

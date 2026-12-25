@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">အမြန် core များ ခဏရပ်သည်</string>
     <string name="thermal_hot_confirm_title">“%1$s” ကို သုံးမလား။</string>
     <string name="thermal_hot_confirm_summary">ဤပရိုဖိုင်သည် ဖုန်း အများကြီး ပိုပူလာမှသာ အမြန်နှုန်းကို လျှော့ချသည်။ ဤအက်ပ်ဖွင့်ထားစဉ် ၎င်းကို သုံးသည်:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">သင့်ရွေးချယ်မှု</string>
+    <string name="thermal_apps_calls">ဤအက်ပ်များသည် ၎င်းတို့၏ ကိုယ်ပိုင်ဖုန်းခေါ်ဆိုမှုအတွင်း ဖုန်းခေါ်ဆိုမှု ပရိုဖိုင်ကို ရရှိသည်။ အက်ပ်များ ထည့်ရန် သို့မဟုတ် ဖယ်ရှားရန် ခလုတ်များကို သုံးပါ။</string>
+    <string name="thermal_app_recognized">အလိုအလျောက် သိရှိထားသည်</string>
+    <string name="thermal_situation_home">ပင်မဖန်သားပြင်</string>
+    <string name="thermal_situation_camera">ကင်မရာနှင့် ဗီဒီယိုခေါ်ဆိုမှု</string>
+    <string name="thermal_about_cool">အေးနေစေရန် စောစောကတည်းက အမြန်နှုန်းလျှော့ပြီး ပူနွေးနေစဉ် ပိုဖြည်းဖြည်း အားသွင်းသည်။</string>
+    <string name="thermal_apps_games">ဤအက်ပ်များကို သင်မြင်နေရစဉ် ၎င်းတို့သည် ဂိမ်းများအတွက် ပရိုဖိုင်ကို ရရှိသည်။ ဂိမ်းအသစ်များကို အလိုအလျောက် ထည့်သည်။</string>
+    <string name="thermal_recent_title">လတ်တလော သုံးထားသည်များ</string>
+    <string name="thermal_app_own_profile">၎င်း၏ ကိုယ်ပိုင်ပရိုဖိုင်ကို သုံးသည်: %1$s</string>
+    <string name="thermal_apps_title">အက်ပ်များ</string>
+    <string name="thermal_temperature_note">အပူချိန်အားလုံးသည် အထက်တွင်ပြထားသော ဖုန်းအပူချိန်ဖြစ်သည်- ဘုတ်ပြားနှင့် ဘက်ထရီရှိ အာရုံခံကိရိယာ ခုနစ်ခုမှ မျက်နှာပြင် မည်မျှပူနွေးသည်ကို ခန့်မှန်းထားခြင်းဖြစ်သည်။ အတွင်းရှိ ချစ်ပ်သည် များစွာ ပိုပူသည်။</string>
+    <string name="thermal_automatic_paused">အောက်ပါ စနစ်ပရိုဖိုင်သည် အက်ပ်အားလုံးတွင် သက်ရောက်သောကြောင့် ခေတ္တရပ်ထားသည်။ အလိုအလျောက် ပရိုဖိုင်များ သုံးရန် ညီမျှ ကို ရွေးပါ။</string>
+    <string name="thermal_apps_camera">ဤအက်ပ်များ ကင်မရာသုံးနေစဉ် ၎င်းတို့သည် ကင်မရာ ပရိုဖိုင်ကို ရရှိသည်။ အက်ပ်များ ထည့်ရန် သို့မဟုတ် ဖယ်ရှားရန် ခလုတ်များကို သုံးပါ။</string>
+    <string name="thermal_situation_calls">ဖုန်းခေါ်ဆိုမှု</string>
+    <string name="thermal_situation_games">ဂိမ်းများ</string>
+    <string name="thermal_apps_home">ဤလောင်ချာများသည် ပင်မဖန်သားပြင်အတွက် ပရိုဖိုင်ကို ရရှိသည်။</string>
 </resources>

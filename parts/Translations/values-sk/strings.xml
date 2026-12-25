@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Typ náhlavnej súpravy</string>
     <string name="misound_preset_title">Predvoľba</string>
+    <string name="display_heat_dimming_summary">Ako sa telefón zohrieva, postupne znižuje maximálny jas. Ak je táto možnosť vypnutá, telefón sa môže zohriať viac.</string>
+    <string name="display_heat_dimming_title">Stlmiť obrazovku pri zahriatí</string>
+    <string name="display_heat_hbm_summary">Od približne 40°C vypne režim vysokého jasu. Ak je táto možnosť vypnutá, obrazovka sa môže veľmi zahriať a rýchlejšie starnúť.</string>
+    <string name="display_heat_hbm_title">Obmedziť vysoký jas pri zahriatí</string>
+    <string name="display_sunlight_summary">Automatický jas a HDR video môžu prekročiť bežné maximum. Spotrebuje viac energie.</string>
+    <string name="display_sunlight_title">Extra jas na slnku</string>
+    <string name="power_off_alarm_summary">Ak je telefón vypnutý, zapne sa 2 minúty pred ďalším budíkom</string>
+    <string name="power_off_alarm_title">Zapnúť pre budíky</string>
+    <string name="thermal_cool">Chladný</string>
+    <string name="thermal_performance">Výkon</string>
 </resources>

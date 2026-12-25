@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Ama-core asheshayo ayama okwesikhashana</string>
     <string name="thermal_hot_confirm_title">Sebenzisa i-“%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Le phrofayela ivumela ifoni ishise kakhulu ngaphambi kokwehlisa isivinini. Isetshenziswa ngenkathi lolu hlelo lokusebenza luvuliwe:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Ukukhetha kwakho</string>
+    <string name="thermal_apps_calls">Lezi zinhlelo zokusebenza zithola iphrofayela yezingcingo ngesikhathi sezingcingo zazo. Sebenzisa amaswishi ukuze wengeze noma ususe izinhlelo zokusebenza.</string>
+    <string name="thermal_app_recognized">Kubonwe ngokuzenzakalelayo</string>
+    <string name="thermal_situation_home">Isikrini sasekhaya</string>
+    <string name="thermal_situation_camera">Ikhamera nezingcingo zevidiyo</string>
+    <string name="thermal_about_cool">Yehlisa isivinini kusenesikhathi futhi ishaja kancane lapho ifudumele, ukuze ihlale ipholile.</string>
+    <string name="thermal_apps_games">Lezi zinhlelo zokusebenza zithola iphrofayela yamageyimu ngenkathi uzibona. Amageyimu amasha engezwa ngokuzenzakalelayo.</string>
+    <string name="thermal_recent_title">Ezisetshenziswe muva nje</string>
+    <string name="thermal_app_own_profile">Isebenzisa iphrofayela yayo: %1$s</string>
+    <string name="thermal_apps_title">Izinhlelo zokusebenza</string>
+    <string name="thermal_temperature_note">Wonke amazinga okushisa ayizinga lokushisa lefoni eliboniswe ngenhla: isilinganiso sokuthi ingaphandle lifudumele kangakanani, esivela kuzinzwa eziyisikhombisa ezisebhodini nasebhethrini. I-chip engaphakathi ishisa kakhulu.</string>
+    <string name="thermal_automatic_paused">Imisiwe, ngoba iphrofayela yesistimu engezansi isebenza kuzo zonke izinhlelo zokusebenza. Khetha okuthi Okulinganisekile ukuze usebenzise amaphrofayela azenzakalelayo.</string>
+    <string name="thermal_apps_camera">Lezi zinhlelo zokusebenza zithola iphrofayela yekhamera ngenkathi zisebenzisa ikhamera. Sebenzisa amaswishi ukuze wengeze noma ususe izinhlelo zokusebenza.</string>
+    <string name="thermal_situation_calls">Izingcingo</string>
+    <string name="thermal_situation_games">Amageyimu</string>
+    <string name="thermal_apps_home">Lezi ziqalisi zithola iphrofayela yesikrini sasekhaya.</string>
 </resources>

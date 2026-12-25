@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Stillingar tækisins</string>
+    <string name="display_heat_dimming_summary">Lækkar hámarksbirtuna skref fyrir skref eftir því sem síminn hitnar. Ef slökkt er á þessu getur síminn hitnað meira.</string>
+    <string name="display_heat_dimming_title">Dimma skjáinn í hita</string>
+    <string name="display_heat_hbm_summary">Slekkur á hábirtustillingu frá um 40°C. Ef slökkt er á þessu getur skjárinn hitnað mikið og elst hraðar.</string>
+    <string name="display_heat_hbm_title">Takmarka mikla birtu í hita</string>
+    <string name="display_sunlight_summary">Sjálfvirk birtustilling og HDR-myndskeið geta farið yfir venjulegt hámark. Notar meiri orku.</string>
+    <string name="display_sunlight_title">Aukin birta í sólskini</string>
+    <string name="power_off_alarm_summary">Ef slökkt er á símanum kveikir hann á sér 2 mínútum fyrir næstu vekjaraklukku</string>
+    <string name="power_off_alarm_title">Kveikja fyrir vekjara</string>
+    <string name="thermal_cool">Svalt</string>
+    <string name="thermal_performance">Afköst</string>
 </resources>

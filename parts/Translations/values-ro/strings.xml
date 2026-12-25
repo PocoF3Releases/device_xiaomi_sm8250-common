@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Tip căști</string>
     <string name="misound_preset_title">Presetare</string>
+    <string name="display_heat_hbm_summary">Dezactivează modul de luminozitate ridicată de la aproximativ 40°C. Dacă opțiunea e oprită, ecranul se poate încinge tare și se poate uza mai repede.</string>
+    <string name="display_sunlight_summary">Luminozitatea automată și videoclipurile HDR pot depăși maximul normal. Consumă mai multă energie.</string>
+    <string name="display_heat_dimming_summary">Reduce treptat luminozitatea maximă pe măsură ce telefonul se încălzește. Dacă opțiunea e oprită, telefonul se poate încălzi mai tare.</string>
+    <string name="power_off_alarm_summary">Dacă telefonul este oprit, pornește cu 2 minute înaintea următoarei alarme</string>
+    <string name="display_heat_hbm_title">Limitează luminozitatea ridicată la cald</string>
+    <string name="thermal_cool">Rece</string>
+    <string name="thermal_performance">Performanță</string>
+    <string name="power_off_alarm_title">Pornire pentru alarme</string>
+    <string name="display_heat_dimming_title">Întunecă ecranul la cald</string>
+    <string name="display_sunlight_title">Luminozitate suplimentară în soare</string>
 </resources>

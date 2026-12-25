@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Core cepat dijeda</string>
     <string name="thermal_hot_confirm_title">Gunakan “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Profil ini membiarkan ponsel menjadi jauh lebih panas sebelum melambat. Profil ini digunakan saat aplikasi ini terbuka:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Lebih awal melambat dan mengisi daya lebih lambat saat hangat, agar tetap dingin.</string>
+    <string name="thermal_temperature_note">Semua suhu adalah suhu ponsel yang ditampilkan di atas: perkiraan seberapa hangat permukaannya, dari tujuh sensor pada papan sirkuit dan baterai. Chip di dalamnya jauh lebih panas.</string>
 </resources>

@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Sürətli nüvələr müvəqqəti dayanır</string>
     <string name="thermal_hot_confirm_title">“%1$s” istifadə edilsin?</string>
     <string name="thermal_hot_confirm_summary">Bu profil telefonun yavaşlamazdan əvvəl xeyli çox qızmasına imkan verir. Bu tətbiq açıq olanda istifadə edilir:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Sizin seçiminiz</string>
+    <string name="thermal_apps_calls">Bu tətbiqlər öz zəngləri zamanı zənglər profilini alır. Tətbiq əlavə etmək və ya silmək üçün açarlardan istifadə edin.</string>
+    <string name="thermal_app_recognized">Avtomatik tanınıb</string>
+    <string name="thermal_situation_home">Əsas ekran</string>
+    <string name="thermal_situation_camera">Kamera və video zənglər</string>
+    <string name="thermal_about_cool">Sərin qalmaq üçün erkən yavaşlayır və isti olanda daha yavaş enerji yığır.</string>
+    <string name="thermal_apps_games">Bu tətbiqlər onları gördüyünüz müddətdə oyunlar profilini alır. Yeni oyunlar avtomatik əlavə edilir.</string>
+    <string name="thermal_recent_title">Son tətbiq edilənlər</string>
+    <string name="thermal_app_own_profile">Öz profilindən istifadə edir: %1$s</string>
+    <string name="thermal_apps_title">Tətbiqlər</string>
+    <string name="thermal_temperature_note">Bütün temperaturlar yuxarıda göstərilən telefon temperaturudur: lövhədəki və batareyadakı yeddi sensora əsasən səthin nə qədər isti olduğunun təxmini qiyməti. İçəridəki çip xeyli daha istidir.</string>
+    <string name="thermal_automatic_paused">Dayandırılıb, çünki aşağıdakı sistem profili bütün tətbiqlərə tətbiq olunur. Avtomatik profillərdən istifadə etmək üçün “Balanslı” seçin.</string>
+    <string name="thermal_apps_camera">Bu tətbiqlər kameradan istifadə edərkən kamera profilini alır. Tətbiq əlavə etmək və ya silmək üçün açarlardan istifadə edin.</string>
+    <string name="thermal_situation_calls">Zənglər</string>
+    <string name="thermal_situation_games">Oyunlar</string>
+    <string name="thermal_apps_home">Bu başladıcılar əsas ekran profilini alır.</string>
 </resources>

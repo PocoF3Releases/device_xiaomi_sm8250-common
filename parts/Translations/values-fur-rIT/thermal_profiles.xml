@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">I core svelts a van in pause</string>
     <string name="thermal_hot_confirm_title">Doprâ “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Chest profîl al lasse che il telefon si scjaldi une vore di plui prin di ralentâ. Al ven doprât intant che cheste aplicazion e je vierte:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">La tô sielte</string>
+    <string name="thermal_apps_calls">Chestis aplicazions a ricevin il profîl des clamadis intant des lôr clamadis. Dopre i interutôrs par zontâ o gjavâ aplicazions.</string>
+    <string name="thermal_app_recognized">Ricognossude in automatic</string>
+    <string name="thermal_situation_home">Schermade iniziâl</string>
+    <string name="thermal_situation_camera">Fotocjamare e videoclamadis</string>
+    <string name="thermal_about_cool">Al ralente adore e al cjarie plui planc cuant che al è cjalt, par restâ frêt.</string>
+    <string name="thermal_apps_games">Chestis aplicazions a ricevin il profîl pai zûcs intant che tu lis viodis. I gnûfs zûcs a vegnin zontâts in automatic.</string>
+    <string name="thermal_recent_title">Aplicâts di resint</string>
+    <string name="thermal_app_own_profile">Al dopre il so profîl: %1$s</string>
+    <string name="thermal_apps_title">Aplicazions</string>
+    <string name="thermal_temperature_note">Dutis lis temperaduris a son la temperadure dal telefon mostrade parsore: une stime di trop cjalde che e je la superficie, di siet sensôrs su la schede e su la batarie. Il chip dentri al è une vore plui cjalt.</string>
+    <string name="thermal_automatic_paused">In pause, parcè che il profîl di sisteme chi sot al vâl par dutis lis aplicazions. Sielç “Bilançât” par doprâ i profîi automatics.</string>
+    <string name="thermal_apps_camera">Chestis aplicazions a ricevin il profîl de fotocjamare intant che a doprin la fotocjamare. Dopre i interutôrs par zontâ o gjavâ aplicazions.</string>
+    <string name="thermal_situation_calls">Clamadis</string>
+    <string name="thermal_situation_games">Zûcs</string>
+    <string name="thermal_apps_home">Chescj inviadôrs a ricevin il profîl pe schermade iniziâl.</string>
 </resources>

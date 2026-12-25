@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Hlé gert á hröðum kjörnum</string>
     <string name="thermal_hot_confirm_title">Nota „%1$s“?</string>
     <string name="thermal_hot_confirm_summary">Með þessu sniði getur síminn hitnað mun meira áður en hann hægir á sér. Það er notað á meðan þetta forrit er opið:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Hægir snemma á sér og hleður hægar á meðan hann er heitur, til að haldast kaldur.</string>
+    <string name="thermal_temperature_note">Öll hitastig miðast við hitastig símans sem sýnt er hér að ofan: mat á því hversu heitt yfirborðið er, byggt á sjö skynjurum á móðurborðinu og rafhlöðunni. Örgjörvinn inni í símanum er mun heitari.</string>
+    <string name="thermal_app_own_profile">Notar eigið snið: %1$s</string>
+    <string name="thermal_app_recognized">Greint sjálfkrafa</string>
+    <string name="thermal_app_your_choice">Þitt val</string>
+    <string name="thermal_apps_calls">Þessi forrit fá símtalasniðið á meðan á þeirra eigin símtölum stendur. Notaðu rofana til að bæta við eða fjarlægja forrit.</string>
+    <string name="thermal_apps_camera">Þessi forrit fá myndavélarsniðið á meðan þau nota myndavélina. Notaðu rofana til að bæta við eða fjarlægja forrit.</string>
+    <string name="thermal_apps_games">Þessi forrit fá leikjasniðið á meðan þau sjást á skjánum. Nýjum leikjum er bætt við sjálfkrafa.</string>
+    <string name="thermal_apps_home">Þessi ræsiforrit fá sniðið fyrir heimaskjáinn.</string>
+    <string name="thermal_apps_title">Forrit</string>
+    <string name="thermal_automatic_paused">Í bið þar sem kerfissniðið hér fyrir neðan gildir fyrir öll forrit. Veldu „Jafnvægi“ til að nota sjálfvirk snið.</string>
+    <string name="thermal_recent_title">Nýlega notuð</string>
+    <string name="thermal_situation_calls">Símtöl</string>
+    <string name="thermal_situation_camera">Myndavél og myndsímtöl</string>
+    <string name="thermal_situation_games">Leikir</string>
+    <string name="thermal_situation_home">Heimaskjár</string>
 </resources>

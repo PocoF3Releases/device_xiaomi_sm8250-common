@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Type de casque</string>
     <string name="misound_preset_title">Pré-définir</string>
+    <string name="display_heat_dimming_summary">Abaisse progressivement la luminosité maximale à mesure que le téléphone chauffe. Si l’option est désactivée, le téléphone peut chauffer davantage.</string>
+    <string name="display_heat_dimming_title">Assombrir l’écran en cas de chauffe</string>
+    <string name="display_heat_hbm_summary">Désactive le mode haute luminosité à partir d’environ 40°C. Si l’option est désactivée, l’écran peut devenir très chaud et vieillir plus vite.</string>
+    <string name="display_heat_hbm_title">Limiter la haute luminosité en cas de chauffe</string>
+    <string name="display_sunlight_summary">La luminosité automatique et les vidéos HDR peuvent dépasser le maximum habituel. Consomme plus d’énergie.</string>
+    <string name="display_sunlight_title">Luminosité renforcée au soleil</string>
+    <string name="power_off_alarm_summary">Si le téléphone est éteint, il démarre 2 minutes avant votre prochaine alarme</string>
+    <string name="power_off_alarm_title">Allumer pour les alarmes</string>
+    <string name="thermal_cool">Frais</string>
+    <string name="thermal_performance">Performances</string>
 </resources>

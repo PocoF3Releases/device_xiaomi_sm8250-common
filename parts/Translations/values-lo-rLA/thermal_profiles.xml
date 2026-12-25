@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">ຄໍຄວາມໄວສູງຢຸດຊົ່ວຄາວ</string>
     <string name="thermal_hot_confirm_title">ໃຊ້ “%1$s” ບໍ?</string>
     <string name="thermal_hot_confirm_summary">ໂປຣໄຟລ໌ນີ້ປ່ອຍໃຫ້ໂທລະສັບຮ້ອນຂຶ້ນຫຼາຍກ່ອນຈະຫຼຸດຄວາມໄວ. ມັນຈະຖືກໃຊ້ໃນຂະນະທີ່ເປີດແອັບນີ້ຢູ່:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">ທ່ານເລືອກເອງ</string>
+    <string name="thermal_apps_calls">ແອັບເຫຼົ່ານີ້ຈະໄດ້ໂປຣໄຟລ໌ການໂທໃນລະຫວ່າງການໂທຂອງມັນເອງ. ໃຊ້ສະວິດເພື່ອເພີ່ມ ຫຼື ລຶບແອັບອອກ.</string>
+    <string name="thermal_app_recognized">ຮັບຮູ້ໂດຍອັດຕະໂນມັດ</string>
+    <string name="thermal_situation_home">ໜ້າຈໍຫຼັກ</string>
+    <string name="thermal_situation_camera">ກ້ອງ ແລະ ວິດີໂອຄໍ</string>
+    <string name="thermal_about_cool">ຫຼຸດຄວາມໄວແຕ່ເນິ່ນໆ ແລະ ສາກຊ້າລົງເມື່ອເຄື່ອງອຸ່ນ ເພື່ອໃຫ້ເຢັນຢູ່ສະເໝີ.</string>
+    <string name="thermal_apps_games">ແອັບເຫຼົ່ານີ້ຈະໄດ້ໂປຣໄຟລ໌ສຳລັບເກມໃນຂະນະທີ່ທ່ານເຫັນມັນຢູ່. ເກມໃໝ່ຈະຖືກເພີ່ມໂດຍອັດຕະໂນມັດ.</string>
+    <string name="thermal_recent_title">ນຳໃຊ້ຫຼ້າສຸດ</string>
+    <string name="thermal_app_own_profile">ໃຊ້ໂປຣໄຟລ໌ຂອງມັນເອງ: %1$s</string>
+    <string name="thermal_apps_title">ແອັບ</string>
+    <string name="thermal_temperature_note">ອຸນຫະພູມທັງໝົດແມ່ນອຸນຫະພູມໂທລະສັບທີ່ສະແດງຢູ່ຂ້າງເທິງ: ເປັນການຄາດຄະເນວ່າພື້ນຜິວອຸ່ນປານໃດ ຈາກເຊັນເຊີເຈັດຕົວຢູ່ແຜງວົງຈອນ ແລະ ແບັດເຕີຣີ. ຊິບພາຍໃນຮ້ອນກວ່າຫຼາຍ.</string>
+    <string name="thermal_automatic_paused">ຢຸດຊົ່ວຄາວ, ເພາະໂປຣໄຟລ໌ລະບົບຂ້າງລຸ່ມໃຊ້ກັບທຸກແອັບ. ເລືອກ ສົມດຸນ ເພື່ອໃຊ້ໂປຣໄຟລ໌ອັດຕະໂນມັດ.</string>
+    <string name="thermal_apps_camera">ແອັບເຫຼົ່ານີ້ຈະໄດ້ໂປຣໄຟລ໌ກ້ອງໃນຂະນະທີ່ມັນໃຊ້ກ້ອງ. ໃຊ້ສະວິດເພື່ອເພີ່ມ ຫຼື ລຶບແອັບອອກ.</string>
+    <string name="thermal_situation_calls">ການໂທ</string>
+    <string name="thermal_situation_games">ເກມ</string>
+    <string name="thermal_apps_home">ແອັບໜ້າຈໍຫຼັກເຫຼົ່ານີ້ຈະໄດ້ໂປຣໄຟລ໌ສຳລັບໜ້າຈໍຫຼັກ.</string>
 </resources>

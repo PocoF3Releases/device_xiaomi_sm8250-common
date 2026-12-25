@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Nopeat ytimet pysäytetään tilapäisesti</string>
     <string name="thermal_hot_confirm_title">Otetaanko ”%1$s” käyttöön?</string>
     <string name="thermal_hot_confirm_summary">Tällä profiililla puhelin voi kuumentua paljon enemmän ennen kuin se hidastuu. Profiilia käytetään, kun tämä sovellus on auki:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Oma valintasi</string>
+    <string name="thermal_apps_calls">Nämä sovellukset saavat puheluprofiilin omien puheluidensa ajaksi. Lisää tai poista sovelluksia kytkimillä.</string>
+    <string name="thermal_app_recognized">Tunnistettu automaattisesti</string>
+    <string name="thermal_situation_home">Aloitusnäyttö</string>
+    <string name="thermal_situation_camera">Kamera ja videopuhelut</string>
+    <string name="thermal_about_cool">Hidastuu aikaisin ja lataa lämpimänä hitaammin pysyäkseen viileänä.</string>
+    <string name="thermal_apps_games">Nämä sovellukset saavat peliprofiilin, kun ne ovat näkyvissä. Uudet pelit lisätään automaattisesti.</string>
+    <string name="thermal_recent_title">Viimeksi käytetyt</string>
+    <string name="thermal_app_own_profile">Käyttää omaa profiiliaan: %1$s</string>
+    <string name="thermal_apps_title">Sovellukset</string>
+    <string name="thermal_temperature_note">Kaikki lämpötilat ovat yllä näkyvää puhelimen lämpötilaa: arvio pinnan lämpimyydestä seitsemän piirilevyn ja akun anturin perusteella. Sisällä oleva piiri on paljon kuumempi.</string>
+    <string name="thermal_automatic_paused">Keskeytetty, koska alla oleva järjestelmäprofiili koskee kaikkia sovelluksia. Valitse Tasapainotettu, jos haluat käyttää automaattisia profiileja.</string>
+    <string name="thermal_apps_camera">Nämä sovellukset saavat kameraprofiilin, kun ne käyttävät kameraa. Lisää tai poista sovelluksia kytkimillä.</string>
+    <string name="thermal_situation_calls">Puhelut</string>
+    <string name="thermal_situation_games">Pelit</string>
+    <string name="thermal_apps_home">Nämä käynnistysohjelmat saavat aloitusnäytön profiilin.</string>
 </resources>

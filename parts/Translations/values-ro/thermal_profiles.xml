@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Nucleele rapide intră în pauză</string>
     <string name="thermal_hot_confirm_title">Folosești „%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Acest profil lasă telefonul să se încălzească mult mai tare înainte să încetinească. Este folosit cât timp această aplicație este deschisă:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Alegerea ta</string>
+    <string name="thermal_apps_calls">Aceste aplicații primesc profilul pentru apeluri în timpul propriilor apeluri. Folosește comutatoarele pentru a adăuga sau a elimina aplicații.</string>
+    <string name="thermal_app_recognized">Recunoscută automat</string>
+    <string name="thermal_situation_home">Ecranul de pornire</string>
+    <string name="thermal_situation_camera">Cameră și apeluri video</string>
+    <string name="thermal_about_cool">Încetinește devreme și încarcă mai lent când e cald, ca să rămână rece.</string>
+    <string name="thermal_apps_games">Aceste aplicații primesc profilul pentru jocuri cât timp le vezi. Jocurile noi sunt adăugate automat.</string>
+    <string name="thermal_recent_title">Aplicate recent</string>
+    <string name="thermal_app_own_profile">Folosește propriul profil: %1$s</string>
+    <string name="thermal_apps_title">Aplicații</string>
+    <string name="thermal_temperature_note">Toate temperaturile reprezintă temperatura telefonului afișată mai sus: o estimare a cât de caldă este suprafața, pe baza a șapte senzori de pe placă și din baterie. Cipul din interior este mult mai fierbinte.</string>
+    <string name="thermal_automatic_paused">În pauză, deoarece profilul de sistem de mai jos se aplică tuturor aplicațiilor. Alege „Echilibrat” pentru a folosi profilurile automate.</string>
+    <string name="thermal_apps_camera">Aceste aplicații primesc profilul pentru cameră cât timp folosesc camera. Folosește comutatoarele pentru a adăuga sau a elimina aplicații.</string>
+    <string name="thermal_situation_calls">Apeluri</string>
+    <string name="thermal_situation_games">Jocuri</string>
+    <string name="thermal_apps_home">Aceste lansatoare primesc profilul ecranului de pornire.</string>
 </resources>

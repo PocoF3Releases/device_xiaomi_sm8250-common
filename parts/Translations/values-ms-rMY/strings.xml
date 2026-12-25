@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Jenis alat dengar</string>
     <string name="misound_preset_title">Pratetap</string>
+    <string name="display_heat_dimming_summary">Mengurangkan kecerahan tertinggi sedikit demi sedikit apabila telefon semakin panas. Jika dimatikan, telefon boleh menjadi lebih panas.</string>
+    <string name="display_heat_dimming_title">Malapkan skrin apabila panas</string>
+    <string name="display_heat_hbm_summary">Mematikan mod kecerahan tinggi dari kira-kira 40°C. Jika dimatikan, skrin boleh menjadi sangat panas dan lebih cepat usang.</string>
+    <string name="display_heat_hbm_title">Hadkan kecerahan tinggi apabila panas</string>
+    <string name="display_sunlight_summary">Kecerahan automatik dan video HDR boleh melebihi maksimum biasa. Menggunakan lebih banyak kuasa.</string>
+    <string name="display_sunlight_title">Kecerahan tambahan di bawah matahari</string>
+    <string name="power_off_alarm_summary">Jika telefon dimatikan, ia dihidupkan 2 minit sebelum penggera anda yang seterusnya</string>
+    <string name="power_off_alarm_title">Hidupkan untuk penggera</string>
+    <string name="thermal_cool">Sejuk</string>
+    <string name="thermal_performance">Prestasi</string>
 </resources>

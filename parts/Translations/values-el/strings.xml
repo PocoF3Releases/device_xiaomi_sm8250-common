@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Ροκ</string>
     <string name="misound_headset_title">Τύπος ακουστικών</string>
     <string name="misound_preset_title">Προεπιλογές</string>
+    <string name="display_heat_hbm_summary">Απενεργοποιεί τη λειτουργία υψηλής φωτεινότητας από περίπου 40°C. Αν είναι ανενεργό, η οθόνη μπορεί να ζεσταθεί πολύ και να φθαρεί πιο γρήγορα.</string>
+    <string name="display_sunlight_summary">Η αυτόματη φωτεινότητα και το βίντεο HDR μπορούν να ξεπεράσουν το κανονικό μέγιστο. Καταναλώνει περισσότερη ενέργεια.</string>
+    <string name="display_heat_dimming_summary">Μειώνει σταδιακά τη μέγιστη φωτεινότητα καθώς ζεσταίνεται το τηλέφωνο. Αν είναι ανενεργό, το τηλέφωνο μπορεί να ζεσταθεί περισσότερο.</string>
+    <string name="power_off_alarm_summary">Αν το τηλέφωνο είναι απενεργοποιημένο, ανοίγει 2 λεπτά πριν από την επόμενη αφύπνιση</string>
+    <string name="display_heat_hbm_title">Περιορισμός υψηλής φωτεινότητας σε ζέστη</string>
+    <string name="thermal_cool">Δροσερό</string>
+    <string name="thermal_performance">Απόδοση</string>
+    <string name="power_off_alarm_title">Ενεργοποίηση για αφυπνίσεις</string>
+    <string name="display_heat_dimming_title">Μείωση φωτεινότητας σε ζέστη</string>
+    <string name="display_sunlight_title">Επιπλέον φωτεινότητα στον ήλιο</string>
 </resources>

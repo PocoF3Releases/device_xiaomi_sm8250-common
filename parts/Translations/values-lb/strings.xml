@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Apparat Astellunge</string>
+    <string name="display_heat_dimming_summary">Reduzéiert déi héchst Hellegkeet Schrëtt fir Schrëtt, wann den Telefon méi waarm gëtt. Wann aus, kann den Telefon méi waarm ginn.</string>
+    <string name="display_heat_dimming_title">Écran däischter maachen, wann waarm</string>
+    <string name="display_heat_hbm_summary">Schalt den Héichhellegkeetsmodus vu ronn 40°C un aus. Wann aus, kann den Écran ganz waarm ginn a méi séier alteren.</string>
+    <string name="display_heat_hbm_title">Héich Hellegkeet limitéieren, wann waarm</string>
+    <string name="display_sunlight_summary">Automatesch Hellegkeet an HDR-Video kënnen iwwer den normale Maximum goen. Verbraucht méi Stroum.</string>
+    <string name="display_sunlight_title">Extra Hellegkeet an der Sonn</string>
+    <string name="power_off_alarm_summary">Wann den Telefon aus ass, start en 2 Minutte virun Dengem nächste Wecker</string>
+    <string name="power_off_alarm_title">Fir Wecker uschalten</string>
+    <string name="thermal_cool">Kill</string>
+    <string name="thermal_performance">Leeschtung</string>
 </resources>

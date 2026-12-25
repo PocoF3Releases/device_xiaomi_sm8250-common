@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Type hoofdtelefoon</string>
     <string name="misound_preset_title">Voorinstelling</string>
+    <string name="display_heat_dimming_summary">Verlaagt de hoogste helderheid stap voor stap naarmate de telefoon warmer wordt. Als dit uit staat, kan de telefoon heter worden.</string>
+    <string name="display_heat_dimming_title">Scherm dimmen bij hitte</string>
+    <string name="display_heat_hbm_summary">Schakelt de hogehelderheidsmodus uit vanaf ongeveer 40°C. Als dit uit staat, kan het scherm erg heet worden en sneller verouderen.</string>
+    <string name="display_heat_hbm_title">Hoge helderheid beperken bij hitte</string>
+    <string name="display_sunlight_summary">Automatische helderheid en HDR-video kunnen boven het normale maximum gaan. Verbruikt meer stroom.</string>
+    <string name="display_sunlight_title">Extra helderheid in zonlicht</string>
+    <string name="power_off_alarm_summary">Als de telefoon uit staat, start deze 2 minuten voor je volgende wekker</string>
+    <string name="power_off_alarm_title">Inschakelen voor wekkers</string>
+    <string name="thermal_cool">Koel</string>
+    <string name="thermal_performance">Prestaties</string>
 </resources>

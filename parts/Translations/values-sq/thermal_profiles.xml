@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Bërthamat e shpejta ndalen përkohësisht</string>
     <string name="thermal_hot_confirm_title">Të përdoret “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Ky profil e lë telefonin të nxehet shumë më tepër para se të ngadalësohet. Përdoret kur ky aplikacion është i hapur:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Ngadalësohet herët dhe karikon më ngadalë kur është i ngrohtë, që të qëndrojë i freskët.</string>
+    <string name="thermal_temperature_note">Të gjitha temperaturat janë temperatura e telefonit e treguar më sipër: një vlerësim i sa e ngrohtë është sipërfaqja, nga shtatë sensorë në pllakë dhe në bateri. Çipi brenda është shumë më i nxehtë.</string>
+    <string name="thermal_app_own_profile">Përdor profilin e vet: %1$s</string>
+    <string name="thermal_app_recognized">Njohur automatikisht</string>
+    <string name="thermal_app_your_choice">Zgjedhja jote</string>
+    <string name="thermal_apps_calls">Këto aplikacione marrin profilin e telefonatave gjatë telefonatave të tyre. Përdorni çelësat për të shtuar ose hequr aplikacione.</string>
+    <string name="thermal_apps_camera">Këto aplikacione marrin profilin e kamerës ndërsa përdorin kamerën. Përdorni çelësat për të shtuar ose hequr aplikacione.</string>
+    <string name="thermal_apps_games">Këto aplikacione marrin profilin për lojëra për sa kohë që i shihni. Lojërat e reja shtohen automatikisht.</string>
+    <string name="thermal_apps_home">Këta nisës marrin profilin për ekranin bazë.</string>
+    <string name="thermal_apps_title">Aplikacionet</string>
+    <string name="thermal_automatic_paused">Në pauzë, sepse profili i sistemit më poshtë zbatohet për të gjitha aplikacionet. Zgjidhni “I balancuar” për të përdorur profilet automatike.</string>
+    <string name="thermal_recent_title">Zbatuar së fundi</string>
+    <string name="thermal_situation_calls">Telefonata</string>
+    <string name="thermal_situation_camera">Kamera dhe videotelefonatat</string>
+    <string name="thermal_situation_games">Lojëra</string>
+    <string name="thermal_situation_home">Ekrani bazë</string>
 </resources>

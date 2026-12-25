@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">வேகமான கோர்கள் சிறிது நேரம் நிறுத்தப்படும்</string>
     <string name="thermal_hot_confirm_title">“%1$s” சுயவிவரத்தைப் பயன்படுத்தவா?</string>
     <string name="thermal_hot_confirm_summary">இந்தச் சுயவிவரத்தில், வேகம் குறைவதற்கு முன் மொபைல் மிகவும் அதிகமாகச் சூடாகலாம். இந்த ஆப்ஸ் திறந்திருக்கும்போது இது பயன்படுத்தப்படும்:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">குளிர்ச்சியாக இருக்க, விரைவிலேயே வேகத்தைக் குறைக்கும்; சூடாக இருக்கும்போது மெதுவாக சார்ஜ் செய்யும்.</string>
+    <string name="thermal_temperature_note">எல்லா வெப்பநிலைகளும் மேலே காட்டப்படும் மொபைலின் வெப்பநிலையே: பலகையிலும் பேட்டரியிலும் உள்ள ஏழு சென்சார்களில் இருந்து, மேற்பரப்பு எவ்வளவு சூடாக உள்ளது என்பதற்கான மதிப்பீடு. உள்ளே உள்ள சிப் இதைவிட மிகவும் சூடாக இருக்கும்.</string>
+    <string name="thermal_app_own_profile">தனது சொந்த சுயவிவரத்தைப் பயன்படுத்துகிறது: %1$s</string>
+    <string name="thermal_app_recognized">தானாக அடையாளம் காணப்பட்டது</string>
+    <string name="thermal_app_your_choice">உங்கள் தேர்வு</string>
+    <string name="thermal_apps_calls">இந்த ஆப்ஸுக்கு அவற்றின் சொந்த அழைப்புகளின்போது அழைப்புகள் சுயவிவரம் கிடைக்கும். ஆப்ஸைச் சேர்க்க அல்லது அகற்ற ஸ்விட்ச்களைப் பயன்படுத்தவும்.</string>
+    <string name="thermal_apps_camera">இந்த ஆப்ஸ் கேமராவைப் பயன்படுத்தும்போது அவற்றுக்கு கேமரா சுயவிவரம் கிடைக்கும். ஆப்ஸைச் சேர்க்க அல்லது அகற்ற ஸ்விட்ச்களைப் பயன்படுத்தவும்.</string>
+    <string name="thermal_apps_games">இந்த ஆப்ஸ் உங்களுக்குத் தெரியும் வரை அவற்றுக்கு கேம்களுக்கான சுயவிவரம் கிடைக்கும். புதிய கேம்கள் தானாகச் சேர்க்கப்படும்.</string>
+    <string name="thermal_apps_home">இந்த லாஞ்சர்களுக்கு முகப்புத் திரைக்கான சுயவிவரம் கிடைக்கும்.</string>
+    <string name="thermal_apps_title">ஆப்ஸ்</string>
+    <string name="thermal_automatic_paused">கீழே உள்ள கணினி சுயவிவரம் எல்லா ஆப்ஸுக்கும் பொருந்துவதால் இடைநிறுத்தப்பட்டுள்ளது. தானியங்கு சுயவிவரங்களைப் பயன்படுத்த “சமநிலை” என்பதைத் தேர்வுசெய்யவும்.</string>
+    <string name="thermal_recent_title">சமீபத்தில் பயன்படுத்தப்பட்டவை</string>
+    <string name="thermal_situation_calls">அழைப்புகள்</string>
+    <string name="thermal_situation_camera">கேமராவும் வீடியோ அழைப்புகளும்</string>
+    <string name="thermal_situation_games">கேம்கள்</string>
+    <string name="thermal_situation_home">முகப்புத் திரை</string>
 </resources>

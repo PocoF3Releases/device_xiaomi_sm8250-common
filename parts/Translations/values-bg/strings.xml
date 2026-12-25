@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Рок</string>
     <string name="misound_headset_title">Тип слушалка</string>
     <string name="misound_preset_title">Настройка</string>
+    <string name="display_heat_dimming_summary">Понижава стъпка по стъпка максималната яркост, докато телефонът загрява. Ако е изключено, телефонът може да се нагрее повече.</string>
+    <string name="display_heat_dimming_title">Затъмняване на екрана при нагряване</string>
+    <string name="display_heat_hbm_summary">Изключва режима с висока яркост от около 40°C. Ако опцията е изключена, екранът може да се нагрее силно и да остарее по-бързо.</string>
+    <string name="display_heat_hbm_title">Ограничаване на високата яркост при нагряване</string>
+    <string name="display_sunlight_summary">Автоматичната яркост и HDR видеото могат да надхвърлят обичайния максимум. Изразходва повече енергия.</string>
+    <string name="display_sunlight_title">Допълнителна яркост на слънце</string>
+    <string name="power_off_alarm_summary">Ако телефонът е изключен, се включва 2 минути преди следващия будилник</string>
+    <string name="power_off_alarm_title">Включване за будилниците</string>
+    <string name="thermal_cool">Хладен</string>
+    <string name="thermal_performance">Производителност</string>
 </resources>

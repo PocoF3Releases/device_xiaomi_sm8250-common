@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">ରକ୍</string>
     <string name="misound_headset_title">ହେଡସେଟ୍ ପ୍ରକାର |</string>
     <string name="misound_preset_title">ପ୍ରିସେଟ୍‌</string>
+    <string name="display_heat_dimming_summary">ଫୋନ୍ ଗରମ ହେବା ସହ ସର୍ବାଧିକ ଉଜ୍ଜ୍ୱଳତାକୁ ଧାପେ ଧାପେ କମାଏ। ବନ୍ଦ ଥିଲେ ଫୋନ୍ ଅଧିକ ଗରମ ହୋଇପାରେ।</string>
+    <string name="display_heat_dimming_title">ଗରମ ହେଲେ ସ୍କ୍ରିନ୍ ମଳିନ କରନ୍ତୁ</string>
+    <string name="display_heat_hbm_summary">ପ୍ରାୟ 40°Cରୁ ଉଚ୍ଚ ଉଜ୍ଜ୍ୱଳତା ମୋଡ୍ ବନ୍ଦ କରେ। ବନ୍ଦ ଥିଲେ ସ୍କ୍ରିନ୍ ବହୁତ ଗରମ ହୋଇ ଶୀଘ୍ର ପୁରୁଣା ହୋଇପାରେ।</string>
+    <string name="display_heat_hbm_title">ଗରମ ହେଲେ ଉଚ୍ଚ ଉଜ୍ଜ୍ୱଳତା ସୀମିତ କରନ୍ତୁ</string>
+    <string name="display_sunlight_summary">ସ୍ୱଚାଳିତ ଉଜ୍ଜ୍ୱଳତା ଏବଂ HDR ଭିଡିଓ ସାଧାରଣ ସର୍ବାଧିକ ସୀମା ଅତିକ୍ରମ କରିପାରେ। ଅଧିକ ପାୱାର ବ୍ୟବହାର କରେ।</string>
+    <string name="display_sunlight_title">ସୂର୍ଯ୍ୟାଲୋକରେ ଅତିରିକ୍ତ ଉଜ୍ଜ୍ୱଳତା</string>
+    <string name="power_off_alarm_summary">ଫୋନ୍ ବନ୍ଦ ଥିଲେ, ଆପଣଙ୍କ ପରବର୍ତ୍ତୀ ଆଲାର୍ମର 2 ମିନିଟ୍ ପୂର୍ବରୁ ଏହା ଚାଲୁ ହୁଏ</string>
+    <string name="power_off_alarm_title">ଆଲାର୍ମ ପାଇଁ ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="thermal_cool">ଥଣ୍ଡା</string>
+    <string name="thermal_performance">କାର୍ଯ୍ୟଦକ୍ଷତା</string>
 </resources>

@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Os núcleos rápidos póñense en pausa</string>
     <string name="thermal_hot_confirm_title">Queres usar «%1$s»?</string>
     <string name="thermal_hot_confirm_summary">Este perfil permite que o teléfono quente moito máis antes de reducir a velocidade. Úsase mentres esta aplicación está aberta:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">A túa elección</string>
+    <string name="thermal_apps_calls">Estas aplicacións reciben o perfil de chamadas durante as súas propias chamadas. Usa os interruptores para engadir ou quitar aplicacións.</string>
+    <string name="thermal_app_recognized">Recoñecida automaticamente</string>
+    <string name="thermal_situation_home">Pantalla de inicio</string>
+    <string name="thermal_situation_camera">Cámara e videochamadas</string>
+    <string name="thermal_about_cool">Reduce a velocidade cedo e carga máis amodo mentres está quente, para manterse frío.</string>
+    <string name="thermal_apps_games">Estas aplicacións reciben o perfil para xogos mentres as ves. Os xogos novos engádense automaticamente.</string>
+    <string name="thermal_recent_title">Aplicados recentemente</string>
+    <string name="thermal_app_own_profile">Usa o seu propio perfil: %1$s</string>
+    <string name="thermal_apps_title">Aplicacións</string>
+    <string name="thermal_temperature_note">Todas as temperaturas son a temperatura do teléfono que se mostra arriba: unha estimación do quente que está a superficie, a partir de sete sensores da placa e da batería. O chip do interior está moito máis quente.</string>
+    <string name="thermal_automatic_paused">En pausa, porque o perfil do sistema de abaixo se aplica a todas as aplicacións. Escolle «Equilibrado» para usar os perfís automáticos.</string>
+    <string name="thermal_apps_camera">Estas aplicacións reciben o perfil da cámara mentres usan a cámara. Usa os interruptores para engadir ou quitar aplicacións.</string>
+    <string name="thermal_situation_calls">Chamadas</string>
+    <string name="thermal_situation_games">Xogos</string>
+    <string name="thermal_apps_home">Estes iniciadores reciben o perfil da pantalla de inicio.</string>
 </resources>

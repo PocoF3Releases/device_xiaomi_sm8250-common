@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_hbm_summary">Huzima hali ya mwangaza wa juu kuanzia takriban 40°C. Ikizimwa, skrini inaweza kupata joto sana na kuchakaa haraka.</string>
+    <string name="display_sunlight_summary">Mwangaza wa kiotomatiki na video ya HDR vinaweza kuzidi kiwango cha juu cha kawaida. Hutumia chaji zaidi.</string>
+    <string name="display_heat_dimming_summary">Hupunguza mwangaza wa juu zaidi hatua kwa hatua simu inapopata joto. Ikizimwa, simu inaweza kupata joto zaidi.</string>
+    <string name="power_off_alarm_summary">Ikiwa simu imezimwa, huwaka dakika 2 kabla ya kengele yako inayofuata</string>
+    <string name="display_heat_hbm_title">Dhibiti mwangaza wa juu ikiwa na joto</string>
+    <string name="thermal_cool">Baridi</string>
+    <string name="thermal_performance">Utendaji</string>
+    <string name="power_off_alarm_title">Washa kwa ajili ya kengele</string>
+    <string name="display_heat_dimming_title">Punguza mwangaza ikiwa na joto</string>
+    <string name="display_sunlight_title">Mwangaza wa ziada kwenye jua</string>
+</resources>

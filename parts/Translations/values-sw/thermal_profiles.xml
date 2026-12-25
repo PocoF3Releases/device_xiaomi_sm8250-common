@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Viini vyenye kasi husitishwa kwa muda</string>
     <string name="thermal_hot_confirm_title">Ungependa kutumia “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Wasifu huu huruhusu simu ipate joto jingi zaidi kabla ya kupunguza kasi. Hutumika programu hii ikiwa imefunguliwa:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Chaguo lako</string>
+    <string name="thermal_apps_calls">Programu hizi hupata wasifu wa simu wakati wa simu zake zenyewe. Tumia swichi kuongeza au kuondoa programu.</string>
+    <string name="thermal_app_recognized">Imetambuliwa kiotomatiki</string>
+    <string name="thermal_situation_home">Skrini ya kwanza</string>
+    <string name="thermal_situation_camera">Kamera na simu za video</string>
+    <string name="thermal_about_cool">Hupunguza kasi mapema na huchaji polepole zaidi ikiwa na joto, ili isipate joto.</string>
+    <string name="thermal_apps_games">Programu hizi hupata wasifu wa michezo unapoziona. Michezo mipya huongezwa kiotomatiki.</string>
+    <string name="thermal_recent_title">Zilizotumika hivi majuzi</string>
+    <string name="thermal_app_own_profile">Hutumia wasifu wake: %1$s</string>
+    <string name="thermal_apps_title">Programu</string>
+    <string name="thermal_temperature_note">Halijoto zote ni halijoto ya simu inayoonyeshwa hapo juu: makadirio ya joto la sehemu ya nje, kutokana na vitambuzi saba kwenye bodi na betri. Chipu iliyo ndani ina joto zaidi sana.</string>
+    <string name="thermal_automatic_paused">Imesitishwa, kwa sababu wasifu wa mfumo ulio hapa chini unatumika kwa programu zote. Chagua “Iliyosawazishwa” ili utumie wasifu wa kiotomatiki.</string>
+    <string name="thermal_apps_camera">Programu hizi hupata wasifu wa kamera zinapotumia kamera. Tumia swichi kuongeza au kuondoa programu.</string>
+    <string name="thermal_situation_calls">Simu</string>
+    <string name="thermal_situation_games">Michezo</string>
+    <string name="thermal_apps_home">Vifungua programu hivi hupata wasifu wa skrini ya kwanza.</string>
 </resources>

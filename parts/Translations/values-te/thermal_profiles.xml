@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">వేగవంతమైన కోర్‌లు కాసేపు ఆగుతాయి</string>
     <string name="thermal_hot_confirm_title">“%1$s”ను ఉపయోగించాలా?</string>
     <string name="thermal_hot_confirm_summary">ఈ ప్రొఫైల్‌లో వేగం తగ్గడానికి ముందు ఫోన్ చాలా ఎక్కువగా వేడెక్కవచ్చు. ఈ యాప్ తెరిచి ఉన్నప్పుడు ఇది ఉపయోగించబడుతుంది:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">మీ ఎంపిక</string>
+    <string name="thermal_apps_calls">ఈ యాప్‌లకు వాటి సొంత కాల్స్ సమయంలో కాల్స్ ప్రొఫైల్ లభిస్తుంది. యాప్‌లను జోడించడానికి లేదా తీసివేయడానికి స్విచ్‌లను ఉపయోగించండి.</string>
+    <string name="thermal_app_recognized">ఆటోమేటిక్‌గా గుర్తించబడింది</string>
+    <string name="thermal_situation_home">హోమ్ స్క్రీన్</string>
+    <string name="thermal_situation_camera">కెమెరా, వీడియో కాల్స్</string>
+    <string name="thermal_about_cool">చల్లగా ఉండేందుకు ముందుగానే వేగం తగ్గిస్తుంది, వెచ్చగా ఉన్నప్పుడు నెమ్మదిగా ఛార్జ్ చేస్తుంది.</string>
+    <string name="thermal_apps_games">ఈ యాప్‌లు మీకు కనిపిస్తున్నంత సేపు వాటికి గేమ్‌ల ప్రొఫైల్ లభిస్తుంది. కొత్త గేమ్‌లు ఆటోమేటిక్‌గా జోడించబడతాయి.</string>
+    <string name="thermal_recent_title">ఇటీవల వర్తింపజేసినవి</string>
+    <string name="thermal_app_own_profile">తన సొంత ప్రొఫైల్‌ను ఉపయోగిస్తుంది: %1$s</string>
+    <string name="thermal_apps_title">యాప్‌లు</string>
+    <string name="thermal_temperature_note">అన్ని ఉష్ణోగ్రతలు పైన చూపిన ఫోన్ ఉష్ణోగ్రతే: బోర్డు, బ్యాటరీపై ఉన్న ఏడు సెన్సార్‌ల ఆధారంగా ఉపరితలం ఎంత వెచ్చగా ఉందో వేసిన అంచనా. లోపలి చిప్ చాలా ఎక్కువ వేడిగా ఉంటుంది.</string>
+    <string name="thermal_automatic_paused">పాజ్ చేయబడింది, ఎందుకంటే కింద ఉన్న సిస్టమ్ ప్రొఫైల్ అన్ని యాప్‌లకు వర్తిస్తుంది. ఆటోమేటిక్ ప్రొఫైల్‌లను ఉపయోగించడానికి సమతుల్యం ఎంచుకోండి.</string>
+    <string name="thermal_apps_camera">ఈ యాప్‌లు కెమెరాను ఉపయోగిస్తున్నప్పుడు వాటికి కెమెరా ప్రొఫైల్ లభిస్తుంది. యాప్‌లను జోడించడానికి లేదా తీసివేయడానికి స్విచ్‌లను ఉపయోగించండి.</string>
+    <string name="thermal_situation_calls">కాల్స్</string>
+    <string name="thermal_situation_games">గేమ్‌లు</string>
+    <string name="thermal_apps_home">ఈ లాంచర్‌లకు హోమ్ స్క్రీన్ ప్రొఫైల్ లభిస్తుంది.</string>
 </resources>

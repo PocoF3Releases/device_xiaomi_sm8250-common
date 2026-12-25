@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Szybkie rdzenie są wstrzymywane</string>
     <string name="thermal_hot_confirm_title">Użyć profilu „%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Ten profil pozwala telefonowi nagrzać się znacznie mocniej, zanim zwolni. Działa, gdy ta aplikacja jest otwarta:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Wcześnie zwalnia i wolniej się ładuje, gdy jest ciepły, aby pozostać chłodnym.</string>
+    <string name="thermal_temperature_note">Wszystkie temperatury to pokazana wyżej temperatura telefonu: szacunek, jak ciepła jest jego powierzchnia, na podstawie siedmiu czujników na płycie i w baterii. Układ wewnątrz jest znacznie gorętszy.</string>
 </resources>

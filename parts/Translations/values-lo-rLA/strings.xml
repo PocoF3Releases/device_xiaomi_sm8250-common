@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">ຣັອກ</string>
     <string name="misound_headset_title">ປະເພດຊຸດຫູຟັງ</string>
     <string name="misound_preset_title">ຄ່າທີ່ຕັ້ງໄວ້</string>
+    <string name="display_heat_hbm_summary">ປິດໂໝດຄວາມສະຫວ່າງສູງຕັ້ງແຕ່ປະມານ 40°C. ຖ້າປິດໄວ້, ໜ້າຈໍອາດຮ້ອນຫຼາຍ ແລະ ເສື່ອມໄວຂຶ້ນ.</string>
+    <string name="display_sunlight_summary">ຄວາມສະຫວ່າງອັດຕະໂນມັດ ແລະ ວິດີໂອ HDR ສາມາດເກີນລະດັບສູງສຸດປົກກະຕິ. ໃຊ້ພະລັງງານຫຼາຍຂຶ້ນ.</string>
+    <string name="display_heat_dimming_summary">ຫຼຸດຄວາມສະຫວ່າງສູງສຸດລົງເທື່ອລະຂັ້ນເມື່ອໂທລະສັບຮ້ອນຂຶ້ນ. ຖ້າປິດໄວ້, ໂທລະສັບອາດຮ້ອນຂຶ້ນກວ່າເດີມ.</string>
+    <string name="power_off_alarm_summary">ຖ້າໂທລະສັບປິດຢູ່, ມັນຈະເປີດກ່ອນໂມງປຸກຄັ້ງຕໍ່ໄປ 2 ນາທີ</string>
+    <string name="display_heat_hbm_title">ຈຳກັດຄວາມສະຫວ່າງສູງເມື່ອຮ້ອນ</string>
+    <string name="thermal_cool">ເຢັນ</string>
+    <string name="thermal_performance">ປະສິດທິພາບ</string>
+    <string name="power_off_alarm_title">ເປີດເຄື່ອງສຳລັບໂມງປຸກ</string>
+    <string name="display_heat_dimming_title">ຫຼຸດແສງໜ້າຈໍເມື່ອຮ້ອນ</string>
+    <string name="display_sunlight_title">ເພີ່ມຄວາມສະຫວ່າງໃນແສງແດດ</string>
 </resources>

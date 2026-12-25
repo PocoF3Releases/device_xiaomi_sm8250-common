@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Tez yadrolar vaqtincha to‘xtaydi</string>
     <string name="thermal_hot_confirm_title">“%1$s” ishlatilsinmi?</string>
     <string name="thermal_hot_confirm_summary">Bu profil telefon sekinlashishidan oldin ancha ko‘proq qizishiga yo‘l qo‘yadi. U shu ilova ochiq paytda ishlatiladi:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Salqin qolish uchun erta sekinlashadi va iliq paytda sekinroq quvvatlanadi.</string>
+    <string name="thermal_temperature_note">Barcha haroratlar yuqorida ko‘rsatilgan telefon haroratidir: plata va batareyadagi yettita datchik asosida yuza qanchalik iliqligining taxmini. Ichkaridagi chip ancha issiqroq.</string>
+    <string name="thermal_app_own_profile">O‘z profilidan foydalanadi: %1$s</string>
+    <string name="thermal_app_recognized">Avtomatik aniqlangan</string>
+    <string name="thermal_app_your_choice">Siz tanlagan</string>
+    <string name="thermal_apps_calls">Bu ilovalar o‘z qo‘ng‘iroqlari vaqtida qo‘ng‘iroqlar profilini oladi. Ilova qo‘shish yoki olib tashlash uchun tugmalardan foydalaning.</string>
+    <string name="thermal_apps_camera">Bu ilovalar kameradan foydalanayotganda kamera profilini oladi. Ilova qo‘shish yoki olib tashlash uchun tugmalardan foydalaning.</string>
+    <string name="thermal_apps_games">Bu ilovalar ekranda ko‘rinib turganda o‘yinlar profilini oladi. Yangi o‘yinlar avtomatik qo‘shiladi.</string>
+    <string name="thermal_apps_home">Bu launcherlar bosh ekran profilini oladi.</string>
+    <string name="thermal_apps_title">Ilovalar</string>
+    <string name="thermal_automatic_paused">To‘xtatib turilgan, chunki pastdagi tizim profili barcha ilovalarga qo‘llanadi. Avtomatik profillardan foydalanish uchun “Muvozanatli” profilini tanlang.</string>
+    <string name="thermal_recent_title">Yaqinda qo‘llangan</string>
+    <string name="thermal_situation_calls">Qo‘ng‘iroqlar</string>
+    <string name="thermal_situation_camera">Kamera va video qo‘ng‘iroqlar</string>
+    <string name="thermal_situation_games">O‘yinlar</string>
+    <string name="thermal_situation_home">Bosh ekran</string>
 </resources>

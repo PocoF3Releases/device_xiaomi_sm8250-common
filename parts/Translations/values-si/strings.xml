@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_hbm_summary">40°C පමණ සිට ඉහළ දීප්ති ප්‍රකාරය ක්‍රියාවිරහිත කරයි. මෙය අක්‍රිය නම්, තිරය ඉතා රත් වී ඉක්මනින් පැරණි විය හැක.</string>
+    <string name="display_sunlight_summary">ස්වයංක්‍රීය දීප්තියට සහ HDR වීඩියෝවලට සාමාන්‍ය උපරිමය ඉක්මවා යා හැක. වැඩි බලයක් භාවිත කරයි.</string>
+    <string name="display_heat_dimming_summary">දුරකථනය රත් වන විට උපරිම දීප්තිය පියවරෙන් පියවර අඩු කරයි. මෙය අක්‍රිය නම්, දුරකථනය වඩා රත් විය හැක.</string>
+    <string name="power_off_alarm_summary">දුරකථනය ක්‍රියාවිරහිත නම්, ඔබේ ඊළඟ එලාමයට මිනිත්තු 2කට පෙර එය ක්‍රියාත්මක වේ</string>
+    <string name="display_heat_hbm_title">රත් වූ විට ඉහළ දීප්තිය සීමා කරන්න</string>
+    <string name="thermal_cool">සිසිල්</string>
+    <string name="thermal_performance">කාර්යසාධනය</string>
+    <string name="power_off_alarm_title">එලාම සඳහා ක්‍රියාත්මක වන්න</string>
+    <string name="display_heat_dimming_title">රත් වූ විට තිරය අඳුරු කරන්න</string>
+    <string name="display_sunlight_title">හිරු එළියේදී අමතර දීප්තිය</string>
+</resources>

@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">ராக்</string>
     <string name="misound_headset_title">ஹெட்செட் வகை</string>
     <string name="misound_preset_title">முன்னமைவு</string>
+    <string name="display_heat_dimming_summary">மொபைல் சூடாகும்போது அதிகபட்ச ஒளிர்வைப் படிப்படியாகக் குறைக்கும். முடக்கினால், மொபைல் அதிகச் சூடாகலாம்.</string>
+    <string name="display_heat_dimming_title">சூடாகும்போது திரையை மங்கலாக்கு</string>
+    <string name="display_heat_hbm_summary">ஏறத்தாழ 40°C முதல் அதிக பிரகாச பயன்முறையை முடக்கும். இது முடக்கப்பட்டால், திரை மிகவும் சூடாகி விரைவில் தேய்மானம் அடையலாம்.</string>
+    <string name="display_heat_hbm_title">சூடாகும்போது அதிக பிரகாசத்தை வரம்பிடு</string>
+    <string name="display_sunlight_summary">தானியங்கு ஒளிர்வும் HDR வீடியோவும் வழக்கமான அதிகபட்சத்தைத் தாண்டலாம். அதிக மின்சக்தியைப் பயன்படுத்தும்.</string>
+    <string name="display_sunlight_title">வெயிலில் கூடுதல் ஒளிர்வு</string>
+    <string name="power_off_alarm_summary">மொபைல் அணைக்கப்பட்டிருந்தால், உங்கள் அடுத்த அலாரத்திற்கு 2 நிமிடங்களுக்கு முன் அது இயங்கத் தொடங்கும்</string>
+    <string name="power_off_alarm_title">அலாரங்களுக்காக ஆன் ஆகு</string>
+    <string name="thermal_cool">குளிர்ச்சி</string>
+    <string name="thermal_performance">செயல்திறன்</string>
 </resources>

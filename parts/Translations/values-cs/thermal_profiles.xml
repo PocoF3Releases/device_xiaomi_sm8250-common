@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Rychlá jádra se pozastaví</string>
     <string name="thermal_hot_confirm_title">Použít profil „%1$s“?</string>
     <string name="thermal_hot_confirm_summary">S tímto profilem se telefon zahřeje mnohem více, než zpomalí. Používá se, když je tato aplikace otevřená:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Zpomaluje brzy a za tepla nabíjí pomaleji, aby zůstal chladný.</string>
+    <string name="thermal_temperature_note">Všechny teploty odpovídají teplotě telefonu zobrazené výše: jde o odhad, jak teplý je povrch, ze sedmi senzorů na základní desce a baterii. Čip uvnitř je mnohem teplejší.</string>
 </resources>

@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">Ռոք</string>
     <string name="misound_headset_title">Ականջակալի տեսակը</string>
     <string name="misound_preset_title">Նախնական կարգավորում</string>
+    <string name="display_heat_dimming_summary">Հեռախոսի տաքանալուն զուգընթաց աստիճանաբար նվազեցնում է առավելագույն պայծառությունը։ Անջատված լինելու դեպքում հեռախոսը կարող է ավելի տաքանալ։</string>
+    <string name="display_heat_dimming_title">Խամրեցնել էկրանը տաքանալիս</string>
+    <string name="display_heat_hbm_summary">Մոտ 40°C-ից անջատում է բարձր պայծառության ռեժիմը։ Անջատված լինելու դեպքում էկրանը կարող է շատ տաքանալ և ավելի արագ ծերանալ։</string>
+    <string name="display_heat_hbm_title">Սահմանափակել բարձր պայծառությունը տաքանալիս</string>
+    <string name="display_sunlight_summary">Ավտոմատ պայծառությունը և HDR տեսանյութը կարող են գերազանցել սովորական առավելագույնը։ Ավելի շատ էներգիա է ծախսում։</string>
+    <string name="display_sunlight_title">Լրացուցիչ պայծառություն արևի տակ</string>
+    <string name="power_off_alarm_summary">Եթե հեռախոսն անջատված է, այն միանում է ձեր հաջորդ զարթուցիչից 2 րոպե առաջ</string>
+    <string name="power_off_alarm_title">Միանալ զարթուցիչների համար</string>
+    <string name="thermal_cool">Սառը</string>
+    <string name="thermal_performance">Արտադրողականություն</string>
 </resources>

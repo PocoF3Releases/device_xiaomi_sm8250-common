@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Aparataj agordoj</string>
+    <string name="display_heat_dimming_summary">Iom post iom malpliigas la maksimuman helecon dum la telefono varmiĝas. Se malŝaltita, la telefono povas pli varmiĝi.</string>
+    <string name="display_heat_dimming_title">Malheligi la ekranon, kiam varmega</string>
+    <string name="display_heat_hbm_summary">Malŝaltas la altbrilan reĝimon ekde ĉirkaŭ 40°C. Se malŝaltita, la ekrano povas tre varmiĝi kaj pli rapide maljuniĝi.</string>
+    <string name="display_heat_hbm_title">Limigi altan helecon, kiam varmega</string>
+    <string name="display_sunlight_summary">Aŭtomata heleco kaj HDR-video povas superi la normalan maksimumon. Uzas pli da energio.</string>
+    <string name="display_sunlight_title">Plia heleco en sunlumo</string>
+    <string name="power_off_alarm_summary">Se la telefono estas malŝaltita, ĝi ekfunkcias 2 minutojn antaŭ via sekva alarmo</string>
+    <string name="power_off_alarm_title">Ŝaltiĝi por alarmoj</string>
+    <string name="thermal_cool">Malvarmeta</string>
+    <string name="thermal_performance">Rendimento</string>
 </resources>

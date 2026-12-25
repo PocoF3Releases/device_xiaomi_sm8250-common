@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">ವೇಗದ ಕೋರ್‌ಗಳು ಸ್ವಲ್ಪ ಸಮಯ ನಿಲ್ಲುತ್ತವೆ</string>
     <string name="thermal_hot_confirm_title">“%1$s” ಬಳಸಬೇಕೆ?</string>
     <string name="thermal_hot_confirm_summary">ಈ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ವೇಗ ಕಡಿಮೆಯಾಗುವ ಮೊದಲು ಫೋನ್ ಬಹಳ ಹೆಚ್ಚು ಬಿಸಿಯಾಗಬಹುದು. ಈ ಆ್ಯಪ್ ತೆರೆದಿರುವಾಗ ಇದನ್ನು ಬಳಸಲಾಗುತ್ತದೆ:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">ನಿಮ್ಮ ಆಯ್ಕೆ</string>
+    <string name="thermal_apps_calls">ಈ ಆ್ಯಪ್‌ಗಳಿಗೆ ಅವುಗಳ ಸ್ವಂತ ಕರೆಗಳ ಸಮಯದಲ್ಲಿ ಕರೆಗಳ ಪ್ರೊಫೈಲ್ ಸಿಗುತ್ತದೆ. ಆ್ಯಪ್‌ಗಳನ್ನು ಸೇರಿಸಲು ಅಥವಾ ತೆಗೆದುಹಾಕಲು ಸ್ವಿಚ್‌ಗಳನ್ನು ಬಳಸಿ.</string>
+    <string name="thermal_app_recognized">ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಗುರುತಿಸಲಾಗಿದೆ</string>
+    <string name="thermal_situation_home">ಹೋಮ್ ಸ್ಕ್ರೀನ್</string>
+    <string name="thermal_situation_camera">ಕ್ಯಾಮೆರಾ ಮತ್ತು ವೀಡಿಯೊ ಕರೆಗಳು</string>
+    <string name="thermal_about_cool">ತಂಪಾಗಿರಲು ಬೇಗನೆ ವೇಗ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಬೆಚ್ಚಗಿರುವಾಗ ನಿಧಾನವಾಗಿ ಚಾರ್ಜ್ ಮಾಡುತ್ತದೆ.</string>
+    <string name="thermal_apps_games">ಈ ಆ್ಯಪ್‌ಗಳು ನಿಮಗೆ ಕಾಣಿಸುತ್ತಿರುವಾಗ ಅವುಗಳಿಗೆ ಗೇಮ್‌ಗಳ ಪ್ರೊಫೈಲ್ ಸಿಗುತ್ತದೆ. ಹೊಸ ಗೇಮ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸೇರಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="thermal_recent_title">ಇತ್ತೀಚೆಗೆ ಅನ್ವಯಿಸಲಾಗಿದೆ</string>
+    <string name="thermal_app_own_profile">ತನ್ನದೇ ಪ್ರೊಫೈಲ್ ಬಳಸುತ್ತದೆ: %1$s</string>
+    <string name="thermal_apps_title">ಆ್ಯಪ್‌ಗಳು</string>
+    <string name="thermal_temperature_note">ಎಲ್ಲಾ ತಾಪಮಾನಗಳು ಮೇಲೆ ತೋರಿಸಿರುವ ಫೋನ್ ತಾಪಮಾನವಾಗಿವೆ: ಬೋರ್ಡ್ ಮತ್ತು ಬ್ಯಾಟರಿಯಲ್ಲಿರುವ ಏಳು ಸೆನ್ಸರ್‌ಗಳಿಂದ ಮೇಲ್ಮೈ ಎಷ್ಟು ಬೆಚ್ಚಗಿದೆ ಎಂಬುದರ ಅಂದಾಜು. ಒಳಗಿನ ಚಿಪ್ ಇನ್ನೂ ಹೆಚ್ಚು ಬಿಸಿಯಾಗಿರುತ್ತದೆ.</string>
+    <string name="thermal_automatic_paused">ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ, ಏಕೆಂದರೆ ಕೆಳಗಿನ ಸಿಸ್ಟಮ್ ಪ್ರೊಫೈಲ್ ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ. ಸ್ವಯಂಚಾಲಿತ ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಬಳಸಲು ಸಮತೋಲನ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="thermal_apps_camera">ಈ ಆ್ಯಪ್‌ಗಳು ಕ್ಯಾಮೆರಾ ಬಳಸುವಾಗ ಅವುಗಳಿಗೆ ಕ್ಯಾಮೆರಾ ಪ್ರೊಫೈಲ್ ಸಿಗುತ್ತದೆ. ಆ್ಯಪ್‌ಗಳನ್ನು ಸೇರಿಸಲು ಅಥವಾ ತೆಗೆದುಹಾಕಲು ಸ್ವಿಚ್‌ಗಳನ್ನು ಬಳಸಿ.</string>
+    <string name="thermal_situation_calls">ಕರೆಗಳು</string>
+    <string name="thermal_situation_games">ಗೇಮ್‌ಗಳು</string>
+    <string name="thermal_apps_home">ಈ ಲಾಂಚರ್‌ಗಳಿಗೆ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನ ಪ್ರೊಫೈಲ್ ಸಿಗುತ್ತದೆ.</string>
 </resources>

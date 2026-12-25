@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">تتوقف الأنوية السريعة مؤقتًا</string>
     <string name="thermal_hot_confirm_title">هل تريد استخدام “%1$s”؟</string>
     <string name="thermal_hot_confirm_summary">يسمح ملف التعريف هذا بأن يسخن الهاتف أكثر بكثير قبل أن يخفّض سرعته. ويُستخدم عندما يكون هذا التطبيق مفتوحًا:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">يخفّض السرعة مبكرًا ويشحن ببطء أكبر أثناء السخونة، ليبقى باردًا.</string>
+    <string name="thermal_temperature_note">جميع درجات الحرارة هي درجة حرارة الهاتف الظاهرة أعلاه: تقدير لمدى سخونة السطح، استنادًا إلى سبعة مستشعرات على اللوحة والبطارية. الشريحة في الداخل أسخن بكثير.</string>
+    <string name="thermal_app_own_profile">يستخدم ملف التعريف الخاص به: %1$s</string>
+    <string name="thermal_app_recognized">تم التعرّف عليه تلقائيًا</string>
+    <string name="thermal_app_your_choice">اختيارك</string>
+    <string name="thermal_apps_calls">تحصل هذه التطبيقات على ملف المكالمات أثناء مكالماتها. استخدم مفاتيح التبديل لإضافة التطبيقات أو إزالتها.</string>
+    <string name="thermal_apps_camera">تحصل هذه التطبيقات على ملف الكاميرا أثناء استخدامها للكاميرا. استخدم مفاتيح التبديل لإضافة التطبيقات أو إزالتها.</string>
+    <string name="thermal_apps_games">تحصل هذه التطبيقات على ملف الألعاب طالما كانت ظاهرة أمامك. تُضاف الألعاب الجديدة تلقائيًا.</string>
+    <string name="thermal_apps_home">تحصل تطبيقات المشغّل هذه على ملف الشاشة الرئيسية.</string>
+    <string name="thermal_apps_title">التطبيقات</string>
+    <string name="thermal_automatic_paused">متوقف مؤقتًا، لأن ملف تعريف النظام أدناه يسري على جميع التطبيقات. اختر «متوازن» لاستخدام الملفات التلقائية.</string>
+    <string name="thermal_recent_title">المطبَّقة مؤخرًا</string>
+    <string name="thermal_situation_calls">المكالمات</string>
+    <string name="thermal_situation_camera">الكاميرا ومكالمات الفيديو</string>
+    <string name="thermal_situation_games">الألعاب</string>
+    <string name="thermal_situation_home">الشاشة الرئيسية</string>
 </resources>

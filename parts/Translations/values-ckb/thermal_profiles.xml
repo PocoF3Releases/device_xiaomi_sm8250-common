@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">ناوکە خێراکان بۆ ماوەیەک دەوەستن</string>
     <string name="thermal_hot_confirm_title">«%1$s» بەکاردەهێنیت؟</string>
     <string name="thermal_hot_confirm_summary">ئەم پرۆفایلە ڕێگە دەدات مۆبایلەکە زۆر گەرمتر ببێت پێش ئەوەی خاو ببێتەوە. کاتێک ئەم بەرنامەیە کراوەیە بەکاردێت:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">زوو خاو دەبێتەوە و کاتێک گەرمە خاوتر بارگاوی دەبێتەوە، بۆ ئەوەی بە ساردی بمێنێتەوە.</string>
+    <string name="thermal_temperature_note">هەموو پلەکانی گەرمی، پلەی گەرمی مۆبایلەکەن کە لە سەرەوە نیشان دراوە: مەزەندەیەکە بۆ ئەوەی ڕووی مۆبایلەکە چەند گەرمە، لە حەوت هەستەوەری سەر بۆردەکە و پاترییەکە. چیپی ناوەوە زۆر گەرمترە.</string>
+    <string name="thermal_app_own_profile">پرۆفایلی خۆی بەکاردەهێنێت: %1$s</string>
+    <string name="thermal_app_recognized">بە خۆکار ناسراوەتەوە</string>
+    <string name="thermal_app_your_choice">هەڵبژاردنی تۆ</string>
+    <string name="thermal_apps_calls">ئەم بەرنامانە لە کاتی پەیوەندییەکانی خۆیاندا پرۆفایلی پەیوەندی وەردەگرن. دوگمەکان بەکاربهێنە بۆ زیادکردن یان لابردنی بەرنامە.</string>
+    <string name="thermal_apps_camera">ئەم بەرنامانە کاتێک کامێرا بەکاردەهێنن پرۆفایلی کامێرا وەردەگرن. دوگمەکان بەکاربهێنە بۆ زیادکردن یان لابردنی بەرنامە.</string>
+    <string name="thermal_apps_games">ئەم بەرنامانە تا لەبەرچاوت بن پرۆفایلی یاری وەردەگرن. یاری نوێ بە خۆکار زیاد دەکرێت.</string>
+    <string name="thermal_apps_home">ئەم لانچەرانە پرۆفایلی شاشەی سەرەکی وەردەگرن.</string>
+    <string name="thermal_apps_title">بەرنامەکان</string>
+    <string name="thermal_automatic_paused">وەستێنراوە، چونکە پرۆفایلی سیستەمی خوارەوە بەسەر هەموو بەرنامەکاندا جێبەجێ دەبێت. «هاوسەنگ» هەڵبژێرە بۆ بەکارهێنانی پرۆفایلی خۆکار.</string>
+    <string name="thermal_recent_title">بەم دواییە جێبەجێکراوەکان</string>
+    <string name="thermal_situation_calls">پەیوەندییەکان</string>
+    <string name="thermal_situation_camera">کامێرا و پەیوەندی ڤیدیۆیی</string>
+    <string name="thermal_situation_games">یارییەکان</string>
+    <string name="thermal_situation_home">شاشەی سەرەکی</string>
 </resources>

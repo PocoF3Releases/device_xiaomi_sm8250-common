@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Typ av headset</string>
     <string name="misound_preset_title">Förinställa</string>
+    <string name="display_heat_dimming_summary">Sänker den högsta ljusstyrkan steg för steg när telefonen blir varm. Om det är av kan telefonen bli varmare.</string>
+    <string name="display_heat_dimming_title">Dämpa skärmen vid värme</string>
+    <string name="display_heat_hbm_summary">Stänger av läget för hög ljusstyrka från cirka 40°C. Om det är av kan skärmen bli mycket varm och åldras snabbare.</string>
+    <string name="display_heat_hbm_title">Begränsa hög ljusstyrka vid värme</string>
+    <string name="display_sunlight_summary">Automatisk ljusstyrka och HDR-video kan gå över det normala maxvärdet. Drar mer ström.</string>
+    <string name="display_sunlight_title">Extra ljusstyrka i solljus</string>
+    <string name="power_off_alarm_summary">Om telefonen är avstängd startar den 2 minuter före nästa alarm</string>
+    <string name="power_off_alarm_title">Slå på för alarm</string>
+    <string name="thermal_cool">Sval</string>
+    <string name="thermal_performance">Prestanda</string>
 </resources>

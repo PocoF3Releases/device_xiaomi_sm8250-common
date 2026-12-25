@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">तेज़ कोर कुछ देर के लिए रुकते हैं</string>
     <string name="thermal_hot_confirm_title">“%1$s” का इस्तेमाल करें?</string>
     <string name="thermal_hot_confirm_summary">इस प्रोफ़ाइल में स्पीड कम होने से पहले फ़ोन काफ़ी ज़्यादा गर्म हो सकता है. जब तक यह ऐप्लिकेशन खुला है, तब तक इसका इस्तेमाल होता है:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">आपकी पसंद</string>
+    <string name="thermal_apps_calls">इन ऐप्लिकेशन को उनकी अपनी कॉल के दौरान कॉल प्रोफ़ाइल मिलती है. ऐप्लिकेशन जोड़ने या हटाने के लिए स्विच का इस्तेमाल करें.</string>
+    <string name="thermal_app_recognized">अपने-आप पहचाना गया</string>
+    <string name="thermal_situation_home">होम स्क्रीन</string>
+    <string name="thermal_situation_camera">कैमरा और वीडियो कॉल</string>
+    <string name="thermal_about_cool">ठंडा रहने के लिए जल्दी स्पीड कम करता है और गर्म होने पर धीरे चार्ज करता है.</string>
+    <string name="thermal_apps_games">जब तक ये ऐप्लिकेशन आपको दिखते हैं, इन्हें गेम वाली प्रोफ़ाइल मिलती है. नए गेम अपने-आप जुड़ जाते हैं.</string>
+    <string name="thermal_recent_title">हाल ही में लागू किए गए</string>
+    <string name="thermal_app_own_profile">अपनी अलग प्रोफ़ाइल इस्तेमाल करता है: %1$s</string>
+    <string name="thermal_apps_title">ऐप्लिकेशन</string>
+    <string name="thermal_temperature_note">सभी तापमान ऊपर दिखाया गया फ़ोन का तापमान हैं: बोर्ड और बैटरी पर लगे सात सेंसर से लगाया गया अनुमान कि फ़ोन की सतह कितनी गर्म है. अंदर की चिप इससे बहुत ज़्यादा गर्म होती है.</string>
+    <string name="thermal_automatic_paused">रोका गया है, क्योंकि नीचे दी गई सिस्टम प्रोफ़ाइल सभी ऐप्लिकेशन पर लागू है. ऑटोमैटिक प्रोफ़ाइल इस्तेमाल करने के लिए संतुलित चुनें.</string>
+    <string name="thermal_apps_camera">जब तक ये ऐप्लिकेशन कैमरा इस्तेमाल करते हैं, इन्हें कैमरा प्रोफ़ाइल मिलती है. ऐप्लिकेशन जोड़ने या हटाने के लिए स्विच का इस्तेमाल करें.</string>
+    <string name="thermal_situation_calls">कॉल</string>
+    <string name="thermal_situation_games">गेम</string>
+    <string name="thermal_apps_home">इन लॉन्चर को होम स्क्रीन वाली प्रोफ़ाइल मिलती है.</string>
 </resources>

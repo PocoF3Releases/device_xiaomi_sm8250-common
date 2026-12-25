@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Ātrie kodoli īslaicīgi apstājas</string>
     <string name="thermal_hot_confirm_title">Vai izmantot profilu “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Ar šo profilu tālrunis sakarst daudz vairāk, pirms tas palēninās. Tas tiek lietots, kamēr šī lietotne ir atvērta:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Jūsu izvēle</string>
+    <string name="thermal_apps_calls">Šīs lietotnes saņem zvanu profilu savu zvanu laikā. Izmantojiet slēdžus, lai pievienotu vai noņemtu lietotnes.</string>
+    <string name="thermal_app_recognized">Atpazīta automātiski</string>
+    <string name="thermal_situation_home">Sākuma ekrāns</string>
+    <string name="thermal_situation_camera">Kamera un videozvani</string>
+    <string name="thermal_about_cool">Agri palēninās un silts uzlādējas lēnāk, lai saglabātos vēss.</string>
+    <string name="thermal_apps_games">Šīs lietotnes saņem spēļu profilu, kamēr tās ir redzamas. Jaunas spēles tiek pievienotas automātiski.</string>
+    <string name="thermal_recent_title">Nesen lietotās</string>
+    <string name="thermal_app_own_profile">Izmanto savu profilu: %1$s</string>
+    <string name="thermal_apps_title">Lietotnes</string>
+    <string name="thermal_temperature_note">Visas temperatūras ir iepriekš redzamā tālruņa temperatūra: aplēse par to, cik silta ir virsma, pēc septiņiem sensoriem uz plates un akumulatora. Iekšējā mikroshēma ir daudz karstāka.</string>
+    <string name="thermal_automatic_paused">Apturēts, jo tālāk norādītais sistēmas profils attiecas uz visām lietotnēm. Lai izmantotu automātiskos profilus, izvēlieties “Līdzsvarots”.</string>
+    <string name="thermal_apps_camera">Šīs lietotnes saņem kameras profilu, kamēr tās izmanto kameru. Izmantojiet slēdžus, lai pievienotu vai noņemtu lietotnes.</string>
+    <string name="thermal_situation_calls">Zvani</string>
+    <string name="thermal_situation_games">Spēles</string>
+    <string name="thermal_apps_home">Šie palaidēji saņem sākuma ekrāna profilu.</string>
 </resources>

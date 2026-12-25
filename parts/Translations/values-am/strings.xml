@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="display_heat_hbm_summary">ከ40°C አካባቢ ጀምሮ የከፍተኛ ብሩህነት ሁነታን ያጠፋል። ከጠፋ ማያ ገጹ በጣም ሊሞቅ እና በፍጥነት ሊያረጅ ይችላል።</string>
+    <string name="display_sunlight_summary">ራስ-ሰር ብሩህነት እና HDR ቪዲዮ ከመደበኛው ከፍተኛ መጠን በላይ መሄድ ይችላሉ። ተጨማሪ ኃይል ይጠቀማል።</string>
+    <string name="display_heat_dimming_summary">ስልኩ እየሞቀ ሲሄድ ከፍተኛውን ብሩህነት ደረጃ በደረጃ ይቀንሳል። ከጠፋ ስልኩ የበለጠ ሊሞቅ ይችላል።</string>
+    <string name="power_off_alarm_summary">ስልኩ ጠፍቶ ከሆነ ከሚቀጥለው ማንቂያዎ 2 ደቂቃ በፊት ይበራል</string>
+    <string name="display_heat_hbm_title">ሲሞቅ ከፍተኛ ብሩህነትን ገድብ</string>
+    <string name="thermal_cool">ቀዝቃዛ</string>
+    <string name="thermal_performance">አፈጻጸም</string>
+    <string name="power_off_alarm_title">ለማንቂያዎች አብራ</string>
+    <string name="display_heat_dimming_title">ሲሞቅ ማያ ገጹን አደብዝዝ</string>
+    <string name="display_sunlight_title">በፀሐይ ብርሃን ተጨማሪ ብሩህነት</string>
+</resources>

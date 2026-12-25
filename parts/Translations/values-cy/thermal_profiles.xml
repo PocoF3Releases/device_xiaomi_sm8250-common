@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Creiddiau cyflym yn oedi</string>
     <string name="thermal_hot_confirm_title">Defnyddio “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Mae’r proffil hwn yn gadael i’r ffôn fynd yn llawer poethach cyn iddo arafu. Caiff ei ddefnyddio tra bydd yr ap hwn ar agor:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Yn arafu’n gynnar ac yn gwefru’n arafach pan fydd yn gynnes, i aros yn oer.</string>
+    <string name="thermal_temperature_note">Tymheredd y ffôn a ddangosir uchod yw pob tymheredd: amcangyfrif o ba mor gynnes yw’r arwyneb, o saith synhwyrydd ar y bwrdd a’r batri. Mae’r sglodyn y tu mewn yn llawer poethach.</string>
+    <string name="thermal_app_own_profile">Yn defnyddio ei broffil ei hun: %1$s</string>
+    <string name="thermal_app_recognized">Wedi’i adnabod yn awtomatig</string>
+    <string name="thermal_app_your_choice">Eich dewis</string>
+    <string name="thermal_apps_calls">Mae’r apiau hyn yn cael y proffil galwadau yn ystod eu galwadau eu hunain. Defnyddiwch y switshis i ychwanegu neu dynnu apiau.</string>
+    <string name="thermal_apps_camera">Mae’r apiau hyn yn cael proffil y camera tra byddant yn defnyddio’r camera. Defnyddiwch y switshis i ychwanegu neu dynnu apiau.</string>
+    <string name="thermal_apps_games">Mae’r apiau hyn yn cael y proffil ar gyfer gemau tra gallwch eu gweld. Caiff gemau newydd eu hychwanegu’n awtomatig.</string>
+    <string name="thermal_apps_home">Mae’r lanswyr hyn yn cael y proffil ar gyfer y sgrin gartref.</string>
+    <string name="thermal_apps_title">Apiau</string>
+    <string name="thermal_automatic_paused">Wedi’i oedi, oherwydd bod y proffil system isod yn berthnasol i bob ap. Dewiswch “Cytbwys” i ddefnyddio proffiliau awtomatig.</string>
+    <string name="thermal_recent_title">Cymhwyswyd yn ddiweddar</string>
+    <string name="thermal_situation_calls">Galwadau</string>
+    <string name="thermal_situation_camera">Camera a galwadau fideo</string>
+    <string name="thermal_situation_games">Gemau</string>
+    <string name="thermal_situation_home">Sgrin gartref</string>
 </resources>

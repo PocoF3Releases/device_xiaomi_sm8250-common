@@ -72,4 +72,14 @@
     <string name="misound_custom_summary">Настройте собственную семиполосную кривую. Она сохраняется при переключении на другой пресет.</string>
     <string name="misound_custom_band">Полоса %1$d</string>
     <string name="misound_custom_gain">%1$+.1f дБ</string>
+    <string name="display_heat_dimming_summary">Постепенно снижает максимальную яркость по мере нагрева телефона. Если выключить, телефон может нагреваться сильнее.</string>
+    <string name="display_heat_dimming_title">Затемнять экран при нагреве</string>
+    <string name="display_heat_hbm_summary">Отключает режим высокой яркости примерно от 40°C. Если выключить, экран может сильно нагреваться и быстрее изнашиваться.</string>
+    <string name="display_heat_hbm_title">Ограничивать высокую яркость при нагреве</string>
+    <string name="display_sunlight_summary">Автояркость и HDR-видео могут превышать обычный максимум. Расходует больше энергии.</string>
+    <string name="display_sunlight_title">Повышенная яркость на солнце</string>
+    <string name="power_off_alarm_summary">Если телефон выключен, он включится за 2 минуты до следующего будильника</string>
+    <string name="power_off_alarm_title">Включаться для будильника</string>
+    <string name="thermal_cool">Прохладный</string>
+    <string name="thermal_performance">Производительность</string>
 </resources>

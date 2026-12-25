@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Tipo de fone de ouvido</string>
     <string name="misound_preset_title">Predefinição</string>
+    <string name="display_heat_hbm_summary">Desativa o modo de alto brilho a partir de cerca de 40°C. Se esta opção estiver desativada, a tela pode esquentar muito e envelhecer mais rápido.</string>
+    <string name="display_sunlight_summary">O brilho automático e os vídeos HDR podem passar do máximo normal. Consome mais energia.</string>
+    <string name="display_heat_dimming_summary">Reduz aos poucos o brilho máximo à medida que o smartphone esquenta. Se desativado, o smartphone pode esquentar mais.</string>
+    <string name="power_off_alarm_summary">Se o smartphone estiver desligado, ele liga 2 minutos antes do próximo alarme</string>
+    <string name="display_heat_hbm_title">Limitar alto brilho no calor</string>
+    <string name="thermal_cool">Frio</string>
+    <string name="thermal_performance">Desempenho</string>
+    <string name="power_off_alarm_title">Ligar para alarmes</string>
+    <string name="display_heat_dimming_title">Escurecer a tela no calor</string>
+    <string name="display_sunlight_title">Brilho extra sob o sol</string>
 </resources>

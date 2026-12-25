@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">দ্রুত কোরগুলি সাময়িকভাবে থামে</string>
     <string name="thermal_hot_confirm_title">“%1$s” ব্যবহার করবেন?</string>
     <string name="thermal_hot_confirm_summary">এই প্রোফাইলে গতি কমার আগে ফোন অনেক বেশি গরম হতে পারে। এই অ্যাপটি খোলা থাকাকালীন এটি ব্যবহার করা হয়:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">আপনার পছন্দ</string>
+    <string name="thermal_apps_calls">এই অ্যাপগুলি নিজেদের কল চলাকালীন কলের প্রোফাইল পায়। অ্যাপ যোগ করতে বা সরাতে সুইচগুলি ব্যবহার করুন।</string>
+    <string name="thermal_app_recognized">স্বয়ংক্রিয়ভাবে শনাক্ত করা হয়েছে</string>
+    <string name="thermal_situation_home">হোম স্ক্রিন</string>
+    <string name="thermal_situation_camera">ক্যামেরা ও ভিডিও কল</string>
+    <string name="thermal_about_cool">ঠান্ডা থাকতে তাড়াতাড়ি গতি কমায় এবং গরম থাকলে ধীরে চার্জ হয়।</string>
+    <string name="thermal_apps_games">এই অ্যাপগুলি দেখা যাওয়ার সময় গেমের প্রোফাইল পায়। নতুন গেম স্বয়ংক্রিয়ভাবে যোগ হয়।</string>
+    <string name="thermal_recent_title">সম্প্রতি প্রয়োগ করা</string>
+    <string name="thermal_app_own_profile">নিজস্ব প্রোফাইল ব্যবহার করে: %1$s</string>
+    <string name="thermal_apps_title">অ্যাপ</string>
+    <string name="thermal_temperature_note">সব তাপমাত্রাই উপরে দেখানো ফোনের তাপমাত্রা: বোর্ড ও ব্যাটারির সাতটি সেন্সর থেকে পাওয়া, পৃষ্ঠ কতটা গরম তার একটি আনুমানিক হিসাব। ভেতরের চিপ অনেক বেশি গরম থাকে।</string>
+    <string name="thermal_automatic_paused">স্থগিত আছে, কারণ নিচের সিস্টেম প্রোফাইলটি সব অ্যাপে প্রযোজ্য। স্বয়ংক্রিয় প্রোফাইল ব্যবহার করতে “সামঞ্জস্যপূর্ণ” বেছে নিন।</string>
+    <string name="thermal_apps_camera">এই অ্যাপগুলি ক্যামেরা ব্যবহার করার সময় ক্যামেরার প্রোফাইল পায়। অ্যাপ যোগ করতে বা সরাতে সুইচগুলি ব্যবহার করুন।</string>
+    <string name="thermal_situation_calls">কল</string>
+    <string name="thermal_situation_games">গেম</string>
+    <string name="thermal_apps_home">এই লঞ্চারগুলি হোম স্ক্রিনের প্রোফাইল পায়।</string>
 </resources>

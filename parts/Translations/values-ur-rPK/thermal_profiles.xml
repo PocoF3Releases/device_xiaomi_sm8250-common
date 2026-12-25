@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">تیز کورز عارضی طور پر رک جاتے ہیں</string>
     <string name="thermal_hot_confirm_title">“%1$s” استعمال کریں؟</string>
     <string name="thermal_hot_confirm_summary">یہ پروفائل رفتار کم کرنے سے پہلے فون کو کہیں زیادہ گرم ہونے دیتا ہے۔ یہ اس وقت استعمال ہوتا ہے جب یہ ایپ کھلی ہو:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">آپ کا انتخاب</string>
+    <string name="thermal_apps_calls">ان ایپس کو ان کی اپنی کالز کے دوران کالز پروفائل ملتا ہے۔ ایپس شامل کرنے یا ہٹانے کے لیے سوئچز استعمال کریں۔</string>
+    <string name="thermal_app_recognized">خودکار طور پر پہچانا گیا</string>
+    <string name="thermal_situation_home">ہوم اسکرین</string>
+    <string name="thermal_situation_camera">کیمرہ اور ویڈیو کالز</string>
+    <string name="thermal_about_cool">ٹھنڈا رہنے کے لیے جلد رفتار کم کرتا ہے اور گرم ہونے پر آہستہ چارج کرتا ہے۔</string>
+    <string name="thermal_apps_games">ان ایپس کے نظر آنے کے دوران انہیں گیمز کا پروفائل ملتا ہے۔ نئی گیمز خودکار طور پر شامل ہو جاتی ہیں۔</string>
+    <string name="thermal_recent_title">حال ہی میں لاگو کردہ</string>
+    <string name="thermal_app_own_profile">اپنا پروفائل استعمال کرتی ہے: %1$s</string>
+    <string name="thermal_apps_title">ایپس</string>
+    <string name="thermal_temperature_note">تمام درجہ حرارت اوپر دکھایا گیا فون کا درجہ حرارت ہیں: بورڈ اور بیٹری کے سات سینسرز سے اندازہ کہ سطح کتنی گرم ہے۔ اندر کی چپ کہیں زیادہ گرم ہوتی ہے۔</string>
+    <string name="thermal_automatic_paused">موقوف ہے، کیونکہ نیچے دیا گیا سسٹم پروفائل تمام ایپس پر لاگو ہوتا ہے۔ خودکار پروفائلز استعمال کرنے کے لیے “متوازن” منتخب کریں۔</string>
+    <string name="thermal_apps_camera">ان ایپس کو کیمرہ استعمال کرنے کے دوران کیمرہ پروفائل ملتا ہے۔ ایپس شامل کرنے یا ہٹانے کے لیے سوئچز استعمال کریں۔</string>
+    <string name="thermal_situation_calls">کالز</string>
+    <string name="thermal_situation_games">گیمز</string>
+    <string name="thermal_apps_home">ان لانچرز کو ہوم اسکرین کا پروفائل ملتا ہے۔</string>
 </resources>

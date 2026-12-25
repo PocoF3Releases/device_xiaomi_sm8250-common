@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Tipo de auscultadores</string>
     <string name="misound_preset_title">Predefinição</string>
+    <string name="display_heat_dimming_summary">Reduz gradualmente o brilho máximo à medida que o telemóvel aquece. Se estiver desativado, o telemóvel pode aquecer mais.</string>
+    <string name="display_heat_dimming_title">Escurecer o ecrã quando quente</string>
+    <string name="display_heat_hbm_summary">Desativa o modo de alto brilho a partir de cerca de 40°C. Se estiver desativado, o ecrã pode aquecer muito e envelhecer mais depressa.</string>
+    <string name="display_heat_hbm_title">Limitar o alto brilho quando quente</string>
+    <string name="display_sunlight_summary">O brilho automático e o vídeo HDR podem ultrapassar o máximo normal. Consome mais energia.</string>
+    <string name="display_sunlight_title">Brilho extra à luz do sol</string>
+    <string name="power_off_alarm_summary">Se o telemóvel estiver desligado, liga-se 2 minutos antes do próximo alarme</string>
+    <string name="power_off_alarm_title">Ligar para alarmes</string>
+    <string name="thermal_cool">Fresco</string>
+    <string name="thermal_performance">Desempenho</string>
 </resources>

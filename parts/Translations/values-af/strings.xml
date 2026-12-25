@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Toestelinstellings</string>
+    <string name="display_heat_dimming_summary">Verlaag die hoogste helderheid stap vir stap soos die foon warmer word. As dit af is, kan die foon warmer word.</string>
+    <string name="display_heat_dimming_title">Verdof die skerm wanneer warm</string>
+    <string name="display_heat_hbm_summary">Skakel hoëhelderheidsmodus vanaf ongeveer 40°C af. As dit af is, kan die skerm baie warm word en vinniger verouder.</string>
+    <string name="display_heat_hbm_title">Beperk hoë helderheid wanneer warm</string>
+    <string name="display_sunlight_summary">Outomatiese helderheid en HDR-video kan bo die normale maksimum gaan. Gebruik meer krag.</string>
+    <string name="display_sunlight_title">Ekstra helderheid in sonlig</string>
+    <string name="power_off_alarm_summary">As die foon af is, skakel dit 2 minute voor jou volgende wekker aan</string>
+    <string name="power_off_alarm_title">Skakel aan vir wekkers</string>
+    <string name="thermal_cool">Koel</string>
+    <string name="thermal_performance">Werkverrigting</string>
 </resources>

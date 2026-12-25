@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">ਤੇਜ਼ ਕੋਰ ਕੁਝ ਸਮੇਂ ਲਈ ਰੁਕਦੇ ਹਨ</string>
     <string name="thermal_hot_confirm_title">ਕੀ “%1$s” ਵਰਤਣਾ ਹੈ?</string>
     <string name="thermal_hot_confirm_summary">ਇਸ ਪ੍ਰੋਫਾਈਲ ਵਿੱਚ ਗਤੀ ਘਟਣ ਤੋਂ ਪਹਿਲਾਂ ਫ਼ੋਨ ਕਾਫ਼ੀ ਜ਼ਿਆਦਾ ਗਰਮ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਐਪ ਖੁੱਲ੍ਹੀ ਹੋਣ ਦੌਰਾਨ ਇਸਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">ਤੁਹਾਡੀ ਚੋਣ</string>
+    <string name="thermal_apps_calls">ਇਨ੍ਹਾਂ ਐਪਾਂ ਨੂੰ ਆਪਣੀਆਂ ਕਾਲਾਂ ਦੌਰਾਨ ਕਾਲ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ। ਐਪਾਂ ਜੋੜਨ ਜਾਂ ਹਟਾਉਣ ਲਈ ਸਵਿੱਚ ਵਰਤੋ।</string>
+    <string name="thermal_app_recognized">ਆਪਣੇ-ਆਪ ਪਛਾਣੀ ਗਈ</string>
+    <string name="thermal_situation_home">ਹੋਮ ਸਕ੍ਰੀਨ</string>
+    <string name="thermal_situation_camera">ਕੈਮਰਾ ਅਤੇ ਵੀਡੀਓ ਕਾਲਾਂ</string>
+    <string name="thermal_about_cool">ਠੰਢਾ ਰਹਿਣ ਲਈ ਛੇਤੀ ਗਤੀ ਘਟਾਉਂਦੀ ਹੈ ਅਤੇ ਗਰਮ ਹੋਣ \'ਤੇ ਹੌਲੀ ਚਾਰਜ ਕਰਦੀ ਹੈ।</string>
+    <string name="thermal_apps_games">ਇਨ੍ਹਾਂ ਐਪਾਂ ਨੂੰ ਦਿਖਾਈ ਦੇਣ ਦੌਰਾਨ ਗੇਮਾਂ ਦੀ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ। ਨਵੀਆਂ ਗੇਮਾਂ ਆਪਣੇ-ਆਪ ਜੋੜੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।</string>
+    <string name="thermal_recent_title">ਹਾਲ ਹੀ ਵਿੱਚ ਲਾਗੂ ਕੀਤੇ</string>
+    <string name="thermal_app_own_profile">ਆਪਣੀ ਪ੍ਰੋਫਾਈਲ ਵਰਤਦੀ ਹੈ: %1$s</string>
+    <string name="thermal_apps_title">ਐਪਾਂ</string>
+    <string name="thermal_temperature_note">ਸਾਰੇ ਤਾਪਮਾਨ ਉੱਪਰ ਦਿਖਾਇਆ ਫ਼ੋਨ ਦਾ ਤਾਪਮਾਨ ਹਨ: ਬੋਰਡ ਅਤੇ ਬੈਟਰੀ ਦੇ ਸੱਤ ਸੈਂਸਰਾਂ ਤੋਂ, ਸਤ੍ਹਾ ਕਿੰਨੀ ਗਰਮ ਹੈ ਇਸ ਦਾ ਅੰਦਾਜ਼ਾ। ਅੰਦਰਲੀ ਚਿੱਪ ਬਹੁਤ ਜ਼ਿਆਦਾ ਗਰਮ ਹੁੰਦੀ ਹੈ।</string>
+    <string name="thermal_automatic_paused">ਰੋਕਿਆ ਗਿਆ ਹੈ, ਕਿਉਂਕਿ ਹੇਠਾਂ ਦਿੱਤੀ ਸਿਸਟਮ ਪ੍ਰੋਫਾਈਲ ਸਾਰੀਆਂ ਐਪਾਂ \'ਤੇ ਲਾਗੂ ਹੁੰਦੀ ਹੈ। ਸਵੈਚਲਿਤ ਪ੍ਰੋਫਾਈਲਾਂ ਵਰਤਣ ਲਈ “ਸੰਤੁਲਿਤ” ਚੁਣੋ।</string>
+    <string name="thermal_apps_camera">ਇਨ੍ਹਾਂ ਐਪਾਂ ਨੂੰ ਕੈਮਰਾ ਵਰਤਣ ਦੌਰਾਨ ਕੈਮਰਾ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ। ਐਪਾਂ ਜੋੜਨ ਜਾਂ ਹਟਾਉਣ ਲਈ ਸਵਿੱਚ ਵਰਤੋ।</string>
+    <string name="thermal_situation_calls">ਕਾਲਾਂ</string>
+    <string name="thermal_situation_games">ਗੇਮਾਂ</string>
+    <string name="thermal_apps_home">ਇਨ੍ਹਾਂ ਲਾਂਚਰਾਂ ਨੂੰ ਹੋਮ ਸਕ੍ਰੀਨ ਪ੍ਰੋਫਾਈਲ ਮਿਲਦੀ ਹੈ।</string>
 </resources>

@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Οι γρήγοροι πυρήνες τίθενται σε παύση</string>
     <string name="thermal_hot_confirm_title">Χρήση του προφίλ «%1$s»;</string>
     <string name="thermal_hot_confirm_summary">Αυτό το προφίλ αφήνει το τηλέφωνο να ζεσταθεί πολύ περισσότερο πριν επιβραδύνει. Χρησιμοποιείται όσο αυτή η εφαρμογή είναι ανοικτή:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Δική σας επιλογή</string>
+    <string name="thermal_apps_calls">Αυτές οι εφαρμογές παίρνουν το προφίλ κλήσεων κατά τις δικές τους κλήσεις. Χρησιμοποιήστε τους διακόπτες για να προσθέσετε ή να αφαιρέσετε εφαρμογές.</string>
+    <string name="thermal_app_recognized">Αναγνωρίστηκε αυτόματα</string>
+    <string name="thermal_situation_home">Αρχική οθόνη</string>
+    <string name="thermal_situation_camera">Κάμερα και βιντεοκλήσεις</string>
+    <string name="thermal_about_cool">Επιβραδύνει νωρίς και φορτίζει πιο αργά όσο είναι ζεστό, για να παραμένει δροσερό.</string>
+    <string name="thermal_apps_games">Αυτές οι εφαρμογές παίρνουν το προφίλ για παιχνίδια όσο τις βλέπετε. Τα νέα παιχνίδια προστίθενται αυτόματα.</string>
+    <string name="thermal_recent_title">Εφαρμόστηκαν πρόσφατα</string>
+    <string name="thermal_app_own_profile">Χρησιμοποιεί δικό της προφίλ: %1$s</string>
+    <string name="thermal_apps_title">Εφαρμογές</string>
+    <string name="thermal_temperature_note">Όλες οι θερμοκρασίες είναι η θερμοκρασία τηλεφώνου που εμφανίζεται παραπάνω: μια εκτίμηση του πόσο ζεστή είναι η επιφάνεια, από επτά αισθητήρες στην πλακέτα και την μπαταρία. Το τσιπ στο εσωτερικό είναι πολύ πιο ζεστό.</string>
+    <string name="thermal_automatic_paused">Σε παύση, επειδή το παρακάτω προφίλ συστήματος ισχύει για όλες τις εφαρμογές. Επιλέξτε «Ισορροπημένο» για να χρησιμοποιήσετε τα αυτόματα προφίλ.</string>
+    <string name="thermal_apps_camera">Αυτές οι εφαρμογές παίρνουν το προφίλ κάμερας όσο χρησιμοποιούν την κάμερα. Χρησιμοποιήστε τους διακόπτες για να προσθέσετε ή να αφαιρέσετε εφαρμογές.</string>
+    <string name="thermal_situation_calls">Κλήσεις</string>
+    <string name="thermal_situation_games">Παιχνίδια</string>
+    <string name="thermal_apps_home">Αυτές οι εφαρμογές εκκίνησης παίρνουν το προφίλ της αρχικής οθόνης.</string>
 </resources>

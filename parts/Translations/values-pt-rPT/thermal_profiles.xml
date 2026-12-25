@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Os núcleos rápidos ficam em pausa</string>
     <string name="thermal_hot_confirm_title">Usar “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Este perfil deixa o telemóvel aquecer muito mais antes de abrandar. É usado enquanto esta app está aberta:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Abranda cedo e carrega mais devagar quando está quente, para se manter fresco.</string>
+    <string name="thermal_temperature_note">Todas as temperaturas são a temperatura do telemóvel apresentada acima: uma estimativa de quão quente está a superfície, a partir de sete sensores na placa e na bateria. O chip no interior está muito mais quente.</string>
 </resources>

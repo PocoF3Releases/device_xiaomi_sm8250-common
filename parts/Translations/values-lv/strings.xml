@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Roks</string>
     <string name="misound_headset_title">Austiņu veids</string>
     <string name="misound_preset_title">Iestatījums</string>
+    <string name="display_heat_hbm_summary">Izslēdz augsta spilgtuma režīmu, sākot no aptuveni 40°C. Ja šī iespēja ir izslēgta, ekrāns var ļoti sakarst un ātrāk novecot.</string>
+    <string name="display_sunlight_summary">Automātiskais spilgtums un HDR video var pārsniegt parasto maksimumu. Patērē vairāk enerģijas.</string>
+    <string name="display_heat_dimming_summary">Tālrunim sasilstot, pakāpeniski samazina maksimālo spilgtumu. Ja šī iespēja ir izslēgta, tālrunis var sakarst vairāk.</string>
+    <string name="power_off_alarm_summary">Ja tālrunis ir izslēgts, tas ieslēdzas 2 minūtes pirms nākamā modinātāja</string>
+    <string name="display_heat_hbm_title">Ierobežot augstu spilgtumu karstumā</string>
+    <string name="thermal_cool">Vēss</string>
+    <string name="thermal_performance">Veiktspēja</string>
+    <string name="power_off_alarm_title">Ieslēgties modinātājam</string>
+    <string name="display_heat_dimming_title">Aptumšot ekrānu karstumā</string>
+    <string name="display_sunlight_title">Papildu spilgtums saules gaismā</string>
 </resources>

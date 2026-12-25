@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">搖滾</string>
     <string name="misound_headset_title">耳機類型</string>
     <string name="misound_preset_title">聽感</string>
+    <string name="display_heat_hbm_summary">約由 40°C 起關閉高亮度模式。如關閉此選項，螢幕可能會非常熱，並加快老化。</string>
+    <string name="display_sunlight_summary">自動亮度和 HDR 影片可超出一般上限。會消耗較多電量。</string>
+    <string name="display_heat_dimming_summary">隨手機升溫逐步調低最高亮度。如關閉此選項，手機可能會更熱。</string>
+    <string name="power_off_alarm_summary">如手機已關機，會在下一個鬧鐘前 2 分鐘開機</string>
+    <string name="display_heat_hbm_title">過熱時限制高亮度</string>
+    <string name="thermal_cool">清涼</string>
+    <string name="thermal_performance">效能</string>
+    <string name="power_off_alarm_title">為鬧鐘自動開機</string>
+    <string name="display_heat_dimming_title">過熱時調暗螢幕</string>
+    <string name="display_sunlight_title">陽光下額外亮度</string>
 </resources>

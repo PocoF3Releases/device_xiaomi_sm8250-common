@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Rapidaj kernoj paŭzas</string>
     <string name="thermal_hot_confirm_title">Ĉu uzi “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Ĉi tiu profilo lasas la telefonon multe pli varmiĝi, antaŭ ol ĝi malrapidiĝas. Ĝi estas uzata, dum ĉi tiu aplikaĵo estas malfermita:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Malrapidiĝas frue kaj ŝargas pli malrapide, kiam varma, por resti malvarmeta.</string>
+    <string name="thermal_temperature_note">Ĉiuj temperaturoj estas la supre montrata temperaturo de la telefono: takso de la varmeco de la surfaco, laŭ sep sensiloj sur la cirkvitplato kaj la baterio. La ico interne estas multe pli varmega.</string>
+    <string name="thermal_app_own_profile">Uzas sian propran profilon: %1$s</string>
+    <string name="thermal_app_recognized">Aŭtomate rekonita</string>
+    <string name="thermal_app_your_choice">Via elekto</string>
+    <string name="thermal_apps_calls">Ĉi tiuj aplikaĵoj ricevas la profilon por vokoj dum siaj propraj vokoj. Uzu la ŝaltilojn por aldoni aŭ forigi aplikaĵojn.</string>
+    <string name="thermal_apps_camera">Ĉi tiuj aplikaĵoj ricevas la profilon por kamerao, dum ili uzas la kameraon. Uzu la ŝaltilojn por aldoni aŭ forigi aplikaĵojn.</string>
+    <string name="thermal_apps_games">Ĉi tiuj aplikaĵoj ricevas la profilon por ludoj, dum vi povas vidi ilin. Novaj ludoj aldoniĝas aŭtomate.</string>
+    <string name="thermal_apps_home">Ĉi tiuj lanĉiloj ricevas la profilon por la hejmekrano.</string>
+    <string name="thermal_apps_title">Aplikaĵoj</string>
+    <string name="thermal_automatic_paused">Paŭzigita, ĉar la suba sistema profilo validas por ĉiuj aplikaĵoj. Elektu “Ekvilibra” por uzi aŭtomatajn profilojn.</string>
+    <string name="thermal_recent_title">Lastatempe aplikitaj</string>
+    <string name="thermal_situation_calls">Vokoj</string>
+    <string name="thermal_situation_camera">Kamerao kaj videovokoj</string>
+    <string name="thermal_situation_games">Ludoj</string>
+    <string name="thermal_situation_home">Hejmekrano</string>
 </resources>

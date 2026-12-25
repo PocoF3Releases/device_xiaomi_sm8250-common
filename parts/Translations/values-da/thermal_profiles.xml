@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Hurtige kerner sættes på pause</string>
     <string name="thermal_hot_confirm_title">Vil du bruge “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Med denne profil kan telefonen blive meget varmere, før den sænker hastigheden. Den bruges, mens denne app er åben:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Dit valg</string>
+    <string name="thermal_apps_calls">Disse apps får opkaldsprofilen under deres egne opkald. Brug kontakterne til at tilføje eller fjerne apps.</string>
+    <string name="thermal_app_recognized">Genkendt automatisk</string>
+    <string name="thermal_situation_home">Startskærm</string>
+    <string name="thermal_situation_camera">Kamera og videoopkald</string>
+    <string name="thermal_about_cool">Sænker hastigheden tidligt og oplader langsommere, når den er varm, for at holde sig kølig.</string>
+    <string name="thermal_apps_games">Disse apps får profilen til spil, mens de er synlige. Nye spil tilføjes automatisk.</string>
+    <string name="thermal_recent_title">Senest anvendt</string>
+    <string name="thermal_app_own_profile">Bruger sin egen profil: %1$s</string>
+    <string name="thermal_apps_title">Apps</string>
+    <string name="thermal_temperature_note">Alle temperaturer er telefonens temperatur, som vises ovenfor: et skøn over, hvor varm overfladen er, ud fra syv sensorer på printkortet og batteriet. Chippen indeni er meget varmere.</string>
+    <string name="thermal_automatic_paused">Sat på pause, fordi systemprofilen nedenfor gælder for alle apps. Vælg Balanceret for at bruge automatiske profiler.</string>
+    <string name="thermal_apps_camera">Disse apps får kameraprofilen, mens de bruger kameraet. Brug kontakterne til at tilføje eller fjerne apps.</string>
+    <string name="thermal_situation_calls">Opkald</string>
+    <string name="thermal_situation_games">Spil</string>
+    <string name="thermal_apps_home">Disse startprogrammer får profilen til startskærmen.</string>
 </resources>

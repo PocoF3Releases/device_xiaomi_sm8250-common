@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Flugge kearnen pauzearje</string>
     <string name="thermal_hot_confirm_title">‘%1$s’ brûke?</string>
     <string name="thermal_hot_confirm_summary">Mei dit profyl wurdt de telefoan folle hjitter foardat er fertraget. It wurdt brûkt salang’t dizze app iepen is:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Fertraget betiid en laadt stadiger as er waarm is, om koel te bliuwen.</string>
+    <string name="thermal_temperature_note">Alle temperatueren binne de telefoantemperatuer dy\'t hjirboppe stiet: in skatting fan hoe waarm it oerflak is, út sân sensors op de printplaat en de batterij. De chip binnenyn is folle hjitter.</string>
+    <string name="thermal_app_own_profile">Brûkt in eigen profyl: %1$s</string>
+    <string name="thermal_app_recognized">Automatysk werkend</string>
+    <string name="thermal_app_your_choice">Jo kar</string>
+    <string name="thermal_apps_calls">Dizze apps krije it profyl foar oproppen tidens har eigen oproppen. Brûk de skeakels om apps ta te foegjen of fuort te heljen.</string>
+    <string name="thermal_apps_camera">Dizze apps krije it kameraprofyl wylst se de kamera brûke. Brûk de skeakels om apps ta te foegjen of fuort te heljen.</string>
+    <string name="thermal_apps_games">Dizze apps krije it profyl foar spultsjes salang\'t jo se sjen kinne. Nije spultsjes wurde automatysk tafoege.</string>
+    <string name="thermal_apps_home">Dizze launchers krije it profyl foar it startskerm.</string>
+    <string name="thermal_apps_title">Apps</string>
+    <string name="thermal_automatic_paused">Skoft, om\'t it systeemprofyl hjirûnder foar alle apps jildt. Kies ‘Lykwichtich’ om automatyske profilen te brûken.</string>
+    <string name="thermal_recent_title">Koartlyn tapast</string>
+    <string name="thermal_situation_calls">Oproppen</string>
+    <string name="thermal_situation_camera">Kamera en fideo-oproppen</string>
+    <string name="thermal_situation_games">Spultsjes</string>
+    <string name="thermal_situation_home">Startskerm</string>
 </resources>

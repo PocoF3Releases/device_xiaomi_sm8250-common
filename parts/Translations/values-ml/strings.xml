@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">റോക്ക്</string>
     <string name="misound_headset_title">ഹെഡ്സെറ്റ് തരം</string>
     <string name="misound_preset_title">പ്രീസെറ്റ്</string>
+    <string name="display_heat_hbm_summary">ഏകദേശം 40°C മുതൽ ഉയർന്ന തെളിച്ച മോഡ് ഓഫാക്കുന്നു. ഇത് ഓഫാണെങ്കിൽ സ്‌ക്രീൻ വളരെ ചൂടാകുകയും വേഗത്തിൽ പഴകുകയും ചെയ്തേക്കാം.</string>
+    <string name="display_sunlight_summary">സ്വയമേവയുള്ള തെളിച്ചത്തിനും HDR വീഡിയോയ്ക്കും സാധാരണ പരമാവധി പരിധി മറികടക്കാനാകും. കൂടുതൽ പവർ ഉപയോഗിക്കുന്നു.</string>
+    <string name="display_heat_dimming_summary">ഫോൺ ചൂടാകുന്നതനുസരിച്ച് ഉയർന്ന തെളിച്ചം ഘട്ടം ഘട്ടമായി കുറയ്ക്കുന്നു. ഇത് ഓഫാണെങ്കിൽ ഫോൺ കൂടുതൽ ചൂടായേക്കാം.</string>
+    <string name="power_off_alarm_summary">ഫോൺ ഓഫാണെങ്കിൽ, അടുത്ത അലാറത്തിന് 2 മിനിറ്റ് മുമ്പ് അത് ഓണാകും</string>
+    <string name="display_heat_hbm_title">ചൂടാകുമ്പോൾ ഉയർന്ന തെളിച്ചം പരിമിതപ്പെടുത്തുക</string>
+    <string name="thermal_cool">തണുപ്പ്</string>
+    <string name="thermal_performance">പ്രകടനം</string>
+    <string name="power_off_alarm_title">അലാറങ്ങൾക്കായി ഓണാകുക</string>
+    <string name="display_heat_dimming_title">ചൂടാകുമ്പോൾ സ്‌ക്രീൻ മങ്ങിക്കുക</string>
+    <string name="display_sunlight_title">സൂര്യപ്രകാശത്തിൽ അധിക തെളിച്ചം</string>
 </resources>

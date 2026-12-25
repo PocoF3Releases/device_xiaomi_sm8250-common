@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">I core veloci vanno in pausa</string>
     <string name="thermal_hot_confirm_title">Usare “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Questo profilo lascia che il telefono si scaldi molto di più prima di rallentare. Viene usato mentre questa app è aperta:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Rallenta presto e ricarica più lentamente quando è caldo, per restare fresco.</string>
+    <string name="thermal_temperature_note">Tutte le temperature si riferiscono alla temperatura del telefono mostrata sopra: una stima di quanto è calda la superficie, basata su sette sensori sulla scheda e sulla batteria. Il chip all’interno è molto più caldo.</string>
 </resources>

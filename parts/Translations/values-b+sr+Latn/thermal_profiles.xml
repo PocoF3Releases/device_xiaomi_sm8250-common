@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Brza jezgra se pauziraju</string>
     <string name="thermal_hot_confirm_title">Želite da koristite profil „%1$s“?</string>
     <string name="thermal_hot_confirm_summary">Sa ovim profilom telefon se mnogo više zagreje pre nego što uspori. Koristi se dok je ova aplikacija otvorena:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Rano usporava i sporije puni dok je topao, da bi ostao hladan.</string>
+    <string name="thermal_temperature_note">Sve temperature su temperatura telefona prikazana iznad: procena koliko je površina topla, na osnovu sedam senzora na ploči i bateriji. Čip unutra je mnogo topliji.</string>
+    <string name="thermal_app_own_profile">Koristi sopstveni profil: %1$s</string>
+    <string name="thermal_app_recognized">Prepoznato automatski</string>
+    <string name="thermal_app_your_choice">Vaš izbor</string>
+    <string name="thermal_apps_calls">Ove aplikacije dobijaju profil za pozive tokom svojih poziva. Prekidačima dodajte ili uklonite aplikacije.</string>
+    <string name="thermal_apps_camera">Ove aplikacije dobijaju profil za kameru dok koriste kameru. Prekidačima dodajte ili uklonite aplikacije.</string>
+    <string name="thermal_apps_games">Ove aplikacije dobijaju profil za igre dok su vam vidljive. Nove igre se dodaju automatski.</string>
+    <string name="thermal_apps_home">Ovi pokretači dobijaju profil za početni ekran.</string>
+    <string name="thermal_apps_title">Aplikacije</string>
+    <string name="thermal_automatic_paused">Pauzirano jer se sistemski profil ispod primenjuje na sve aplikacije. Izaberite „Uravnoteženo“ da biste koristili automatske profile.</string>
+    <string name="thermal_recent_title">Nedavno primenjeno</string>
+    <string name="thermal_situation_calls">Pozivi</string>
+    <string name="thermal_situation_camera">Kamera i video pozivi</string>
+    <string name="thermal_situation_games">Igre</string>
+    <string name="thermal_situation_home">Početni ekran</string>
 </resources>

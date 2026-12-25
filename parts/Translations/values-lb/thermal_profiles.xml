@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Déi séier Käre pauséieren</string>
     <string name="thermal_hot_confirm_title">„%1$s“ benotzen?</string>
     <string name="thermal_hot_confirm_summary">Mat dësem Profil gëtt den Telefon vill méi waarm, ier en drosselt. E gëtt benotzt, soulaang dës App op ass:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Drosselt fréi a lued méi lues, wann e waarm ass, fir kill ze bleiwen.</string>
+    <string name="thermal_temperature_note">All Temperature sinn d’Temperatur vum Telefon, déi uewe steet: eng Schätzung, wéi waarm d’Uewerfläch ass, aus siwe Sensoren op der Platin an der Batterie. De Chip dobannen ass vill méi waarm.</string>
+    <string name="thermal_app_own_profile">Benotzt säin eegene Profil: %1$s</string>
+    <string name="thermal_app_recognized">Automatesch erkannt</string>
+    <string name="thermal_app_your_choice">Deng Wiel</string>
+    <string name="thermal_apps_calls">Dës Appe kréien den Uriff-Profil während hiren eegenen Uriff. Benotz d’Schalter, fir Appen derbäizesetzen oder ewechzehuelen.</string>
+    <string name="thermal_apps_camera">Dës Appe kréien de Kamera-Profil, soulaang se d’Kamera benotzen. Benotz d’Schalter, fir Appen derbäizesetzen oder ewechzehuelen.</string>
+    <string name="thermal_apps_games">Dës Appe kréien de Profil fir Spiller, soulaang s de se gesäis. Nei Spiller ginn automatesch derbäigesat.</string>
+    <string name="thermal_apps_home">Dës Launcher kréien de Profil fir den Haaptécran.</string>
+    <string name="thermal_apps_title">Appen</string>
+    <string name="thermal_automatic_paused">Pauséiert, well de Systemprofil hei drënner fir all Appe gëllt. Wiel „Ausgeglach“, fir automatesch Profiler ze benotzen.</string>
+    <string name="thermal_recent_title">Rezent applizéiert</string>
+    <string name="thermal_situation_calls">Uriff</string>
+    <string name="thermal_situation_camera">Kamera a Videouriff</string>
+    <string name="thermal_situation_games">Spiller</string>
+    <string name="thermal_situation_home">Haaptécran</string>
 </resources>

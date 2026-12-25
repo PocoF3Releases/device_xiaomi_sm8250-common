@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">高速コアが一時停止する</string>
     <string name="thermal_hot_confirm_title">「%1$s」を使用しますか？</string>
     <string name="thermal_hot_confirm_summary">このプロファイルでは、本体がかなり熱くなるまで速度が落ちません。次のアプリを開いている間に使用されます:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">熱くならないよう、早めに速度を落とし、温かいときはゆっくり充電します。</string>
+    <string name="thermal_temperature_note">温度はすべて上に表示されている本体の温度です。基板とバッテリーにある7個のセンサーから、表面の温かさを推定した値です。内部のチップはこれよりずっと高温です。</string>
 </resources>

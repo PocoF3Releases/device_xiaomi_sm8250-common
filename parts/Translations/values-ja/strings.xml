@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">ロック</string>
     <string name="misound_headset_title">ヘッドセットの種類</string>
     <string name="misound_preset_title">プリセット</string>
+    <string name="display_heat_hbm_summary">約40°Cから高輝度モードをオフにします。この設定がオフの場合、画面がかなり熱くなり、劣化が早まることがあります。</string>
+    <string name="display_sunlight_summary">自動調節の明るさとHDR動画が通常の最大値を超えることがあります。電力消費が増えます。</string>
+    <string name="display_heat_dimming_summary">本体が熱くなるにつれて、最大輝度を段階的に下げます。オフの場合、本体がより熱くなることがあります。</string>
+    <string name="power_off_alarm_summary">電源がオフの場合、次のアラームの2分前に電源が入ります</string>
+    <string name="display_heat_hbm_title">高温時に高輝度を制限</string>
+    <string name="thermal_cool">クール</string>
+    <string name="thermal_performance">パフォーマンス</string>
+    <string name="power_off_alarm_title">アラーム用に電源を入れる</string>
+    <string name="display_heat_dimming_title">高温時に画面を暗くする</string>
+    <string name="display_sunlight_title">日光の下で輝度をさらに上げる</string>
 </resources>

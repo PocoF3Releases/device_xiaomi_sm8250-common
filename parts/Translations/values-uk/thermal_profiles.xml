@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Швидкі ядра призупиняються</string>
     <string name="thermal_hot_confirm_title">Використовувати профіль «%1$s»?</string>
     <string name="thermal_hot_confirm_summary">Із цим профілем телефон нагрівається значно сильніше, перш ніж знизити швидкість. Він діє, поки відкрито цей додаток:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Рано сповільнюється й повільніше заряджається, коли теплий, щоб не нагріватися.</string>
+    <string name="thermal_temperature_note">Усі температури — це температура телефона, показана вище: оцінка нагрівання поверхні за даними семи датчиків на платі й акумуляторі. Чип усередині значно гарячіший.</string>
 </resources>

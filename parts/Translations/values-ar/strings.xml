@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">روك</string>
     <string name="misound_headset_title">نوع السماعة</string>
     <string name="misound_preset_title">إعداد</string>
+    <string name="display_heat_dimming_summary">يخفّض أقصى سطوع تدريجيًا كلما ازدادت حرارة الهاتف. عند إيقافه، قد ترتفع حرارة الهاتف أكثر.</string>
+    <string name="display_heat_dimming_title">تعتيم الشاشة عند السخونة</string>
+    <string name="display_heat_hbm_summary">يوقف وضع السطوع العالي بدءًا من 40°C تقريبًا. عند إيقافه، قد تسخن الشاشة كثيرًا وتتقادم أسرع.</string>
+    <string name="display_heat_hbm_title">تقييد السطوع العالي عند السخونة</string>
+    <string name="display_sunlight_summary">يمكن للسطوع التلقائي وفيديو HDR تجاوز الحد الأقصى العادي. يستهلك طاقة أكبر.</string>
+    <string name="display_sunlight_title">سطوع إضافي تحت الشمس</string>
+    <string name="power_off_alarm_summary">إذا كان الهاتف مطفأً، يبدأ التشغيل قبل المنبّه التالي بمقدار 2 دقيقة</string>
+    <string name="power_off_alarm_title">التشغيل من أجل المنبّهات</string>
+    <string name="thermal_cool">بارد</string>
+    <string name="thermal_performance">الأداء</string>
 </resources>

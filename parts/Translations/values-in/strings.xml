@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Jenis headset</string>
     <string name="misound_preset_title">Prasetel</string>
+    <string name="display_heat_hbm_summary">Menonaktifkan mode kecerahan tinggi mulai sekitar 40°C. Jika setelan ini nonaktif, layar bisa menjadi sangat panas dan lebih cepat menua.</string>
+    <string name="display_sunlight_summary">Kecerahan otomatis dan video HDR dapat melampaui maksimum normal. Memakai lebih banyak daya.</string>
+    <string name="display_heat_dimming_summary">Menurunkan kecerahan tertinggi sedikit demi sedikit saat ponsel memanas. Jika nonaktif, ponsel bisa menjadi lebih panas.</string>
+    <string name="power_off_alarm_summary">Jika ponsel mati, ponsel akan menyala 2 menit sebelum alarm berikutnya</string>
+    <string name="display_heat_hbm_title">Batasi kecerahan tinggi saat panas</string>
+    <string name="thermal_cool">Sejuk</string>
+    <string name="thermal_performance">Performa</string>
+    <string name="power_off_alarm_title">Nyalakan untuk alarm</string>
+    <string name="display_heat_dimming_title">Redupkan layar saat panas</string>
+    <string name="display_sunlight_title">Kecerahan ekstra di bawah matahari</string>
 </resources>

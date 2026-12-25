@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rok</string>
     <string name="misound_headset_title">Lloji i kufjeve</string>
     <string name="misound_preset_title">Paracilëso</string>
+    <string name="display_heat_dimming_summary">Ul gradualisht ndriçimin maksimal ndërsa telefoni nxehet. Nëse është joaktiv, telefoni mund të nxehet më shumë.</string>
+    <string name="display_heat_dimming_title">Errëso ekranin kur nxehet</string>
+    <string name="display_heat_hbm_summary">Çaktivizon modalitetin e ndriçimit të lartë nga rreth 40°C. Nëse është joaktiv, ekrani mund të nxehet shumë dhe të vjetrohet më shpejt.</string>
+    <string name="display_heat_hbm_title">Kufizo ndriçimin e lartë kur nxehet</string>
+    <string name="display_sunlight_summary">Ndriçimi automatik dhe videot HDR mund të kalojnë maksimumin normal. Përdor më shumë energji.</string>
+    <string name="display_sunlight_title">Ndriçim shtesë në diell</string>
+    <string name="power_off_alarm_summary">Nëse telefoni është i fikur, ai ndizet 2 minuta para alarmit tuaj të ardhshëm</string>
+    <string name="power_off_alarm_title">Ndizu për alarmet</string>
+    <string name="thermal_cool">I freskët</string>
+    <string name="thermal_performance">Performanca</string>
 </resources>

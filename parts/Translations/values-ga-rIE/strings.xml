@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Socruithe gléis</string>
+    <string name="display_heat_hbm_summary">Casann sé an mód ardghile as ó thart ar 40°C. Má tá sé as, is féidir leis an scáileán éirí an-te agus dul in aois níos tapúla.</string>
+    <string name="display_sunlight_summary">Is féidir leis an ngile uathoibríoch agus le físeáin HDR dul thar an ngnáthuasmhéid. Úsáideann sé níos mó cumhachta.</string>
+    <string name="display_heat_dimming_summary">Íslíonn sé an ghile uasta céim ar chéim de réir mar a théann an fón. Má tá sé as, is féidir leis an bhfón éirí níos teo.</string>
+    <string name="power_off_alarm_summary">Má tá an fón múchta, dúisíonn sé 2 nóiméad roimh do chéad aláram eile</string>
+    <string name="display_heat_hbm_title">Teorannaigh ardghile nuair atá sé te</string>
+    <string name="thermal_cool">Fionnuar</string>
+    <string name="thermal_performance">Feidhmíocht</string>
+    <string name="power_off_alarm_title">Cas air le haghaidh aláram</string>
+    <string name="display_heat_dimming_title">Maolaigh an scáileán nuair atá sé te</string>
+    <string name="display_sunlight_title">Gile bhreise faoi sholas na gréine</string>
 </resources>

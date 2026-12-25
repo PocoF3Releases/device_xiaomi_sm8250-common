@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">راک</string>
     <string name="misound_headset_title">ہیڈسیٹ کی قسم</string>
     <string name="misound_preset_title">پری سیٹ</string>
+    <string name="display_heat_hbm_summary">تقریباً 40°C درجہ حرارت ہونے پر زیادہ چمک موڈ بند کر دیتا ہے۔ اگر یہ آف ہو تو اسکرین بہت گرم ہو سکتی ہے اور جلد پرانی ہو سکتی ہے۔</string>
+    <string name="display_sunlight_summary">خودکار چمک اور HDR ویڈیو عام زیادہ سے زیادہ حد سے اوپر جا سکتی ہیں۔ زیادہ بیٹری استعمال ہوتی ہے۔</string>
+    <string name="display_heat_dimming_summary">فون کے گرم ہونے پر زیادہ سے زیادہ چمک کو مرحلہ وار کم کرتا ہے۔ اگر یہ آف ہو تو فون زیادہ گرم ہو سکتا ہے۔</string>
+    <string name="power_off_alarm_summary">اگر فون بند ہو تو یہ آپ کے اگلے الارم سے 2 منٹ پہلے آن ہو جاتا ہے</string>
+    <string name="display_heat_hbm_title">گرم ہونے پر زیادہ چمک محدود کریں</string>
+    <string name="thermal_cool">ٹھنڈا</string>
+    <string name="thermal_performance">کارکردگی</string>
+    <string name="power_off_alarm_title">الارم کے لیے آن ہوں</string>
+    <string name="display_heat_dimming_title">گرم ہونے پر اسکرین مدھم کریں</string>
+    <string name="display_sunlight_title">دھوپ میں اضافی چمک</string>
 </resources>

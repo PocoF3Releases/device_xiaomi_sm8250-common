@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">高速核心暫停運作</string>
     <string name="thermal_hot_confirm_title">要使用「%1$s」嗎？</string>
     <string name="thermal_hot_confirm_summary">使用此設定檔時，手機會在溫度高出許多時才降速。開啟以下應用程式時會使用此設定檔：\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">您的選擇</string>
+    <string name="thermal_apps_calls">這些應用程式在自己通話期間會使用通話設定檔。使用開關即可新增或移除應用程式。</string>
+    <string name="thermal_app_recognized">已自動辨識</string>
+    <string name="thermal_situation_home">主畫面</string>
+    <string name="thermal_situation_camera">相機和視像通話</string>
+    <string name="thermal_about_cool">及早降速，溫熱時減慢充電，以保持清涼。</string>
+    <string name="thermal_apps_games">這些應用程式在畫面上顯示時會使用遊戲設定檔。新遊戲會自動加入。</string>
+    <string name="thermal_recent_title">最近套用</string>
+    <string name="thermal_app_own_profile">使用自己的設定檔：%1$s</string>
+    <string name="thermal_apps_title">應用程式</string>
+    <string name="thermal_temperature_note">所有溫度均指上方顯示的手機溫度：根據主機板和電池上的七個感應器，估算機身表面的熱度。內部晶片的溫度高得多。</string>
+    <string name="thermal_automatic_paused">已暫停，因為下方的系統設定檔適用於所有應用程式。選擇「平衡」即可使用自動設定檔。</string>
+    <string name="thermal_apps_camera">這些應用程式在使用相機時會使用相機設定檔。使用開關即可新增或移除應用程式。</string>
+    <string name="thermal_situation_calls">通話</string>
+    <string name="thermal_situation_games">遊戲</string>
+    <string name="thermal_apps_home">這些啟動器會使用主畫面設定檔。</string>
 </resources>

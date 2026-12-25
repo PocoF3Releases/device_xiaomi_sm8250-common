@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Vinnige kerne word onderbreek</string>
     <string name="thermal_hot_confirm_title">Gebruik “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Hierdie profiel laat die foon baie warmer word voordat dit stadiger raak. Dit word gebruik terwyl hierdie toepassing oop is:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Raak vroeg stadiger en laai stadiger terwyl dit warm is, om koel te bly.</string>
+    <string name="thermal_temperature_note">Alle temperature is die foontemperatuur wat hierbo gewys word: ’n skatting van hoe warm die oppervlak is, van sewe sensors op die bord en die battery. Die skyfie binne-in is baie warmer.</string>
+    <string name="thermal_app_own_profile">Gebruik sy eie profiel: %1$s</string>
+    <string name="thermal_app_recognized">Outomaties herken</string>
+    <string name="thermal_app_your_choice">Jou keuse</string>
+    <string name="thermal_apps_calls">Hierdie toepassings kry die oproepprofiel tydens hul eie oproepe. Gebruik die skakelaars om toepassings by te voeg of te verwyder.</string>
+    <string name="thermal_apps_camera">Hierdie toepassings kry die kameraprofiel terwyl hulle die kamera gebruik. Gebruik die skakelaars om toepassings by te voeg of te verwyder.</string>
+    <string name="thermal_apps_games">Hierdie toepassings kry die profiel vir speletjies terwyl jy hulle kan sien. Nuwe speletjies word outomaties bygevoeg.</string>
+    <string name="thermal_apps_home">Hierdie lanseerders kry die profiel vir die tuisskerm.</string>
+    <string name="thermal_apps_title">Toepassings</string>
+    <string name="thermal_automatic_paused">Gepouseer, omdat die stelselprofiel hieronder op alle toepassings van toepassing is. Kies Gebalanseerd om outomatiese profiele te gebruik.</string>
+    <string name="thermal_recent_title">Onlangs toegepas</string>
+    <string name="thermal_situation_calls">Oproepe</string>
+    <string name="thermal_situation_camera">Kamera en video-oproepe</string>
+    <string name="thermal_situation_games">Speletjies</string>
+    <string name="thermal_situation_home">Tuisskerm</string>
 </resources>

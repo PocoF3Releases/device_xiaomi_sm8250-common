@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Snabba kärnor pausas</string>
     <string name="thermal_hot_confirm_title">Vill du använda ”%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Med den här profilen kan telefonen bli mycket varmare innan den saktar ned. Den används medan den här appen är öppen:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Saktar ned tidigt och laddar långsammare när den är varm, för att hålla sig sval.</string>
+    <string name="thermal_temperature_note">Alla temperaturer är telefonens temperatur som visas ovan: en uppskattning av hur varm ytan är, från sju sensorer på kretskortet och batteriet. Chipet inuti är mycket varmare.</string>
 </resources>

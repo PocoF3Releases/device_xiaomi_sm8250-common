@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Бързите ядра спират временно</string>
     <string name="thermal_hot_confirm_title">Да се използва ли профилът „%1$s“?</string>
     <string name="thermal_hot_confirm_summary">С този профил телефонът се нагрява много повече, преди да се забави. Използва се, докато това приложение е отворено:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Забавя се рано и зарежда по-бавно, докато е топъл, за да остане хладен.</string>
+    <string name="thermal_temperature_note">Всички температури са температурата на телефона, показана по-горе: приблизителна оценка колко топла е повърхността въз основа на седем сензора на платката и батерията. Чипът вътре е много по-горещ.</string>
+    <string name="thermal_app_own_profile">Използва собствен профил: %1$s</string>
+    <string name="thermal_app_recognized">Разпознато автоматично</string>
+    <string name="thermal_app_your_choice">Ваш избор</string>
+    <string name="thermal_apps_calls">Тези приложения получават профила за разговори по време на своите разговори. Използвайте превключвателите, за да добавяте или премахвате приложения.</string>
+    <string name="thermal_apps_camera">Тези приложения получават профила за камерата, докато я използват. Използвайте превключвателите, за да добавяте или премахвате приложения.</string>
+    <string name="thermal_apps_games">Тези приложения получават профила за игри, докато ги виждате на екрана. Новите игри се добавят автоматично.</string>
+    <string name="thermal_apps_home">Тези стартови панели получават профила за началния екран.</string>
+    <string name="thermal_apps_title">Приложения</string>
+    <string name="thermal_automatic_paused">На пауза, защото системният профил по-долу се прилага за всички приложения. Изберете „Балансиран“, за да използвате автоматичните профили.</string>
+    <string name="thermal_recent_title">Наскоро приложени</string>
+    <string name="thermal_situation_calls">Разговори</string>
+    <string name="thermal_situation_camera">Камера и видеоразговори</string>
+    <string name="thermal_situation_games">Игри</string>
+    <string name="thermal_situation_home">Начален екран</string>
 </resources>

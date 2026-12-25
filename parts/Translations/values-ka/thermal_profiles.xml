@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">სწრაფი ბირთვები დროებით ჩერდება</string>
     <string name="thermal_hot_confirm_title">გსურთ „%1$s“ პროფილის გამოყენება?</string>
     <string name="thermal_hot_confirm_summary">ეს პროფილი ტელეფონს შენელებამდე გაცილებით მეტად გაცხელების საშუალებას აძლევს. ის გამოიყენება, როცა ეს აპი გახსნილია:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">ადრე ნელდება და გათბობისას უფრო ნელა იტენება, რომ გრილი დარჩეს.</string>
+    <string name="thermal_temperature_note">ყველა ტემპერატურა ზემოთ ნაჩვენები ტელეფონის ტემპერატურაა: ზედაპირის სითბოს შეფასება დაფაზე და აკუმულატორზე განთავსებული შვიდი სენსორის მიხედვით. შიგნით ჩიპი გაცილებით ცხელია.</string>
+    <string name="thermal_app_own_profile">იყენებს საკუთარ პროფილს: %1$s</string>
+    <string name="thermal_app_recognized">ავტომატურად ამოცნობილი</string>
+    <string name="thermal_app_your_choice">თქვენი არჩევანი</string>
+    <string name="thermal_apps_calls">ეს აპები საკუთარი ზარების დროს ზარების პროფილს იღებს. აპების დასამატებლად ან ამოსაშლელად გამოიყენეთ გადამრთველები.</string>
+    <string name="thermal_apps_camera">ეს აპები კამერის გამოყენებისას კამერის პროფილს იღებს. აპების დასამატებლად ან ამოსაშლელად გამოიყენეთ გადამრთველები.</string>
+    <string name="thermal_apps_games">ეს აპები თამაშების პროფილს იღებს, სანამ ეკრანზე ხედავთ. ახალი თამაშები ავტომატურად ემატება.</string>
+    <string name="thermal_apps_home">ეს ლაუნჩერები მთავარი ეკრანის პროფილს იღებს.</string>
+    <string name="thermal_apps_title">აპები</string>
+    <string name="thermal_automatic_paused">შეჩერებულია, რადგან ქვემოთ მითითებული სისტემის პროფილი ყველა აპზე ვრცელდება. ავტომატური პროფილების გამოსაყენებლად აირჩიეთ „დაბალანსებული“.</string>
+    <string name="thermal_recent_title">ბოლოს გამოყენებული</string>
+    <string name="thermal_situation_calls">ზარები</string>
+    <string name="thermal_situation_camera">კამერა და ვიდეოზარები</string>
+    <string name="thermal_situation_games">თამაშები</string>
+    <string name="thermal_situation_home">მთავარი ეკრანი</string>
 </resources>

@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Рок</string>
     <string name="misound_headset_title">Тып гарнітуры</string>
     <string name="misound_preset_title">Прасэт</string>
+    <string name="display_heat_hbm_summary">Выключае рэжым высокай яркасці прыкладна з 40°C. Калі выключана, экран можа моцна награвацца і хутчэй старэць.</string>
+    <string name="display_sunlight_summary">Аўтаматычная яркасць і HDR-відэа могуць перавышаць звычайны максімум. Выкарыстоўваецца больш энергіі.</string>
+    <string name="display_heat_dimming_summary">Паступова зніжае найбольшую яркасць, калі тэлефон награваецца. Калі выключана, тэлефон можа нагрэцца мацней.</string>
+    <string name="power_off_alarm_summary">Калі тэлефон выключаны, ён уключыцца за 2 хвіліны да наступнага будзільніка</string>
+    <string name="display_heat_hbm_title">Абмяжоўваць высокую яркасць пры награванні</string>
+    <string name="thermal_cool">Халодны</string>
+    <string name="thermal_performance">Прадукцыйнасць</string>
+    <string name="power_off_alarm_title">Уключацца для будзільнікаў</string>
+    <string name="display_heat_dimming_title">Зацямняць экран пры награванні</string>
+    <string name="display_sunlight_title">Дадатковая яркасць на сонцы</string>
 </resources>

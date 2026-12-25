@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">ស្នូលលឿនផ្អាកដំណើរការ</string>
     <string name="thermal_hot_confirm_title">ប្រើ “%1$s” ឬ?</string>
     <string name="thermal_hot_confirm_summary">ប្រវត្តិរូបនេះទុកឱ្យទូរសព្ទក្ដៅខ្លាំងជាងមុន ទើបបន្ថយល្បឿន។ វាត្រូវបានប្រើនៅពេលកម្មវិធីនេះបើក៖\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">បន្ថយល្បឿនឆាប់ និងសាកថ្មយឺតជាងមុននៅពេលក្ដៅ ដើម្បីកុំឱ្យក្ដៅ។</string>
+    <string name="thermal_temperature_note">សីតុណ្ហភាពទាំងអស់គឺជាសីតុណ្ហភាពទូរសព្ទដែលបង្ហាញខាងលើ៖ ការប៉ាន់ស្មានកម្ដៅផ្ទៃខាងក្រៅ ពីសេនស័រចំនួនប្រាំពីរនៅលើបន្ទះសៀគ្វី និងថ្ម។ បន្ទះឈីបខាងក្នុងក្ដៅជាងនេះឆ្ងាយ។</string>
+    <string name="thermal_app_own_profile">ប្រើប្រវត្តិរូបផ្ទាល់ខ្លួន៖ %1$s</string>
+    <string name="thermal_app_recognized">បានសម្គាល់ដោយស្វ័យប្រវត្តិ</string>
+    <string name="thermal_app_your_choice">ជម្រើសរបស់អ្នក</string>
+    <string name="thermal_apps_calls">កម្មវិធីទាំងនេះទទួលបានប្រវត្តិរូបការហៅ ក្នុងអំឡុងការហៅរបស់វា។ ប្រើប៊ូតុងបិទបើក ដើម្បីបន្ថែម ឬដកកម្មវិធី។</string>
+    <string name="thermal_apps_camera">កម្មវិធីទាំងនេះទទួលបានប្រវត្តិរូបកាមេរ៉ា នៅពេលវាប្រើកាមេរ៉ា។ ប្រើប៊ូតុងបិទបើក ដើម្បីបន្ថែម ឬដកកម្មវិធី។</string>
+    <string name="thermal_apps_games">កម្មវិធីទាំងនេះទទួលបានប្រវត្តិរូបសម្រាប់ហ្គេម នៅពេលអ្នកអាចមើលឃើញវា។ ហ្គេមថ្មីត្រូវបានបន្ថែមដោយស្វ័យប្រវត្តិ។</string>
+    <string name="thermal_apps_home">កម្មវិធីចាប់ផ្ដើមទាំងនេះទទួលបានប្រវត្តិរូបសម្រាប់អេក្រង់ដើម។</string>
+    <string name="thermal_apps_title">កម្មវិធី</string>
+    <string name="thermal_automatic_paused">បានផ្អាក ព្រោះប្រវត្តិរូបប្រព័ន្ធខាងក្រោមអនុវត្តចំពោះកម្មវិធីទាំងអស់។ ជ្រើសរើស “មានតុល្យភាព” ដើម្បីប្រើកម្រងស្វ័យប្រវត្តិ។</string>
+    <string name="thermal_recent_title">បានអនុវត្តថ្មីៗ</string>
+    <string name="thermal_situation_calls">ការហៅទូរសព្ទ</string>
+    <string name="thermal_situation_camera">កាមេរ៉ា និងការហៅជាវីដេអូ</string>
+    <string name="thermal_situation_games">ហ្គេម</string>
+    <string name="thermal_situation_home">អេក្រង់ដើម</string>
 </resources>

@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">വേഗതയുള്ള കോറുകൾ അൽപ്പനേരം നിർത്തും</string>
     <string name="thermal_hot_confirm_title">“%1$s” ഉപയോഗിക്കണോ?</string>
     <string name="thermal_hot_confirm_summary">ഈ പ്രൊഫൈലിൽ വേഗത കുറയുന്നതിന് മുമ്പ് ഫോൺ വളരെ കൂടുതൽ ചൂടായേക്കാം. ഈ ആപ്പ് തുറന്നിരിക്കുമ്പോൾ ഇത് ഉപയോഗിക്കും:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">നിങ്ങളുടെ തിരഞ്ഞെടുപ്പ്</string>
+    <string name="thermal_apps_calls">ഈ ആപ്പുകൾക്ക് അവയുടെ സ്വന്തം കോളുകൾക്കിടെ കോൾ പ്രൊഫൈൽ ലഭിക്കും. ആപ്പുകൾ ചേർക്കാനോ നീക്കം ചെയ്യാനോ സ്വിച്ചുകൾ ഉപയോഗിക്കുക.</string>
+    <string name="thermal_app_recognized">സ്വയമേവ തിരിച്ചറിഞ്ഞു</string>
+    <string name="thermal_situation_home">ഹോം സ്‌ക്രീൻ</string>
+    <string name="thermal_situation_camera">ക്യാമറയും വീഡിയോ കോളുകളും</string>
+    <string name="thermal_about_cool">തണുപ്പ് നിലനിർത്താൻ നേരത്തെ തന്നെ വേഗത കുറയ്ക്കുകയും ചൂടുള്ളപ്പോൾ പതുക്കെ ചാർജ് ചെയ്യുകയും ചെയ്യുന്നു.</string>
+    <string name="thermal_apps_games">ഈ ആപ്പുകൾ നിങ്ങൾക്ക് കാണാനാകുന്ന സമയത്ത് അവയ്ക്ക് ഗെയിമുകൾക്കുള്ള പ്രൊഫൈൽ ലഭിക്കും. പുതിയ ഗെയിമുകൾ സ്വയമേവ ചേർക്കും.</string>
+    <string name="thermal_recent_title">അടുത്തിടെ പ്രയോഗിച്ചവ</string>
+    <string name="thermal_app_own_profile">സ്വന്തം പ്രൊഫൈൽ ഉപയോഗിക്കുന്നു: %1$s</string>
+    <string name="thermal_apps_title">ആപ്പുകൾ</string>
+    <string name="thermal_temperature_note">എല്ലാ താപനിലകളും മുകളിൽ കാണിച്ചിരിക്കുന്ന ഫോൺ താപനിലയാണ്: ബോർഡിലെയും ബാറ്ററിയിലെയും ഏഴ് സെൻസറുകളിൽ നിന്ന്, പ്രതലം എത്ര ചൂടാണെന്നതിന്റെ ഏകദേശ കണക്ക്. ഉള്ളിലെ ചിപ്പ് അതിലും വളരെ ചൂടാണ്.</string>
+    <string name="thermal_automatic_paused">താൽക്കാലികമായി നിർത്തി, കാരണം താഴെയുള്ള സിസ്റ്റം പ്രൊഫൈൽ എല്ലാ ആപ്പുകൾക്കും ബാധകമാണ്. സ്വയമേവയുള്ള പ്രൊഫൈലുകൾ ഉപയോഗിക്കാൻ സമതുലിതം തിരഞ്ഞെടുക്കുക.</string>
+    <string name="thermal_apps_camera">ഈ ആപ്പുകൾ ക്യാമറ ഉപയോഗിക്കുമ്പോൾ അവയ്ക്ക് ക്യാമറ പ്രൊഫൈൽ ലഭിക്കും. ആപ്പുകൾ ചേർക്കാനോ നീക്കം ചെയ്യാനോ സ്വിച്ചുകൾ ഉപയോഗിക്കുക.</string>
+    <string name="thermal_situation_calls">കോളുകൾ</string>
+    <string name="thermal_situation_games">ഗെയിമുകൾ</string>
+    <string name="thermal_apps_home">ഈ ലോഞ്ചറുകൾക്ക് ഹോം സ്‌ക്രീനിനുള്ള പ്രൊഫൈൽ ലഭിക്കും.</string>
 </resources>

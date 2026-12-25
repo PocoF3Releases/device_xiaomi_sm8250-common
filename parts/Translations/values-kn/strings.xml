@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">ರಾಕ್</string>
     <string name="misound_headset_title">ಹೆಡ್ಸೆಟ್ ಪ್ರಕಾರ</string>
     <string name="misound_preset_title">ಪ್ರೀಸೆಟ್</string>
+    <string name="display_heat_hbm_summary">ಸುಮಾರು 40°C ನಿಂದ ಹೆಚ್ಚಿನ ಪ್ರಕಾಶಮಾನತೆ ಮೋಡ್ ಅನ್ನು ಆಫ್ ಮಾಡುತ್ತದೆ. ಇದು ಆಫ್ ಆಗಿದ್ದರೆ, ಸ್ಕ್ರೀನ್ ತುಂಬಾ ಬಿಸಿಯಾಗಬಹುದು ಮತ್ತು ಬೇಗ ಹಳೆಯದಾಗಬಹುದು.</string>
+    <string name="display_sunlight_summary">ಸ್ವಯಂಚಾಲಿತ ಪ್ರಕಾಶಮಾನ ಮತ್ತು HDR ವೀಡಿಯೊ ಸಾಮಾನ್ಯ ಗರಿಷ್ಠ ಮಿತಿಯನ್ನು ಮೀರಬಹುದು. ಹೆಚ್ಚು ವಿದ್ಯುತ್ ಬಳಸುತ್ತದೆ.</string>
+    <string name="display_heat_dimming_summary">ಫೋನ್ ಬಿಸಿಯಾದಂತೆ ಗರಿಷ್ಠ ಪ್ರಕಾಶಮಾನವನ್ನು ಹಂತ ಹಂತವಾಗಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ. ಇದು ಆಫ್ ಆಗಿದ್ದರೆ, ಫೋನ್ ಹೆಚ್ಚು ಬಿಸಿಯಾಗಬಹುದು.</string>
+    <string name="power_off_alarm_summary">ಫೋನ್ ಆಫ್ ಆಗಿದ್ದರೆ, ನಿಮ್ಮ ಮುಂದಿನ ಅಲಾರಾಂಗಿಂತ 2 ನಿಮಿಷ ಮೊದಲು ಅದು ಆನ್ ಆಗುತ್ತದೆ</string>
+    <string name="display_heat_hbm_title">ಬಿಸಿಯಾದಾಗ ಹೆಚ್ಚಿನ ಪ್ರಕಾಶಮಾನತೆ ಮಿತಿಗೊಳಿಸಿ</string>
+    <string name="thermal_cool">ತಂಪು</string>
+    <string name="thermal_performance">ಕಾರ್ಯಕ್ಷಮತೆ</string>
+    <string name="power_off_alarm_title">ಅಲಾರಾಂಗಳಿಗಾಗಿ ಆನ್ ಆಗಿ</string>
+    <string name="display_heat_dimming_title">ಬಿಸಿಯಾದಾಗ ಸ್ಕ್ರೀನ್ ಮಂದಗೊಳಿಸಿ</string>
+    <string name="display_sunlight_title">ಬಿಸಿಲಿನಲ್ಲಿ ಹೆಚ್ಚುವರಿ ಪ್ರಕಾಶಮಾನ</string>
 </resources>

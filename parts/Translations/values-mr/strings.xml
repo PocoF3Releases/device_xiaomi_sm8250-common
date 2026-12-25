@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">रॉक</string>
     <string name="misound_headset_title">हेडसेट प्रकार</string>
     <string name="misound_preset_title">प्रिसेट</string>
+    <string name="display_heat_hbm_summary">सुमारे 40°C पासून उच्च ब्राइटनेस मोड बंद करते. हे बंद असल्यास स्क्रीन खूप गरम होऊन लवकर जुनी होऊ शकते.</string>
+    <string name="display_sunlight_summary">ऑटोमॅटिक ब्राइटनेस आणि HDR व्हिडिओ सामान्य कमाल मर्यादेपलीकडे जाऊ शकतात. अधिक बॅटरी वापरली जाते.</string>
+    <string name="display_heat_dimming_summary">फोन गरम होत जाताना कमाल ब्राइटनेस टप्प्याटप्प्याने कमी करते. हे बंद असल्यास फोन अधिक गरम होऊ शकतो.</string>
+    <string name="power_off_alarm_summary">फोन बंद असल्यास, तो पुढील अलार्मच्या 2 मिनिटे आधी सुरू होतो</string>
+    <string name="display_heat_hbm_title">गरम असताना उच्च ब्राइटनेस मर्यादित करा</string>
+    <string name="thermal_cool">थंड</string>
+    <string name="thermal_performance">परफॉर्मन्स</string>
+    <string name="power_off_alarm_title">अलार्मसाठी सुरू करा</string>
+    <string name="display_heat_dimming_title">गरम असताना स्क्रीन मंद करा</string>
+    <string name="display_sunlight_title">उन्हात अतिरिक्त ब्राइटनेस</string>
 </resources>

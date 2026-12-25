@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">คอร์ความเร็วสูงหยุดชั่วคราว</string>
     <string name="thermal_hot_confirm_title">ใช้ “%1$s” ไหม</string>
     <string name="thermal_hot_confirm_summary">โปรไฟล์นี้ปล่อยให้โทรศัพท์ร้อนขึ้นมากก่อนจะลดความเร็ว และจะใช้เมื่อเปิดแอปนี้อยู่:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">ลดความเร็วตั้งแต่เนิ่นๆ และชาร์จช้าลงขณะเครื่องอุ่น เพื่อไม่ให้ร้อน</string>
+    <string name="thermal_temperature_note">อุณหภูมิทั้งหมดคืออุณหภูมิโทรศัพท์ที่แสดงด้านบน ซึ่งเป็นค่าประมาณความร้อนของพื้นผิวเครื่องจากเซ็นเซอร์ 7 ตัวบนแผงวงจรและแบตเตอรี่ ชิปด้านในร้อนกว่านั้นมาก</string>
+    <string name="thermal_app_own_profile">ใช้โปรไฟล์ของตัวเอง: %1$s</string>
+    <string name="thermal_app_recognized">ตรวจพบโดยอัตโนมัติ</string>
+    <string name="thermal_app_your_choice">ตัวเลือกของคุณ</string>
+    <string name="thermal_apps_calls">แอปเหล่านี้จะใช้โปรไฟล์การโทรระหว่างการโทรของแอปเอง ใช้สวิตช์เพื่อเพิ่มหรือนำแอปออก</string>
+    <string name="thermal_apps_camera">แอปเหล่านี้จะใช้โปรไฟล์กล้องขณะใช้งานกล้อง ใช้สวิตช์เพื่อเพิ่มหรือนำแอปออก</string>
+    <string name="thermal_apps_games">แอปเหล่านี้จะใช้โปรไฟล์สำหรับเกมขณะที่แสดงอยู่บนหน้าจอ เกมใหม่จะถูกเพิ่มโดยอัตโนมัติ</string>
+    <string name="thermal_apps_home">ลอนเชอร์เหล่านี้จะใช้โปรไฟล์สำหรับหน้าจอหลัก</string>
+    <string name="thermal_apps_title">แอป</string>
+    <string name="thermal_automatic_paused">หยุดชั่วคราว เนื่องจากโปรไฟล์ระบบด้านล่างใช้กับทุกแอป เลือก “สมดุล” เพื่อใช้โปรไฟล์อัตโนมัติ</string>
+    <string name="thermal_recent_title">ใช้ล่าสุด</string>
+    <string name="thermal_situation_calls">การโทร</string>
+    <string name="thermal_situation_camera">กล้องและวิดีโอคอล</string>
+    <string name="thermal_situation_games">เกม</string>
+    <string name="thermal_situation_home">หน้าจอหลัก</string>
 </resources>

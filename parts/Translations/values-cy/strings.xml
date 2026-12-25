@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Gosodiadau dyfais</string>
+    <string name="display_heat_dimming_summary">Yn gostwng y disgleirdeb uchaf fesul cam wrth i’r ffôn gynhesu. Os yw wedi’i ddiffodd, gall y ffôn fynd yn boethach.</string>
+    <string name="display_heat_dimming_title">Pylu’r sgrin pan fydd yn boeth</string>
+    <string name="display_heat_hbm_summary">Yn diffodd modd disgleirdeb uchel o tua 40°C. Os yw wedi’i ddiffodd, gall y sgrin fynd yn boeth iawn a heneiddio’n gyflymach.</string>
+    <string name="display_heat_hbm_title">Cyfyngu disgleirdeb uchel pan fydd yn boeth</string>
+    <string name="display_sunlight_summary">Gall disgleirdeb awtomatig a fideo HDR fynd y tu hwnt i’r uchafswm arferol. Yn defnyddio mwy o bŵer.</string>
+    <string name="display_sunlight_title">Disgleirdeb ychwanegol yng ngolau’r haul</string>
+    <string name="power_off_alarm_summary">Os yw’r ffôn wedi’i ddiffodd, mae’n cychwyn 2 funud cyn eich larwm nesaf</string>
+    <string name="power_off_alarm_title">Troi ymlaen ar gyfer larymau</string>
+    <string name="thermal_cool">Oer</string>
+    <string name="thermal_performance">Perfformiad</string>
 </resources>

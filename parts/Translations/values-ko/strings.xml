@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">락</string>
     <string name="misound_headset_title">헤드셋 유형</string>
     <string name="misound_preset_title">프리셋</string>
+    <string name="display_heat_dimming_summary">휴대전화가 뜨거워질수록 최대 밝기를 단계적으로 낮춥니다. 끄면 휴대전화가 더 뜨거워질 수 있습니다.</string>
+    <string name="display_heat_dimming_title">뜨거울 때 화면 어둡게 하기</string>
+    <string name="display_heat_hbm_summary">약 40°C부터 고휘도 모드를 끕니다. 이 설정을 끄면 화면이 매우 뜨거워지고 더 빨리 노화될 수 있습니다.</string>
+    <string name="display_heat_hbm_title">뜨거울 때 고휘도 제한</string>
+    <string name="display_sunlight_summary">자동 밝기와 HDR 동영상이 일반 최대 밝기를 넘을 수 있습니다. 전력을 더 많이 사용합니다.</string>
+    <string name="display_sunlight_title">햇빛에서 추가 밝기</string>
+    <string name="power_off_alarm_summary">휴대전화가 꺼져 있으면 다음 알람 2분 전에 켜집니다</string>
+    <string name="power_off_alarm_title">알람 시 전원 켜기</string>
+    <string name="thermal_cool">저발열</string>
+    <string name="thermal_performance">성능</string>
 </resources>

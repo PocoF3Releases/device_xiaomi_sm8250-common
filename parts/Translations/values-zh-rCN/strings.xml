@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">摇滚</string>
     <string name="misound_headset_title">耳机类型</string>
     <string name="misound_preset_title">听感</string>
+    <string name="display_heat_dimming_summary">随着手机发热逐步降低最高亮度。如果关闭，手机温度可能会更高。</string>
+    <string name="display_heat_dimming_title">发热时调暗屏幕</string>
+    <string name="display_heat_hbm_summary">从约 40°C 起关闭高亮度模式。如果关闭此选项，屏幕可能变得很烫并加速老化。</string>
+    <string name="display_heat_hbm_title">发热时限制高亮度</string>
+    <string name="display_sunlight_summary">自动亮度和 HDR 视频可超过常规最高亮度。耗电更多。</string>
+    <string name="display_sunlight_title">阳光下额外提亮</string>
+    <string name="power_off_alarm_summary">如果手机已关机，会在下一个闹钟响起前 2 分钟开机</string>
+    <string name="power_off_alarm_title">为闹钟自动开机</string>
+    <string name="thermal_cool">凉爽</string>
+    <string name="thermal_performance">性能</string>
 </resources>

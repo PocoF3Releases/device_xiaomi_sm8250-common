@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Typ zestawu słuchawkowego</string>
     <string name="misound_preset_title">Profil</string>
+    <string name="display_heat_dimming_summary">Stopniowo obniża maksymalną jasność, gdy telefon się nagrzewa. Po wyłączeniu telefon może nagrzewać się mocniej.</string>
+    <string name="display_heat_dimming_title">Przyciemniaj ekran po nagrzaniu</string>
+    <string name="display_heat_hbm_summary">Wyłącza tryb wysokiej jasności od około 40°C. Po wyłączeniu tej opcji ekran może się mocno nagrzewać i szybciej starzeć.</string>
+    <string name="display_heat_hbm_title">Ogranicz wysoką jasność po nagrzaniu</string>
+    <string name="display_sunlight_summary">Jasność automatyczna i filmy HDR mogą przekroczyć zwykłe maksimum. Zużywa więcej energii.</string>
+    <string name="display_sunlight_title">Dodatkowa jasność w słońcu</string>
+    <string name="power_off_alarm_summary">Wyłączony telefon uruchomi się 2 minuty przed następnym alarmem</string>
+    <string name="power_off_alarm_title">Włączaj na alarmy</string>
+    <string name="thermal_cool">Chłodny</string>
+    <string name="thermal_performance">Wydajność</string>
 </resources>

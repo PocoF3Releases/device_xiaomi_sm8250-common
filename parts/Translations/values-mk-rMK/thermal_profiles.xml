@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Брзите јадра се паузираат</string>
     <string name="thermal_hot_confirm_title">Да се користи профилот „%1$s“?</string>
     <string name="thermal_hot_confirm_summary">Со овој профил телефонот се загрева многу повеќе пред да забави. Се користи додека е отворена апликацијава:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Рано забавува и побавно полни додека е топол, за да остане ладен.</string>
+    <string name="thermal_temperature_note">Сите температури се температурата на телефонот прикажана погоре: проценка колку е топла површината, од седум сензори на плочката и батеријата. Чипот внатре е многу пожежок.</string>
+    <string name="thermal_app_own_profile">Користи сопствен профил: %1$s</string>
+    <string name="thermal_app_recognized">Препознаено автоматски</string>
+    <string name="thermal_app_your_choice">Ваш избор</string>
+    <string name="thermal_apps_calls">Овие апликации го добиваат профилот за повици за време на своите повици. Користете ги прекинувачите за да додадете или отстраните апликации.</string>
+    <string name="thermal_apps_camera">Овие апликации го добиваат профилот за камера додека ја користат камерата. Користете ги прекинувачите за да додадете или отстраните апликации.</string>
+    <string name="thermal_apps_games">Овие апликации го добиваат профилот за игри додека ви се видливи. Новите игри се додаваат автоматски.</string>
+    <string name="thermal_apps_home">Овие стартери го добиваат профилот за почетниот екран.</string>
+    <string name="thermal_apps_title">Апликации</string>
+    <string name="thermal_automatic_paused">Паузирано, бидејќи системскиот профил подолу важи за сите апликации. Изберете „Балансирано“ за да користите автоматски профили.</string>
+    <string name="thermal_recent_title">Неодамна применето</string>
+    <string name="thermal_situation_calls">Повици</string>
+    <string name="thermal_situation_camera">Камера и видеоповици</string>
+    <string name="thermal_situation_games">Игри</string>
+    <string name="thermal_situation_home">Почетен екран</string>
 </resources>

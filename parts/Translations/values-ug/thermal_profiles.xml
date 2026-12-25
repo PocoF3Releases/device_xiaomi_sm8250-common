@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">تېز يادرولار ۋاقىتلىق توختايدۇ</string>
     <string name="thermal_hot_confirm_title">«%1$s» ئىشلىتىلسۇنمۇ؟</string>
     <string name="thermal_hot_confirm_summary">بۇ ئارخىپ تېلېفوننىڭ ئاستىلاشتىن بۇرۇن خېلىلا بەك قىزىشىغا يول قويىدۇ. ئۇ بۇ ئەپ ئوچۇق ۋاقىتتا ئىشلىتىلىدۇ:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">سىزنىڭ تاللىشىڭىز</string>
+    <string name="thermal_apps_calls">بۇ ئەپلەر ئۆزىنىڭ تېلېفونى جەريانىدا تېلېفون ئارخىپىغا ئېرىشىدۇ. ئەپ قوشۇش ياكى چىقىرىۋېتىش ئۈچۈن ئالماشتۇرغۇچلارنى ئىشلىتىڭ.</string>
+    <string name="thermal_app_recognized">ئاپتوماتىك تونۇلدى</string>
+    <string name="thermal_situation_home">باش ئېكران</string>
+    <string name="thermal_situation_camera">كامېرا ۋە سىنلىق تېلېفون</string>
+    <string name="thermal_about_cool">سالقىن تۇرۇش ئۈچۈن سۈرئەتنى بالدۇر تۆۋەنلىتىدۇ ۋە ئىسسىق ۋاقىتتا توكنى ئاستا قاچىلايدۇ.</string>
+    <string name="thermal_apps_games">بۇ ئەپلەر كۆرۈنۈپ تۇرغان ۋاقىتتا ئويۇن ئارخىپىغا ئېرىشىدۇ. يېڭى ئويۇنلار ئاپتوماتىك قوشۇلىدۇ.</string>
+    <string name="thermal_recent_title">يېقىندا قوللىنىلغان</string>
+    <string name="thermal_app_own_profile">ئۆزىنىڭ ئارخىپىنى ئىشلىتىدۇ: %1$s</string>
+    <string name="thermal_apps_title">ئەپلەر</string>
+    <string name="thermal_temperature_note">بارلىق تېمپېراتۇرا يۇقىرىدا كۆرسىتىلگەن تېلېفون تېمپېراتۇرىسىدۇر: ئاساسىي تاختا ۋە باتارېيەدىكى يەتتە سېزىمچىدىن ھېسابلانغان، يۈزىنىڭ قانچىلىك ئىسسىقلىقى توغرىسىدىكى مۆلچەر. ئىچىدىكى ئۆزەك بۇنىڭدىن كۆپ قىزىق.</string>
+    <string name="thermal_automatic_paused">توختىتىلدى، چۈنكى تۆۋەندىكى سىستېما ئارخىپى بارلىق ئەپلەرگە قوللىنىلىدۇ. ئاپتوماتىك سەپلىمىلەرنى ئىشلىتىش ئۈچۈن تەڭپۇڭنى تاللاڭ.</string>
+    <string name="thermal_apps_camera">بۇ ئەپلەر كامېرا ئىشلەتكەن ۋاقىتتا كامېرا ئارخىپىغا ئېرىشىدۇ. ئەپ قوشۇش ياكى چىقىرىۋېتىش ئۈچۈن ئالماشتۇرغۇچلارنى ئىشلىتىڭ.</string>
+    <string name="thermal_situation_calls">تېلېفون</string>
+    <string name="thermal_situation_games">ئويۇنلار</string>
+    <string name="thermal_apps_home">بۇ قوزغاتقۇچلار باش ئېكران ئارخىپىغا ئېرىشىدۇ.</string>
 </resources>

@@ -11,4 +11,14 @@
     <string name="misound_preset_rock">Рок</string>
     <string name="misound_headset_title">Гарнитура түрі</string>
     <string name="misound_preset_title">Алдын ала орнатылған баптаулар</string>
+    <string name="display_heat_hbm_summary">Шамамен 40°C-тан бастап жоғары жарықтық режимін өшіреді. Өшірулі болса, экран қатты қызып, тезірек тозуы мүмкін.</string>
+    <string name="display_sunlight_summary">Автоматты жарықтық пен HDR бейне қалыпты максимумнан асуы мүмкін. Қуатты көбірек тұтынады.</string>
+    <string name="display_heat_dimming_summary">Телефон қызған сайын ең жоғары жарықтықты біртіндеп төмендетеді. Өшірулі болса, телефон қаттырақ қызуы мүмкін.</string>
+    <string name="power_off_alarm_summary">Телефон өшірулі болса, келесі оятқыштан 2 минут бұрын қосылады</string>
+    <string name="display_heat_hbm_title">Қызғанда жоғары жарықтықты шектеу</string>
+    <string name="thermal_cool">Салқын</string>
+    <string name="thermal_performance">Өнімділік</string>
+    <string name="power_off_alarm_title">Оятқыш үшін қосылу</string>
+    <string name="display_heat_dimming_title">Қызғанда экранды күңгірттеу</string>
+    <string name="display_sunlight_title">Күн астында қосымша жарықтық</string>
 </resources>

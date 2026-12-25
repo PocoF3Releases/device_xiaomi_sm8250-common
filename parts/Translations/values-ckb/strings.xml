@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">ڕێکخستنەکانی ئامێر</string>
+    <string name="display_heat_dimming_summary">کاتێک مۆبایلەکە گەرم دەبێت، هەنگاو بە هەنگاو بەرزترین ڕووناکی کەم دەکاتەوە. ئەگەر کوژابێتەوە، مۆبایلەکە دەکرێت گەرمتر ببێت.</string>
+    <string name="display_heat_dimming_title">کەمکردنەوەی ڕووناکی شاشە لە کاتی گەرمبووندا</string>
+    <string name="display_heat_hbm_summary">دۆخی ڕووناکی بەرز لە نزیکەی 40°C بەرەو سەرەوە دەکوژێنێتەوە. ئەگەر کوژابێتەوە، شاشەکە دەکرێت زۆر گەرم ببێت و زووتر کۆن ببێت.</string>
+    <string name="display_heat_hbm_title">سنووردارکردنی ڕووناکی بەرز لە کاتی گەرمبووندا</string>
+    <string name="display_sunlight_summary">ڕووناکی خۆکار و ڤیدیۆی HDR دەتوانن لە بەرزترین ئاستی ئاسایی تێپەڕن. وزەی زیاتر بەکاردەهێنێت.</string>
+    <string name="display_sunlight_title">ڕووناکی زیادە لەژێر تیشکی خۆردا</string>
+    <string name="power_off_alarm_summary">ئەگەر مۆبایلەکە کوژابێتەوە، 2 خولەک پێش زەنگی داهاتووت دادەگیرسێت</string>
+    <string name="power_off_alarm_title">داگیرسان بۆ زەنگەکان</string>
+    <string name="thermal_cool">سارد</string>
+    <string name="thermal_performance">کارایی</string>
 </resources>

@@ -42,4 +42,6 @@
     <string name="thermal_effect_cores">Các lõi nhanh tạm ngừng</string>
     <string name="thermal_hot_confirm_title">Dùng “%1$s”?</string>
     <string name="thermal_hot_confirm_summary">Cấu hình này để điện thoại nóng hơn nhiều rồi mới giảm tốc. Cấu hình được dùng khi ứng dụng này đang mở:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Giảm tốc sớm và sạc chậm hơn khi máy ấm, để luôn mát.</string>
+    <string name="thermal_temperature_note">Mọi nhiệt độ đều là nhiệt độ điện thoại hiển thị ở trên: ước tính bề mặt ấm đến mức nào, dựa trên bảy cảm biến trên bo mạch và pin. Con chip bên trong nóng hơn nhiều.</string>
 </resources>

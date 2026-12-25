@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">هسته‌های سریع موقتاً متوقف می‌شوند</string>
     <string name="thermal_hot_confirm_title">از «%1$s» استفاده شود؟</string>
     <string name="thermal_hot_confirm_summary">این نمایه اجازه می‌دهد تلفن پیش از کاهش سرعت بسیار داغ‌تر شود. وقتی این برنامه باز است از آن استفاده می‌شود:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">زود سرعت را کم می‌کند و هنگام گرمی آهسته‌تر شارژ می‌کند تا خنک بماند.</string>
+    <string name="thermal_temperature_note">همهٔ دماها همان دمای تلفن در بالا هستند: برآوردی از گرمای سطح، بر اساس هفت حسگر روی برد و باتری. تراشهٔ داخلی بسیار داغ‌تر است.</string>
+    <string name="thermal_app_own_profile">از نمایهٔ خودش استفاده می‌کند: %1$s</string>
+    <string name="thermal_app_recognized">خودکار شناسایی شده</string>
+    <string name="thermal_app_your_choice">انتخاب شما</string>
+    <string name="thermal_apps_calls">این برنامه‌ها هنگام تماس‌های خودشان نمایهٔ تماس می‌گیرند. با کلیدها برنامه اضافه یا حذف کنید.</string>
+    <string name="thermal_apps_camera">این برنامه‌ها هنگام استفاده از دوربین نمایهٔ دوربین می‌گیرند. با کلیدها برنامه اضافه یا حذف کنید.</string>
+    <string name="thermal_apps_games">این برنامه‌ها تا وقتی آن‌ها را می‌بینید نمایهٔ بازی می‌گیرند. بازی‌های جدید خودکار اضافه می‌شوند.</string>
+    <string name="thermal_apps_home">این راه‌اندازها نمایهٔ صفحهٔ اصلی را می‌گیرند.</string>
+    <string name="thermal_apps_title">برنامه‌ها</string>
+    <string name="thermal_automatic_paused">متوقف شده، چون نمایه سیستم در پایین برای همهٔ برنامه‌ها اعمال می‌شود. برای استفاده از نمایه‌های خودکار، «متعادل» را انتخاب کنید.</string>
+    <string name="thermal_recent_title">اخیراً اعمال‌شده</string>
+    <string name="thermal_situation_calls">تماس‌ها</string>
+    <string name="thermal_situation_camera">دوربین و تماس تصویری</string>
+    <string name="thermal_situation_games">بازی‌ها</string>
+    <string name="thermal_situation_home">صفحهٔ اصلی</string>
 </resources>

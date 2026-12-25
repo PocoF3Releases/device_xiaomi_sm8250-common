@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Жылдам ядролар уақытша тоқтайды</string>
     <string name="thermal_hot_confirm_title">«%1$s» пайдаланылсын ба?</string>
     <string name="thermal_hot_confirm_summary">Бұл профиль телефонның баяуламас бұрын әлдеқайда қаттырақ қызуына жол береді. Ол осы қолданба ашық кезде пайдаланылады:\n\n%1$s\n%2$s</string>
+    <string name="thermal_app_your_choice">Өз таңдауыңыз</string>
+    <string name="thermal_apps_calls">Бұл қолданбалар өз қоңыраулары кезінде қоңырау профилін алады. Қолданбаларды қосу немесе алып тастау үшін ауыстырып-қосқыштарды пайдаланыңыз.</string>
+    <string name="thermal_app_recognized">Автоматты түрде танылды</string>
+    <string name="thermal_situation_home">Негізгі экран</string>
+    <string name="thermal_situation_camera">Камера және бейнеқоңыраулар</string>
+    <string name="thermal_about_cool">Салқын болып тұру үшін ерте баяулайды және жылы кезде баяуырақ зарядтайды.</string>
+    <string name="thermal_apps_games">Бұл қолданбалар көрініп тұрған кезде ойын профилін алады. Жаңа ойындар автоматты түрде қосылады.</string>
+    <string name="thermal_recent_title">Жақында қолданылғандар</string>
+    <string name="thermal_app_own_profile">Өз профилін пайдаланады: %1$s</string>
+    <string name="thermal_apps_title">Қолданбалар</string>
+    <string name="thermal_temperature_note">Барлық температура — жоғарыда көрсетілген телефон температурасы: тақтадағы және батареядағы жеті датчик бойынша бетінің қаншалықты жылы екенін бағалау. Ішіндегі чип әлдеқайда ыстық.</string>
+    <string name="thermal_automatic_paused">Кідіртілді, себебі төмендегі жүйе профилі барлық қолданбаға қолданылады. Автоматты профильдерді пайдалану үшін «Теңгерімді» таңдаңыз.</string>
+    <string name="thermal_apps_camera">Бұл қолданбалар камераны пайдаланған кезде камера профилін алады. Қолданбаларды қосу немесе алып тастау үшін ауыстырып-қосқыштарды пайдаланыңыз.</string>
+    <string name="thermal_situation_calls">Қоңыраулар</string>
+    <string name="thermal_situation_games">Ойындар</string>
+    <string name="thermal_apps_home">Бұл лаунчерлер негізгі экран профилін алады.</string>
 </resources>

@@ -12,4 +12,14 @@
     <string name="misound_preset_rock">Rock</string>
     <string name="misound_headset_title">Tipo de auricular</string>
     <string name="misound_preset_title">Predefinido</string>
+    <string name="display_heat_hbm_summary">Desactiva o modo de alto brillo a partir duns 40°C. Se está desactivado, a pantalla pode quentar moito e envellecer antes.</string>
+    <string name="display_sunlight_summary">O brillo automático e o vídeo HDR poden superar o máximo normal. Consome máis enerxía.</string>
+    <string name="display_heat_dimming_summary">Reduce o brillo máximo paso a paso a medida que o teléfono quenta. Se está desactivado, o teléfono pode quentar máis.</string>
+    <string name="power_off_alarm_summary">Se o teléfono está apagado, acéndese 2 minutos antes da próxima alarma</string>
+    <string name="display_heat_hbm_title">Limitar o alto brillo con calor</string>
+    <string name="thermal_cool">Frío</string>
+    <string name="thermal_performance">Rendemento</string>
+    <string name="power_off_alarm_title">Acender para as alarmas</string>
+    <string name="display_heat_dimming_title">Atenuar a pantalla con calor</string>
+    <string name="display_sunlight_title">Brillo adicional á luz do sol</string>
 </resources>

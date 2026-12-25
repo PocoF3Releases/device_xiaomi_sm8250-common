@@ -28,4 +28,20 @@
     <string name="thermal_effect_cores">Raske kjerner settes på pause</string>
     <string name="thermal_hot_confirm_title">Vil du bruke «%1$s»?</string>
     <string name="thermal_hot_confirm_summary">Med denne profilen kan telefonen bli mye varmere før den senker hastigheten. Den brukes mens denne appen er åpen:\n\n%1$s\n%2$s</string>
+    <string name="thermal_about_cool">Senker hastigheten tidlig og lader saktere når den er varm, for å holde seg kjølig.</string>
+    <string name="thermal_temperature_note">Alle temperaturer er telefontemperaturen vist ovenfor: et anslag på hvor varm overflaten er, fra sju sensorer på kretskortet og batteriet. Brikken på innsiden er mye varmere.</string>
+    <string name="thermal_app_own_profile">Bruker sin egen profil: %1$s</string>
+    <string name="thermal_app_recognized">Gjenkjent automatisk</string>
+    <string name="thermal_app_your_choice">Ditt valg</string>
+    <string name="thermal_apps_calls">Disse appene får samtaleprofilen under sine egne samtaler. Bruk bryterne for å legge til eller fjerne apper.</string>
+    <string name="thermal_apps_camera">Disse appene får kameraprofilen mens de bruker kameraet. Bruk bryterne for å legge til eller fjerne apper.</string>
+    <string name="thermal_apps_games">Disse appene får profilen for spill så lenge du kan se dem. Nye spill legges til automatisk.</string>
+    <string name="thermal_apps_home">Disse startprogrammene får profilen for startskjermen.</string>
+    <string name="thermal_apps_title">Apper</string>
+    <string name="thermal_automatic_paused">Satt på pause fordi systemprofilen nedenfor gjelder for alle apper. Velg Balansert for å bruke automatiske profiler.</string>
+    <string name="thermal_recent_title">Nylig brukt</string>
+    <string name="thermal_situation_calls">Samtaler</string>
+    <string name="thermal_situation_camera">Kamera og videosamtaler</string>
+    <string name="thermal_situation_games">Spill</string>
+    <string name="thermal_situation_home">Startskjerm</string>
 </resources>
