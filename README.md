@@ -30,7 +30,7 @@ Quick Settings tiles exist for refresh rate, anti-flicker, high brightness and M
 - **Video.** The hardware video decoders and encoders of the stock software are back, and low latency mode is announced to apps.
 - **Mobile networks.** Carrier settings that never matched their network are fixed, and Wi-Fi calling uses modes that Android knows.
 - **Hotspot.** It avoids radar channels, where it would need a minute or more to appear.
-- **Webcam.** The phone offers Android's USB webcam mode.
+- **USB.** The connection comes back after a reset, the port starts with a known state, and the phone offers Android's webcam mode.
 - **Removed:** support for phones with a pop-up camera, including `lmi`.
 
 ## Use it
@@ -52,6 +52,7 @@ A device tree has to include it; ours is [device_xiaomi_alioth](https://github.c
 | [`rootdir`](rootdir), [`sepolicy`](sepolicy) | Start scripts and security rules |
 | [`configs`](configs), [`thermal`](thermal) | Power profiles and the temperature service |
 | [`audio`](audio), [`media`](media), [`wifi`](wifi) | Sound, video and Wi-Fi settings |
+| [`usb`](usb) | Qualcomm's USB services with our fixes |
 | [`rro_overlays`](rro_overlays) | Android and carrier settings |
 | [`proprietary-files.txt`](proprietary-files.txt) | List of the closed files in the common vendor tree |
 

@@ -82,6 +82,10 @@
 /dev/elliptic[0-9]+                                                                                 u:object_r:ultrasound_device:s0
 /dev/mius(.*)?                                                                                      u:object_r:ultrasound_device:s0
 
+# USB
+/vendor/bin/hw/android\.hardware\.usb-service\.xiaomi_kona                                          u:object_r:vendor_hal_usb_qti_exec:s0
+/vendor/bin/hw/android\.hardware\.usb\.gadget-service\.xiaomi_kona                                  u:object_r:vendor_hal_usb_qti_exec:s0
+
 # Wakeup source stats
 /sys/devices/virtual/input/input[0-9]+/wakeup[0-9]+(/.*)?                                           u:object_r:sysfs_wakeup:s0
 

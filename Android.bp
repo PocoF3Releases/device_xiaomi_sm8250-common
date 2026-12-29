@@ -10,7 +10,6 @@ soong_namespace {
         "hardware/google/pixel",
         "hardware/lineage/interfaces/power-libperfmgr",
         "hardware/xiaomi",
-        "vendor/qcom/opensource/usb/etc",
     ],
 }
 

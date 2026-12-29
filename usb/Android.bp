@@ -1,0 +1,66 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// The Qualcomm USB HALs from vendor/qcom/opensource/usb with fixes for these phones.
+// They have their own names, because the ROM tree already installs files under the original ones.
+cc_defaults {
+    name: "xiaomi_kona_usb_hal_defaults",
+    cflags: [
+        "-Werror",
+        "-Wno-unused-parameter",
+    ],
+    vendor: true,
+    relative_install_path: "hw",
+    shared_libs: [
+        "libbase",
+        "libbinder_ndk",
+        "libcutils",
+        "liblog",
+        "libutils",
+    ],
+}
+
+cc_binary {
+    name: "android.hardware.usb-service.xiaomi_kona",
+    defaults: ["xiaomi_kona_usb_hal_defaults"],
+    shared_libs: [
+        "android.hardware.usb-V3-ndk",
+    ],
+    srcs: [
+        "Usb.cpp",
+    ],
+    init_rc: ["android.hardware.usb-service.xiaomi_kona.rc"],
+    vintf_fragments: ["android.hardware.usb-service.xiaomi_kona.xml"],
+}
+
+cc_binary {
+    name: "android.hardware.usb.gadget-service.xiaomi_kona",
+    defaults: ["xiaomi_kona_usb_hal_defaults"],
+    shared_libs: [
+        "android.hardware.usb.gadget@1.1",
+        "android.hardware.usb.gadget-V1-ndk",
+    ],
+    static_libs: [
+        "libusbconfigfs",
+    ],
+    srcs: [
+        "UsbGadget.cpp",
+    ],
+    init_rc: ["android.hardware.usb.gadget-service.xiaomi_kona.rc"],
+    vintf_fragments: ["android.hardware.usb.gadget-service.xiaomi_kona.xml"],
+}
+
+prebuilt_etc {
+    name: "init.qcom.usb.rc",
+    src: "init.qcom.usb.rc",
+    vendor: true,
+    sub_dir: "init/hw",
+}
+
+sh_binary {
+    name: "init.qcom.usb.sh",
+    src: "init.qcom.usb.sh",
+    vendor: true,
+}
