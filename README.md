@@ -41,7 +41,7 @@ Run this at the top of your Synkaeon source tree. The folder must not exist yet.
 git clone -b cnb https://github.com/Synkaeon-Devices/device_xiaomi_sm8250-common-alioth device/xiaomi/sm8250-common
 ```
 
-A device tree has to include it; ours is [device_xiaomi_alioth](https://github.com/Synkaeon-Devices/device_xiaomi_alioth). It also needs our kernel, `hardware/xiaomi`, the Qualcomm USB source and the vendor files. [All repositories and steps](https://github.com/PocoF3Releases)
+A device tree has to include it; ours is [device_xiaomi_alioth](https://github.com/Synkaeon-Devices/device_xiaomi_alioth). It also needs our kernel, `hardware/xiaomi`, our Qualcomm audio, display and media code at `hardware/qcom-caf/sm8250-xiaomi`, and the vendor files. The device tree lists them all in `synkaeon.dependencies`. [All repositories and steps](https://github.com/PocoF3Releases)
 
 ## What is in it
 

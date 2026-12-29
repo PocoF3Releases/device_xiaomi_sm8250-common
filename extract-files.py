@@ -85,7 +85,9 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 namespace_imports = [
-    'hardware/qcom-caf/sm8250',
+    'hardware/qcom-caf/sm8250-xiaomi/audio',
+    'hardware/qcom-caf/sm8250-xiaomi/display',
+    'hardware/qcom-caf/sm8250-xiaomi/media',
     'hardware/qcom-caf/wlan',
     'hardware/xiaomi',
     'vendor/qcom/opensource/commonsys-intf/display',
