@@ -139,6 +139,9 @@ PRODUCT_COPY_FILES += \
 
 $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_mask_field,true)
 
+# The stock audio HAL expects complete frames from blocking compressed capture reads
+$(call soong_config_set,qtiaudio,target_loop_compress_read,true)
+
 # Camera
 PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-impl \
