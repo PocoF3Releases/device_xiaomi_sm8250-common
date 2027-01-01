@@ -140,8 +140,9 @@ configure_memory_parameters() {
     # Set swappiness to 60 for all targets
     echo 60 > /proc/sys/vm/swappiness
 
-    # Preserve the existing device watermark policy; retune only with workload data.
-    echo 1 > /proc/sys/vm/watermark_scale_factor
+    # Wake kswapd early enough. With 1, an app that needed 1 GB at once had to free
+    # memory itself in most runs. With 30 it never had to, for about 45 MB more free memory.
+    echo 30 > /proc/sys/vm/watermark_scale_factor
 
     # Disable the feature of watermark boost for 8G and below device
     read_mem_total || return 1
